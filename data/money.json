@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T19:46:04.467Z",
+  "generatedAt": "2026-11-29T01:07:21.443Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -10,6 +10,194 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "a878848f489b8ae8ad0d101fd",
+      "title": "【独立变现】显示 HN：Peat，Neon 无服务器 Postgres 的一个分支，在 Postgres 18 和 19 上",
+      "originalTitle": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "summary": "Peat 是 Neon（开源无服务器 Postgres）的一个分支。它使 Neon 的存储引擎保持在当前 Postgres 版本（18 和 19）上运行，并添加了一个 Kubernetes 操作员来为您安装和运行它。（来源：Show HN·独立开发者变现榜）",
+      "content": "Peat 是 Neon（开源无服务器 Postgres）的一个分支。它使 Neon 的存储引擎保持在当前 Postgres 版本（18 和 19）上运行，并添加了一个 Kubernetes 操作员来为您安装和运行它。\n\nNeon 的设计让它值得保留。一个存储层保存了数据库的整个历史记录，因此分支、任意时刻的恢复以及休眠时无需花费任何费用的数据库都来自同一个位置。\n\n我们首先尝试使用标准 Postgres：CloudNativePG、用于分支的 ZFS 快照以及我们自己的用于睡眠和唤醒的网关来实现这一目标。它大部分都能工作，但每个功能都是一个单独的部分来运行、升级和观看。它也更慢：在我们在同一台机器上的测试中，一个分支花了 16 秒，而 Neon 上不到 3 秒，而恢复则需要 20 秒或更长，而大约 1 秒。我们查看的其他开源选项是相同的形状，或者 d\n\n但 Neon 的开源存储库不再保持开放状态：它在 2025 年停止发布新的 Postgres 版本。Peat 使其保持活力和最新状态。",
+      "paragraphs": [
+        "Peat 是 Neon（开源无服务器 Postgres）的一个分支。它使 Neon 的存储引擎保持在当前 Postgres 版本（18 和 19）上运行，并添加了一个 Kubernetes 操作员来为您安装和运行它。",
+        "Neon 的设计让它值得保留。一个存储层保存了数据库的整个历史记录，因此分支、任意时刻的恢复以及休眠时无需花费任何费用的数据库都来自同一个位置。",
+        "我们首先尝试使用标准 Postgres：CloudNativePG、用于分支的 ZFS 快照以及我们自己的用于睡眠和唤醒的网关来实现这一目标。它大部分都能工作，但每个功能都是一个单独的部分来运行、升级和观看。它也更慢：在我们在同一台机器上的测试中，一个分支花了 16 秒，而 Neon 上不到 3 秒，而恢复则需要 20 秒或更长，而大约 1 秒。我们查看的其他开源选项是相同的形状，或者 d",
+        "但 Neon 的开源存储库不再保持开放状态：它在 2025 年停止发布新的 Postgres 版本。Peat 使其保持活力和最新状态。"
+      ],
+      "originalContent": "Peat is a fork of Neon, the open-source serverless Postgres. It keeps Neon's storage engine running on current Postgres releases (18 and 19) and adds a Kubernetes operator that installs and runs it for you.\n\nNeon's design is what makes it worth keeping. One storage layer holds the whole history of a database, so a branch, a restore to any moment and a database that costs nothing while asleep all come from the same place.\n\nWe first tried to get there with standard Postgres: CloudNativePG, with ZFS snapshots for branches and our own gateway for sleep and wake. It mostly worked, but every feature was a separate part to run, upgrade and watch. It was also slower: in our tests on the same machines, a branch took 16 seconds against under 3 on Neon, and a restore took 20 seconds or more against about 1. The other open-source options we looked at were the same shape, or didn't have all the features.\n\nBut Neon's open-source repository is no longer kept up in the open: it stopped taking new Postgres releases in 2025. Peat keeps it alive and current.\n\nServerless Postgres, with storage separated from compute:\n\nA control plane and a Kubernetes operator. You declare one Platform object (a bucket and a few machines) and the operator installs and runs the whole thing: the storage, the control plane and the front door that databases are reached through. Each database is a Kubernetes object. Upgrades are ordered and checked: change the release in the Platform and the platform moves one piece at a time. A database can be moved to a newer Postgres version the same way, by changing one field.\n\nAlpha (peat.zabaca.com/v1alpha1). It runs Zabaca's own production databases.\n\nOn a laptop, about two minutes. You need Docker (running), kind, kubectl, Bun and psql:\n\nIt makes a throwaway kind cluster, installs the latest release (release-2026-11-28.1), makes a database, writes and reads it with psql, puts it to sleep and wakes it by connecting, then prints how to connect yourself and how to delete the cluster and the two small files it keeps in $TMPDIR (kind delete cluster --name peat-try; the cluster's name is CLUSTER if you set it). To run another release: RELEASE= peat/control/examples/try-it.sh; to run another Kubernetes version: NODE_IMAGE=kindest/node:v1.30.13 peat/control/examples/try-it.sh (releases are listed at github.com/Zabaca/peat/releases).\n\nOn a real cluster: Install on a real cluster.",
+      "source": {
+        "name": "Show HN·独立开发者变现榜"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a878848f489b8ae8ad0d101fd",
+        "original": "https://github.com/Zabaca/peat"
+      },
+      "publishedAt": "2026-11-28T22:39:20.000Z",
+      "discoveredAt": "2026-11-29T01:07:06.859Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "编码",
+        "开源生态",
+        "部署/工程",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "开源工程价值：「显示 HN：Peat，Neon 无服务器 P…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a878848f489b8ae8ad0d101fd"
+      }
+    },
+    {
+      "id": "a0aa2c70c86f8d1a77315003e",
+      "title": "【独立变现】Show HN：Venndetta，关于现实世界数据的每日维恩图谜题",
+      "originalTitle": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "summary": "你好，HN - 我制作了一个小型日常拼图/琐事/现实世界知识游戏，你必须拖动维恩图来匹配数据。这是对您对现实世界统计数据的直觉的测试！请检查一下：（来源：Show HN·独立开发者变现榜）",
+      "content": "你好，HN - 我制作了一个小型日常拼图/琐事/现实世界知识游戏，你必须拖动维恩图来匹配数据。这是对您对现实世界统计数据的直觉的测试！请检查一下：\n\n每个谜题均来自已发布的来源（Pew、Gallup、CDC、TRAC 等），并在您回答后显示链接。重叠必须来自真实的交叉表或计数。\n\n结构得分为 40 分（圆圈重叠、位于彼此内部或保持分开），圆圈大小为 20 分，区域大小为 40 分。",
+      "paragraphs": [
+        "你好，HN - 我制作了一个小型日常拼图/琐事/现实世界知识游戏，你必须拖动维恩图来匹配数据。这是对您对现实世界统计数据的直觉的测试！请检查一下：",
+        "每个谜题均来自已发布的来源（Pew、Gallup、CDC、TRAC 等），并在您回答后显示链接。重叠必须来自真实的交叉表或计数。",
+        "结构得分为 40 分（圆圈重叠、位于彼此内部或保持分开），圆圈大小为 20 分，区域大小为 40 分。"
+      ],
+      "originalContent": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out:\n\nhttps://trost.co/venndetta/\n\nEvery puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts.\n\nScoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes.\n\nThere are 4 new puzzles launched every day, and after the day's set you can play past puzzles in the archive. Progress stays in your browser.\n\nCandidate puzzles are researched by Claude agents, then each one is checked against its source by a separate agent.",
+      "source": {
+        "name": "Show HN·独立开发者变现榜"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0aa2c70c86f8d1a77315003e",
+        "original": "https://trost.co/venndetta/"
+      },
+      "publishedAt": "2026-11-28T21:47:13.000Z",
+      "discoveredAt": "2026-11-29T01:07:08.743Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "编码",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「Show HN：Venndetta，关于现实…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0aa2c70c86f8d1a77315003e"
+      }
+    },
+    {
+      "id": "ae5e3e20a16a7ba6e9e436a9c",
+      "title": "【独立变现】Show HN：Archive95，早期网络的独立存档",
+      "originalTitle": "Show HN: Archive95, an independent archive of the early web",
+      "summary": "大家好，我叫 Ian，我是 Archive95 的创建者和唯一开发者，Archive95 是一个网络档案馆，迄今为止已保存了近 270,000 个早期网络的页面和文件。（来源：Show HN·独立开发者变现榜）",
+      "content": "大家好，我叫 Ian，我是 Archive95 的创建者和唯一开发者，Archive95 是一个网络档案馆，迄今为止已保存了近 270,000 个早期网络的页面和文件。\n\nWayback Machine 主要从自动爬网中获取存档，而 Archive95 则是最初在 CD-ROM、浏览器缓存和其他不起眼的地方发现的精心恢复的数据的集合。这些替代来源经常提供对网络形成时期的有趣一瞥，这些时期要么被 Wayback Machine 忽视，要么完全早于该集合。\n\n该网站包含全文搜索工具、存档域的目录浏览器以及查看哪些页面链接到给定 URL 的功能等功能。它还支持来自非常早期的浏览器的连接，包括 Cello 和（理论上 - 我还没有成功模拟它） 1991 年的 WorldWideWeb 浏览器。据我所知，http://www.floodgap.com/ 是唯一能够做到这一点的其他网站。\n\n从2021年开始我就不断迭代Archive95，感觉这一年终于打下了坚实的基础。我这个项目的最终目标是提高我们对网络早期（尤其是 1996 年之前的时代，历史上在保存方面遭受损失）的集体理解，并作为 Wayback Machine 的可行伴侣/备份选项。",
+      "paragraphs": [
+        "大家好，我叫 Ian，我是 Archive95 的创建者和唯一开发者，Archive95 是一个网络档案馆，迄今为止已保存了近 270,000 个早期网络的页面和文件。",
+        "Wayback Machine 主要从自动爬网中获取存档，而 Archive95 则是最初在 CD-ROM、浏览器缓存和其他不起眼的地方发现的精心恢复的数据的集合。这些替代来源经常提供对网络形成时期的有趣一瞥，这些时期要么被 Wayback Machine 忽视，要么完全早于该集合。",
+        "该网站包含全文搜索工具、存档域的目录浏览器以及查看哪些页面链接到给定 URL 的功能等功能。它还支持来自非常早期的浏览器的连接，包括 Cello 和（理论上 - 我还没有成功模拟它） 1991 年的 WorldWideWeb 浏览器。据我所知，http://www.floodgap.com/ 是唯一能够做到这一点的其他网站。",
+        "从2021年开始我就不断迭代Archive95，感觉这一年终于打下了坚实的基础。我这个项目的最终目标是提高我们对网络早期（尤其是 1996 年之前的时代，历史上在保存方面遭受损失）的集体理解，并作为 Wayback Machine 的可行伴侣/备份选项。"
+      ],
+      "originalContent": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.\n\nWhile the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by the Wayback Machine, or predate the collection entirely.\n\nThe website contains features such as a full-text search tool, a directory browser for archived domains, and the ability to see which pages link to a given URL. It also supports connections from extraordinarily early browsers, including Cello and (theoretically - I haven't managed to emulate it yet) the WorldWideWeb browser from 1991. As far as I know, http://www.floodgap.com/ is the only other website capable of this.\n\nI have been continuously iterating upon Archive95 since 2021, and I feel like I've finally achieved a solid foundation this past year. My ultimate goals with this project are to improve our collective understanding of the web's early days (especially the pre-1996 era, which has historically suffered preservation-wise), and to function as a viable companion/backup option to the Wayback Machine.\n\nMore information about the project and its data sources can be found at the website. The web server is open-source on GitHub and the full dataset is freely available to download on the Internet Archive (it's only a few gigabytes).\n\nI hope you all will find Archive95 to be an interesting and maybe even useful project. I plan on expanding the archive well into the future; I have a large enough backlog to push it past the million mark.",
+      "source": {
+        "name": "Show HN·独立开发者变现榜"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae5e3e20a16a7ba6e9e436a9c",
+        "original": "https://archive95.net/"
+      },
+      "publishedAt": "2026-11-28T21:17:51.000Z",
+      "discoveredAt": "2026-11-29T01:07:10.241Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "编码",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「Show HN：Archive95，早期网络…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae5e3e20a16a7ba6e9e436a9c"
+      }
+    },
+    {
+      "id": "a21ff1a0fc7ff1f85ae51cc7a",
+      "title": "【独立变现】Show HN：我花了 715 美元购买了《神鬼寓言 5.2》代币，用代码制作了这幅画",
+      "originalTitle": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
+      "summary": "这张照片的售价约为 715 美元。这就是《神鬼寓言 5.2》代币以 API 定价得出的结果，克劳德·代码 (Claude Code) 花了两次时间来绘制它，并使用了 10 个画家代理和 350 次保存的迭代。（来源：Show HN·独立开发者变现榜）",
+      "content": "这张照片的售价约为 715 美元。这就是《神鬼寓言 5.2》代币以 API 定价得出的结果，克劳德·代码 (Claude Code) 花了两次时间来绘制它，并使用了 10 个画家代理和 350 次保存的迭代。\n\n其中没有任何图像模型。每个版本都是一个 Python 程序，每次将笔触放到模拟的纸张上，而且我没有写一行 Python 代码。\n\n第一版。整个过程在一分半钟内：我发送的每一条注释，随后的每次迭代，以及运行成本。音乐是都铎王朝 (The Tudor Consort) 演唱的格里高利圣歌 (CC BY 3.0)。 X 的线程中还有更多内容。\n\n715 美元中​​，10 名油漆工经纪人占了 539 美元，指导他们的经纪人占了另外 176 美元。他们总共编写了 570 万个输出令牌，其中一半以上在思考，并从缓存中重新读取了自己上下文的 7.75 亿个令牌。",
+      "paragraphs": [
+        "这张照片的售价约为 715 美元。这就是《神鬼寓言 5.2》代币以 API 定价得出的结果，克劳德·代码 (Claude Code) 花了两次时间来绘制它，并使用了 10 个画家代理和 350 次保存的迭代。",
+        "其中没有任何图像模型。每个版本都是一个 Python 程序，每次将笔触放到模拟的纸张上，而且我没有写一行 Python 代码。",
+        "第一版。整个过程在一分半钟内：我发送的每一条注释，随后的每次迭代，以及运行成本。音乐是都铎王朝 (The Tudor Consort) 演唱的格里高利圣歌 (CC BY 3.0)。 X 的线程中还有更多内容。",
+        "715 美元中​​，10 名油漆工经纪人占了 539 美元，指导他们的经纪人占了另外 176 美元。他们总共编写了 570 万个输出令牌，其中一半以上在思考，并从缓存中重新读取了自己上下文的 7.75 亿个令牌。"
+      ],
+      "originalContent": "This picture cost about $715. That’s what the Fable 5.2 tokens come to at API list prices, for the two sittings it took Claude Code to paint it, with ten painter agents and 350 saved iterations.\n\nThere’s no image model anywhere in it. Every version is a Python program that puts brush strokes onto a simulated sheet one at a time, and I didn’t write a line of the Python.\n\nPlate I. The whole thing in a minute and a half: every note I sent, every iteration that followed, and the running cost. The music is Gregorian chant sung by The Tudor Consort (CC BY 3.0). There’s more in the thread on X.\n\nTen painter agents account for $539 of the $715, and the agent directing them for the other $176. Together they wrote 5.7 million output tokens, more than half of them thinking, and reread 775 million tokens of their own context from cache.\n\nNearly all of it went on the first day. That Friday afternoon five agents were each writing a painter from scratch at the same time, then five more were reworking the winner, and the bill stood at $634 when I stopped at half past six. The whole of Saturday, which is when the picture started looking like something a person made, added $81.\n\nPlate II. Cost over the two sittings, with my notes marked along the bottom.\n\nThose are API prices. I’m on a subscription, so what I paid was the plan plus resets: I hit the Fable limit twice, once on Friday and then the weekly one on Saturday, and reset both times to keep going.\n\nThe strokes taper, carry two tones, streak, and run out of paint as they go. The lilies are small 3D surfaces, so each trumpet faces its own way, and then they’re painted over in washes and strokes like everything else. The very first picture is about 2,500 strokes.\n\nIt’s a Chaste Heart of Joseph. We’d found prints of the Immaculate Heart of Mary and the Sacred Heart of Jesus for one wall, and wanted a third to match before we bought them.\n\nPlate III. The two prints we found (a modern painting, and a chromolithograph by P. A. Kemper of Dayton, Ohio), and the third heart as it stands now.",
+      "source": {
+        "name": "Show HN·独立开发者变现榜"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a21ff1a0fc7ff1f85ae51cc7a",
+        "original": "https://elliotbonneville.com/a-715-painting/"
+      },
+      "publishedAt": "2026-11-28T19:55:00.000Z",
+      "discoveredAt": "2026-11-29T01:07:10.760Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "编码",
+        "Agent",
+        "MCP/工具调用",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「Show HN：我花了 715 美元购买了《…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a21ff1a0fc7ff1f85ae51cc7a"
+      }
+    },
+    {
+      "id": "a4f134a311e8a6f9fcd50f7c7",
+      "title": "【独立变现】显示 HN：Pippin – 从任何设备向您的客服人员发送消息",
+      "originalTitle": "Show HN: Pippin – Message your agents from any device",
+      "summary": "提供了一种在您外出时向您的代理发送消息的快速方法。您可以创建一个房间，然后将消息复制并粘贴到您的代理（它将读取协议）。然后它会向您提供一个二维码，供您使用手机/平板电脑扫描。（来源：Show HN·独立开发者变现榜）",
+      "content": "提供了一种在您外出时向您的代理发送消息的快速方法。您可以创建一个房间，然后将消息复制并粘贴到您的代理（它将读取协议）。然后它会向您提供一个二维码，供您使用手机/平板电脑扫描。\n\n它是免费的，不需要帐户，并且是端到端加密的。\n\n如果您有任何问题或疑问，请告诉我。",
+      "paragraphs": [
+        "提供了一种在您外出时向您的代理发送消息的快速方法。您可以创建一个房间，然后将消息复制并粘贴到您的代理（它将读取协议）。然后它会向您提供一个二维码，供您使用手机/平板电脑扫描。",
+        "它是免费的，不需要帐户，并且是端到端加密的。",
+        "如果您有任何问题或疑问，请告诉我。"
+      ],
+      "originalContent": "Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.\n\nIt's free, no account is needed and it's end-to-end encrypted.\n\nLet me know if you have any issues or questions.",
+      "source": {
+        "name": "Show HN·独立开发者变现榜"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4f134a311e8a6f9fcd50f7c7",
+        "original": "https://pippin.chat"
+      },
+      "publishedAt": "2026-11-28T18:17:58.000Z",
+      "discoveredAt": "2026-11-29T01:07:11.045Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "编码",
+        "Agent",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「显示 HN：Pippin – 从任何设备向您…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4f134a311e8a6f9fcd50f7c7"
+      }
+    },
     {
       "id": "a21d086904ee02c8e04c1de85",
       "title": "【独立创造】做了个 MAGI-2 视频生成网站，支持文字、图片和参考素材生成视频",
@@ -178,7 +366,7 @@
       }
     },
     {
-      "id": "a83aac4c5605dde2a495bce5b",
+      "id": "adc9b00535a43162426842fb1",
       "title": "【独立创造】一个有多种功能，支持插件的快速启动器，RUST 编写，内存占用很少",
       "originalTitle": null,
       "summary": "Felix 是一个常驻系统托盘的桌面搜索启动器。按全局快捷键呼出后，可以用一个输入框查找本机应用、Windows 设置与控制面板项、书签、窗口、文件和插件提供的内容，也可以直接计算表达式或运行快捷项。核心目标是让不同来源的结果使用同一套搜索、排序、键盘操作、详情及上下文菜单。 项目使用 Rust 编写宿主，Slint 实现桌面界面，Lua 插件提供可选扩展。Rust 宿主负责索引、查询编排、结果匹配排序、配置、平台调用和插件 API；",
@@ -194,11 +382,11 @@
         "name": "V2EX·独立创造与副业变现"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a83aac4c5605dde2a495bce5b",
-        "original": "https://www.v2ex.com/t/1260597#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adc9b00535a43162426842fb1",
+        "original": "https://www.v2ex.com/t/1260597#reply1"
       },
       "publishedAt": "2026-11-28T10:56:59.000Z",
-      "discoveredAt": "2026-11-28T11:29:59.040Z",
+      "discoveredAt": "2026-11-29T01:06:54.023Z",
       "category": "money",
       "tags": [
         "搞钱变现",
@@ -212,7 +400,7 @@
       "reason": "V2EX精选研判：聚焦「一个有多种功能，支持插件的快速启动器，RUS…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a83aac4c5605dde2a495bce5b"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adc9b00535a43162426842fb1"
       }
     },
     {
@@ -371,6 +559,131 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a809dd9f2c2bb6e5cf015fa24"
+      }
+    },
+    {
+      "id": "a365bc46e084da2a1c6ac9144",
+      "title": "【独立创造】做了一个 100% 本地的 Chrome 浏览记忆插件：关掉未读标签不怕忘，支持按正文关键词找回（无需账号）",
+      "originalTitle": null,
+      "summary": "平时写代码、看文档、刷技术文章，Chrome 经常一开就是四五十个标签页。 试过 OneTab、Session Buddy 和各种稍后阅读，一直有两个卡点没解决： 浏览器自带历史记录只能搜标题和 URL，搜不到正文 。经常记得上周看过一段关于某个报错或设计思路的话，但死活想不起标题和网站。 不想为了记几个网页注册云端账号、把浏览记录上传到别人服务器 ，也不喜欢点一下就把所有打开的标签全收成一团列表。",
+      "content": "平时写代码、看文档、刷技术文章，Chrome 经常一开就是四五十个标签页。\n\n试过 OneTab、Session Buddy 和各种稍后阅读，一直有两个卡点没解决：\n\n浏览器自带历史记录只能搜标题和 URL，搜不到正文。经常记得上周看过一段关于某个报错或设计思路的话，但死活想不起标题和网站。\n\n不想为了记几个网页注册云端账号、把浏览记录上传到别人服务器，也不喜欢点一下就把所有打开的标签全收成一团列表。\n\n于是自己用原生 ES Modules + IndexedDB + Mozilla Readability 写了这个小插件 「拾页（Shiye）」，目前已上架 Chrome Web Store：\n\n官网与在线演示： https://shiye.app/\n\nChrome 商店安装： https://chromewebstore.google.com/detail/bmabganpnohciobojdkcgalmhnejcime\n\n源码（开源可查）： https://github.com/bearcatty/page-memory\n\n历史标签记忆（主动开启）：打开后记录当前和后续普通标签的链接、标题和打开时间。放心关掉标签，日后按日期、网站或待处理状态找回，不会强行替你关闭或清屏。\n\n本机正文存档与全文检索（按需授权）：默认点击插件图标才保存当前页；如果你希望像“外接大脑”一样自动记录，可以在设置里单独开启全站自动保存（使用 optional_host_permissions，安装本身不申请全站权限）。搜索跑在 Web Worker 里，支持中文片段、英文拼写容错和正文片段高亮。",
+      "paragraphs": [
+        "平时写代码、看文档、刷技术文章，Chrome 经常一开就是四五十个标签页。",
+        "试过 OneTab、Session Buddy 和各种稍后阅读，一直有两个卡点没解决：",
+        "浏览器自带历史记录只能搜标题和 URL，搜不到正文。经常记得上周看过一段关于某个报错或设计思路的话，但死活想不起标题和网站。",
+        "不想为了记几个网页注册云端账号、把浏览记录上传到别人服务器，也不喜欢点一下就把所有打开的标签全收成一团列表。",
+        "于是自己用原生 ES Modules + IndexedDB + Mozilla Readability 写了这个小插件 「拾页（Shiye）」，目前已上架 Chrome Web Store：",
+        "官网与在线演示： https://shiye.app/",
+        "Chrome 商店安装： https://chromewebstore.google.com/detail/bmabganpnohciobojdkcgalmhnejcime",
+        "源码（开源可查）： https://github.com/bearcatty/page-memory",
+        "历史标签记忆（主动开启）：打开后记录当前和后续普通标签的链接、标题和打开时间。放心关掉标签，日后按日期、网站或待处理状态找回，不会强行替你关闭或清屏。",
+        "本机正文存档与全文检索（按需授权）：默认点击插件图标才保存当前页；如果你希望像“外接大脑”一样自动记录，可以在设置里单独开启全站自动保存（使用 optional_host_permissions，安装本身不申请全站权限）。搜索跑在 Web Worker 里，支持中文片段、英文拼写容错和正文片段高亮。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立创造与副业变现"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a365bc46e084da2a1c6ac9144",
+        "original": "https://www.v2ex.com/t/1260557#reply1"
+      },
+      "publishedAt": "2026-11-28T06:12:45.000Z",
+      "discoveredAt": "2026-11-29T01:06:54.024Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "部署/工程",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了一个 100% 本地的 Chrome 浏…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a365bc46e084da2a1c6ac9144"
+      }
+    },
+    {
+      "id": "ab4617d2b4a0b7fbcf8f5c8a1",
+      "title": "【独立创造】受 Hermes 启发，做了个会记经验的 AI 浏览器插件",
+      "originalTitle": null,
+      "summary": "前阵子做某大学的在线试题，一题题复制给豆包，再回网页选答案，来回切得有点烦，就想让 AI 直接在网页上做。 试了包括阿里 Page Agent 在内的几个工具，有些地方不太符合自己的习惯，索性写了个 Chrome / Edge 插件，叫 Page Agent Lite。 在侧栏里说要做什么，它就自己读页面、填表、点击、翻页。执行过程中可以继续补充要求，也能暂停自己操作，再让它继续。",
+      "content": "前阵子做某大学的在线试题，一题题复制给豆包，再回网页选答案，来回切得有点烦，就想让 AI 直接在网页上做。\n\n试了包括阿里 Page Agent 在内的几个工具，有些地方不太符合自己的习惯，索性写了个 Chrome / Edge 插件，叫 Page Agent Lite。\n\n在侧栏里说要做什么，它就自己读页面、填表、点击、翻页。执行过程中可以继续补充要求，也能暂停自己操作，再让它继续。\n\n后来参考 Hermes 加了记忆和技能：任务完成后会复盘，把有用的经验、操作步骤存在本机，下次遇到类似任务可以读取参考。没有训练模型，实际就是保存和复用笔记、流程。\n\n拿公开的实验室安全练习测过，100 道题、10 页，调整指令后跑完交卷，95 分，7 分钟出头。另外测了填表、翻页汇总等 20 个任务，都一次跑通了。目前主打稳定和轻量。\n\n原生 JS，商店包 246KiB，MIT 开源。无需部署后端，填自己的模型 API 就能用，网页内容直接发到配置的接口。现在主要靠读取网页结构，图片暂时不支持。\n\nGITHUB 地址：https://github.com/sansan-mei/page-agent-lite chrome 插件地址：https://chromewebstore.google.com/detail/page-agent-lite-%C2%B7-%E6%B5%8F%E8%A7%88%E5%99%A8%E5%8A%A9%E6%89%8B/jkfldbgdbhddacbbiejgpkeecomifdkl",
+      "paragraphs": [
+        "前阵子做某大学的在线试题，一题题复制给豆包，再回网页选答案，来回切得有点烦，就想让 AI 直接在网页上做。",
+        "试了包括阿里 Page Agent 在内的几个工具，有些地方不太符合自己的习惯，索性写了个 Chrome / Edge 插件，叫 Page Agent Lite。",
+        "在侧栏里说要做什么，它就自己读页面、填表、点击、翻页。执行过程中可以继续补充要求，也能暂停自己操作，再让它继续。",
+        "后来参考 Hermes 加了记忆和技能：任务完成后会复盘，把有用的经验、操作步骤存在本机，下次遇到类似任务可以读取参考。没有训练模型，实际就是保存和复用笔记、流程。",
+        "拿公开的实验室安全练习测过，100 道题、10 页，调整指令后跑完交卷，95 分，7 分钟出头。另外测了填表、翻页汇总等 20 个任务，都一次跑通了。目前主打稳定和轻量。",
+        "原生 JS，商店包 246KiB，MIT 开源。无需部署后端，填自己的模型 API 就能用，网页内容直接发到配置的接口。现在主要靠读取网页结构，图片暂时不支持。",
+        "GITHUB 地址：https://github.com/sansan-mei/page-agent-lite chrome 插件地址：https://chromewebstore.google.com/detail/page-agent-lite-%C2%B7-%E6%B5%8F%E8%A7%88%E5%99%A8%E5%8A%A9%E6%89%8B/jkfldbgdbhddacbbiejgpkeecomifdkl"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立创造与副业变现"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab4617d2b4a0b7fbcf8f5c8a1",
+        "original": "https://www.v2ex.com/t/1260543#reply0"
+      },
+      "publishedAt": "2026-11-28T05:03:29.000Z",
+      "discoveredAt": "2026-11-29T01:06:54.024Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「受 Hermes 启发，做了个会记经验的 A…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab4617d2b4a0b7fbcf8f5c8a1"
+      }
+    },
+    {
+      "id": "af76192b5576c33447a58ad7b",
+      "title": "【独立创造】一个可以在浏览器里撸猫的游戏，不用养猫也能吸猫 🐈",
+      "originalTitle": null,
+      "summary": "最近做了一个比较治愈的小游戏：Pet the Cat,有时候工作累了，就想摸摸猫。但不是每个人都有条件养猫，所以干脆自己做了一个可以在浏览器里撸猫的小游戏。 这个想法最初来自一个日本网友做的撸猫网站，当时觉得挺有意思，就萌生了自己重新实现一个的想法。于是用 Astra 6.2 从头做了一版，在原有创意的基础上加入了更多互动细节。 目前不仅可以从背部抚摸猫咪，还支持正面摸头，猫咪会根据不同的抚摸动作做出相应的反应。希望尽可能还原那种真实撸猫的感觉，而不只是简单地点击屏幕。",
+      "content": "最近做了一个比较治愈的小游戏：Pet the Cat,有时候工作累了，就想摸摸猫。但不是每个人都有条件养猫，所以干脆自己做了一个可以在浏览器里撸猫的小游戏。\n\n这个想法最初来自一个日本网友做的撸猫网站，当时觉得挺有意思，就萌生了自己重新实现一个的想法。于是用 Astra 6.2 从头做了一版，在原有创意的基础上加入了更多互动细节。\n\n目前不仅可以从背部抚摸猫咪，还支持正面摸头，猫咪会根据不同的抚摸动作做出相应的反应。希望尽可能还原那种真实撸猫的感觉，而不只是简单地点击屏幕。\n\n目前功能有： 🐈 8 只不同的猫咪：包括黑猫、布偶猫、缅因猫、橘猫等。 🖐️ 真实的抚摸交互：可以用鼠标或触屏摸猫咪的头和背部。 😸 猫咪互动反馈：抚摸时能看到毛发变化，也有呼噜声和猫咪的小声音。 🐾 可以玩猫尾巴：拖动尾巴，看看它的反应。 🌙 昼夜模式：想在白天撸猫，还是晚上撸猫都可以。\n\n游戏地址：https://playbloo.net/game/pet-the-cat",
+      "paragraphs": [
+        "最近做了一个比较治愈的小游戏：Pet the Cat,有时候工作累了，就想摸摸猫。但不是每个人都有条件养猫，所以干脆自己做了一个可以在浏览器里撸猫的小游戏。",
+        "这个想法最初来自一个日本网友做的撸猫网站，当时觉得挺有意思，就萌生了自己重新实现一个的想法。于是用 Astra 6.2 从头做了一版，在原有创意的基础上加入了更多互动细节。",
+        "目前不仅可以从背部抚摸猫咪，还支持正面摸头，猫咪会根据不同的抚摸动作做出相应的反应。希望尽可能还原那种真实撸猫的感觉，而不只是简单地点击屏幕。",
+        "目前功能有： 🐈 8 只不同的猫咪：包括黑猫、布偶猫、缅因猫、橘猫等。 🖐️ 真实的抚摸交互：可以用鼠标或触屏摸猫咪的头和背部。 😸 猫咪互动反馈：抚摸时能看到毛发变化，也有呼噜声和猫咪的小声音。 🐾 可以玩猫尾巴：拖动尾巴，看看它的反应。 🌙 昼夜模式：想在白天撸猫，还是晚上撸猫都可以。",
+        "游戏地址：https://playbloo.net/game/pet-the-cat"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立创造与副业变现"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af76192b5576c33447a58ad7b",
+        "original": "https://www.v2ex.com/t/1260539#reply1"
+      },
+      "publishedAt": "2026-11-28T04:43:16.000Z",
+      "discoveredAt": "2026-11-29T01:06:54.025Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「一个可以在浏览器里撸猫的游戏，不用养猫也能吸…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af76192b5576c33447a58ad7b"
       }
     },
     {
@@ -691,317 +1004,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a449e8ccca82ec13daa59a4fa"
-      }
-    },
-    {
-      "id": "a07cc25a0ae5f3a7ea8f9600e",
-      "title": "【独立创造】让 Claude Code 重构了一个 1500 多行的函数，测试全过了，但我还是不太放心",
-      "originalTitle": null,
-      "summary": "最近在做一个 AIGC 项目，有个后台任务函数，调用服务、处理异常、保存结果、发送通知，各种逻辑堆在一起，共 1572 行。 用 Claude Code 分四步重构，最终主函数缩减到 150 行，代码复杂度从 143 降到 7，6471 个测试全部通过，但整个文件反而变长了 31%。 为了验证测试通过是不是业务逻辑也没变，又做了三个事情： 1. 对比实际执行过程 记录了修改前后的数据库操作和日志，发现有几个测试虽然通过，但重构后多执行了一次数据库查询。 2.",
-      "content": "最近在做一个 AIGC 项目，有个后台任务函数，调用服务、处理异常、保存结果、发送通知，各种逻辑堆在一起，共 1572 行。 用 Claude Code 分四步重构，最终主函数缩减到 150 行，代码复杂度从 143 降到 7，6471 个测试全部通过，但整个文件反而变长了 31%。 为了验证测试通过是不是业务逻辑也没变，又做了三个事情： 1. 对比实际执行过程 记录了修改前后的数据库操作和日志，发现有几个测试虽然通过，但重构后多执行了一次数据库查询。 2. 让新旧代码处理相同的任务 模拟服务成功、失败、超时、限流等情况，生成了 12000 个测试场景，对比新旧代码的执行行为，结果全部一致。真实环境有没有差异，还没验证。 3. 故意把代码改坏 故意改错判断条件、边界值，或者少调用一次服务，看看测试能不能发现。最初有些错误没被发现，补充测试后，设置的 63 处行为错误全部被检测出来。 这次最大的感受就是 AI 降低了修改代码的成本，但验证代码是否正确还是非常重要的。就连测试本身，也需要再次进行验证。 这次使用的代码清理流程是开源项目，大家可以看看：https://github.com/rulemason/rulemason 各位大神在用 AI 写代码、改项目的时候，除了人工 Review 和跑测试，还有什么比较有效的验收方法吗？期待分享\n\n当一个项目开始引入 AI 开发的时候，最后基本上必然腐化到 AI 接管一切。\n\n@mooyo 哈哈，这样好吗。人工铲屎的速度跟不上 AI 拉屎的速度，我们是不是要专注研究下怎么自动铲屎。。。",
-      "paragraphs": [
-        "最近在做一个 AIGC 项目，有个后台任务函数，调用服务、处理异常、保存结果、发送通知，各种逻辑堆在一起，共 1572 行。 用 Claude Code 分四步重构，最终主函数缩减到 150 行，代码复杂度从 143 降到 7，6471 个测试全部通过，但整个文件反而变长了 31%。 为了验证测试通过是不是业务逻辑也没变，又做了三个事情： 1. 对比实际执行过程 记录了修改前后的数据库操作和日志，发现有几个测试虽然通过，但重构后多执行了一次数据库查询。 2. 让新旧代码处理相同的任务 模拟服务成功、失败、超时、限流等情况，生成了 12000 个测试场景，对比新旧代码的执行行为，结果全部一致。真实环境有没有差异，还没验证。 3. 故意把代码改坏 故意改错判断条件、边界值，或者少调用一次服务，看看测试能不能发现。最初有些错误没被发现，补充测试后，设置的 63 处行为错误全部被检测出来。 这次最大的感受就是 AI 降低了修改代码的成本，但验证代码是否正确还是非常重要的。就连测试本身，也需要再次进行验证。 这次使用的代码清理流程是开源项目，大家可以看看：https://github.com/rulemason/rulemason 各位大神在用 AI 写代码、改项目的时候，除了人工 Review 和跑测试，还有什么比较有效的验收方法吗？期待分享",
-        "当一个项目开始引入 AI 开发的时候，最后基本上必然腐化到 AI 接管一切。",
-        "@mooyo 哈哈，这样好吗。人工铲屎的速度跟不上 AI 拉屎的速度，我们是不是要专注研究下怎么自动铲屎。。。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a07cc25a0ae5f3a7ea8f9600e",
-        "original": "https://www.v2ex.com/t/1260469#reply2"
-      },
-      "publishedAt": "2026-11-27T15:54:47.000Z",
-      "discoveredAt": "2026-11-27T19:24:44.971Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "部署/工程",
-        "评测/基准",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「让 Claude Code 重构了一个 15…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a07cc25a0ae5f3a7ea8f9600e"
-      }
-    },
-    {
-      "id": "ac35208b28200879d568e2f6f",
-      "title": "【独立变现】显示 HN：国王 – 男人 + 女人 = ？",
-      "originalTitle": "Show HN: King – Man + Woman = ?",
-      "summary": "计算机阅读数十亿篇新闻文章，并将每个单词放在地图上，并将相似的单词紧密结合在一起。（来源：Show HN·独立开发者变现榜）",
-      "content": "计算机阅读数十亿篇新闻文章，并将每个单词放在地图上，并将相似的单词紧密结合在一起。\n\n你可以在这张地图上求和：国王-男人+女人落在皇后上。\n\n每天10轮。猜猜计算机降落在哪里。",
-      "paragraphs": [
-        "计算机阅读数十亿篇新闻文章，并将每个单词放在地图上，并将相似的单词紧密结合在一起。",
-        "你可以在这张地图上求和：国王-男人+女人落在皇后上。",
-        "每天10轮。猜猜计算机降落在哪里。"
-      ],
-      "originalContent": "A computer read billions of news articles and put every word on a map, with similar words close together.\n\nYou can do sums on that map: king − man + woman lands on queen.\n\n10 rounds a day. Guess where the computer lands.",
-      "source": {
-        "name": "Show HN·独立开发者变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac35208b28200879d568e2f6f",
-        "original": "https://kingminusman.com/"
-      },
-      "publishedAt": "2026-11-27T15:50:53.000Z",
-      "discoveredAt": "2026-11-28T02:33:47.160Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「显示 HN：国王 – 男人 + 女人 = ？」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac35208b28200879d568e2f6f"
-      }
-    },
-    {
-      "id": "a53a68c504a6e24285349b06d",
-      "title": "【独立创造】23 年裸辞开始钓鱼，现在做了一个没有广告的钓鱼社区小程序：收竿，公开钓点免登录可看，想找钓鱼的 V 友试试",
-      "originalTitle": null,
-      "summary": "想做的事情很简单：让钓友有个地方记录出钓、交流附近的鱼情，顺便认识一些同城的人。 现在能做什么 晒鱼获、晒装备，和其他钓友交流。 记录自己的出钓。 在同城鱼情留言板聊聊最近的鱼口。 分享钓点，查看公开钓点的位置并导航。 玩一些钓鱼相关的趣味称号。 最近还加了同城「城主」：每城一位，负责管理留言、带动交流，可以置顶、精选、屏蔽留言，也可以建立自己的同城交流群。 产品截图就不放了，放个官网吧： 收竿官网 做了几个取舍 第一，目前没有广告，社区功能免费。",
-      "content": "想做的事情很简单：让钓友有个地方记录出钓、交流附近的鱼情，顺便认识一些同城的人。\n\n最近还加了同城「城主」：每城一位，负责管理留言、带动交流，可以置顶、精选、屏蔽留言，也可以建立自己的同城交流群。\n\n小程序已经具备开通广告的能力，但我们没有开。对现阶段的收竿来说，先让人用着顺手、愿意回来，比多一个变现入口更重要。\n\n发布者把钓点设为「所有人可见」后，没有登录的人也能查看具体位置、直接导航。只是想看看别人主动分享的位置，不必为了这一步先注册。\n\n钓点有三种可见范围：所有人、互相关注的好友、仅自己。愿意分享给所有人可以，只想和朋友交流，或者留作自己的秘密基地，也可以。\n\n我们也在考虑这个问题。开发和维护都需要投入，社区得能持续做下去。\n\n目前的设想是，等钓友和同城交流积累起来，逐步吸引钓场、周边商家入驻，通过服务商家寻找商业化机会。这是后续想尝试的方向，还不是已经跑通的模式。\n\n社区功能继续免费，接下来很长一段时间，也没有接入广告的打算。\n\n对你来说，记录出钓、找公开钓点、交流同城鱼情，哪个更值得留下来用？\n\n不钓鱼的 V 友，也欢迎从产品体验和社区设计上提意见。",
-      "paragraphs": [
-        "想做的事情很简单：让钓友有个地方记录出钓、交流附近的鱼情，顺便认识一些同城的人。",
-        "最近还加了同城「城主」：每城一位，负责管理留言、带动交流，可以置顶、精选、屏蔽留言，也可以建立自己的同城交流群。",
-        "小程序已经具备开通广告的能力，但我们没有开。对现阶段的收竿来说，先让人用着顺手、愿意回来，比多一个变现入口更重要。",
-        "发布者把钓点设为「所有人可见」后，没有登录的人也能查看具体位置、直接导航。只是想看看别人主动分享的位置，不必为了这一步先注册。",
-        "钓点有三种可见范围：所有人、互相关注的好友、仅自己。愿意分享给所有人可以，只想和朋友交流，或者留作自己的秘密基地，也可以。",
-        "我们也在考虑这个问题。开发和维护都需要投入，社区得能持续做下去。",
-        "目前的设想是，等钓友和同城交流积累起来，逐步吸引钓场、周边商家入驻，通过服务商家寻找商业化机会。这是后续想尝试的方向，还不是已经跑通的模式。",
-        "社区功能继续免费，接下来很长一段时间，也没有接入广告的打算。",
-        "对你来说，记录出钓、找公开钓点、交流同城鱼情，哪个更值得留下来用？",
-        "不钓鱼的 V 友，也欢迎从产品体验和社区设计上提意见。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a53a68c504a6e24285349b06d",
-        "original": "https://www.v2ex.com/t/1260461#reply1"
-      },
-      "publishedAt": "2026-11-27T15:13:38.000Z",
-      "discoveredAt": "2026-11-27T19:24:44.971Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「23 年裸辞开始钓鱼，现在做了一个没有广告的…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a53a68c504a6e24285349b06d"
-      }
-    },
-    {
-      "id": "a4a6dc2df7956c24c15027688",
-      "title": "【独立变现】Show HN：bouncemarket – 弹跳球的实时预测市场游戏",
-      "originalTitle": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "summary": "一个球会掉下来。在其落地的地方进行贸易。（来源：Show HN·独立开发者变现榜）",
-      "content": "一个球会掉下来。在其落地的地方进行贸易。\n\n我做了这个游戏！一些技术细节：\n\n整个落球过程都是在服务器端模拟的，然后作为服务器发送的事件通过一个小缓冲区传输到每个客户端。每一次掉落都是从其起始位置开始的，因此可以准确地重播回合以供以后分析，但起始位置的微小变化可能会改变最终结果。\n\n有一些人工智能交易员来维持市场的运转，但他们在任何超过五人的回合中退出。他们使用我为他们编写的一套简单的规则进行运作，因此他们并不太难被击败——只有当市场充满真实的人时，事情才会变得棘手。",
-      "paragraphs": [
-        "一个球会掉下来。在其落地的地方进行贸易。",
-        "我做了这个游戏！一些技术细节：",
-        "整个落球过程都是在服务器端模拟的，然后作为服务器发送的事件通过一个小缓冲区传输到每个客户端。每一次掉落都是从其起始位置开始的，因此可以准确地重播回合以供以后分析，但起始位置的微小变化可能会改变最终结果。",
-        "有一些人工智能交易员来维持市场的运转，但他们在任何超过五人的回合中退出。他们使用我为他们编写的一套简单的规则进行运作，因此他们并不太难被击败——只有当市场充满真实的人时，事情才会变得棘手。"
-      ],
-      "originalContent": "a ball will fall. trade on where it lands.\n\nI made this game! Some technical details:\n\nThe entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome.\n\nThere's some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a naive set of rules that I wrote for them, so they're not too hard to beat -- it's when the market is full of real people that it gets tricky.\n\nCurious to get feedback on anything you would change, and especially whether the mechanics were clear right away or not.",
-      "source": {
-        "name": "Show HN·独立开发者变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4a6dc2df7956c24c15027688",
-        "original": "https://bouncemarket.minhanhday.com/"
-      },
-      "publishedAt": "2026-11-27T15:01:50.000Z",
-      "discoveredAt": "2026-11-28T11:29:59.752Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "教程/实践",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：bouncemarket –…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4a6dc2df7956c24c15027688"
-      }
-    },
-    {
-      "id": "a6a4eb3338aa931cc01aa57eb",
-      "title": "【独立创造】一个把你几 k GitHub star 利用起来的工具",
-      "originalTitle": null,
-      "summary": "星栈 / StarStack 「去年 star 的那个 Rust 解析器叫什么？」星栈从你自己的 GitHub 收藏里按语义查找，返回仓库链接、收藏日期，以及你留下的标签和备注。一个 Rust 二进制同时提供 CLI、Web 管理后台和 MCP 服务。 截图可以去仓库 readme 看 https://github.com/ca-x/starstack",
-      "content": "「去年 star 的那个 Rust 解析器叫什么？」星栈从你自己的 GitHub 收藏里按语义查找，返回仓库链接、收藏日期，以及你留下的标签和备注。一个 Rust 二进制同时提供 CLI、Web 管理后台和 MCP 服务。\n\n截图可以去仓库 readme 看 https://github.com/ca-x/starstack",
-      "paragraphs": [
-        "「去年 star 的那个 Rust 解析器叫什么？」星栈从你自己的 GitHub 收藏里按语义查找，返回仓库链接、收藏日期，以及你留下的标签和备注。一个 Rust 二进制同时提供 CLI、Web 管理后台和 MCP 服务。",
-        "截图可以去仓库 readme 看 https://github.com/ca-x/starstack"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6a4eb3338aa931cc01aa57eb",
-        "original": "https://www.v2ex.com/t/1260460#reply0"
-      },
-      "publishedAt": "2026-11-27T14:57:07.000Z",
-      "discoveredAt": "2026-11-27T19:24:44.971Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "MCP/工具调用",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "开源工程价值：「一个把你几 k GitHub star 利用…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6a4eb3338aa931cc01aa57eb"
-      }
-    },
-    {
-      "id": "a4f8d34977248275871661751",
-      "title": "【独立变现】Show HN：我恢复了 Palm 的最后一个设备，并将其操作系统带到了其他平台",
-      "originalTitle": "Show HN: I restored Palm's last device, and brought its OS to other platforms",
-      "summary": "2026 年 11 月 27 日 · Codepoet · 社论（来源：Show HN·独立开发者变现榜）",
-      "content": "2026 年 11 月 27 日 · Codepoet · 社论\n\n在分享该平台的最新创新成果时，我开始意识到有些人并不真正了解 webOS 是什么。我想我已经忍受了这么久，以至于我从来没有想到世界其他地方已经发生了变化。虽然我本来打算写一篇关于该平台未来的文章，但对于更休闲的探索者来说，也许对过去做一些入门是合适的……\n\n早在 iPhone 出现之前，Palm Pilot 就已经是每个人都想拥有的“it”小玩意了。 Palm 自己的操作系统使这些设备变得有用且响应迅速，但到 2004 年，该公司及其平台都陷入了困境。人们开始努力重新构想两者，并创建了一个全新的“网络操作系统”，以与原始 iPhone 保持同步。\n\n在 Apple 校友 Jon Rubinstein 的领导下，Palm 吸引了一些最优秀的设计师和开发人员（其中许多人甚至来自 Apple），通过利用 Linux、WebKit 和 JavaScript 等开放技术，在有限的硬件上创造流畅、美观的新体验。最初的带有滑出式键盘的 Palm Pre 继而推出了 Pre 2 和 Pixi，当时它们还是 Palm，但团队的英勇努力还不足以与 Google 和 Apple 抗衡。",
-      "paragraphs": [
-        "2026 年 11 月 27 日 · Codepoet · 社论",
-        "在分享该平台的最新创新成果时，我开始意识到有些人并不真正了解 webOS 是什么。我想我已经忍受了这么久，以至于我从来没有想到世界其他地方已经发生了变化。虽然我本来打算写一篇关于该平台未来的文章，但对于更休闲的探索者来说，也许对过去做一些入门是合适的……",
-        "早在 iPhone 出现之前，Palm Pilot 就已经是每个人都想拥有的“it”小玩意了。 Palm 自己的操作系统使这些设备变得有用且响应迅速，但到 2004 年，该公司及其平台都陷入了困境。人们开始努力重新构想两者，并创建了一个全新的“网络操作系统”，以与原始 iPhone 保持同步。",
-        "在 Apple 校友 Jon Rubinstein 的领导下，Palm 吸引了一些最优秀的设计师和开发人员（其中许多人甚至来自 Apple），通过利用 Linux、WebKit 和 JavaScript 等开放技术，在有限的硬件上创造流畅、美观的新体验。最初的带有滑出式键盘的 Palm Pre 继而推出了 Pre 2 和 Pixi，当时它们还是 Palm，但团队的英勇努力还不足以与 Google 和 Apple 抗衡。"
-      ],
-      "originalContent": "27 November 2026 · by Codepoet · Editorial\n\nIn socializing recent innovations for the platform, I began to realize that there are people out there who don’t really know what webOS was. I guess I’ve lived with it so long that it never occurred to me that the rest of the world has moved on. While I had intended to write a post about the future for the platform, maybe a little primer on the past is in order – for the more casual explorer…\n\nLong before the iPhone, the Palm Pilot was the “it” gadget that everyone wanted to have. Palm’s own OS made these devices useful and responsive, but by 2004, both the company and its platform were in a tough place. Efforts began to re-imagine both, and a completely new “web OS” was created to be contemporary of the original iPhone.\n\nUnder Apple alum Jon Rubinstein , Palm attracted some of the best designers and developers (many even from Apple), to create a fluid and beautiful new experience on limited hardware, by leveraging open technologies, like Linux, WebKit and JavaScript. The original Palm Pre, with its slide-out keyboard, was followed up by the Pre 2 and Pixi while they were still Palm, but the valiant efforts of the team were not enough to take on Google and Apple. They needed a new owner, with a bigger wallet.\n\nHP decided they wanted to be that owner, and acqui-hired the Palm team . Work resumed on the diminutive Veer slide-out, the impressive Pre3, and the TouchPad tablet line under HP’s brand. The leadership promised webOS everywhere, and it looked like there might be a chance. The TouchPad launched against the iPad, with an updated version of webOS, innovative features that wouldn’t be copied by others for years, and a small but useful App Catalog… and then disaster struck.\n\nHP had a leadership change, and foolishly decided to write off the Palm purchase . The dev team worked quickly to spin off a fully Open Source derivative, Open webOS , and accelerated efforts to make the SDK libraries usable cross-platform. The TouchPad went on fire sale , and most of the Pre3s never made it to market. The little group of innovators who dared to take on the Apple/Google Duopoly were defeated.\n\nLG bought what was left of the commercial OS, and moved quickly to make it the platform for their Smart TVs. Other experiments, including a Smart Watch, only briefly glimpsed daylight. The Palm brand moved to TCL, and HP moved on to selling crappy Android and Windows 8 tablets. It seemed like the end…\n\nBut the famously active and dedicated Community weren’t willing to give up. webOS had been defined by Homebrew and the hacker ethos . Community members archived as much of the App Catalog as they could salvage before it was shut off. Open webOS was promptly picked up and became LuneOS – a community re-write that worked on the TouchPad and could be ported to other hardware. The TouchPad itself got some updates through Luna Community Edition, providing launcher features Palm never got to deliver.\n\nOver the ensuing decade, though, the small contributions of the community were not enough to fight back the tide of progress. The ancient Linux kernel, WebKit and OpenSSH stacks became a challenge for the modern web. Previously open APIs that enabled apps and features got closed off as Meta and Google consolidated their iron-fisted control over our screen time. And app devs moved on to more profitable platforms.\n\nIn 2018, shortly before the world got shut down by Covid, I started work on restoring the SDK . I liked the fact that my TouchPad and Pre3 couldn’t do much – that meant Google wasn’t tracking my every move. It became a challenge to find a way to proxy, re-route, or update calls so I could keep apps alive, or restore them to functionality.",
-      "source": {
-        "name": "Show HN·独立开发者变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4f8d34977248275871661751",
-        "original": "https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/"
-      },
-      "publishedAt": "2026-11-27T14:37:02.000Z",
-      "discoveredAt": "2026-11-27T19:24:48.169Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：我恢复了 Palm 的最后一…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4f8d34977248275871661751"
-      }
-    },
-    {
-      "id": "a0a28403c3be6915e7875e06e",
-      "title": "【独立创造】我开发了一款弹珠足球游戏，希望大家能给我提供一些建议。",
-      "originalTitle": null,
-      "summary": "游戏链接是：#小程序://弹珠射门/8IirnIUpQfO00Ve https://imgur.com/a/RpFsWho",
-      "content": "游戏链接是：#小程序://弹珠射门/8IirnIUpQfO00Ve\n\nhttps://imgur.com/a/RpFsWho",
-      "paragraphs": [
-        "游戏链接是：#小程序://弹珠射门/8IirnIUpQfO00Ve",
-        "https://imgur.com/a/RpFsWho"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0a28403c3be6915e7875e06e",
-        "original": "https://www.v2ex.com/t/1260396#reply0"
-      },
-      "publishedAt": "2026-11-27T09:19:42.000Z",
-      "discoveredAt": "2026-11-27T09:31:38.834Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 90,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「我开发了一款弹珠足球游戏，希望大家能给我提供…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0a28403c3be6915e7875e06e"
-      }
-    },
-    {
-      "id": "a42b4a527e243529221f2eb0c",
-      "title": "【独立创造】开源 Android TV 投屏接收器 LeanCast v0.3.0 发布：重构电视界面与 OSD，加固底层并发与自启",
-      "originalTitle": null,
-      "summary": "给 Android TV / 电视盒子写的开源 DLNA 投屏接收器 LeanCast 刚发了 v0.3.0 。 一句话交代定位：它只做一件事，接收手机视频 App（B 站、爱奇艺、腾讯视频、优酷等）的 DLNA / UPnP 投屏并交给本机 MediaCodec 硬解播放。纯 Kotlin、无原生库，单 APK 5.5 MB 通吃各架构，无广告、不联网、零埋点。",
-      "content": "给 Android TV / 电视盒子写的开源 DLNA 投屏接收器 LeanCast 刚发了 v0.3.0。\n\n一句话交代定位：它只做一件事，接收手机视频 App（B 站、爱奇艺、腾讯视频、优酷等）的 DLNA / UPnP 投屏并交给本机 MediaCodec 硬解播放。纯 Kotlin、无原生库，单 APK 5.5 MB 通吃各架构，无广告、不联网、零埋点。\n\n这次 v0.3.0 是自 v0.2.7 以来改动最大的一版，核心集中在三件事：升级包名、重写电视端界面与播控 OSD、把之前代码审查挖出来的底层协议与并发坑集中清了一遍。\n\n从 v0.3.0 起，应用包名从 io.leancast 迁到了 app.solocraft.leancast（对齐 solocraft.app/leancast）。\n\nAndroid 会把新包名当成独立应用处理，装过旧版本的设备无法直接覆盖升级。如果旧版和新版同时留在电视上，两个进程都会监听局域网 SSDP 组播，手机投屏列表里会出现两个同名设备。升级前请先在电视上卸载旧版，再安装 v0.3.0。\n\n旧版界面是早期凑合能用的状态：图标直接用的系统彩色 Emoji，在不同电视 ROM 上渲染完全不可控；暂停时屏幕正中间会弹出一个大黑框，刚好把底部字幕和画面挡住。\n\n无遮挡暂停与矢量图标：用 7 枚纯色矢量图标换掉了所有 Emoji。暂停时取消中央弹窗，画面和字幕完整保留，只在右上角给出琥珀色暂停徽章，底栏进度条同步切为暂停状态。\n\n客厅看片信息补全：顶栏右上角常驻客厅时钟（HH:mm）；切到非 1.0x 倍速或静音后，状态徽章会常驻顶栏提醒，不再切完就消失。底栏进度条改为双层轨道（可显示 ExoPlayer 实时的已缓冲进度）并加上键帽风格的遥控器按键提示。\n\n首页状态与遥控器改名：空闲待命时不再残留上一部片子的旧标题；视频加载失败（比如防盗链返回 HTTP 403、网络中断或不支持的编码）会在首页直接给出诊断横幅，不再只甩一句笼统的错误。重命名弹窗加了 4 个遥控器快捷预设（客厅电视、卧室电视、书房投影、LeanCast），点选后焦点直接落到保存按钮，改名会即时重发 SSDP 通告且不中断正在播放的视频。\n\n前阵子做了一次全量代码审查，顺带把 v0.2.8-beta.1 的自启改动一起合进来了，修掉几类平时不容易触发、但真碰上很难排查的问题：",
-      "paragraphs": [
-        "给 Android TV / 电视盒子写的开源 DLNA 投屏接收器 LeanCast 刚发了 v0.3.0。",
-        "一句话交代定位：它只做一件事，接收手机视频 App（B 站、爱奇艺、腾讯视频、优酷等）的 DLNA / UPnP 投屏并交给本机 MediaCodec 硬解播放。纯 Kotlin、无原生库，单 APK 5.5 MB 通吃各架构，无广告、不联网、零埋点。",
-        "这次 v0.3.0 是自 v0.2.7 以来改动最大的一版，核心集中在三件事：升级包名、重写电视端界面与播控 OSD、把之前代码审查挖出来的底层协议与并发坑集中清了一遍。",
-        "从 v0.3.0 起，应用包名从 io.leancast 迁到了 app.solocraft.leancast（对齐 solocraft.app/leancast）。",
-        "Android 会把新包名当成独立应用处理，装过旧版本的设备无法直接覆盖升级。如果旧版和新版同时留在电视上，两个进程都会监听局域网 SSDP 组播，手机投屏列表里会出现两个同名设备。升级前请先在电视上卸载旧版，再安装 v0.3.0。",
-        "旧版界面是早期凑合能用的状态：图标直接用的系统彩色 Emoji，在不同电视 ROM 上渲染完全不可控；暂停时屏幕正中间会弹出一个大黑框，刚好把底部字幕和画面挡住。",
-        "无遮挡暂停与矢量图标：用 7 枚纯色矢量图标换掉了所有 Emoji。暂停时取消中央弹窗，画面和字幕完整保留，只在右上角给出琥珀色暂停徽章，底栏进度条同步切为暂停状态。",
-        "客厅看片信息补全：顶栏右上角常驻客厅时钟（HH:mm）；切到非 1.0x 倍速或静音后，状态徽章会常驻顶栏提醒，不再切完就消失。底栏进度条改为双层轨道（可显示 ExoPlayer 实时的已缓冲进度）并加上键帽风格的遥控器按键提示。",
-        "首页状态与遥控器改名：空闲待命时不再残留上一部片子的旧标题；视频加载失败（比如防盗链返回 HTTP 403、网络中断或不支持的编码）会在首页直接给出诊断横幅，不再只甩一句笼统的错误。重命名弹窗加了 4 个遥控器快捷预设（客厅电视、卧室电视、书房投影、LeanCast），点选后焦点直接落到保存按钮，改名会即时重发 SSDP 通告且不中断正在播放的视频。",
-        "前阵子做了一次全量代码审查，顺带把 v0.2.8-beta.1 的自启改动一起合进来了，修掉几类平时不容易触发、但真碰上很难排查的问题："
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a42b4a527e243529221f2eb0c",
-        "original": "https://www.v2ex.com/t/1260382#reply1"
-      },
-      "publishedAt": "2026-11-27T08:57:34.000Z",
-      "discoveredAt": "2026-11-27T09:31:38.835Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "部署/工程",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "开源工程价值：「开源 Android TV 投屏接收器 Le…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a42b4a527e243529221f2eb0c"
       }
     }
   ]
