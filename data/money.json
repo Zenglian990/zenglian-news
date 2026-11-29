@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T10:02:55.865Z",
+  "generatedAt": "2026-11-29T19:05:03.029Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -10,6 +10,179 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "a0b6e47277d753db11bc81122",
+      "title": "【独立创造】做了一个藏在 MacBook 刘海里的实时系统监控 NotchPulse（0.1% CPU，¥29 买断不订阅）",
+      "originalTitle": null,
+      "summary": "前两天在 M3 Pro 上跑本地模型，两次内存悄悄爆掉被系统直接杀进程，才发现自己平时根本没开着活动监视器盯内存压力和 Swap。 市面上的监控工具要么塞满本来就紧缺的刘海屏菜单栏、要么按年订阅，干脆自己用纯 SwiftUI + Darwin/Mach 原生接口写了一个藏在物理刘海里的实时监控： NotchPulse 。",
+      "content": "前两天在 M3 Pro 上跑本地模型，两次内存悄悄爆掉被系统直接杀进程，才发现自己平时根本没开着活动监视器盯内存压力和 Swap。 市面上的监控工具要么塞满本来就紧缺的刘海屏菜单栏、要么按年订阅，干脆自己用纯 SwiftUI + Darwin/Mach 原生接口写了一个藏在物理刘海里的实时监控：NotchPulse。\n\n收起态贴在刘海两侧：平时只显示 CPU % 和 MEM %（可切 CPU · 网速 或极简光点），高负载或内存压力升高时颜色自动变琥珀/红；\n\n鼠标滑过 120Hz GPU 裁剪展开：单屏看完 CPU 实时波形 + 逐核负载柱图、内存四色拆解（App / Wired / 文件缓存 / 压缩 & Swap）、实时上下行网速、SSD 剩余与可清缓存、电池续航、以及按内存/CPU 切换的实时进程 TOP 5；\n\n纯原生零子进程：完全不 fork ps / top，直接调 host_processor_info / host_statistics64 / getifaddrs / IOKit / libproc，空载实测仅 0.1% CPU，无后台联网，不占 Dock，支持中/英一键切换和开机自启（SMAppService）；\n\n坦诚说明：个人独立开发尚未购买 Apple Developer 公证年费，首次打开如遇 macOS 提示未验证开发者，右键选「打开」确认一次即可；14 天内如有兼容性问题或不满意随时发邮件原路退款。\n\n官网与直付下载：https://alpstar.dev/notchpulse/ 定价：一次性买断 ¥29（支付宝付款后页面自动解锁 426 KB .dmg，换机凭支付宝交易号随时重新下载，无任何订阅）。 照例在楼里抽 10 位 V 友送安装包，回帖说说你平时最常被哪个进程吃爆内存就行。",
+      "paragraphs": [
+        "前两天在 M3 Pro 上跑本地模型，两次内存悄悄爆掉被系统直接杀进程，才发现自己平时根本没开着活动监视器盯内存压力和 Swap。 市面上的监控工具要么塞满本来就紧缺的刘海屏菜单栏、要么按年订阅，干脆自己用纯 SwiftUI + Darwin/Mach 原生接口写了一个藏在物理刘海里的实时监控：NotchPulse。",
+        "收起态贴在刘海两侧：平时只显示 CPU % 和 MEM %（可切 CPU · 网速 或极简光点），高负载或内存压力升高时颜色自动变琥珀/红；",
+        "鼠标滑过 120Hz GPU 裁剪展开：单屏看完 CPU 实时波形 + 逐核负载柱图、内存四色拆解（App / Wired / 文件缓存 / 压缩 & Swap）、实时上下行网速、SSD 剩余与可清缓存、电池续航、以及按内存/CPU 切换的实时进程 TOP 5；",
+        "纯原生零子进程：完全不 fork ps / top，直接调 host_processor_info / host_statistics64 / getifaddrs / IOKit / libproc，空载实测仅 0.1% CPU，无后台联网，不占 Dock，支持中/英一键切换和开机自启（SMAppService）；",
+        "坦诚说明：个人独立开发尚未购买 Apple Developer 公证年费，首次打开如遇 macOS 提示未验证开发者，右键选「打开」确认一次即可；14 天内如有兼容性问题或不满意随时发邮件原路退款。",
+        "官网与直付下载：https://alpstar.dev/notchpulse/ 定价：一次性买断 ¥29（支付宝付款后页面自动解锁 426 KB .dmg，换机凭支付宝交易号随时重新下载，无任何订阅）。 照例在楼里抽 10 位 V 友送安装包，回帖说说你平时最常被哪个进程吃爆内存就行。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立创造与副业变现"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0b6e47277d753db11bc81122",
+        "original": "https://www.v2ex.com/t/1260782#reply0"
+      },
+      "publishedAt": "2026-11-29T17:23:36.000Z",
+      "discoveredAt": "2026-11-29T19:04:47.501Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了一个藏在 MacBook 刘海里的实时系…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0b6e47277d753db11bc81122"
+      }
+    },
+    {
+      "id": "af7799057a65457993a19d289",
+      "title": "【独立创造】facebook-mod/muse-scripts 让 ai 管群，muse bot 先出报告，你点头才动手",
+      "originalTitle": null,
+      "summary": "我把自己的 muse bot 用来管 facebook 租房群的脚本开源了，别的群管理员只要有 muse bot 也能试试 它通过 facebook-cli 扫描群里的待审核帖子和垃圾帖队列，找出重复发帖的人和已经有帖子的人，写一份报告，它自己不会处理任何帖子 用法是让你的 muse bot 照着仓库里的安装文档来设置，那份文档就是写给 bot 看的，你把 config.example.json 复制成 config.json，填上群 id，bot 会先跑一次 preflig…",
+      "content": "我把自己的 muse bot 用来管 facebook 租房群的脚本开源了，别的群管理员只要有 muse bot 也能试试\n\n它通过 facebook-cli 扫描群里的待审核帖子和垃圾帖队列，找出重复发帖的人和已经有帖子的人，写一份报告，它自己不会处理任何帖子\n\n用法是让你的 muse bot 照着仓库里的安装文档来设置，那份文档就是写给 bot 看的，你把 config.example.json 复制成 config.json，填上群 id，bot 会先跑一次 preflight，只发三个只读请求，确认 cli、群 id 和返回格式没问题，然后先扫最小的群，把报告交给你\n\n决定权在你手里，唯一能改动东西的脚本默认只预览，不加 --yes 什么都不会发出去，每次最多处理 20 条，只靠名字匹配到的人会先跳过，等你看过主页再说\n\n还有一个可选的租房帖质量和中介过滤，默认关闭，因为它会根据关键词建议拒绝帖子，你看过几份报告觉得靠谱再打开\n\n不用 muse 和 facebook 也能先试，examples/demo.sh 用一个假的 facebook-cli 和虚构的成员跑完整个流程，告诉你它会怎么处理\n\n有个坑值得说，待审核帖子里作者 id 是 pfbid 字符串，已发布帖子里是数字 id，按 id 永远匹配不上，所以只能按名字匹配，再把两个人同名的情况单独拿出来让你确认\n\n纯 python 标准库，3.9 和 3.11 都测过，mit 协议，需要有 facebook-cli 的 muse 虚拟机和群管理员权限，同一个仓库里还有一个 chrome 扩展，不用 muse 也能做同样的每人限发一帖规则\n\n仓库: https://github.com/aeroxy/facebook-mod 安装文档: https://github.com/aeroxy/facebook-mod/blob/main/muse-scripts/docs/MUSE_SETUP.md",
+      "paragraphs": [
+        "我把自己的 muse bot 用来管 facebook 租房群的脚本开源了，别的群管理员只要有 muse bot 也能试试",
+        "它通过 facebook-cli 扫描群里的待审核帖子和垃圾帖队列，找出重复发帖的人和已经有帖子的人，写一份报告，它自己不会处理任何帖子",
+        "用法是让你的 muse bot 照着仓库里的安装文档来设置，那份文档就是写给 bot 看的，你把 config.example.json 复制成 config.json，填上群 id，bot 会先跑一次 preflight，只发三个只读请求，确认 cli、群 id 和返回格式没问题，然后先扫最小的群，把报告交给你",
+        "决定权在你手里，唯一能改动东西的脚本默认只预览，不加 --yes 什么都不会发出去，每次最多处理 20 条，只靠名字匹配到的人会先跳过，等你看过主页再说",
+        "还有一个可选的租房帖质量和中介过滤，默认关闭，因为它会根据关键词建议拒绝帖子，你看过几份报告觉得靠谱再打开",
+        "不用 muse 和 facebook 也能先试，examples/demo.sh 用一个假的 facebook-cli 和虚构的成员跑完整个流程，告诉你它会怎么处理",
+        "有个坑值得说，待审核帖子里作者 id 是 pfbid 字符串，已发布帖子里是数字 id，按 id 永远匹配不上，所以只能按名字匹配，再把两个人同名的情况单独拿出来让你确认",
+        "纯 python 标准库，3.9 和 3.11 都测过，mit 协议，需要有 facebook-cli 的 muse 虚拟机和群管理员权限，同一个仓库里还有一个 chrome 扩展，不用 muse 也能做同样的每人限发一帖规则",
+        "仓库: https://github.com/aeroxy/facebook-mod 安装文档: https://github.com/aeroxy/facebook-mod/blob/main/muse-scripts/docs/MUSE_SETUP.md"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立创造与副业变现"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af7799057a65457993a19d289",
+        "original": "https://www.v2ex.com/t/1260781#reply0"
+      },
+      "publishedAt": "2026-11-29T17:22:13.000Z",
+      "discoveredAt": "2026-11-29T19:04:47.501Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "开源工程价值：「facebook-mod/muse-scri…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af7799057a65457993a19d289"
+      }
+    },
+    {
+      "id": "a6117f4f24c05cf37a9a7532b",
+      "title": "【独立创造】让 AI agent 远程控制另一台电脑：RockDesk，一句话把活派到你的电脑、服务器和开发板",
+      "originalTitle": null,
+      "summary": "AI agent 操作远程电脑，可以用 RockDesk：为 AI agent 而生的远程控制（AI-native remote control）。 它是面向 AI agent 使用开发的：终端、传文件、挂目录、屏幕鼠标键盘、端口和串口 / USB 转发都做成了 skill，同时也是一个 MCP 服务（ rds mcp ，18 个工具）。Claude Code、Codex 这类 agent 的 harness 本来只在本机干活；",
+      "content": "AI agent 操作远程电脑，可以用 RockDesk：为 AI agent 而生的远程控制（AI-native remote control）。\n\n它是面向 AI agent 使用开发的：终端、传文件、挂目录、屏幕鼠标键盘、端口和串口 / USB 转发都做成了 skill，同时也是一个 MCP 服务（rds mcp，18 个工具）。Claude Code、Codex 这类 agent 的 harness 本来只在本机干活；装上以后，一台电脑上的 agent 可以把活派到你别的机器上，工作方式从 1 个 agent 变成一个团队。\n\n手上三台：123456789 是机房一台没接屏幕的 Linux 编译服务器，987654321 是一台 Ubuntu 桌面，还有办公室一台 Windows（跟本机登同一个账号，rds devices 能查到）。在本机的 Claude Code 里说：\n\n它按 ID 一台台连过去：编译服务器上跑编译和测试（时间长的放后台），Ubuntu 上开浏览器读网页，Windows 上用鼠标键盘填表；最后把日志拷回来，汇成一张表。每台机器上的 agent 也能反过来给别的机器派活。\n\n另一台电脑：shell -c 跑命令拿真实退出码，spawn 放后台跑、断开也不停；cp / sync 传文件；mount 把远端目录挂成本机文件夹，本机的 grep、编辑器、编译工具直接改；screenshot / click / type 操作没有命令行的图形程序。\n\n很多台：每台一条加密连接，反复复用，只有头一条命令要建连接。\n\n没屏幕的服务器、开发板：Linux x86_64 / arm64 有 .deb，不需要桌面，装成系统服务开机就在线；树莓派、Jetson、RK3588 一样。\n\n它们背后的网络和设备：forward 把远端内网的数据库、网页转到本机端口；内网穿透进对方局域网；serial 把远端串口变成本机虚拟串口；usb 把插在远端的 USB 设备接过来（Linux、Windows 之间）。\n\n挂目录在 60 ms 往返的链路上实测：比 SSHFS 读小文件快约 2.9 倍，写小文件快约 4.8 倍，查文件属性快约 35 倍。\n\n装上就有 9 位 ID，不要公网 IP，不在路由器上开端口。",
+      "paragraphs": [
+        "AI agent 操作远程电脑，可以用 RockDesk：为 AI agent 而生的远程控制（AI-native remote control）。",
+        "它是面向 AI agent 使用开发的：终端、传文件、挂目录、屏幕鼠标键盘、端口和串口 / USB 转发都做成了 skill，同时也是一个 MCP 服务（rds mcp，18 个工具）。Claude Code、Codex 这类 agent 的 harness 本来只在本机干活；装上以后，一台电脑上的 agent 可以把活派到你别的机器上，工作方式从 1 个 agent 变成一个团队。",
+        "手上三台：123456789 是机房一台没接屏幕的 Linux 编译服务器，987654321 是一台 Ubuntu 桌面，还有办公室一台 Windows（跟本机登同一个账号，rds devices 能查到）。在本机的 Claude Code 里说：",
+        "它按 ID 一台台连过去：编译服务器上跑编译和测试（时间长的放后台），Ubuntu 上开浏览器读网页，Windows 上用鼠标键盘填表；最后把日志拷回来，汇成一张表。每台机器上的 agent 也能反过来给别的机器派活。",
+        "另一台电脑：shell -c 跑命令拿真实退出码，spawn 放后台跑、断开也不停；cp / sync 传文件；mount 把远端目录挂成本机文件夹，本机的 grep、编辑器、编译工具直接改；screenshot / click / type 操作没有命令行的图形程序。",
+        "很多台：每台一条加密连接，反复复用，只有头一条命令要建连接。",
+        "没屏幕的服务器、开发板：Linux x86_64 / arm64 有 .deb，不需要桌面，装成系统服务开机就在线；树莓派、Jetson、RK3588 一样。",
+        "它们背后的网络和设备：forward 把远端内网的数据库、网页转到本机端口；内网穿透进对方局域网；serial 把远端串口变成本机虚拟串口；usb 把插在远端的 USB 设备接过来（Linux、Windows 之间）。",
+        "挂目录在 60 ms 往返的链路上实测：比 SSHFS 读小文件快约 2.9 倍，写小文件快约 4.8 倍，查文件属性快约 35 倍。",
+        "装上就有 9 位 ID，不要公网 IP，不在路由器上开端口。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立创造与副业变现"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6117f4f24c05cf37a9a7532b",
+        "original": "https://www.v2ex.com/t/1260780#reply0"
+      },
+      "publishedAt": "2026-11-29T17:09:31.000Z",
+      "discoveredAt": "2026-11-29T19:04:47.502Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "部署/工程",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「让 AI agent 远程控制另一台电脑：R…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6117f4f24c05cf37a9a7532b"
+      }
+    },
+    {
+      "id": "a5876c1a4f3da6ca4d831af00",
+      "title": "【独立创造】烧掉 $10,000 的 Token，我终于造出了自己理想中的 Mac 效率工具（开源）",
+      "originalTitle": null,
+      "summary": "大家好，之前在 V2EX 发过我做的开源 macOS 语音输入小工具 Typeflux。 距离上一个版本 0.4.0 差不多有三四个月没动静了。这期间我经历了 从独立开发到重回职场，再到重新回归独立开发 的一番周折——习惯了独立开发以后，发现自己真的很难再适应职场生活。重新回来折腾了一阵之后，我最终决定静下心来，把 Typeflux 重新好好改造一下。 于是过去这一个月，我闭关干了一件几乎等于“重造一个新软件”的事。",
+      "content": "大家好，之前在 V2EX 发过我做的开源 macOS 语音输入小工具 Typeflux。\n\n距离上一个版本 0.4.0 差不多有三四个月没动静了。这期间我经历了从独立开发到重回职场，再到重新回归独立开发的一番周折——习惯了独立开发以后，发现自己真的很难再适应职场生活。重新回来折腾了一阵之后，我最终决定静下心来，把 Typeflux 重新好好改造一下。\n\n于是过去这一个月，我闭关干了一件几乎等于“重造一个新软件”的事。先放一张最近 30 天的 AI 开发账单：\n\n烧掉了 253 亿（25.3B）、按 API 计价折合近 $10,000 美元的 Token（幸亏有各家的 Pro/Max 订阅计划兜底，不然真要破产了 😂）。把 Typeflux 1.0.0 从原本单一的语音输入法，彻底改造成我理想中的开源 macOS 全能型效率助手。\n\n🎬 实机演示视频：B 站观看 · YouTube 观看\n\n我一直是各种 macOS 效率工具的死忠粉。从最早用 Alfred，到后来换 Raycast，再后来为了更好的中文搜索切到国产的 HapiGo，剪贴板更是用了好几年的 Paste。\n\n为什么我按下快捷键呼出的那个输入框，只能用来找文件和开软件，而不能在里面做完所有事？\n\n每次搜完东西，只要我想让 AI 帮我处理点任务、查个报错、或者整理一下文件夹，我就必须打断思路，专门去打开一个单独的聊天窗口，手动把文件拖过去、把文字粘过去。\n\n所以在 Typeflux 1.0.0 里，我干脆把它们融成了一个整体。不列枯燥的参数清单了，直接看几张图就能明白它现在能干什么：\n\n像系统自带的 Spotlight 一样一按即出。你不仅能用它秒开应用、切浏览器标签页、顺手算账（附带中英文财务大写）、查日历日程（cal）、跨时区自然语言换算时间（tz）、实时看进程监控（top）和本机配置（sys）、敲 > 在内嵌悬浮终端里跑命令，还能在本机离线搜索 PDF / Word / Markdown 文档里的某句话：",
+      "paragraphs": [
+        "大家好，之前在 V2EX 发过我做的开源 macOS 语音输入小工具 Typeflux。",
+        "距离上一个版本 0.4.0 差不多有三四个月没动静了。这期间我经历了从独立开发到重回职场，再到重新回归独立开发的一番周折——习惯了独立开发以后，发现自己真的很难再适应职场生活。重新回来折腾了一阵之后，我最终决定静下心来，把 Typeflux 重新好好改造一下。",
+        "于是过去这一个月，我闭关干了一件几乎等于“重造一个新软件”的事。先放一张最近 30 天的 AI 开发账单：",
+        "烧掉了 253 亿（25.3B）、按 API 计价折合近 $10,000 美元的 Token（幸亏有各家的 Pro/Max 订阅计划兜底，不然真要破产了 😂）。把 Typeflux 1.0.0 从原本单一的语音输入法，彻底改造成我理想中的开源 macOS 全能型效率助手。",
+        "🎬 实机演示视频：B 站观看 · YouTube 观看",
+        "我一直是各种 macOS 效率工具的死忠粉。从最早用 Alfred，到后来换 Raycast，再后来为了更好的中文搜索切到国产的 HapiGo，剪贴板更是用了好几年的 Paste。",
+        "为什么我按下快捷键呼出的那个输入框，只能用来找文件和开软件，而不能在里面做完所有事？",
+        "每次搜完东西，只要我想让 AI 帮我处理点任务、查个报错、或者整理一下文件夹，我就必须打断思路，专门去打开一个单独的聊天窗口，手动把文件拖过去、把文字粘过去。",
+        "所以在 Typeflux 1.0.0 里，我干脆把它们融成了一个整体。不列枯燥的参数清单了，直接看几张图就能明白它现在能干什么：",
+        "像系统自带的 Spotlight 一样一按即出。你不仅能用它秒开应用、切浏览器标签页、顺手算账（附带中英文财务大写）、查日历日程（cal）、跨时区自然语言换算时间（tz）、实时看进程监控（top）和本机配置（sys）、敲 > 在内嵌悬浮终端里跑命令，还能在本机离线搜索 PDF / Word / Markdown 文档里的某句话："
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立创造与副业变现"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5876c1a4f3da6ca4d831af00",
+        "original": "https://www.v2ex.com/t/1260779#reply2"
+      },
+      "publishedAt": "2026-11-29T16:26:49.000Z",
+      "discoveredAt": "2026-11-29T19:04:47.503Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「烧掉 $10,000 的 Token，我终于…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5876c1a4f3da6ca4d831af00"
+      }
+    },
     {
       "id": "a001153937a4685265ad13695",
       "title": "【独立创造】做了个在线联机听歌的网页 LOOP",
@@ -841,172 +1014,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a365bc46e084da2a1c6ac9144"
-      }
-    },
-    {
-      "id": "ab4617d2b4a0b7fbcf8f5c8a1",
-      "title": "【独立创造】受 Hermes 启发，做了个会记经验的 AI 浏览器插件",
-      "originalTitle": null,
-      "summary": "前阵子做某大学的在线试题，一题题复制给豆包，再回网页选答案，来回切得有点烦，就想让 AI 直接在网页上做。 试了包括阿里 Page Agent 在内的几个工具，有些地方不太符合自己的习惯，索性写了个 Chrome / Edge 插件，叫 Page Agent Lite。 在侧栏里说要做什么，它就自己读页面、填表、点击、翻页。执行过程中可以继续补充要求，也能暂停自己操作，再让它继续。",
-      "content": "前阵子做某大学的在线试题，一题题复制给豆包，再回网页选答案，来回切得有点烦，就想让 AI 直接在网页上做。\n\n试了包括阿里 Page Agent 在内的几个工具，有些地方不太符合自己的习惯，索性写了个 Chrome / Edge 插件，叫 Page Agent Lite。\n\n在侧栏里说要做什么，它就自己读页面、填表、点击、翻页。执行过程中可以继续补充要求，也能暂停自己操作，再让它继续。\n\n后来参考 Hermes 加了记忆和技能：任务完成后会复盘，把有用的经验、操作步骤存在本机，下次遇到类似任务可以读取参考。没有训练模型，实际就是保存和复用笔记、流程。\n\n拿公开的实验室安全练习测过，100 道题、10 页，调整指令后跑完交卷，95 分，7 分钟出头。另外测了填表、翻页汇总等 20 个任务，都一次跑通了。目前主打稳定和轻量。\n\n原生 JS，商店包 246KiB，MIT 开源。无需部署后端，填自己的模型 API 就能用，网页内容直接发到配置的接口。现在主要靠读取网页结构，图片暂时不支持。\n\nGITHUB 地址：https://github.com/sansan-mei/page-agent-lite chrome 插件地址：https://chromewebstore.google.com/detail/page-agent-lite-%C2%B7-%E6%B5%8F%E8%A7%88%E5%99%A8%E5%8A%A9%E6%89%8B/jkfldbgdbhddacbbiejgpkeecomifdkl",
-      "paragraphs": [
-        "前阵子做某大学的在线试题，一题题复制给豆包，再回网页选答案，来回切得有点烦，就想让 AI 直接在网页上做。",
-        "试了包括阿里 Page Agent 在内的几个工具，有些地方不太符合自己的习惯，索性写了个 Chrome / Edge 插件，叫 Page Agent Lite。",
-        "在侧栏里说要做什么，它就自己读页面、填表、点击、翻页。执行过程中可以继续补充要求，也能暂停自己操作，再让它继续。",
-        "后来参考 Hermes 加了记忆和技能：任务完成后会复盘，把有用的经验、操作步骤存在本机，下次遇到类似任务可以读取参考。没有训练模型，实际就是保存和复用笔记、流程。",
-        "拿公开的实验室安全练习测过，100 道题、10 页，调整指令后跑完交卷，95 分，7 分钟出头。另外测了填表、翻页汇总等 20 个任务，都一次跑通了。目前主打稳定和轻量。",
-        "原生 JS，商店包 246KiB，MIT 开源。无需部署后端，填自己的模型 API 就能用，网页内容直接发到配置的接口。现在主要靠读取网页结构，图片暂时不支持。",
-        "GITHUB 地址：https://github.com/sansan-mei/page-agent-lite chrome 插件地址：https://chromewebstore.google.com/detail/page-agent-lite-%C2%B7-%E6%B5%8F%E8%A7%88%E5%99%A8%E5%8A%A9%E6%89%8B/jkfldbgdbhddacbbiejgpkeecomifdkl"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab4617d2b4a0b7fbcf8f5c8a1",
-        "original": "https://www.v2ex.com/t/1260543#reply0"
-      },
-      "publishedAt": "2026-11-28T05:03:29.000Z",
-      "discoveredAt": "2026-11-29T01:06:54.024Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "MCP/工具调用",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「受 Hermes 启发，做了个会记经验的 A…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab4617d2b4a0b7fbcf8f5c8a1"
-      }
-    },
-    {
-      "id": "af76192b5576c33447a58ad7b",
-      "title": "【独立创造】一个可以在浏览器里撸猫的游戏，不用养猫也能吸猫 🐈",
-      "originalTitle": null,
-      "summary": "最近做了一个比较治愈的小游戏：Pet the Cat,有时候工作累了，就想摸摸猫。但不是每个人都有条件养猫，所以干脆自己做了一个可以在浏览器里撸猫的小游戏。 这个想法最初来自一个日本网友做的撸猫网站，当时觉得挺有意思，就萌生了自己重新实现一个的想法。于是用 Astra 6.2 从头做了一版，在原有创意的基础上加入了更多互动细节。 目前不仅可以从背部抚摸猫咪，还支持正面摸头，猫咪会根据不同的抚摸动作做出相应的反应。希望尽可能还原那种真实撸猫的感觉，而不只是简单地点击屏幕。",
-      "content": "最近做了一个比较治愈的小游戏：Pet the Cat,有时候工作累了，就想摸摸猫。但不是每个人都有条件养猫，所以干脆自己做了一个可以在浏览器里撸猫的小游戏。\n\n这个想法最初来自一个日本网友做的撸猫网站，当时觉得挺有意思，就萌生了自己重新实现一个的想法。于是用 Astra 6.2 从头做了一版，在原有创意的基础上加入了更多互动细节。\n\n目前不仅可以从背部抚摸猫咪，还支持正面摸头，猫咪会根据不同的抚摸动作做出相应的反应。希望尽可能还原那种真实撸猫的感觉，而不只是简单地点击屏幕。\n\n目前功能有： 🐈 8 只不同的猫咪：包括黑猫、布偶猫、缅因猫、橘猫等。 🖐️ 真实的抚摸交互：可以用鼠标或触屏摸猫咪的头和背部。 😸 猫咪互动反馈：抚摸时能看到毛发变化，也有呼噜声和猫咪的小声音。 🐾 可以玩猫尾巴：拖动尾巴，看看它的反应。 🌙 昼夜模式：想在白天撸猫，还是晚上撸猫都可以。\n\n游戏地址：https://playbloo.net/game/pet-the-cat",
-      "paragraphs": [
-        "最近做了一个比较治愈的小游戏：Pet the Cat,有时候工作累了，就想摸摸猫。但不是每个人都有条件养猫，所以干脆自己做了一个可以在浏览器里撸猫的小游戏。",
-        "这个想法最初来自一个日本网友做的撸猫网站，当时觉得挺有意思，就萌生了自己重新实现一个的想法。于是用 Astra 6.2 从头做了一版，在原有创意的基础上加入了更多互动细节。",
-        "目前不仅可以从背部抚摸猫咪，还支持正面摸头，猫咪会根据不同的抚摸动作做出相应的反应。希望尽可能还原那种真实撸猫的感觉，而不只是简单地点击屏幕。",
-        "目前功能有： 🐈 8 只不同的猫咪：包括黑猫、布偶猫、缅因猫、橘猫等。 🖐️ 真实的抚摸交互：可以用鼠标或触屏摸猫咪的头和背部。 😸 猫咪互动反馈：抚摸时能看到毛发变化，也有呼噜声和猫咪的小声音。 🐾 可以玩猫尾巴：拖动尾巴，看看它的反应。 🌙 昼夜模式：想在白天撸猫，还是晚上撸猫都可以。",
-        "游戏地址：https://playbloo.net/game/pet-the-cat"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af76192b5576c33447a58ad7b",
-        "original": "https://www.v2ex.com/t/1260539#reply1"
-      },
-      "publishedAt": "2026-11-28T04:43:16.000Z",
-      "discoveredAt": "2026-11-29T01:06:54.025Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「一个可以在浏览器里撸猫的游戏，不用养猫也能吸…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af76192b5576c33447a58ad7b"
-      }
-    },
-    {
-      "id": "ad91be2f9d77a74030eb30e0c",
-      "title": "【独立创造】微子中枢 v0.6.3 更新：一键部署 AI 应用，新增 ComfyUI 绘画、AI 计费和多个 AI 提供方一键添加",
-      "originalTitle": null,
-      "summary": "大家好，微子中枢 v0.6.3 来了！这是我做的开源面板，一键把 AI 应用部署到自己的电脑上，手机和笔记本走到哪用到哪。这一版加上了 ComfyUI 绘画、AI 计费和更多 AI 提供方。 项目地址： https://github.com/iffiX/neutrino 主站和文档： https://neutrinohub.net/ 在线演示： https://neutrinohub.net/demo/ v0.6.3 新增 一键部署 ComfyUI 绘画 ：Windows、m…",
-      "content": "大家好，微子中枢 v0.6.3 来了！这是我做的开源面板，一键把 AI 应用部署到自己的电脑上，手机和笔记本走到哪用到哪。这一版加上了 ComfyUI 绘画、AI 计费和更多 AI 提供方。\n\n项目地址：https://github.com/iffiX/neutrino\n\n主站和文档：https://neutrinohub.net/\n\n在线演示：https://neutrinohub.net/demo/\n\n一键部署 ComfyUI 绘画：Windows、macOS、Linux，N 卡、A 卡、Intel Arc、苹果芯片和 CPU 自动部署对应后端，带 MCP 集成，可以其它 AI 工具调用 ComfyUI\n\nAI 计费：价格自动从 models.dev 获取，按模型显示用量和花费，订阅账号显示 API 价值\n\n多个 AI 提供方一键添加：DeepSeek、Kimi、智谱、通义千问、豆包、MiniMax、OpenRouter、硅基流动等，选一下地址和模型就填好\n\n模型详情：每个模型的请求、Tokens、费用和价格，按账号和提供方分开看",
-      "paragraphs": [
-        "大家好，微子中枢 v0.6.3 来了！这是我做的开源面板，一键把 AI 应用部署到自己的电脑上，手机和笔记本走到哪用到哪。这一版加上了 ComfyUI 绘画、AI 计费和更多 AI 提供方。",
-        "项目地址：https://github.com/iffiX/neutrino",
-        "主站和文档：https://neutrinohub.net/",
-        "在线演示：https://neutrinohub.net/demo/",
-        "一键部署 ComfyUI 绘画：Windows、macOS、Linux，N 卡、A 卡、Intel Arc、苹果芯片和 CPU 自动部署对应后端，带 MCP 集成，可以其它 AI 工具调用 ComfyUI",
-        "AI 计费：价格自动从 models.dev 获取，按模型显示用量和花费，订阅账号显示 API 价值",
-        "多个 AI 提供方一键添加：DeepSeek、Kimi、智谱、通义千问、豆包、MiniMax、OpenRouter、硅基流动等，选一下地址和模型就填好",
-        "模型详情：每个模型的请求、Tokens、费用和价格，按账号和提供方分开看"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad91be2f9d77a74030eb30e0c",
-        "original": "https://www.v2ex.com/t/1260514#reply0"
-      },
-      "publishedAt": "2026-11-28T02:16:41.000Z",
-      "discoveredAt": "2026-11-28T02:33:44.223Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "开源工程价值：「微子中枢 v0.6.3 更新：一键部署 AI…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad91be2f9d77a74030eb30e0c"
-      }
-    },
-    {
-      "id": "a7aa3833a654238b9009460dd",
-      "title": "【独立创造】译哥 Poly：Mac 本机把视频换成另一种语言，并用原片音色配音（v 站用户送 10 个买断码）",
-      "originalTitle": null,
-      "summary": "我平时做视频，经常要把一条视频换成另一种语言：要么把中文视频发到海外，要么把生肉英文教程转成中文看。只翻字幕准确率堪忧，云端 AI 配音按分钟收费、声音还是那几个熟悉的「傲娇大姐孤独小帅」，自己手搓「扒词 → 翻译 → TTS → 对轨 → 压字幕」一条 5 分钟的片子能耗掉一下午。 所以我用原生 Swift 写了个 macOS 应用： 译哥 Poly 。视频拖进去点开始，不到 1 分钟出成片：换了语言、保留原片音色，双语字幕一并压好（目前中 ↔ 英）。",
-      "content": "我平时做视频，经常要把一条视频换成另一种语言：要么把中文视频发到海外，要么把生肉英文教程转成中文看。只翻字幕准确率堪忧，云端 AI 配音按分钟收费、声音还是那几个熟悉的「傲娇大姐孤独小帅」，自己手搓「扒词 → 翻译 → TTS → 对轨 → 压字幕」一条 5 分钟的片子能耗掉一下午。\n\n所以我用原生 Swift 写了个 macOS 应用：译哥 Poly。视频拖进去点开始，不到 1 分钟出成片：换了语言、保留原片音色，双语字幕一并压好（目前中 ↔ 英）。\n\n效果（47 秒中文口播 → 英文配音成片），官网首页能直接看视频：https://poly.uulili.com\n\n单人口播：适合你把中文视频一键做成海外版发布（反过来也行）\n\n课程讲座翻译：产品教程可以用这种方式翻译成其他语言\n\n快速做双语字幕：为视频快速制作自己指定样式的双语字幕\n\n识别和配音全部在 Apple Silicon 本机跑，视频不上传。\n\n识别：SenseVoice（sherpa-onnx）+ Silero VAD；英文、日文用系统语音识别。\n\n翻译：整句翻译，不按碎词断句。Apple Translation（免费、本机）/ Google / DeepSeek / 智谱等多种渠道，Key 安全存入钥匙串。走云端大模型时只发字幕文本，token 用量很低。\n\n校对：可选的校对窗口（设置里决定要不要介入），原文、配音字幕、断行都能改；支持大模型一键润色；还有术语表，自定义处理人名、品牌名这类逢听必错的词。",
-      "paragraphs": [
-        "我平时做视频，经常要把一条视频换成另一种语言：要么把中文视频发到海外，要么把生肉英文教程转成中文看。只翻字幕准确率堪忧，云端 AI 配音按分钟收费、声音还是那几个熟悉的「傲娇大姐孤独小帅」，自己手搓「扒词 → 翻译 → TTS → 对轨 → 压字幕」一条 5 分钟的片子能耗掉一下午。",
-        "所以我用原生 Swift 写了个 macOS 应用：译哥 Poly。视频拖进去点开始，不到 1 分钟出成片：换了语言、保留原片音色，双语字幕一并压好（目前中 ↔ 英）。",
-        "效果（47 秒中文口播 → 英文配音成片），官网首页能直接看视频：https://poly.uulili.com",
-        "单人口播：适合你把中文视频一键做成海外版发布（反过来也行）",
-        "课程讲座翻译：产品教程可以用这种方式翻译成其他语言",
-        "快速做双语字幕：为视频快速制作自己指定样式的双语字幕",
-        "识别和配音全部在 Apple Silicon 本机跑，视频不上传。",
-        "识别：SenseVoice（sherpa-onnx）+ Silero VAD；英文、日文用系统语音识别。",
-        "翻译：整句翻译，不按碎词断句。Apple Translation（免费、本机）/ Google / DeepSeek / 智谱等多种渠道，Key 安全存入钥匙串。走云端大模型时只发字幕文本，token 用量很低。",
-        "校对：可选的校对窗口（设置里决定要不要介入），原文、配音字幕、断行都能改；支持大模型一键润色；还有术语表，自定义处理人名、品牌名这类逢听必错的词。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7aa3833a654238b9009460dd",
-        "original": "https://www.v2ex.com/t/1260512#reply2"
-      },
-      "publishedAt": "2026-11-28T02:13:30.000Z",
-      "discoveredAt": "2026-11-28T02:33:44.223Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "语音",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「译哥 Poly：Mac 本机把视频换成另一种…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7aa3833a654238b9009460dd"
       }
     }
   ]
