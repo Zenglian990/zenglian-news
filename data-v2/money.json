@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T01:52:06.789Z",
+  "generatedAt": "2026-11-30T11:19:59.833Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -10,6 +10,213 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "af32bd7b293a3b754c915740d",
+      "title": "【独立创造】Vibe 了个英语精听 App: 支持导入本地音频，离线时间轴对齐 + 自带 Key 精析",
+      "originalTitle": null,
+      "summary": "最近在用新概念英语的 MP3 和文章练听力和口语，使用的是尚雯婕英语学习方法，MP3 在 iOS 上播放起来的体验太差，下载了几个新概念英语的第三方 APP 广告和交互很难受，就想着 Vibe 一个适配尚雯婕英语学习方法的 App，还没上架，先把源码放出来。",
+      "content": "最近在用新概念英语的 MP3 和文章练听力和口语，使用的是尚雯婕英语学习方法，MP3 在 iOS 上播放起来的体验太差，下载了几个新概念英语的第三方 APP 广告和交互很难受，就想着 Vibe 一个适配尚雯婕英语学习方法的 App，还没上架，先把源码放出来。\n\nGitHub 地址：https://github.com/allen0125/toot-speak\n\n基本思路是往 App 内导入 MP3 或者其他格式的音频文件，调用 iOS 系统自带的离线语音识别模型在本地重新对齐每一句的时间戳，如果有 lrc 文件的话还会纠正/检查 lrc 文件里的内容。在 App 内自定义要接入的 AI，使用 AI 可以分析出输入语料里的语法知识，发音连读变音的标注，以及摘出关键单词、短语。\n\n听写：单句循环、逐词比对，直接标红漏听的弱读和连读。\n\n精析：支持 BYOK（自带 API Key），接入 Claude / OpenAI / Gemini / DeepSeek / Kimi / Ollama 等接口生成逐句译文、语法结构和英式连读提示；另外用 ECDICT 打包了本地离线词典，点单词直接查音标释义，不用等网络请求。\n\n背诵：四档遮罩提词，按原速节拍推进，支持本地录音和原音对比。\n\n转述：按线索用自己的话复述，检测是不是在照抄原句。\n\n最后还支持将自己的资料打包出 .tootpack 课程包分享：本质是个未压缩的 ustar 归档，可以把校准好时间轴的音频 + AI 解析笔记打包成一个文件，AirDrop 给朋友直接导入，重复导入同一份课程包会保留本地学习进度。",
+      "paragraphs": [
+        "最近在用新概念英语的 MP3 和文章练听力和口语，使用的是尚雯婕英语学习方法，MP3 在 iOS 上播放起来的体验太差，下载了几个新概念英语的第三方 APP 广告和交互很难受，就想着 Vibe 一个适配尚雯婕英语学习方法的 App，还没上架，先把源码放出来。",
+        "GitHub 地址：https://github.com/allen0125/toot-speak",
+        "基本思路是往 App 内导入 MP3 或者其他格式的音频文件，调用 iOS 系统自带的离线语音识别模型在本地重新对齐每一句的时间戳，如果有 lrc 文件的话还会纠正/检查 lrc 文件里的内容。在 App 内自定义要接入的 AI，使用 AI 可以分析出输入语料里的语法知识，发音连读变音的标注，以及摘出关键单词、短语。",
+        "听写：单句循环、逐词比对，直接标红漏听的弱读和连读。",
+        "精析：支持 BYOK（自带 API Key），接入 Claude / OpenAI / Gemini / DeepSeek / Kimi / Ollama 等接口生成逐句译文、语法结构和英式连读提示；另外用 ECDICT 打包了本地离线词典，点单词直接查音标释义，不用等网络请求。",
+        "背诵：四档遮罩提词，按原速节拍推进，支持本地录音和原音对比。",
+        "转述：按线索用自己的话复述，检测是不是在照抄原句。",
+        "最后还支持将自己的资料打包出 .tootpack 课程包分享：本质是个未压缩的 ustar 归档，可以把校准好时间轴的音频 + AI 解析笔记打包成一个文件，AirDrop 给朋友直接导入，重复导入同一份课程包会保留本地学习进度。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立创造与副业变现"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af32bd7b293a3b754c915740d",
+        "original": "https://www.v2ex.com/t/1261035#reply1"
+      },
+      "publishedAt": "2026-11-30T10:47:06.000Z",
+      "discoveredAt": "2026-11-30T11:19:46.972Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "语音",
+        "安全/对齐",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「Vibe 了个英语精听 App: 支持导入本…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af32bd7b293a3b754c915740d"
+      }
+    },
+    {
+      "id": "a93d63f2ff8316a4799cc4331",
+      "title": "【独立创造】做了套 Typora 主题工程：免费浅深主题，附生成、验证与安装工具",
+      "originalTitle": null,
+      "summary": "项目： https://github.com/huiyonghkw/hekouwang-typora-theme-lite-skill 在线真 CSS： https://huiyonghkw.github.io/hekouwang-typora-theme-lite-skill/live/ 最近一次整理 2.0.4 时，我不是改完表格 CSS 就发文件。",
+      "content": "项目：https://github.com/huiyonghkw/hekouwang-typora-theme-lite-skill\n\n在线真 CSS：https://huiyonghkw.github.io/hekouwang-typora-theme-lite-skill/live/\n\n最近一次整理 2.0.4 时，我不是改完表格 CSS 就发文件。交付顺序是先确认 tokens 与生成物的对应关系，再跑对比度、布局和导出检查，随后安装到 Typora 里重开，最后才同步在线预览与渠道包。这个顺序比只发一份 CSS 慢，但能知道每一步改了什么、哪一步失败应该退回去，这也是我把工具一起公开的原因。\n\n我做的是一套中文长文 Typora 主题，仓库里也放了完整的维护工具。只想要主题可以直接装；想改配色、字体或阅读列，可以继续用仓库根的 Skill 和脚本，不必从一份几千行 CSS 里猜规则。\n\n免费 V2 是 Hekouwang / Hekouwang Dark，MIT。正文 1rem、行高 1.65、段距 0.85rem，阅读列随窗口变化并限制在 48–96rem。浅色是素白纸面，深色是墨玉色；两者共用排版，不是把浅色简单取反。\n\n编辑区之外也处理了侧栏、文件树、大纲、搜索、源码和专注模式。代码、表格、句中图片、数学公式、Mermaid、Callout 与任务列表都放进验收样张。1–3 列表按内容变宽，4–9 列填满阅读列，10 列起用技术画布，触顶后表格局部横滚。\n\nPDF 不是顺便套一个背景色。导出时压平纸面浮层，纸张、页边距和页眉页脚跟随 Typora 设置；长代码折行，长表按行分页，整页底色跟当前纸面一致。\n\n专业版另有 V1、V2 Pro、V3–V6 六套视觉，浅深共 12 份 CSS，价格在体验站购买区。免费 V2 是完整主题，这次公开的全部工程功能也不需要先买专业版。\n\n定制时分两个主要真源：排版在 scripts/tokens.json，免费配色在 scripts/palettes.json。新增变体不用复制阅读指标，构建器会生成浅深两份 CSS。只想改自己的栏宽，可以在 hekouwang.user.css 覆盖：\n\n字体分三级：本机已有 Anthropic 字体时 local()，然后随包 Inter latin 子集，最后系统字体。Anthropic 字体不打包；Inter 是 SIL OFL；中文走系统字体。Windows 有独立安装器和微软雅黑、Cascadia 字栈。",
+      "paragraphs": [
+        "项目：https://github.com/huiyonghkw/hekouwang-typora-theme-lite-skill",
+        "在线真 CSS：https://huiyonghkw.github.io/hekouwang-typora-theme-lite-skill/live/",
+        "最近一次整理 2.0.4 时，我不是改完表格 CSS 就发文件。交付顺序是先确认 tokens 与生成物的对应关系，再跑对比度、布局和导出检查，随后安装到 Typora 里重开，最后才同步在线预览与渠道包。这个顺序比只发一份 CSS 慢，但能知道每一步改了什么、哪一步失败应该退回去，这也是我把工具一起公开的原因。",
+        "我做的是一套中文长文 Typora 主题，仓库里也放了完整的维护工具。只想要主题可以直接装；想改配色、字体或阅读列，可以继续用仓库根的 Skill 和脚本，不必从一份几千行 CSS 里猜规则。",
+        "免费 V2 是 Hekouwang / Hekouwang Dark，MIT。正文 1rem、行高 1.65、段距 0.85rem，阅读列随窗口变化并限制在 48–96rem。浅色是素白纸面，深色是墨玉色；两者共用排版，不是把浅色简单取反。",
+        "编辑区之外也处理了侧栏、文件树、大纲、搜索、源码和专注模式。代码、表格、句中图片、数学公式、Mermaid、Callout 与任务列表都放进验收样张。1–3 列表按内容变宽，4–9 列填满阅读列，10 列起用技术画布，触顶后表格局部横滚。",
+        "PDF 不是顺便套一个背景色。导出时压平纸面浮层，纸张、页边距和页眉页脚跟随 Typora 设置；长代码折行，长表按行分页，整页底色跟当前纸面一致。",
+        "专业版另有 V1、V2 Pro、V3–V6 六套视觉，浅深共 12 份 CSS，价格在体验站购买区。免费 V2 是完整主题，这次公开的全部工程功能也不需要先买专业版。",
+        "定制时分两个主要真源：排版在 scripts/tokens.json，免费配色在 scripts/palettes.json。新增变体不用复制阅读指标，构建器会生成浅深两份 CSS。只想改自己的栏宽，可以在 hekouwang.user.css 覆盖：",
+        "字体分三级：本机已有 Anthropic 字体时 local()，然后随包 Inter latin 子集，最后系统字体。Anthropic 字体不打包；Inter 是 SIL OFL；中文走系统字体。Windows 有独立安装器和微软雅黑、Cascadia 字栈。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立创造与副业变现"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a93d63f2ff8316a4799cc4331",
+        "original": "https://www.v2ex.com/t/1261033#reply0"
+      },
+      "publishedAt": "2026-11-30T10:37:35.000Z",
+      "discoveredAt": "2026-11-30T11:19:46.973Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "开源工程价值：「做了套 Typora 主题工程：免费浅深主题…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a93d63f2ff8316a4799cc4331"
+      }
+    },
+    {
+      "id": "a16eed350f9cd45115cef7522",
+      "title": "【独立创造】向大肥鱼评论“宣战”！向 AI 文案“宣战”！B 站专属屏蔽插件来了",
+      "originalTitle": null,
+      "summary": "从 https://www.v2ex.com/t/1257839 继续讨论。 之前我做了一个利用 AI 识别并跳过 B 站口播广告的插件，经过多次迭代更新，目前已经实现了封面广告提示 + 视频内自动跳过广告的功能。 原有的广告检测功能 视频卡片 视频播放页 浏览视频时，卡片上会标出已检测到的植入广告。 打开视频后，可以在进度条上查看广告区间，并自动跳过广告。",
+      "content": "从 https://www.v2ex.com/t/1257839 继续讨论。\n\n之前我做了一个利用 AI 识别并跳过 B 站口播广告的插件，经过多次迭代更新，目前已经实现了封面广告提示 + 视频内自动跳过广告的功能。\n\n项目地址：https://github.com/ZeroTang05/VideoAdGuard\n\n最近我在思考怎么扩展这个插件的使用场景和目标人群。\n\n既然插件已经有了一套云端广告缓存机制，可以实现众包共享，人人为我、我为人人，那不如再维护一份疑似 AI 文案的视频清单和 AI 评论者清单？\n\n插件会在云端维护一份疑似 AI 评论者的清单。开启 AI 评论屏蔽后，插件将不再渲染这些用户的评论，试图缓解一下 B 站的「鱼灾」问题。\n\n如果你在刷视频时遇到了尚未被屏蔽的 AI 评论，也可以像下面这样手动屏蔽，你的提交会帮助丰富这份共享清单。\n\n插件会对视频文案进行抽样，并进行 AI 率分析，在视频信息栏展示 AI 感评分，帮助大家避坑疑似使用 AI 文案的视频。\n\n反正我现在一听到 AI 味特别重的视频，大脑就无法聚焦，有点 PTSD 的感觉了。\n\nPS：目前该功能依赖 LLM 进行 AI 率分析，结果仅供参考。主要是我还没找到比较准确且免费的文本 AI 率检测工具，不知道大佬们有没有相关工具或 API 推荐。",
+      "paragraphs": [
+        "从 https://www.v2ex.com/t/1257839 继续讨论。",
+        "之前我做了一个利用 AI 识别并跳过 B 站口播广告的插件，经过多次迭代更新，目前已经实现了封面广告提示 + 视频内自动跳过广告的功能。",
+        "项目地址：https://github.com/ZeroTang05/VideoAdGuard",
+        "最近我在思考怎么扩展这个插件的使用场景和目标人群。",
+        "既然插件已经有了一套云端广告缓存机制，可以实现众包共享，人人为我、我为人人，那不如再维护一份疑似 AI 文案的视频清单和 AI 评论者清单？",
+        "插件会在云端维护一份疑似 AI 评论者的清单。开启 AI 评论屏蔽后，插件将不再渲染这些用户的评论，试图缓解一下 B 站的「鱼灾」问题。",
+        "如果你在刷视频时遇到了尚未被屏蔽的 AI 评论，也可以像下面这样手动屏蔽，你的提交会帮助丰富这份共享清单。",
+        "插件会对视频文案进行抽样，并进行 AI 率分析，在视频信息栏展示 AI 感评分，帮助大家避坑疑似使用 AI 文案的视频。",
+        "反正我现在一听到 AI 味特别重的视频，大脑就无法聚焦，有点 PTSD 的感觉了。",
+        "PS：目前该功能依赖 LLM 进行 AI 率分析，结果仅供参考。主要是我还没找到比较准确且免费的文本 AI 率检测工具，不知道大佬们有没有相关工具或 API 推荐。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立创造与副业变现"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a16eed350f9cd45115cef7522",
+        "original": "https://www.v2ex.com/t/1261030#reply2"
+      },
+      "publishedAt": "2026-11-30T10:19:22.000Z",
+      "discoveredAt": "2026-11-30T11:19:46.973Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「向大肥鱼评论“宣战”！向 AI 文案“宣战”…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a16eed350f9cd45115cef7522"
+      }
+    },
+    {
+      "id": "a078fc28ede50c47a70bf8af1",
+      "title": "【独立创造】做了一个万圣节网页版像素风小游戏《给老师送南瓜派》，打开浏览器直接玩",
+      "originalTitle": null,
+      "summary": "和朋友一起做了个万圣夜主题的 2D 像素风横版冒险/解谜小游戏，叫《给老师送南瓜派》（SIR LOVED PUMPKIN PIE），不用下载也不用登录，打开网页就能直接玩： 试玩地址： https://pie.mentalai.top/ 玩法：键盘操作的横版平台跳跃 + 机关解谜。可以抱/抛南瓜、触碰机关、收集骨头和糖果，带本地自动存档，随关随续。",
+      "content": "和朋友一起做了个万圣夜主题的 2D 像素风横版冒险/解谜小游戏，叫《给老师送南瓜派》（SIR LOVED PUMPKIN PIE），不用下载也不用登录，打开网页就能直接玩：\n\n试玩地址：https://pie.mentalai.top/\n\n玩法：键盘操作的横版平台跳跃 + 机关解谜。可以抱/抛南瓜、触碰机关、收集骨头和糖果，带本地自动存档，随关随续。\n\n开头有一个约 2 分钟的新手教程，过完后会解锁 4 关主线，以及两个额外关卡——三种难度的《魑魅魍魉》和可以挨家挨户讨糖或捣蛋的奖励副本《Trick or Treat》。\n\n一点小悬念：游戏里留了句话——「鞋是新的，但它会学习。走得越久，皮鞋越合脚。」具体怎么回事就不剧透了，玩进去就知道了。\n\n操作方式： 方向键移动/跳跃/下穿，E 抱/抛南瓜，Q 摸装置，Tab 看背包，H 查看提示，F 全屏。\n\n目前还在持续打磨中，如果哪里卡关了、觉得手感别扭，或者有任何想法，欢迎直接在帖子里回复，也可以点页面底部的「提意见」留言。感谢试玩！",
+      "paragraphs": [
+        "和朋友一起做了个万圣夜主题的 2D 像素风横版冒险/解谜小游戏，叫《给老师送南瓜派》（SIR LOVED PUMPKIN PIE），不用下载也不用登录，打开网页就能直接玩：",
+        "试玩地址：https://pie.mentalai.top/",
+        "玩法：键盘操作的横版平台跳跃 + 机关解谜。可以抱/抛南瓜、触碰机关、收集骨头和糖果，带本地自动存档，随关随续。",
+        "开头有一个约 2 分钟的新手教程，过完后会解锁 4 关主线，以及两个额外关卡——三种难度的《魑魅魍魉》和可以挨家挨户讨糖或捣蛋的奖励副本《Trick or Treat》。",
+        "一点小悬念：游戏里留了句话——「鞋是新的，但它会学习。走得越久，皮鞋越合脚。」具体怎么回事就不剧透了，玩进去就知道了。",
+        "操作方式： 方向键移动/跳跃/下穿，E 抱/抛南瓜，Q 摸装置，Tab 看背包，H 查看提示，F 全屏。",
+        "目前还在持续打磨中，如果哪里卡关了、觉得手感别扭，或者有任何想法，欢迎直接在帖子里回复，也可以点页面底部的「提意见」留言。感谢试玩！"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立创造与副业变现"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a078fc28ede50c47a70bf8af1",
+        "original": "https://www.v2ex.com/t/1261020#reply0"
+      },
+      "publishedAt": "2026-11-30T09:42:40.000Z",
+      "discoveredAt": "2026-11-30T11:19:46.974Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了一个万圣节网页版像素风小游戏《给老师送南…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a078fc28ede50c47a70bf8af1"
+      }
+    },
+    {
+      "id": "af353afdacc8f2f9ddb15c7dd",
+      "title": "【PH首发】Google Ads 的并行 AI",
+      "originalTitle": "Parallel AI for Google Ads",
+      "summary": "停止燃烧广告支出。安全审核、构建和运行营销活动（来源：Product Hunt·全球首发搞钱工具）",
+      "content": "停止燃烧广告支出。安全审核、构建和运行营销活动",
+      "paragraphs": [
+        "停止燃烧广告支出。安全审核、构建和运行营销活动"
+      ],
+      "originalContent": "Stop burning ad spend. Audit, build & run campaigns safely",
+      "source": {
+        "name": "Product Hunt·全球首发搞钱工具"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af353afdacc8f2f9ddb15c7dd",
+        "original": "https://www.producthunt.com/products/parallel-4"
+      },
+      "publishedAt": "2026-11-30T02:55:07.000Z",
+      "discoveredAt": "2026-11-30T11:19:49.132Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "Agent",
+        "安全/对齐",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「Google Ads 的并行 AI」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af353afdacc8f2f9ddb15c7dd"
+      }
+    },
     {
       "id": "a46fde156a49099360d9e9fde",
       "title": "【独立创造】受不了图床工具启动报错、强制登录和丑 UI，自己用 Go 写了个原生图床工具 PicFlow（开源跨平台）",
@@ -185,6 +392,109 @@
       }
     },
     {
+      "id": "aeef58ae95e958fcd91bfa428",
+      "title": "【PH首发】八月网络",
+      "originalTitle": "August Cyber",
+      "summary": "查找并修复软件中真正的安全错误（来源：Product Hunt·全球首发搞钱工具）",
+      "content": "查找并修复软件中真正的安全错误",
+      "paragraphs": [
+        "查找并修复软件中真正的安全错误"
+      ],
+      "originalContent": "Find and fix real security bugs in your software",
+      "source": {
+        "name": "Product Hunt·全球首发搞钱工具"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeef58ae95e958fcd91bfa428",
+        "original": "https://www.producthunt.com/products/august-cyber"
+      },
+      "publishedAt": "2026-11-29T20:28:16.000Z",
+      "discoveredAt": "2026-11-30T11:19:47.691Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "Agent",
+        "安全/对齐",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「八月网络」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeef58ae95e958fcd91bfa428"
+      }
+    },
+    {
+      "id": "a29cf5228c0ec3242aec6e2e6",
+      "title": "【PH首发】空父",
+      "originalTitle": "nullfar",
+      "summary": "0 设置即可通过加密 WebRTC 进行浏览器视频通话（来源：Product Hunt·全球首发搞钱工具）",
+      "content": "0 设置即可通过加密 WebRTC 进行浏览器视频通话",
+      "paragraphs": [
+        "0 设置即可通过加密 WebRTC 进行浏览器视频通话"
+      ],
+      "originalContent": "Browser video calls over encrypted WebRTC with 0 setup",
+      "source": {
+        "name": "Product Hunt·全球首发搞钱工具"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a29cf5228c0ec3242aec6e2e6",
+        "original": "https://www.producthunt.com/products/nullfar"
+      },
+      "publishedAt": "2026-11-29T19:52:08.000Z",
+      "discoveredAt": "2026-11-30T11:19:50.528Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "Agent",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「空父」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a29cf5228c0ec3242aec6e2e6"
+      }
+    },
+    {
+      "id": "ace1f5dcf0944f43a33ce099c",
+      "title": "【PH首发】科维奥2.0",
+      "originalTitle": "Kogvio 2.0",
+      "summary": "全系统人工智能视觉副驾驶（来源：Product Hunt·全球首发搞钱工具）",
+      "content": "全系统人工智能视觉副驾驶",
+      "paragraphs": [
+        "全系统人工智能视觉副驾驶"
+      ],
+      "originalContent": "The System-Wide AI Vision Copilot",
+      "source": {
+        "name": "Product Hunt·全球首发搞钱工具"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ace1f5dcf0944f43a33ce099c",
+        "original": "https://www.producthunt.com/products/kogvio"
+      },
+      "publishedAt": "2026-11-29T19:43:13.000Z",
+      "discoveredAt": "2026-11-30T11:19:51.338Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "Agent",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「科维奥2.0」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ace1f5dcf0944f43a33ce099c"
+      }
+    },
+    {
       "id": "a0b6e47277d753db11bc81122",
       "title": "【独立创造】做了一个藏在 MacBook 刘海里的实时系统监控 NotchPulse（0.1% CPU，¥29 买断不订阅）",
       "originalTitle": null,
@@ -221,6 +531,41 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0b6e47277d753db11bc81122"
+      }
+    },
+    {
+      "id": "a752197cbcb5af8ccf2448dc6",
+      "title": "【PH首发】速度CMS",
+      "originalTitle": "Velocity CMS",
+      "summary": "Astro 的开源 CMS，具有页面编辑和 CRM（来源：Product Hunt·全球首发搞钱工具）",
+      "content": "Astro 的开源 CMS，具有页面编辑和 CRM",
+      "paragraphs": [
+        "Astro 的开源 CMS，具有页面编辑和 CRM"
+      ],
+      "originalContent": "Open source CMS for Astro with on-page editing and a CRM",
+      "source": {
+        "name": "Product Hunt·全球首发搞钱工具"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a752197cbcb5af8ccf2448dc6",
+        "original": "https://www.producthunt.com/products/velocity-cms"
+      },
+      "publishedAt": "2026-11-29T17:22:35.000Z",
+      "discoveredAt": "2026-11-30T11:19:51.438Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "Agent",
+        "开源生态",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "开源工程价值：「速度CMS」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a752197cbcb5af8ccf2448dc6"
       }
     },
     {
@@ -674,355 +1019,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a21ff1a0fc7ff1f85ae51cc7a"
-      }
-    },
-    {
-      "id": "ae73b9d36333e1444513cb6b3",
-      "title": "【PH首发】雅庆浏览器",
-      "originalTitle": "Yalqen Browser",
-      "summary": "为开发人员构建的开源 Arc 替代方案（来源：Product Hunt·全球首发搞钱工具）",
-      "content": "为开发人员构建的开源 Arc 替代方案",
-      "paragraphs": [
-        "为开发人员构建的开源 Arc 替代方案"
-      ],
-      "originalContent": "An open-source Arc alternative built for developers",
-      "source": {
-        "name": "Product Hunt·全球首发搞钱工具"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae73b9d36333e1444513cb6b3",
-        "original": "https://www.producthunt.com/products/yalqen-browser"
-      },
-      "publishedAt": "2026-11-28T19:46:05.000Z",
-      "discoveredAt": "2026-11-29T10:02:38.764Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "Agent",
-        "开源生态",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "开源工程价值：「雅庆浏览器」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae73b9d36333e1444513cb6b3"
-      }
-    },
-    {
-      "id": "a4f134a311e8a6f9fcd50f7c7",
-      "title": "【独立变现】显示 HN：Pippin – 从任何设备向您的客服人员发送消息",
-      "originalTitle": "Show HN: Pippin – Message your agents from any device",
-      "summary": "提供了一种在您外出时向您的代理发送消息的快速方法。您可以创建一个房间，然后将消息复制并粘贴到您的代理（它将读取协议）。然后它会向您提供一个二维码，供您使用手机/平板电脑扫描。（来源：Show HN·独立开发者变现榜）",
-      "content": "提供了一种在您外出时向您的代理发送消息的快速方法。您可以创建一个房间，然后将消息复制并粘贴到您的代理（它将读取协议）。然后它会向您提供一个二维码，供您使用手机/平板电脑扫描。\n\n它是免费的，不需要帐户，并且是端到端加密的。\n\n如果您有任何问题或疑问，请告诉我。",
-      "paragraphs": [
-        "提供了一种在您外出时向您的代理发送消息的快速方法。您可以创建一个房间，然后将消息复制并粘贴到您的代理（它将读取协议）。然后它会向您提供一个二维码，供您使用手机/平板电脑扫描。",
-        "它是免费的，不需要帐户，并且是端到端加密的。",
-        "如果您有任何问题或疑问，请告诉我。"
-      ],
-      "originalContent": "Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.\n\nIt's free, no account is needed and it's end-to-end encrypted.\n\nLet me know if you have any issues or questions.",
-      "source": {
-        "name": "Show HN·独立开发者变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4f134a311e8a6f9fcd50f7c7",
-        "original": "https://pippin.chat"
-      },
-      "publishedAt": "2026-11-28T18:17:58.000Z",
-      "discoveredAt": "2026-11-29T01:07:11.045Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "Agent",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「显示 HN：Pippin – 从任何设备向您…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4f134a311e8a6f9fcd50f7c7"
-      }
-    },
-    {
-      "id": "a21d086904ee02c8e04c1de85",
-      "title": "【独立创造】做了个 MAGI-2 视频生成网站，支持文字、图片和参考素材生成视频",
-      "originalTitle": null,
-      "summary": "大家好，最近做了一个 AI 视频生成网站： MAGI2 Video 。 网站接入了 Sand AI 的 MAGI-2 模型，把三种生成方式放在同一个界面里： 文生视频 ：用文字描述想看到的场景。 图生视频 ：从图片出发，生成动态画面。 参考生成 ：提供参考素材，再描述想实现的效果。 网站上放了一些实际生成的样片，比如城市楼宇之间漂浮的巨型霓虹水母、雪地追逐、液态金属短片。可以先看看效果，再决定是否使用。 目前是英文界面，支持 Google 和邮箱登录。",
-      "content": "大家好，最近做了一个 AI 视频生成网站：MAGI2 Video。\n\n网站接入了 Sand AI 的 MAGI-2 模型，把三种生成方式放在同一个界面里：\n\n网站上放了一些实际生成的样片，比如城市楼宇之间漂浮的巨型霓虹水母、雪地追逐、液态金属短片。可以先看看效果，再决定是否使用。\n\n目前是英文界面，支持 Google 和邮箱登录。视频生成需要购买积分，具体价格可以在 Pricing 页面查看。\n\n有做短视频、产品展示或者视觉创作的朋友，也欢迎聊聊你们实际需要什么。",
-      "paragraphs": [
-        "大家好，最近做了一个 AI 视频生成网站：MAGI2 Video。",
-        "网站接入了 Sand AI 的 MAGI-2 模型，把三种生成方式放在同一个界面里：",
-        "网站上放了一些实际生成的样片，比如城市楼宇之间漂浮的巨型霓虹水母、雪地追逐、液态金属短片。可以先看看效果，再决定是否使用。",
-        "目前是英文界面，支持 Google 和邮箱登录。视频生成需要购买积分，具体价格可以在 Pricing 页面查看。",
-        "有做短视频、产品展示或者视觉创作的朋友，也欢迎聊聊你们实际需要什么。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a21d086904ee02c8e04c1de85",
-        "original": "https://www.v2ex.com/t/1260650#reply0"
-      },
-      "publishedAt": "2026-11-28T17:49:33.000Z",
-      "discoveredAt": "2026-11-28T19:45:47.995Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "视频",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「做了个 MAGI-2 视频生成网站，支持文字…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a21d086904ee02c8e04c1de85"
-      }
-    },
-    {
-      "id": "ae0dd5144a8d7a002a0289142",
-      "title": "【独立创造】做了个工具，出门后也能用手机接着处理 Codex、Claude Code、DSH 和 Antigravity 的任务",
-      "originalTitle": null,
-      "summary": "出门前在电脑上跑了一组测试，走到楼下才想起来，还想让它把失败的用例单独列出来。为这种情况，我做了 CX 远程助手。拿出手机，打开电脑上原来那条对话，就能把漏掉的要求补上。 目前支持 Codex、Claude Code、DeepSeek Harness（DSH）和 Antigravity（反重力）。第一次用，在电脑上装好 CX 电脑伴侣，把常用的工具配对好。之后用手机浏览器选中对应的电脑和工具，就可以看任务进度、读回复，也可以在原对话里继续发消息。",
-      "content": "出门前在电脑上跑了一组测试，走到楼下才想起来，还想让它把失败的用例单独列出来。为这种情况，我做了 CX 远程助手。拿出手机，打开电脑上原来那条对话，就能把漏掉的要求补上。\n\n目前支持 Codex、Claude Code、DeepSeek Harness（DSH）和 Antigravity（反重力）。第一次用，在电脑上装好 CX 电脑伴侣，把常用的工具配对好。之后用手机浏览器选中对应的电脑和工具，就可以看任务进度、读回复，也可以在原对话里继续发消息。任务仍在电脑上执行，所以电脑需要保持开机联网。\n\n配图拿 Codex 举个例子。上半张是 Windows 伴侣显示「已连接 Codex」，下半张是网页里打开的那条任务。我让它列出示例项目的一级目录，再读一下 README，目录和项目说明都回到了同一条对话里。\n\n安装和配对步骤放在这里： https://cx.certbotx.cn/tutorial/?utm_source=v2ex&utm_medium=community&utm_campaign=codex_windows_01\n\n也想问问用这几款工具的朋友：你上一次想从手机接回电脑上的任务，是想看看跑完没有，还是有一句话得赶紧补上？",
-      "paragraphs": [
-        "出门前在电脑上跑了一组测试，走到楼下才想起来，还想让它把失败的用例单独列出来。为这种情况，我做了 CX 远程助手。拿出手机，打开电脑上原来那条对话，就能把漏掉的要求补上。",
-        "目前支持 Codex、Claude Code、DeepSeek Harness（DSH）和 Antigravity（反重力）。第一次用，在电脑上装好 CX 电脑伴侣，把常用的工具配对好。之后用手机浏览器选中对应的电脑和工具，就可以看任务进度、读回复，也可以在原对话里继续发消息。任务仍在电脑上执行，所以电脑需要保持开机联网。",
-        "配图拿 Codex 举个例子。上半张是 Windows 伴侣显示「已连接 Codex」，下半张是网页里打开的那条任务。我让它列出示例项目的一级目录，再读一下 README，目录和项目说明都回到了同一条对话里。",
-        "安装和配对步骤放在这里： https://cx.certbotx.cn/tutorial/?utm_source=v2ex&utm_medium=community&utm_campaign=codex_windows_01",
-        "也想问问用这几款工具的朋友：你上一次想从手机接回电脑上的任务，是想看看跑完没有，还是有一句话得赶紧补上？"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae0dd5144a8d7a002a0289142",
-        "original": "https://www.v2ex.com/t/1260649#reply1"
-      },
-      "publishedAt": "2026-11-28T17:19:50.000Z",
-      "discoveredAt": "2026-11-28T19:45:47.996Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "产品更新",
-        "大佬观点"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「做了个工具，出门后也能用手机接着处理 Cod…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae0dd5144a8d7a002a0289142"
-      }
-    },
-    {
-      "id": "acbb182f1f11715c5283d8eab",
-      "title": "【独立创造】开源了一款 Android 原生双引擎输入法 TypeFree v3.9.3：C++ librime + 独立进程端侧离线语音/Qwen 润色 + BYOK",
-      "originalTitle": null,
-      "summary": "分享一个最近在持续迭代的 Android 开源输入法项目 TypeFree （当前版本 v3.9.3 ，GPL-3.0 开源）。 动机 大厂输入法日常够顺手，但 AI 能力基本封闭在自家生态里，手里现成的 Gemini / DeepSeek / OpenAI 兼容 API 和本地 Ollama 接不进去，而且对 Rime 自定义码表和各种形码（五笔、虎码、星空键道、音形）几乎没有支持；而传统开源 Rime（同文/小企鹅）在语音听写、AI 润色和英文滑行纠错上又比较空白。",
-      "content": "分享一个最近在持续迭代的 Android 开源输入法项目 TypeFree（当前版本 v3.9.3，GPL-3.0 开源）。\n\n大厂输入法日常够顺手，但 AI 能力基本封闭在自家生态里，手里现成的 Gemini / DeepSeek / OpenAI 兼容 API 和本地 Ollama 接不进去，而且对 Rime 自定义码表和各种形码（五笔、虎码、星空键道、音形）几乎没有支持；而传统开源 Rime（同文/小企鹅）在语音听写、AI 润色和英文滑行纠错上又比较空白。\n\n于是用纯原生 Kotlin + Jetpack Compose + C++ 把两套引擎整合进了一个应用，架构上拆成独立多模块：\n\n输入引擎层：原生 C++ librime 1.17.0（含 librime-lua）+ 自研纯离线智能英文 QWERTY（滑行、邻键热区纠错、二元词预测、缩写补撇号）。\n\n端侧推理层（独立 :local_ai 进程隔离）：集成 sherpa-onnx（8 款开源离线 ASR，最小 52MB）与 llama.cpp JNI（端侧 Qwen 0.8B 口语净写），与 IME 主进程解耦，避免大模型推理影响打字跟手度或触发 OOM 导致输入法闪退。\n\n云端 BYOK 管线：完全直连用户自填的 API Key（Gemini Live WebSocket、DeepSeek 单 Key 语音+文本、豆包 SeedASR 2.0、阿里云百炼、OpenAI、Groq 或局域网 whisper.cpp + Ollama），无任何中心代理服务器。\n\n纯离线 / 混合 / 云端三种语音路由 飞行模式可零 Key 完成本机语音转写 + 本地 Qwen 0.8B 去口癖与半路改口净写，支持长按空格直接说话； 推荐「本机 SenseVoice 离线转写 + 云端只润色纯文本」混搭模式，省去音频上传延迟；内置全链路毫秒级耗时瀑布图（收音、识别、TTFT、流式吐字、上屏逐段可查）。\n\n飞行模式可零 Key 完成本机语音转写 + 本地 Qwen 0.8B 去口癖与半路改口净写，支持长按空格直接说话；\n\n推荐「本机 SenseVoice 离线转写 + 云端只润色纯文本」混搭模式，省去音频上传延迟；内置全链路毫秒级耗时瀑布图（收音、识别、TTFT、流式吐字、上屏逐段可查）。\n\n主力打字与系统集成 内置 6 种主流双拼（小鹤、自然码、微软、搜狗、智能 ABC、紫光；微软/搜狗/紫光中文下自动补出 27 键 ; 分号排布）、原生九键 T9、五笔 86 / 虎码 / 星空键道 6 一键开源预设，支持直接导入合法获取的第三方官方 Rime .zip 方案包（明文与预编译 .bin 双轨）。 支持 Android 11+ 顶栏密码管理器内联自动填充（Bitwarden / 1Password / 系统密码本）。 支持拼音/双拼 Emoji 联想与 827 格表情面板、200 条智能剪贴板（自动抓验证码/取件码 + 拆词）。 针对三星 One UI（Android 16）、OriginOS 7、MagicOS 11 等系统的底部导航栏留白与透字做了动态 inset 扣减适配。",
-      "paragraphs": [
-        "分享一个最近在持续迭代的 Android 开源输入法项目 TypeFree（当前版本 v3.9.3，GPL-3.0 开源）。",
-        "大厂输入法日常够顺手，但 AI 能力基本封闭在自家生态里，手里现成的 Gemini / DeepSeek / OpenAI 兼容 API 和本地 Ollama 接不进去，而且对 Rime 自定义码表和各种形码（五笔、虎码、星空键道、音形）几乎没有支持；而传统开源 Rime（同文/小企鹅）在语音听写、AI 润色和英文滑行纠错上又比较空白。",
-        "于是用纯原生 Kotlin + Jetpack Compose + C++ 把两套引擎整合进了一个应用，架构上拆成独立多模块：",
-        "输入引擎层：原生 C++ librime 1.17.0（含 librime-lua）+ 自研纯离线智能英文 QWERTY（滑行、邻键热区纠错、二元词预测、缩写补撇号）。",
-        "端侧推理层（独立 :local_ai 进程隔离）：集成 sherpa-onnx（8 款开源离线 ASR，最小 52MB）与 llama.cpp JNI（端侧 Qwen 0.8B 口语净写），与 IME 主进程解耦，避免大模型推理影响打字跟手度或触发 OOM 导致输入法闪退。",
-        "云端 BYOK 管线：完全直连用户自填的 API Key（Gemini Live WebSocket、DeepSeek 单 Key 语音+文本、豆包 SeedASR 2.0、阿里云百炼、OpenAI、Groq 或局域网 whisper.cpp + Ollama），无任何中心代理服务器。",
-        "纯离线 / 混合 / 云端三种语音路由 飞行模式可零 Key 完成本机语音转写 + 本地 Qwen 0.8B 去口癖与半路改口净写，支持长按空格直接说话； 推荐「本机 SenseVoice 离线转写 + 云端只润色纯文本」混搭模式，省去音频上传延迟；内置全链路毫秒级耗时瀑布图（收音、识别、TTFT、流式吐字、上屏逐段可查）。",
-        "飞行模式可零 Key 完成本机语音转写 + 本地 Qwen 0.8B 去口癖与半路改口净写，支持长按空格直接说话；",
-        "推荐「本机 SenseVoice 离线转写 + 云端只润色纯文本」混搭模式，省去音频上传延迟；内置全链路毫秒级耗时瀑布图（收音、识别、TTFT、流式吐字、上屏逐段可查）。",
-        "主力打字与系统集成 内置 6 种主流双拼（小鹤、自然码、微软、搜狗、智能 ABC、紫光；微软/搜狗/紫光中文下自动补出 27 键 ; 分号排布）、原生九键 T9、五笔 86 / 虎码 / 星空键道 6 一键开源预设，支持直接导入合法获取的第三方官方 Rime .zip 方案包（明文与预编译 .bin 双轨）。 支持 Android 11+ 顶栏密码管理器内联自动填充（Bitwarden / 1Password / 系统密码本）。 支持拼音/双拼 Emoji 联想与 827 格表情面板、200 条智能剪贴板（自动抓验证码/取件码 + 拆词）。 针对三星 One UI（Android 16）、OriginOS 7、MagicOS 11 等系统的底部导航栏留白与透字做了动态 inset 扣减适配。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acbb182f1f11715c5283d8eab",
-        "original": "https://www.v2ex.com/t/1260635#reply1"
-      },
-      "publishedAt": "2026-11-28T14:35:56.000Z",
-      "discoveredAt": "2026-11-28T19:45:47.996Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "端侧",
-        "开源生态",
-        "MCP/工具调用",
-        "模型发布",
-        "行业动态",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "开源工程价值：「开源了一款 Android 原生双引擎输入法…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acbb182f1f11715c5283d8eab"
-      }
-    },
-    {
-      "id": "a3affc6a077a548c9808ef485",
-      "title": "【独立创造】做了一个本地优先的稍后阅读工具「惜阅」：浏览器 SQLite 离线同步 + 网页直接划线",
-      "originalTitle": null,
-      "summary": "平时看长文、推文习惯先存下来分几次读，顺手划线写点笔记，但一直没找到同时满足「本地离线、划线顺手、能自托管、不塞 AI 杂项」的工具，就自己写了一个： 惜阅（Pagekeep） 。 地址： https://xiniai.com/ （网页应用： https://app.xiniai.com/ ） 主要特性： 本地优先与离线阅读 ：书库存在浏览器本地 SQLite，通过 PowerSync 同步，列表、全文搜索、高亮和正文阅读都直接走本地库，换设备同步一次即可离线读。",
-      "content": "平时看长文、推文习惯先存下来分几次读，顺手划线写点笔记，但一直没找到同时满足「本地离线、划线顺手、能自托管、不塞 AI 杂项」的工具，就自己写了一个：惜阅（Pagekeep）。\n\n地址：https://xiniai.com/ （网页应用：https://app.xiniai.com/ ）\n\n本地优先与离线阅读：书库存在浏览器本地 SQLite，通过 PowerSync 同步，列表、全文搜索、高亮和正文阅读都直接走本地库，换设备同步一次即可离线读。\n\n无弹窗浏览器插件（Chrome / Edge）：按 Alt+R 一键收藏当前网页，直接在原网页上选中文字划线、写笔记、打标签。\n\n专注阅读与整理：支持收件箱 / 稍后 / 精选 / 归档、五色高亮、笔记汇总、保存视图、键盘快捷键操作。\n\n克制：没有 AI 对话、没有 RSS 订阅、没有付费墙；支持完整 JSON 备份导出、合并恢复与单步撤销。\n\n技术栈是 Solid 2 + Hono + PostgreSQL 18 + PowerSync。目前我自己每天都在用，欢迎大家体验和提意见。",
-      "paragraphs": [
-        "平时看长文、推文习惯先存下来分几次读，顺手划线写点笔记，但一直没找到同时满足「本地离线、划线顺手、能自托管、不塞 AI 杂项」的工具，就自己写了一个：惜阅（Pagekeep）。",
-        "地址：https://xiniai.com/ （网页应用：https://app.xiniai.com/ ）",
-        "本地优先与离线阅读：书库存在浏览器本地 SQLite，通过 PowerSync 同步，列表、全文搜索、高亮和正文阅读都直接走本地库，换设备同步一次即可离线读。",
-        "无弹窗浏览器插件（Chrome / Edge）：按 Alt+R 一键收藏当前网页，直接在原网页上选中文字划线、写笔记、打标签。",
-        "专注阅读与整理：支持收件箱 / 稍后 / 精选 / 归档、五色高亮、笔记汇总、保存视图、键盘快捷键操作。",
-        "克制：没有 AI 对话、没有 RSS 订阅、没有付费墙；支持完整 JSON 备份导出、合并恢复与单步撤销。",
-        "技术栈是 Solid 2 + Hono + PostgreSQL 18 + PowerSync。目前我自己每天都在用，欢迎大家体验和提意见。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3affc6a077a548c9808ef485",
-        "original": "https://www.v2ex.com/t/1260613#reply0"
-      },
-      "publishedAt": "2026-11-28T12:27:40.000Z",
-      "discoveredAt": "2026-11-28T19:45:47.996Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「做了一个本地优先的稍后阅读工具「惜阅」：浏览…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3affc6a077a548c9808ef485"
-      }
-    },
-    {
-      "id": "a36100a00231cff19981481e1",
-      "title": "【PH首发】拉狗",
-      "originalTitle": "Pulldog",
-      "summary": "你所有的 PR。在你的口袋里。（来源：Product Hunt·全球首发搞钱工具）",
-      "content": "你所有的 PR。在你的口袋里。",
-      "paragraphs": [
-        "你所有的 PR。在你的口袋里。"
-      ],
-      "originalContent": "All your PRs. In your pocket.",
-      "source": {
-        "name": "Product Hunt·全球首发搞钱工具"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a36100a00231cff19981481e1",
-        "original": "https://www.producthunt.com/products/pulldog"
-      },
-      "publishedAt": "2026-11-28T11:14:43.000Z",
-      "discoveredAt": "2026-11-29T10:02:38.560Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "Agent",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「拉狗」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a36100a00231cff19981481e1"
-      }
-    },
-    {
-      "id": "adc9b00535a43162426842fb1",
-      "title": "【独立创造】一个有多种功能，支持插件的快速启动器，RUST 编写，内存占用很少",
-      "originalTitle": null,
-      "summary": "Felix 是一个常驻系统托盘的桌面搜索启动器。按全局快捷键呼出后，可以用一个输入框查找本机应用、Windows 设置与控制面板项、书签、窗口、文件和插件提供的内容，也可以直接计算表达式或运行快捷项。核心目标是让不同来源的结果使用同一套搜索、排序、键盘操作、详情及上下文菜单。 项目使用 Rust 编写宿主，Slint 实现桌面界面，Lua 插件提供可选扩展。Rust 宿主负责索引、查询编排、结果匹配排序、配置、平台调用和插件 API；",
-      "content": "Felix 是一个常驻系统托盘的桌面搜索启动器。按全局快捷键呼出后，可以用一个输入框查找本机应用、Windows 设置与控制面板项、书签、窗口、文件和插件提供的内容，也可以直接计算表达式或运行快捷项。核心目标是让不同来源的结果使用同一套搜索、排序、键盘操作、详情及上下文菜单。\n\n项目使用 Rust 编写宿主，Slint 实现桌面界面，Lua 插件提供可选扩展。Rust 宿主负责索引、查询编排、结果匹配排序、配置、平台调用和插件 API；插件只返回声明式结果与动作，不直接操作界面。\n\n下载：https://download.ifelix.app/stable/windows-x64/felix-0.1.9.exe\n\n仓库自带天气、Google Translate、Steam Games 插件。插件是可选扩展；文件搜索现为 Rust 内置引擎，正常使用不依赖旧 Everything 插件。",
-      "paragraphs": [
-        "Felix 是一个常驻系统托盘的桌面搜索启动器。按全局快捷键呼出后，可以用一个输入框查找本机应用、Windows 设置与控制面板项、书签、窗口、文件和插件提供的内容，也可以直接计算表达式或运行快捷项。核心目标是让不同来源的结果使用同一套搜索、排序、键盘操作、详情及上下文菜单。",
-        "项目使用 Rust 编写宿主，Slint 实现桌面界面，Lua 插件提供可选扩展。Rust 宿主负责索引、查询编排、结果匹配排序、配置、平台调用和插件 API；插件只返回声明式结果与动作，不直接操作界面。",
-        "下载：https://download.ifelix.app/stable/windows-x64/felix-0.1.9.exe",
-        "仓库自带天气、Google Translate、Steam Games 插件。插件是可选扩展；文件搜索现为 Rust 内置引擎，正常使用不依赖旧 Everything 插件。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adc9b00535a43162426842fb1",
-        "original": "https://www.v2ex.com/t/1260597#reply1"
-      },
-      "publishedAt": "2026-11-28T10:56:59.000Z",
-      "discoveredAt": "2026-11-29T01:06:54.023Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "MCP/工具调用",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「一个有多种功能，支持插件的快速启动器，RUS…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adc9b00535a43162426842fb1"
-      }
-    },
-    {
-      "id": "a8dc5f16e94530d606e9a2de6",
-      "title": "【独立变现】Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架",
-      "originalTitle": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "summary": "嗨，HN！当我开始并行运行大量 Claude Code 会话时，我遇到了许多问题。我很快就用完了，所以我注册了更多的克劳德潜艇（人类术语允许。）（来源：Show HN·独立开发者变现榜）",
-      "content": "嗨，HN！当我开始并行运行大量 Claude Code 会话时，我遇到了许多问题。我很快就用完了，所以我注册了更多的克劳德潜艇（人类术语允许。）\n\n运行如此多不同的帐户意味着我无法再使用 claude.ai 工件，因为浏览器必须登录到同一帐户才能访问它们。不断登录和退出帐户很痛苦。这也破坏了 Chrome 扩展中的 Claude，因为它也只能登录到单个帐户。\n\n然后，我需要管理在笔记本电脑上运行的 AI 代理、笔记本电脑上的虚拟机以及家庭服务器上的多个虚拟机。 Claude Code 有一个非常有用的消息传递功能，但是代理在不同机器上运行时无法看到彼此。 Chrome 扩展中的 Claude 仅适用于在同一台计算机上运行的代理，因此我的远程代理无法帮助我处理浏览器中的任何内容。当他们可以访问我已经提供的服务时，这真的很方便\n\n我着手解决所有这些问题，最终构建了 Fleetlayer。它是一个控制平面和一个节点二进制文件，可以在所有计算机和虚拟机上运行以将它们连接在一起。它连接到 Herdr（以及很快的其他会话管理器），并且使所有 AI 代理可以相互发送消息并访问其他计算机上的工具和资源（经过许可）。",
-      "paragraphs": [
-        "嗨，HN！当我开始并行运行大量 Claude Code 会话时，我遇到了许多问题。我很快就用完了，所以我注册了更多的克劳德潜艇（人类术语允许。）",
-        "运行如此多不同的帐户意味着我无法再使用 claude.ai 工件，因为浏览器必须登录到同一帐户才能访问它们。不断登录和退出帐户很痛苦。这也破坏了 Chrome 扩展中的 Claude，因为它也只能登录到单个帐户。",
-        "然后，我需要管理在笔记本电脑上运行的 AI 代理、笔记本电脑上的虚拟机以及家庭服务器上的多个虚拟机。 Claude Code 有一个非常有用的消息传递功能，但是代理在不同机器上运行时无法看到彼此。 Chrome 扩展中的 Claude 仅适用于在同一台计算机上运行的代理，因此我的远程代理无法帮助我处理浏览器中的任何内容。当他们可以访问我已经提供的服务时，这真的很方便",
-        "我着手解决所有这些问题，最终构建了 Fleetlayer。它是一个控制平面和一个节点二进制文件，可以在所有计算机和虚拟机上运行以将它们连接在一起。它连接到 Herdr（以及很快的其他会话管理器），并且使所有 AI 代理可以相互发送消息并访问其他计算机上的工具和资源（经过许可）。"
-      ],
-      "originalContent": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.)\n\nRunning so many different accounts meant that I couldn't use claude.ai artifacts anymore, because the browser has to be signed in to the same account in order to access them. It's a pain to keep signing in and out of accounts. This also broke the Claude in Chrome extension because that can also only be signed into a single account.\n\nThen I needed to manage AI agents that run on my laptop, a VM on my laptop, and multiple VMs on my home server. Claude Code has a messaging feature which is very useful, but agents can't see each other when they run on different machines. The Claude in Chrome extension only works for agents running on the same machine, so my remote agents couldn't help me with anything in the browser. It's really handy when they can access services that I'm already signed into.\n\nI set out to solve all of these problems and I ended up building Fleetlayer. It's a control plane and a node binary that you run on all your machines and VMs to connect them all together. It connects to Herdr (and other session managers soon), and it makes it possible for all your AI agents to message each other and access tools and resources on other machines (with permission.)\n\nIt has a lot more features too: routing webhooks to agents, single sign-on, access rules, approvals, audit logs, remote terminals, remote browser sharing, centralized AI account sign-ins, session summaries, secrets management, and pages and apps (our own self-hosted version of claude.ai artifacts).\n\nA few ways to think of it:\n\n- The \"Nextcloud\" of claude.ai features (your own self-hosted artifacts, remote control, browser use, etc.)\n\n- The \"Arch Linux\" of OpenClaw (build your own agentic systems from swappable components and plugins)\n\nYou can run everything on your laptop to try it out, then easily move any component to a different machine. If you want to build a proper production-grade home server to run many AI agents, Rust builds, and CI runners, I've also open sourced my own setup as a boilerplate IaC example repo. You just need to install Proxmox and then point your AI agent at the guide [1].\n\nI'd be interested to know if anyone else would find Fleetlayer useful. Please let me know if you have any feature requests!",
-      "source": {
-        "name": "Show HN·独立开发者变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8dc5f16e94530d606e9a2de6",
-        "original": "https://fleetlayer.ai/"
-      },
-      "publishedAt": "2026-11-28T08:37:09.000Z",
-      "discoveredAt": "2026-11-28T19:45:53.753Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "Agent",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「Show HN：Fleetlayer – 在…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8dc5f16e94530d606e9a2de6"
       }
     }
   ]
