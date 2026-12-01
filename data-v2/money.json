@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T01:33:32.533Z",
+  "generatedAt": "2026-12-01T18:56:23.200Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -11,74 +11,115 @@
   },
   "items": [
     {
-      "id": "a2fee2891e4527df4e835b121",
-      "title": "【独立创造】LockSticky 1.1.0 上线了，抽 5 位送会员",
+      "id": "a126c6e9e969b891d3b2a74a7",
+      "title": "【独立创造】做了一个纯浏览器本地运行的 llms.txt 校验器 + AI 爬虫 robots.txt 生成器",
       "originalTitle": null,
-      "summary": "又来发一下我做的「锁屏/Apple Watch 便签 App，LockSticky」。 这次 1.1.0 版本可以同时记多张便签。在表盘可以查看多个待办事项。 取件码、购物清单、学习计划、出行计划、行程信息、to-do list 等等，想让哪张出现在锁屏上就选哪张。 手表上也能翻便签列表，还可以挑一张固定在表盘上。 [新功能] • 多便签与分组：同时记录多件事，分类整理，分别展示在锁屏。 • Apple Watch 新增多便签列表，支持切换便签，并选择一张固定显示在表盘中。",
-      "content": "又来发一下我做的「锁屏/Apple Watch 便签 App，LockSticky」。\n\n这次 1.1.0 版本可以同时记多张便签。在表盘可以查看多个待办事项。\n\n取件码、购物清单、学习计划、出行计划、行程信息、to-do list 等等，想让哪张出现在锁屏上就选哪张。 手表上也能翻便签列表，还可以挑一张固定在表盘上。\n\n[新功能] • 多便签与分组：同时记录多件事，分类整理，分别展示在锁屏。 • Apple Watch 新增多便签列表，支持切换便签，并选择一张固定显示在表盘中。 • 拖动便签右下角即可调整大小。 • 支持隐藏灵动岛进度。 • 新增图文指南与手势提示，上手更轻松。\n\n本次随机抽 5 位 V 友，每人送一个月会员。想参加的回个帖就行，楼数就是大家抽奖号码。也好奇大家都想在锁屏上放点什么，欢迎大家参与！\n\nApp Store: https://apps.apple.com/app/locksticky-lockscreen-watch/id6795869168\n\n另外，我也有一个自己的产品群，都是 V 友。会在里面及时更新功能和新 App 福利，也随便聊天，感兴趣可以进来玩玩。",
+      "summary": "最近给自己的静态站和文档站配 llms.txt（ llmstxt.org 规范）时发现两个挺烦的小事： 手写完不确定格式是不是符合规范（H1、引用摘要、H2 分组、链接格式），也不知道整份文件大概占多少 Token，会不会太大影响 AI 读取；",
+      "content": "最近给自己的静态站和文档站配 llms.txt（llmstxt.org 规范）时发现两个挺烦的小事：\n\n手写完不确定格式是不是符合规范（H1、引用摘要、H2 分组、链接格式），也不知道整份文件大概占多少 Token，会不会太大影响 AI 读取； 想屏蔽模型训练爬虫（如 GPTBot、ClaudeBot、Google-Extended、Bytespider），但又不想把实时搜索引用爬虫（OAI-SearchBot、PerplexityBot）一起封死，每次都要翻文档核对 User-Agent。\n\n索性顺手做了一个纯前端小工具，不上传服务器、打开直接用： https://llmtxtkit.com/\n\nllms.txt 规范校验 & Token 预算分析：逐行检查格式、点击报错直达对应行、一键自动修复格式；支持直接导入 sitemap.xml 转换成 llms.txt 草稿，顺便估算 4k 甜点区和 GPT-4o / Claude / Gemini 上下文占比。 AI 爬虫 robots.txt 生成器：内置「仅允许搜索引用 / 全部允许 / 全部禁止」3 种一键预设，也可以单独开关 10 个常见 AI 爬虫，实时导出 robots.txt。 100% 本地浏览器执行，零登录、零上传，支持中/英等 6 种语言。\n\n欢迎各位站长和开发者拍砖，如果还有漏掉的新 AI 爬虫 User-Agent 也欢迎告诉我加上。",
       "paragraphs": [
-        "又来发一下我做的「锁屏/Apple Watch 便签 App，LockSticky」。",
-        "这次 1.1.0 版本可以同时记多张便签。在表盘可以查看多个待办事项。",
-        "取件码、购物清单、学习计划、出行计划、行程信息、to-do list 等等，想让哪张出现在锁屏上就选哪张。 手表上也能翻便签列表，还可以挑一张固定在表盘上。",
-        "[新功能] • 多便签与分组：同时记录多件事，分类整理，分别展示在锁屏。 • Apple Watch 新增多便签列表，支持切换便签，并选择一张固定显示在表盘中。 • 拖动便签右下角即可调整大小。 • 支持隐藏灵动岛进度。 • 新增图文指南与手势提示，上手更轻松。",
-        "本次随机抽 5 位 V 友，每人送一个月会员。想参加的回个帖就行，楼数就是大家抽奖号码。也好奇大家都想在锁屏上放点什么，欢迎大家参与！",
-        "App Store: https://apps.apple.com/app/locksticky-lockscreen-watch/id6795869168",
-        "另外，我也有一个自己的产品群，都是 V 友。会在里面及时更新功能和新 App 福利，也随便聊天，感兴趣可以进来玩玩。"
+        "最近给自己的静态站和文档站配 llms.txt（llmstxt.org 规范）时发现两个挺烦的小事：",
+        "手写完不确定格式是不是符合规范（H1、引用摘要、H2 分组、链接格式），也不知道整份文件大概占多少 Token，会不会太大影响 AI 读取； 想屏蔽模型训练爬虫（如 GPTBot、ClaudeBot、Google-Extended、Bytespider），但又不想把实时搜索引用爬虫（OAI-SearchBot、PerplexityBot）一起封死，每次都要翻文档核对 User-Agent。",
+        "索性顺手做了一个纯前端小工具，不上传服务器、打开直接用： https://llmtxtkit.com/",
+        "llms.txt 规范校验 & Token 预算分析：逐行检查格式、点击报错直达对应行、一键自动修复格式；支持直接导入 sitemap.xml 转换成 llms.txt 草稿，顺便估算 4k 甜点区和 GPT-4o / Claude / Gemini 上下文占比。 AI 爬虫 robots.txt 生成器：内置「仅允许搜索引用 / 全部允许 / 全部禁止」3 种一键预设，也可以单独开关 10 个常见 AI 爬虫，实时导出 robots.txt。 100% 本地浏览器执行，零登录、零上传，支持中/英等 6 种语言。",
+        "欢迎各位站长和开发者拍砖，如果还有漏掉的新 AI 爬虫 User-Agent 也欢迎告诉我加上。"
       ],
       "originalContent": null,
       "source": {
-        "name": "V2EX·独立创造与副业变现"
+        "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2fee2891e4527df4e835b121",
-        "original": "https://www.v2ex.com/t/1261127#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a126c6e9e969b891d3b2a74a7",
+        "original": "https://www.v2ex.com/t/1261417#reply0"
       },
-      "publishedAt": "2026-12-01T01:18:19.000Z",
-      "discoveredAt": "2026-12-01T01:25:36.827Z",
+      "publishedAt": "2026-12-01T16:10:34.000Z",
+      "discoveredAt": "2026-12-01T16:25:30.446Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "模型发布",
+        "安全/对齐",
         "产品更新"
       ],
       "score": 94,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「LockSticky 1.1.0 上线了，抽…」的一手事实与行业演进信号。",
+      "reason": "V2EX精选研判：聚焦「做了一个纯浏览器本地运行的 llms.txt…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2fee2891e4527df4e835b121"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a126c6e9e969b891d3b2a74a7"
       }
     },
     {
-      "id": "ac57219a1f49f7c1acb60801c",
-      "title": "【独立创造】分享一个我自己做的抓包工具 DevPeek：加解密、精确 Mock 和场景切换",
+      "id": "a020d20238a17d84e40ee59f4",
+      "title": "【独立创造】做了个内置 Tailscale 的远程桌面，用 iPhone 连回家里的电脑（送 20 个一年码）",
       "originalTitle": null,
-      "summary": "大家好，分享一下我业余时间做的一个抓包调试工具： DevPeek 。 先说说为什么会做这个东西。 工作中接触到的 API 很多都经过了 AES 加密。公司内部虽然有提供加解密工具，但使用起来比较割裂：需要把密文或者明文复制到一个网页里，再点击转换。 我也尝试过其他一些抓包工具，要么需要自己写脚本处理，要么实际使用体验不太理想。 反复摩擦之后不堪其苦，干脆一拍脑袋，再造一个轮子。",
-      "content": "大家好，分享一下我业余时间做的一个抓包调试工具：DevPeek。\n\n工作中接触到的 API 很多都经过了 AES 加密。公司内部虽然有提供加解密工具，但使用起来比较割裂：需要把密文或者明文复制到一个网页里，再点击转换。\n\n我也尝试过其他一些抓包工具，要么需要自己写脚本处理，要么实际使用体验不太理想。\n\n反复摩擦之后不堪其苦，干脆一拍脑袋，再造一个轮子。\n\n作为「又一个抓包工具」，DevPeek 当然具备常规抓包工具需要的系统代理、HTTPS 证书、HTTP/HTTPS 请求捕获等能力。这些基础功能就不展开讲了，主要介绍几个我自己比较看重的设计。\n\n传统抓包工具虽然能捕获请求，但拿到的可能只是一串密文。想要查看实际参数，往往还得自己写脚本，或者在其他地方完成解密。\n\n捕获请求时自动解密，直接查看真实的请求参数和响应内容。\n\n配置了请求加密规则后，还可以在请求调试窗口中直接编辑明文，发送时自动加密后再发给服务器。\n\n这里有一个我比较看重的设计：加解密在 DevPeek 中是一等公民，而不是一个附加的辅助工具。\n\n流量进入 DevPeek 后，会根据预先配置的规则，对符合条件的请求和响应进行转换。转换后的数据会进入后续处理流程，供请求查看、条件匹配、Mock 等功能使用。",
+      "summary": "大家好，我是 NiceScreens 的开发者 Lukin。有时候出门只带了手机，家里的 Mac mini 还在跑任务。想看一眼进度，连回去才发现终端开在另一块屏上。我做 NiceScreens，就是想让看一眼桌面、切个屏、回一行字这些小事，在 iPhone 上也顺手。 先放 20 个 App Store 正式版一年码 ，每人一个。用 iPhone 或 iPad 下载 NiceScreens，点下方任意一个码就能打开 Apple 兑换页。",
+      "content": "大家好，我是 NiceScreens 的开发者 Lukin。有时候出门只带了手机，家里的 Mac mini 还在跑任务。想看一眼进度，连回去才发现终端开在另一块屏上。我做 NiceScreens，就是想让看一眼桌面、切个屏、回一行字这些小事，在 iPhone 上也顺手。\n\n先放 20 个 App Store 正式版一年码，每人一个。用 iPhone 或 iPad 下载 NiceScreens，点下方任意一个码就能打开 Apple 兑换页。每个码限兑一次，兑换后免费用一年，到期不会自动续费。\n\n年码 01 · 年码 02 · 年码 03 · 年码 04 · 年码 05\n\n年码 06 · 年码 07 · 年码 08 · 年码 09 · 年码 10\n\n年码 11 · 年码 12 · 年码 13 · 年码 14 · 年码 15\n\n年码 16 · 年码 17 · 年码 18 · 年码 19 · 年码 20\n\nApp Store 下载 · NiceScreens 中文官网\n\n这次给 V 友留了 100 个一年码。如果上面的已经被领走，可以私信我，或者发邮件到 mylukin@gmail.com，写「V2EX 一年码」就行。\n\n最近 UU 远程上线了 VIP，基础远控仍然免费。如果你家里已经在用 Tailscale，下面是用 NiceScreens 连回自己电脑的过程。\n\n在外面，怎么连回家？ 家里的 Mac 保持开机，打开「屏幕共享」，连上 Tailscale。出门后，在 NiceScreens 里登录同一个 Tailscale 账户，选中那台电脑就能连。手机上不用另外装 Tailscale，路由器也不用开放远程桌面端口。Windows 专业版开启「远程桌面」后，也可以用 RDP 连。",
       "paragraphs": [
-        "大家好，分享一下我业余时间做的一个抓包调试工具：DevPeek。",
-        "工作中接触到的 API 很多都经过了 AES 加密。公司内部虽然有提供加解密工具，但使用起来比较割裂：需要把密文或者明文复制到一个网页里，再点击转换。",
-        "我也尝试过其他一些抓包工具，要么需要自己写脚本处理，要么实际使用体验不太理想。",
-        "反复摩擦之后不堪其苦，干脆一拍脑袋，再造一个轮子。",
-        "作为「又一个抓包工具」，DevPeek 当然具备常规抓包工具需要的系统代理、HTTPS 证书、HTTP/HTTPS 请求捕获等能力。这些基础功能就不展开讲了，主要介绍几个我自己比较看重的设计。",
-        "传统抓包工具虽然能捕获请求，但拿到的可能只是一串密文。想要查看实际参数，往往还得自己写脚本，或者在其他地方完成解密。",
-        "捕获请求时自动解密，直接查看真实的请求参数和响应内容。",
-        "配置了请求加密规则后，还可以在请求调试窗口中直接编辑明文，发送时自动加密后再发给服务器。",
-        "这里有一个我比较看重的设计：加解密在 DevPeek 中是一等公民，而不是一个附加的辅助工具。",
-        "流量进入 DevPeek 后，会根据预先配置的规则，对符合条件的请求和响应进行转换。转换后的数据会进入后续处理流程，供请求查看、条件匹配、Mock 等功能使用。"
+        "大家好，我是 NiceScreens 的开发者 Lukin。有时候出门只带了手机，家里的 Mac mini 还在跑任务。想看一眼进度，连回去才发现终端开在另一块屏上。我做 NiceScreens，就是想让看一眼桌面、切个屏、回一行字这些小事，在 iPhone 上也顺手。",
+        "先放 20 个 App Store 正式版一年码，每人一个。用 iPhone 或 iPad 下载 NiceScreens，点下方任意一个码就能打开 Apple 兑换页。每个码限兑一次，兑换后免费用一年，到期不会自动续费。",
+        "年码 01 · 年码 02 · 年码 03 · 年码 04 · 年码 05",
+        "年码 06 · 年码 07 · 年码 08 · 年码 09 · 年码 10",
+        "年码 11 · 年码 12 · 年码 13 · 年码 14 · 年码 15",
+        "年码 16 · 年码 17 · 年码 18 · 年码 19 · 年码 20",
+        "App Store 下载 · NiceScreens 中文官网",
+        "这次给 V 友留了 100 个一年码。如果上面的已经被领走，可以私信我，或者发邮件到 mylukin@gmail.com，写「V2EX 一年码」就行。",
+        "最近 UU 远程上线了 VIP，基础远控仍然免费。如果你家里已经在用 Tailscale，下面是用 NiceScreens 连回自己电脑的过程。",
+        "在外面，怎么连回家？ 家里的 Mac 保持开机，打开「屏幕共享」，连上 Tailscale。出门后，在 NiceScreens 里登录同一个 Tailscale 账户，选中那台电脑就能连。手机上不用另外装 Tailscale，路由器也不用开放远程桌面端口。Windows 专业版开启「远程桌面」后，也可以用 RDP 连。"
       ],
       "originalContent": null,
       "source": {
-        "name": "V2EX·独立创造与副业变现"
+        "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac57219a1f49f7c1acb60801c",
-        "original": "https://www.v2ex.com/t/1261126#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a020d20238a17d84e40ee59f4",
+        "original": "https://www.v2ex.com/t/1261413#reply0"
       },
-      "publishedAt": "2026-12-01T01:13:35.000Z",
-      "discoveredAt": "2026-12-01T01:25:37.611Z",
+      "publishedAt": "2026-12-01T15:56:50.000Z",
+      "discoveredAt": "2026-12-01T16:25:31.233Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了个内置 Tailscale 的远程桌面，…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a020d20238a17d84e40ee59f4"
+      }
+    },
+    {
+      "id": "a2efc392653276ec01bde52c2",
+      "title": "【独立创造】做了一个给中文母语者用的韩语查词插件「韩镜 HanLens」：双击看汉字词，⌘⇧2 框选图片/字幕本地 OCR",
+      "originalTitle": null,
+      "summary": "在韩国生活 / 学韩语的 V 友应该有同感：韩语一半以上是汉字词，看到 도서관 一脸懵，一看 圖書館 一秒就记住。 之前逛 Naver、看韩漫或者查 PDF 资料，老要复制黏贴切去词典，图片里的字还选不中。干脆自己撸了个 Chrome / Edge 插件 韩镜 HanLens ，专门给中文母语的韩语学习者用。 主要就干四件事： 双击查词，直接标汉字词 网页上双击单词，或者选完按 ⌘⇧K （Win Alt+Shift+K ），直接弹出汉字、词性、等级、发音和中文释义。",
+      "content": "在韩国生活 / 学韩语的 V 友应该有同感：韩语一半以上是汉字词，看到 도서관 一脸懵，一看 圖書館 一秒就记住。\n\n之前逛 Naver、看韩漫或者查 PDF 资料，老要复制黏贴切去词典，图片里的字还选不中。干脆自己撸了个 Chrome / Edge 插件 韩镜 HanLens，专门给中文母语的韩语学习者用。\n\n双击查词，直接标汉字词 网页上双击单词，或者选完按 ⌘⇧K（Win Alt+Shift+K），直接弹出汉字、词性、等级、发音和中文释义。 做了变形还原，像 도서관에서、먹었어요、아름다운 选中就能找回原形。词典数据用的是国立国语院的 한국어기초사전（5.6 万多词条，CC BY-SA 2.0 KR，落在了自己 Cloudflare D1 里，查一次大概 0.1–0.3 秒，不用看对面接口脸色）。\n\n双击查词，直接标汉字词 网页上双击单词，或者选完按 ⌘⇧K（Win Alt+Shift+K），直接弹出汉字、词性、等级、发音和中文释义。 做了变形还原，像 도서관에서、먹었어요、아름다운 选中就能找回原形。词典数据用的是国立国语院的 한국어기초사전（5.6 万多词条，CC BY-SA 2.0 KR，落在了自己 Cloudflare D1 里，查一次大概 0.1–0.3 秒，不用看对面接口脸色）。\n\n⌘⇧2 截图框选查词（图片 / 韩漫 / PDF / 视频字幕都能查） 选不中文字的地方，按 ⌘⇧2（Win Ctrl+Shift+2）直接拉框。 OCR 是在插件自己的 offscreen 页面里跑本地 Tesseract.js，截图不上传服务器，只把认出来的韩语送去查词。\n\n⌘⇧2 截图框选查词（图片 / 韩漫 / PDF / 视频字幕都能查） 选不中文字的地方，按 ⌘⇧2（Win Ctrl+Shift+2）直接拉框。 OCR 是在插件自己的 offscreen 页面里跑本地 Tesseract.js，截图不上传服务器，只把认出来的韩语送去查词。\n\n整句看不懂？一键 AI 拆解 只双击了一个词，点卡片里的「AI 拆解整句」也会把所在的整句抓出来拆：给自然翻译、要点、逐词拆解（每个汉字词标汉字）、语法和语气。\n\n整句看不懂？一键 AI 拆解 只双击了一个词，点卡片里的「AI 拆解整句」也会把所在的整句抓出来拆：给自然翻译、要点、逐词拆解（每个汉字词标汉字）、语法和语气。\n\n本地单词本 + 间隔复习 + 导出 Anki / CSV 卡片右上角点 ☆，连同当时看到的原句和来源网页一起存到 chrome.storage.local（不上传云端）。自带简单翻卡复习，也能一键导出 Anki 或 CSV。\n\n本地单词本 + 间隔复习 + 导出 Anki / CSV 卡片右上角点 ☆，连同当时看到的原句和来源网页一起存到 chrome.storage.local（不上传云端）。自带简单翻卡复习，也能一键导出 Anki 或 CSV。",
+      "paragraphs": [
+        "在韩国生活 / 学韩语的 V 友应该有同感：韩语一半以上是汉字词，看到 도서관 一脸懵，一看 圖書館 一秒就记住。",
+        "之前逛 Naver、看韩漫或者查 PDF 资料，老要复制黏贴切去词典，图片里的字还选不中。干脆自己撸了个 Chrome / Edge 插件 韩镜 HanLens，专门给中文母语的韩语学习者用。",
+        "双击查词，直接标汉字词 网页上双击单词，或者选完按 ⌘⇧K（Win Alt+Shift+K），直接弹出汉字、词性、等级、发音和中文释义。 做了变形还原，像 도서관에서、먹었어요、아름다운 选中就能找回原形。词典数据用的是国立国语院的 한국어기초사전（5.6 万多词条，CC BY-SA 2.0 KR，落在了自己 Cloudflare D1 里，查一次大概 0.1–0.3 秒，不用看对面接口脸色）。",
+        "双击查词，直接标汉字词 网页上双击单词，或者选完按 ⌘⇧K（Win Alt+Shift+K），直接弹出汉字、词性、等级、发音和中文释义。 做了变形还原，像 도서관에서、먹었어요、아름다운 选中就能找回原形。词典数据用的是国立国语院的 한국어기초사전（5.6 万多词条，CC BY-SA 2.0 KR，落在了自己 Cloudflare D1 里，查一次大概 0.1–0.3 秒，不用看对面接口脸色）。",
+        "⌘⇧2 截图框选查词（图片 / 韩漫 / PDF / 视频字幕都能查） 选不中文字的地方，按 ⌘⇧2（Win Ctrl+Shift+2）直接拉框。 OCR 是在插件自己的 offscreen 页面里跑本地 Tesseract.js，截图不上传服务器，只把认出来的韩语送去查词。",
+        "⌘⇧2 截图框选查词（图片 / 韩漫 / PDF / 视频字幕都能查） 选不中文字的地方，按 ⌘⇧2（Win Ctrl+Shift+2）直接拉框。 OCR 是在插件自己的 offscreen 页面里跑本地 Tesseract.js，截图不上传服务器，只把认出来的韩语送去查词。",
+        "整句看不懂？一键 AI 拆解 只双击了一个词，点卡片里的「AI 拆解整句」也会把所在的整句抓出来拆：给自然翻译、要点、逐词拆解（每个汉字词标汉字）、语法和语气。",
+        "整句看不懂？一键 AI 拆解 只双击了一个词，点卡片里的「AI 拆解整句」也会把所在的整句抓出来拆：给自然翻译、要点、逐词拆解（每个汉字词标汉字）、语法和语气。",
+        "本地单词本 + 间隔复习 + 导出 Anki / CSV 卡片右上角点 ☆，连同当时看到的原句和来源网页一起存到 chrome.storage.local（不上传云端）。自带简单翻卡复习，也能一键导出 Anki 或 CSV。",
+        "本地单词本 + 间隔复习 + 导出 Anki / CSV 卡片右上角点 ☆，连同当时看到的原句和来源网页一起存到 chrome.storage.local（不上传云端）。自带简单翻卡复习，也能一键导出 Anki 或 CSV。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2efc392653276ec01bde52c2",
+        "original": "https://www.v2ex.com/t/1261411#reply0"
+      },
+      "publishedAt": "2026-12-01T15:54:13.000Z",
+      "discoveredAt": "2026-12-01T16:25:32.016Z",
       "category": "money",
       "tags": [
         "搞钱变现",
@@ -87,782 +128,583 @@
         "MCP/工具调用",
         "产品更新"
       ],
-      "score": 96,
+      "score": 92,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「分享一个我自己做的抓包工具 DevPeek：…」的一手事实与行业演进信号。",
+      "reason": "V2EX精选研判：聚焦「做了一个给中文母语者用的韩语查词插件「韩镜 …」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac57219a1f49f7c1acb60801c"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2efc392653276ec01bde52c2"
       }
     },
     {
-      "id": "afe0fe54c55540e7ff4702c22",
-      "title": "【独立创造】再次推销自己写的小垃圾，可以把网页/HTML 挂载成桌面/置顶组件的 PinPage 更到了 v0.4",
+      "id": "a3ee1fa38a0bc5ccf6fc2e090",
+      "title": "【独立创造】ZJPanel：NginxUI 类型，使用 Go 开发适配 Docker 部署，集成自动申请证书/入门级 WAF 与主机防御，添加多机 Agent 管理等",
       "originalTitle": null,
-      "summary": "上个月发过一贴介绍自己写的 PinPage： https://www.v2ex.com/t/1255194 ，就是把网页或者本地 HTML 挂在 Windows 桌面上的小工具。 本来想着能置顶挂个计时器就完事了，结果手痒又断断续续折腾了快一个月，现在更到 v0.4.0 了，感觉稍微能看了一点，再来水一贴。",
-      "content": "上个月发过一贴介绍自己写的 PinPage： https://www.v2ex.com/t/1255194 ，就是把网页或者本地 HTML 挂在 Windows 桌面上的小工具。\n\n本来想着能置顶挂个计时器就完事了，结果手痒又断断续续折腾了快一个月，现在更到 v0.4.0 了，感觉稍微能看了一点，再来水一贴。\n\n加了 6 个透明磨砂风格的内置小组件：时间工具、随手便签、桌面天气、自选行情、文件夹、系统监控，装完可以直接用\n\n既然现在写页面基本都靠 AI，就做了个 cli 和配套的 skill，工作台直接点击安装。装完之后跟 AGNET 说想做个什么小工具，它自己既可以写代码、安装、调窗口预设、截图看效果，基本不用自己动手调整\n\n给本地页面补了宿主能力，比如看系统监控数据、授权读本地文件夹、发网络请求\n\n还是只有 Windows 电脑，所以正式安装包依然只有 Windows x64，需要 WebView2。之前合了个 macOS 的实验性分支，但没设备测全，透明、桌面模式这些也都没支持，mac 上使用需要自己 fork 改代码了。\n\n如果之前真有人装过旧版且存了本地数据，需要注意下 v0.4 把本地页换到 .localhost 域了，旧数据不会自动迁移，升级前需要自己导出来备份下。\n\n技术栈是 Tauri 2 + Rust + Vue 3，MIT 开源，肯定还有不少 bug，大伙有兴趣可以下下来玩玩，随便喷。\n\n项目地址： https://github.com/LLMxPM/pinpage 下载地址： https://github.com/LLMxPM/pinpage/releases/latest",
+      "summary": "开源项目 ZJPanel： https://github.com/My-Search/ZJPanel 如果你是个人网站项目，正在网站管理的 NginxUI 类型用于管理自己使用 DockerCompose 部署的项目，看到一些好玩的项目不想自己部署的可以直接丢给里面自带的 agent 可以帮你部署好，不想要直接下达指令就清理掉了。 使用 Go 开发适配 Docker 部署，集成自动申请证书/入门级 WAF 与主机防御，添加多机 Agent 管理等。",
+      "content": "开源项目 ZJPanel：https://github.com/My-Search/ZJPanel\n\n如果你是个人网站项目，正在网站管理的 NginxUI 类型用于管理自己使用 DockerCompose 部署的项目，看到一些好玩的项目不想自己部署的可以直接丢给里面自带的 agent 可以帮你部署好，不想要直接下达指令就清理掉了。\n\n使用 Go 开发适配 Docker 部署，集成自动申请证书/入门级 WAF 与主机防御，添加多机 Agent 管理等。支持 WebHooks 插件、定时任务插件、数据库管理插件。\n\n内部的 agent 支持知识库、记忆、添加外部 mcp。",
       "paragraphs": [
-        "上个月发过一贴介绍自己写的 PinPage： https://www.v2ex.com/t/1255194 ，就是把网页或者本地 HTML 挂在 Windows 桌面上的小工具。",
-        "本来想着能置顶挂个计时器就完事了，结果手痒又断断续续折腾了快一个月，现在更到 v0.4.0 了，感觉稍微能看了一点，再来水一贴。",
-        "加了 6 个透明磨砂风格的内置小组件：时间工具、随手便签、桌面天气、自选行情、文件夹、系统监控，装完可以直接用",
-        "既然现在写页面基本都靠 AI，就做了个 cli 和配套的 skill，工作台直接点击安装。装完之后跟 AGNET 说想做个什么小工具，它自己既可以写代码、安装、调窗口预设、截图看效果，基本不用自己动手调整",
-        "给本地页面补了宿主能力，比如看系统监控数据、授权读本地文件夹、发网络请求",
-        "还是只有 Windows 电脑，所以正式安装包依然只有 Windows x64，需要 WebView2。之前合了个 macOS 的实验性分支，但没设备测全，透明、桌面模式这些也都没支持，mac 上使用需要自己 fork 改代码了。",
-        "如果之前真有人装过旧版且存了本地数据，需要注意下 v0.4 把本地页换到 .localhost 域了，旧数据不会自动迁移，升级前需要自己导出来备份下。",
-        "技术栈是 Tauri 2 + Rust + Vue 3，MIT 开源，肯定还有不少 bug，大伙有兴趣可以下下来玩玩，随便喷。",
-        "项目地址： https://github.com/LLMxPM/pinpage 下载地址： https://github.com/LLMxPM/pinpage/releases/latest"
+        "开源项目 ZJPanel：https://github.com/My-Search/ZJPanel",
+        "如果你是个人网站项目，正在网站管理的 NginxUI 类型用于管理自己使用 DockerCompose 部署的项目，看到一些好玩的项目不想自己部署的可以直接丢给里面自带的 agent 可以帮你部署好，不想要直接下达指令就清理掉了。",
+        "使用 Go 开发适配 Docker 部署，集成自动申请证书/入门级 WAF 与主机防御，添加多机 Agent 管理等。支持 WebHooks 插件、定时任务插件、数据库管理插件。",
+        "内部的 agent 支持知识库、记忆、添加外部 mcp。"
       ],
       "originalContent": null,
       "source": {
-        "name": "V2EX·独立创造与副业变现"
+        "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afe0fe54c55540e7ff4702c22",
-        "original": "https://www.v2ex.com/t/1261114#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3ee1fa38a0bc5ccf6fc2e090",
+        "original": "https://www.v2ex.com/t/1261403#reply0"
       },
-      "publishedAt": "2026-12-01T00:40:40.000Z",
-      "discoveredAt": "2026-12-01T00:56:03.176Z",
+      "publishedAt": "2026-12-01T15:30:47.000Z",
+      "discoveredAt": "2026-12-01T15:55:39.053Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
+        "Agent",
+        "开源生态",
+        "部署/工程",
         "产品更新"
       ],
       "score": 93,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「再次推销自己写的小垃圾，可以把网页/HTML…」的一手事实与行业演进信号。",
+      "reason": "开源工程价值：「ZJPanel：NginxUI 类型，使用 …」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afe0fe54c55540e7ff4702c22"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3ee1fa38a0bc5ccf6fc2e090"
       }
     },
     {
-      "id": "a6b21da92da8d9bcf7257cfbf",
-      "title": "【独立创造】V2EX 第三方 App Android 版时隔一年终于迎来版本更新~",
+      "id": "adba714732b28be94d97d6448",
+      "title": "【独立创造】分享一个三语口语 Anki 牌组：一句中文，练英语 / 日语 / 粤语",
       "originalTitle": null,
-      "summary": "大家好，我是 [伟途亦可思] 的开发者。 [伟途亦可思] 是我 19 年上线的一款 V 站第三方 App（iOS 版本），24 年又上线了 Android 版本。这些年两个平台累计用户也有几万了。说来惭愧，最近一年基本没更新，因为我自己逛 V 站的时间也少了很多，没有太多动力。",
-      "content": "[伟途亦可思] 是我 19 年上线的一款 V 站第三方 App（iOS 版本），24 年又上线了 Android 版本。这些年两个平台累计用户也有几万了。说来惭愧，最近一年基本没更新，因为我自己逛 V 站的时间也少了很多，没有太多动力。最近 V 站更新评论楼层功能，我也重拾起了一点热情，看了一下 App 日活，iOS 版本每天还有 500 多，Android 版本也有 200 多人在用，既然还有这么多 V 友支持，那么就继续更新下去吧。\n\n下面是 Android 版本的截图介绍，iOS 功能基本对齐，但是还在提审阶段，敬请期待。",
+      "summary": "一句话：一套用中文提示练「说出口」的 Anki 牌组，英语、日语、粤语各一张卡，免费开源，1,511 句全部带音频。 做它的原因很简单：学语言最卡的不是看不懂，而是说不出来。单词卡刷了很多，真到要开口，整句还是拼不出来。所以这套牌不考「认词」，只练「看到中文，能把整句用目标语言说出来」。",
+      "content": "一句话：一套用中文提示练「说出口」的 Anki 牌组，英语、日语、粤语各一张卡，免费开源，1,511 句全部带音频。\n\n做它的原因很简单：学语言最卡的不是看不懂，而是说不出来。单词卡刷了很多，真到要开口，整句还是拼不出来。所以这套牌不考「认词」，只练「看到中文，能把整句用目标语言说出来」。\n\n1,511 个句子，每句都有英 / 日 / 粤三个版本，各自一张卡\n\n6 个阶段、46 个单元：打招呼、点餐、问路、开会、协商、说服……\n\n24 章「物语」故事线：东京旅行 → 香港生活 → 东京上班 → 纽约出差\n\n粤语卡：中文提示 → 粤语句子、逐字粤拼、关键词、用法说明，最下面还有英日对照。\n\n日语卡：振假名、逐词罗马字、语法色块、词语、语感说明，播放时逐词高亮。\n\n正面只有中文，先完整说出口，再翻面核对；卡住就按「重来」\n\n日语有振假名、罗马字、声调开关；粤语有逐字粤拼；英语按词对齐，点词看释义\n\n右上角「显示」可以按设备开关注音、声调、罗马字、语法、词语、说明、其他语言、连播、动画、语速",
       "paragraphs": [
-        "[伟途亦可思] 是我 19 年上线的一款 V 站第三方 App（iOS 版本），24 年又上线了 Android 版本。这些年两个平台累计用户也有几万了。说来惭愧，最近一年基本没更新，因为我自己逛 V 站的时间也少了很多，没有太多动力。最近 V 站更新评论楼层功能，我也重拾起了一点热情，看了一下 App 日活，iOS 版本每天还有 500 多，Android 版本也有 200 多人在用，既然还有这么多 V 友支持，那么就继续更新下去吧。",
-        "下面是 Android 版本的截图介绍，iOS 功能基本对齐，但是还在提审阶段，敬请期待。"
+        "一句话：一套用中文提示练「说出口」的 Anki 牌组，英语、日语、粤语各一张卡，免费开源，1,511 句全部带音频。",
+        "做它的原因很简单：学语言最卡的不是看不懂，而是说不出来。单词卡刷了很多，真到要开口，整句还是拼不出来。所以这套牌不考「认词」，只练「看到中文，能把整句用目标语言说出来」。",
+        "1,511 个句子，每句都有英 / 日 / 粤三个版本，各自一张卡",
+        "6 个阶段、46 个单元：打招呼、点餐、问路、开会、协商、说服……",
+        "24 章「物语」故事线：东京旅行 → 香港生活 → 东京上班 → 纽约出差",
+        "粤语卡：中文提示 → 粤语句子、逐字粤拼、关键词、用法说明，最下面还有英日对照。",
+        "日语卡：振假名、逐词罗马字、语法色块、词语、语感说明，播放时逐词高亮。",
+        "正面只有中文，先完整说出口，再翻面核对；卡住就按「重来」",
+        "日语有振假名、罗马字、声调开关；粤语有逐字粤拼；英语按词对齐，点词看释义",
+        "右上角「显示」可以按设备开关注音、声调、罗马字、语法、词语、说明、其他语言、连播、动画、语速"
       ],
       "originalContent": null,
       "source": {
-        "name": "V2EX·独立创造与副业变现"
+        "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6b21da92da8d9bcf7257cfbf",
-        "original": "https://www.v2ex.com/t/1261112#reply5"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adba714732b28be94d97d6448",
+        "original": "https://www.v2ex.com/t/1261401#reply0"
       },
-      "publishedAt": "2026-12-01T00:37:01.000Z",
-      "discoveredAt": "2026-12-01T01:25:38.582Z",
+      "publishedAt": "2026-12-01T15:20:57.000Z",
+      "discoveredAt": "2026-12-01T15:25:30.038Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "模型发布",
+        "语音",
+        "开源生态",
         "产品更新"
       ],
-      "score": 92,
+      "score": 93,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「V2EX 第三方 App Android 版…」的一手事实与行业演进信号。",
+      "reason": "开源工程价值：「分享一个三语口语 Anki 牌组：一句中文，…」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6b21da92da8d9bcf7257cfbf"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adba714732b28be94d97d6448"
       }
     },
     {
-      "id": "ac5346880ec5f41794d9db9fb",
-      "title": "【独立创造】V2EX 第三方 App Android 版时隔一年终于迎来版本更新~",
+      "id": "afc79909c878958b19943bae9",
+      "title": "【独立创造】我把我的个人网站做成了一个探索空间",
       "originalTitle": null,
-      "summary": "大家好，我是 [伟途亦可思] 的开发者。 [伟途亦可思] 是我 19 年上线的一款 V 站第三方 App（iOS 版本），24 年又上线了 Android 版本。这些年两个平台累计用户也有几万了。说来惭愧，最近一年基本没更新，因为我自己逛 V 站的时间也少了很多，没有太多动力。",
-      "content": "[伟途亦可思] 是我 19 年上线的一款 V 站第三方 App（iOS 版本），24 年又上线了 Android 版本。这些年两个平台累计用户也有几万了。说来惭愧，最近一年基本没更新，因为我自己逛 V 站的时间也少了很多，没有太多动力。最近 V 站更新评论楼层功能，我也重拾起了一点热情，看了一下 App 日活，iOS 版本每天还有 500 多，Android 版本也有 200 多人在用，既然还有这么多 V 友支持，那么就继续更新下去吧。\n\n下面是 Android 版本的截图介绍，iOS 功能基本对齐，但是还在提审阶段，敬请期待。",
+      "summary": "已开始想到这个 idea 还是觉得挺有意思的，做完又觉得也就那么回事？ 话不多说，上链接 https://zone.deerblock.cn",
+      "content": "已开始想到这个 idea 还是觉得挺有意思的，做完又觉得也就那么回事？\n\nhttps://zone.deerblock.cn",
       "paragraphs": [
-        "[伟途亦可思] 是我 19 年上线的一款 V 站第三方 App（iOS 版本），24 年又上线了 Android 版本。这些年两个平台累计用户也有几万了。说来惭愧，最近一年基本没更新，因为我自己逛 V 站的时间也少了很多，没有太多动力。最近 V 站更新评论楼层功能，我也重拾起了一点热情，看了一下 App 日活，iOS 版本每天还有 500 多，Android 版本也有 200 多人在用，既然还有这么多 V 友支持，那么就继续更新下去吧。",
-        "下面是 Android 版本的截图介绍，iOS 功能基本对齐，但是还在提审阶段，敬请期待。"
+        "已开始想到这个 idea 还是觉得挺有意思的，做完又觉得也就那么回事？",
+        "https://zone.deerblock.cn"
       ],
       "originalContent": null,
       "source": {
-        "name": "V2EX·独立创造与副业变现"
+        "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac5346880ec5f41794d9db9fb",
-        "original": "https://www.v2ex.com/t/1261112#reply2"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afc79909c878958b19943bae9",
+        "original": "https://www.v2ex.com/t/1261400#reply2"
       },
-      "publishedAt": "2026-12-01T00:37:01.000Z",
-      "discoveredAt": "2026-12-01T00:56:03.960Z",
+      "publishedAt": "2026-12-01T15:19:41.000Z",
+      "discoveredAt": "2026-12-01T15:55:40.043Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "模型发布",
         "产品更新"
       ],
-      "score": 92,
+      "score": 90,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「V2EX 第三方 App Android 版…」的一手事实与行业演进信号。",
+      "reason": "V2EX精选研判：聚焦「我把我的个人网站做成了一个探索空间」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac5346880ec5f41794d9db9fb"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afc79909c878958b19943bae9"
       }
     },
     {
-      "id": "a37ea5264ab1da26568ed13eb",
-      "title": "【独立创造】把自研 Mac 受控端砍了：写了个免装电脑端、30 秒直连系统原生「屏幕共享」的 iOS 远控 Yesman（支持虚拟高分屏 / 半透明全键盘 / 画中画盯 AI）",
+      "id": "a7019b7210637be8db2ea618b",
+      "title": "【独立创造】我把我的个人网站做成了一个探索空间",
       "originalTitle": null,
-      "summary": "最近大半年重度依赖 Claude Code 和 Cursor 跑长任务，经常人离开工位去吃饭或下楼拿快递时，想掏出手机看一眼终端进度、回个 y 或者补一句 Prompt。 把市面上能用的方案挨个试了一圈，总是卡在几个很难受的点上： 国内传统远控（向日葵 / ToDesk） ：Mac 上得常驻一套臃肿的后台服务，每次系统更新反复弹「录屏 + 辅助功能」权限；免费版现在各种限时长/限次数/排队降码率，而且遇到 Mac 重启停在登录界面时经常直接失联。",
-      "content": "最近大半年重度依赖 Claude Code 和 Cursor 跑长任务，经常人离开工位去吃饭或下楼拿快递时，想掏出手机看一眼终端进度、回个 y 或者补一句 Prompt。\n\n把市面上能用的方案挨个试了一圈，总是卡在几个很难受的点上：\n\n国内传统远控（向日葵 / ToDesk）：Mac 上得常驻一套臃肿的后台服务，每次系统更新反复弹「录屏 + 辅助功能」权限；免费版现在各种限时长/限次数/排队降码率，而且遇到 Mac 重启停在登录界面时经常直接失联。\n\n普通免费 VNC 客户端：走老旧标准协议没硬解也没声音，滑一下代码卡成幻灯片；更要命的是把 16:10 甚至带鱼屏硬塞进手机屏幕，上下两条大黑边字小到瞎眼，一弹起键盘直接挡死下半屏终端。\n\n海外老牌付费端（Screens 5 / Jump Desktop）：体验确实好，但要么一年二三十刀订阅 / 近百刀买断，要么开高性能虚拟屏还是得额外装电脑端 Helper。\n\n其实从 Apple Silicon 开始，macOS 系统自带的 「屏幕共享（Screen Sharing）」 底层就已经内置了硬件编解码的高性能模式（High-Performance Mode）、原生 Retina 虚拟显示器、同步立体声，甚至因为它是系统级服务，Mac 息屏、锁屏乃至刚重启停在系统登录窗口时都能直接连进去输入密码解锁——缺的只是一个真正为手机/平板重度操控打磨的移动端入口。\n\n折腾了一阵（最早 1.0 版我也弯路写过独立 .dmg 配对端，刚过审上架的 v1.1.0 一咬牙把电脑端全砍了），做出了现在的 Yesman，核心只解决「免装电脑端」和「手机上真能干活」这两件事：\n\n不需要在 Mac 上装任何客户端或后台守护进程，零常驻内存、零额外权限弹窗。去 系统设置 → 通用 → 共享 打开自带的 「屏幕共享」 开关就能连：\n\n在家 / 办公室：同一 Wi-Fi 下自动发现局域网内的 Mac，点一下输一次系统账号密码（仅加密存在手机本地系统钥匙串），以后秒进。\n\n出门在外：直接填你现有的私有网络地址（比如 Tailscale / ZeroTier / WireGuard 的 IP 或主机名）端到端加密直连。Apple Silicon 自动激活原生高性能硬解与立体声；遇到限制 UDP 的弱网环境会自动平滑回退到标准加密模式保底，全程不经过任何第三方中转服务器。",
+      "summary": "已开始想到这个 idea 还是觉得挺有意思的，做完又觉得也就那么回事？ 话不多说，上链接 https://zone.deerblock.cn",
+      "content": "已开始想到这个 idea 还是觉得挺有意思的，做完又觉得也就那么回事？\n\nhttps://zone.deerblock.cn",
       "paragraphs": [
-        "最近大半年重度依赖 Claude Code 和 Cursor 跑长任务，经常人离开工位去吃饭或下楼拿快递时，想掏出手机看一眼终端进度、回个 y 或者补一句 Prompt。",
-        "把市面上能用的方案挨个试了一圈，总是卡在几个很难受的点上：",
-        "国内传统远控（向日葵 / ToDesk）：Mac 上得常驻一套臃肿的后台服务，每次系统更新反复弹「录屏 + 辅助功能」权限；免费版现在各种限时长/限次数/排队降码率，而且遇到 Mac 重启停在登录界面时经常直接失联。",
-        "普通免费 VNC 客户端：走老旧标准协议没硬解也没声音，滑一下代码卡成幻灯片；更要命的是把 16:10 甚至带鱼屏硬塞进手机屏幕，上下两条大黑边字小到瞎眼，一弹起键盘直接挡死下半屏终端。",
-        "海外老牌付费端（Screens 5 / Jump Desktop）：体验确实好，但要么一年二三十刀订阅 / 近百刀买断，要么开高性能虚拟屏还是得额外装电脑端 Helper。",
-        "其实从 Apple Silicon 开始，macOS 系统自带的 「屏幕共享（Screen Sharing）」 底层就已经内置了硬件编解码的高性能模式（High-Performance Mode）、原生 Retina 虚拟显示器、同步立体声，甚至因为它是系统级服务，Mac 息屏、锁屏乃至刚重启停在系统登录窗口时都能直接连进去输入密码解锁——缺的只是一个真正为手机/平板重度操控打磨的移动端入口。",
-        "折腾了一阵（最早 1.0 版我也弯路写过独立 .dmg 配对端，刚过审上架的 v1.1.0 一咬牙把电脑端全砍了），做出了现在的 Yesman，核心只解决「免装电脑端」和「手机上真能干活」这两件事：",
-        "不需要在 Mac 上装任何客户端或后台守护进程，零常驻内存、零额外权限弹窗。去 系统设置 → 通用 → 共享 打开自带的 「屏幕共享」 开关就能连：",
-        "在家 / 办公室：同一 Wi-Fi 下自动发现局域网内的 Mac，点一下输一次系统账号密码（仅加密存在手机本地系统钥匙串），以后秒进。",
-        "出门在外：直接填你现有的私有网络地址（比如 Tailscale / ZeroTier / WireGuard 的 IP 或主机名）端到端加密直连。Apple Silicon 自动激活原生高性能硬解与立体声；遇到限制 UDP 的弱网环境会自动平滑回退到标准加密模式保底，全程不经过任何第三方中转服务器。"
+        "已开始想到这个 idea 还是觉得挺有意思的，做完又觉得也就那么回事？",
+        "https://zone.deerblock.cn"
       ],
       "originalContent": null,
       "source": {
-        "name": "V2EX·独立创造与副业变现"
+        "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a37ea5264ab1da26568ed13eb",
-        "original": "https://www.v2ex.com/t/1261111#reply1"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7019b7210637be8db2ea618b",
+        "original": "https://www.v2ex.com/t/1261400#reply0"
       },
-      "publishedAt": "2026-12-01T00:28:14.000Z",
-      "discoveredAt": "2026-12-01T00:56:04.744Z",
+      "publishedAt": "2026-12-01T15:19:41.000Z",
+      "discoveredAt": "2026-12-01T15:25:30.825Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 90,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「我把我的个人网站做成了一个探索空间」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7019b7210637be8db2ea618b"
+      }
+    },
+    {
+      "id": "a40de4b363cd5b7dfde62b07d",
+      "title": "【独立创造】做了一个轻量的工具，改善 iPad 配合 Agent 使用时的体验",
+      "originalTitle": null,
+      "summary": "平时用 codex 的时候，有些界面上的修改直接画出来比用文字描述方便得多。我没有数位板，但手上正好有 iPad 和 Apple Pencil，就做了 Side Input。这是一个在移动设备上通过浏览器打开的工具，用于和 agent 协作，主要是触摸交互和手写笔书写。 目前有一些同类方案，但是有的要用 app，有的页面不好看。 如果有数位板的话，单纯为了标注其实没太大必要用这个工具。",
+      "content": "平时用 codex 的时候，有些界面上的修改直接画出来比用文字描述方便得多。我没有数位板，但手上正好有 iPad 和 Apple Pencil，就做了 Side Input。这是一个在移动设备上通过浏览器打开的工具，用于和 agent 协作，主要是触摸交互和手写笔书写。\n\n目前有一些同类方案，但是有的要用 app，有的页面不好看。\n\n如果有数位板的话，单纯为了标注其实没太大必要用这个工具。不过 Side Input 给 Agent 留了比较大的自由度，它可以自己决定在平板上展示什么、需要用户进行什么操作。\n\n除了在截图上画圈、写字，也可以用来体验正在开发的网页、测试交互、选择设计方案等。经过一些配置，还可以在 Agent 执行长时间任务时，把 iPad 放在电脑旁边，作为平时审阅开发成果和手写批注的终端。\n\nGitHub：https://github.com/AndrewKTevis/side-input",
+      "paragraphs": [
+        "平时用 codex 的时候，有些界面上的修改直接画出来比用文字描述方便得多。我没有数位板，但手上正好有 iPad 和 Apple Pencil，就做了 Side Input。这是一个在移动设备上通过浏览器打开的工具，用于和 agent 协作，主要是触摸交互和手写笔书写。",
+        "目前有一些同类方案，但是有的要用 app，有的页面不好看。",
+        "如果有数位板的话，单纯为了标注其实没太大必要用这个工具。不过 Side Input 给 Agent 留了比较大的自由度，它可以自己决定在平板上展示什么、需要用户进行什么操作。",
+        "除了在截图上画圈、写字，也可以用来体验正在开发的网页、测试交互、选择设计方案等。经过一些配置，还可以在 Agent 执行长时间任务时，把 iPad 放在电脑旁边，作为平时审阅开发成果和手写批注的终端。",
+        "GitHub：https://github.com/AndrewKTevis/side-input"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a40de4b363cd5b7dfde62b07d",
+        "original": "https://www.v2ex.com/t/1261397#reply0"
+      },
+      "publishedAt": "2026-12-01T15:06:19.000Z",
+      "discoveredAt": "2026-12-01T15:25:31.608Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
         "Agent",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「把自研 Mac 受控端砍了：写了个免装电脑端…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a37ea5264ab1da26568ed13eb"
-      }
-    },
-    {
-      "id": "a37b3dacdd7450e2ce6de64ca",
-      "title": "【独立创造】做了个 365 Elevator 小工具，用两张照片生成一段电梯短片",
-      "originalTitle": null,
-      "summary": "365 Elevator 这个梗挺简单：一个人站在电梯右边等，另一个人从左边走进来，转个身，最后两个人一本正经地看镜头。比如一个穿礼服，一个穿拖鞋，光看两个人站在一起就有戏。 我把这个固定镜头做成了一个网页工具。选两张人像，指定谁先等、谁后进，AI 就会生成一段 14 秒的竖屏视频。支持 480p 和 720p，可以下载带音乐的 MP4，也可以保存无声原片。 想先看看效果，可以直接播放或下载首页的样片。",
-      "content": "365 Elevator 这个梗挺简单：一个人站在电梯右边等，另一个人从左边走进来，转个身，最后两个人一本正经地看镜头。比如一个穿礼服，一个穿拖鞋，光看两个人站在一起就有戏。\n\n我把这个固定镜头做成了一个网页工具。选两张人像，指定谁先等、谁后进，AI 就会生成一段 14 秒的竖屏视频。支持 480p 和 720p，可以下载带音乐的 MP4，也可以保存无声原片。\n\n想先看看效果，可以直接播放或下载首页的样片。页面还有个免费的照片分镜模式，可以用示例人物，也可以换成自己的照片，在浏览器里预览和导出。照片分镜用的是静态照片，走进来、转身这些动作由 AI 生成，生成需要登录并消耗积分。\n\n想请大家帮我看一个地方：第一次打开页面，你能一眼找到免费试效果的入口吗？也欢迎分享你觉得最适合一起进这部电梯的两个人。",
-      "paragraphs": [
-        "365 Elevator 这个梗挺简单：一个人站在电梯右边等，另一个人从左边走进来，转个身，最后两个人一本正经地看镜头。比如一个穿礼服，一个穿拖鞋，光看两个人站在一起就有戏。",
-        "我把这个固定镜头做成了一个网页工具。选两张人像，指定谁先等、谁后进，AI 就会生成一段 14 秒的竖屏视频。支持 480p 和 720p，可以下载带音乐的 MP4，也可以保存无声原片。",
-        "想先看看效果，可以直接播放或下载首页的样片。页面还有个免费的照片分镜模式，可以用示例人物，也可以换成自己的照片，在浏览器里预览和导出。照片分镜用的是静态照片，走进来、转身这些动作由 AI 生成，生成需要登录并消耗积分。",
-        "想请大家帮我看一个地方：第一次打开页面，你能一眼找到免费试效果的入口吗？也欢迎分享你觉得最适合一起进这部电梯的两个人。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a37b3dacdd7450e2ce6de64ca",
-        "original": "https://www.v2ex.com/t/1261108#reply0"
-      },
-      "publishedAt": "2026-11-30T21:17:31.000Z",
-      "discoveredAt": "2026-12-01T00:25:35.935Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「做了个 365 Elevator 小工具，用…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a37b3dacdd7450e2ce6de64ca"
-      }
-    },
-    {
-      "id": "a332c9eb5af59a6086e664661",
-      "title": "【独立变现】Show HN：Device，一款适用于 Mac、Windows 和 Linux 的免费开源 DAW",
-      "originalTitle": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-      "summary": "录制、创作、编曲和混音整首歌曲。免费且开源，适用于 Mac、Windows 和 Linux。（来源：Show HN·独立开发者变现榜）",
-      "content": "录制、创作、编曲和混音整首歌曲。免费且开源，适用于 Mac、Windows 和 Linux。\n\n在钢琴卷轴中绘制音符，然后对其进行量化、移调或人性化，并以动态方式进行绘制。或者插入 MIDI 键盘并录制您弹奏的内容。\n\n数数，循环一个部分，每一次都成为一个镜头。选择最好的一个或将最好的部分组合在一起，并在您演奏的节拍上占据一席之地。\n\n从合成器、采样器或鼓架开始，然后进行压缩、EQ、饱和度、混响、延迟和音调校正。",
-      "paragraphs": [
-        "录制、创作、编曲和混音整首歌曲。免费且开源，适用于 Mac、Windows 和 Linux。",
-        "在钢琴卷轴中绘制音符，然后对其进行量化、移调或人性化，并以动态方式进行绘制。或者插入 MIDI 键盘并录制您弹奏的内容。",
-        "数数，循环一个部分，每一次都成为一个镜头。选择最好的一个或将最好的部分组合在一起，并在您演奏的节拍上占据一席之地。",
-        "从合成器、采样器或鼓架开始，然后进行压缩、EQ、饱和度、混响、延迟和音调校正。"
-      ],
-      "originalContent": "Record, write, arrange and mix whole songs. Free and open source, for Mac, Windows and Linux.\n\nDraw notes in the piano roll, then quantize, transpose or humanize them and paint in dynamics. Or plug in a MIDI keyboard and record what you play.\n\nCount in, loop a section and every pass becomes a take. Pick the best one or comp the best parts together, and takes land on the beat you played.\n\nStart from a synth, sampler or drum rack, then reach for compression, EQ, saturation, reverb, delay and pitch correction.\n\nRight-click any knob and choose Automate, or just move it while you record. An LFO can wobble any setting.\n\nFaders, groups and reverb and delay returns. Plugins that add delay are compensated automatically, so everything stays in time.\n\nBounce the mix, every track as a stem or a seamless loop, as WAV or MP3. Undo covers every edit on the way.\n\nEvery one comes with Device, with presets to start from, and every knob can be automated. Bring your own plugins too: Audio Units on Mac, and VST3 and CLAP everywhere.\n\nNo monthly fee, no paid upgrades and no account to sign in to. Everything on this page is in the one free version.\n\nNo company can raise the price, lock your songs away or switch it off. Anyone can read the code.",
-      "source": {
-        "name": "Show HN·独立开发者变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a332c9eb5af59a6086e664661",
-        "original": "https://devicedaw.github.io/"
-      },
-      "publishedAt": "2026-11-30T19:18:14.000Z",
-      "discoveredAt": "2026-12-01T00:25:38.048Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "开源生态",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "开源工程价值：「Show HN：Device，一款适用于 M…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a332c9eb5af59a6086e664661"
-      }
-    },
-    {
-      "id": "a553d86c67753161125918ef4",
-      "title": "【独立变现】显示 HN：ZAR – 一种具有历史记录、重复数据删除和加密功能的新存档格式",
-      "originalTitle": "Show HN: ZAR – A new archive format with history, deduplication, encryption",
-      "summary": "ZAR 是 tar/zip/7z 的现代替代品，具有快速并行 zstd 压缩、即时随机访问、基于提交的历史记录、重复数据删除、FUSE 安装 (zarmount) 和流支持。（来源：Show HN·独立开发者变现榜）",
-      "content": "ZAR 是 tar/zip/7z 的现代替代品，具有快速并行 zstd 压缩、即时随机访问、基于提交的历史记录、重复数据删除、FUSE 安装 (zarmount) 和流支持。\n\n它是用 Rust 编写的，包括命令行工具 (zarc)、桌面 GUI (zarg)、可重用库 (zarlib)、语言绑定、网络复制工具 (zcopy)、FUSE 安装 (zarmount) 和 MCP 服务器 (zarmcp)。\n\n请参阅变更日志以了解最近的项目更新。请参阅 CONTRIBUTING.md 了解开发设置、检查和拉取请求指南。\n\nzarc 和 zarg 的 Rust 包名称分别是 zarlib-cli 和 zarlib-gui；可执行文件名称保持不变。",
-      "paragraphs": [
-        "ZAR 是 tar/zip/7z 的现代替代品，具有快速并行 zstd 压缩、即时随机访问、基于提交的历史记录、重复数据删除、FUSE 安装 (zarmount) 和流支持。",
-        "它是用 Rust 编写的，包括命令行工具 (zarc)、桌面 GUI (zarg)、可重用库 (zarlib)、语言绑定、网络复制工具 (zcopy)、FUSE 安装 (zarmount) 和 MCP 服务器 (zarmcp)。",
-        "请参阅变更日志以了解最近的项目更新。请参阅 CONTRIBUTING.md 了解开发设置、检查和拉取请求指南。",
-        "zarc 和 zarg 的 Rust 包名称分别是 zarlib-cli 和 zarlib-gui；可执行文件名称保持不变。"
-      ],
-      "originalContent": "ZAR is a modern replacement for tar/zip/7z with fast parallel zstd compression, instant random access, commit-based history, deduplication, FUSE mounting (zarmount) and streaming support.\n\nIt is written in Rust and includes a command-line tool (zarc), a desktop GUI (zarg), a reusable library (zarlib), language bindings, a network copy tool (zcopy), FUSE mounting (zarmount), and an MCP server (zarmcp).\n\nSee the changelog for recent project updates. See CONTRIBUTING.md for development setup, checks, and pull request guidance.\n\nThe Rust package names for zarc and zarg are zarlib-cli and zarlib-gui, respectively; the executable names remain unchanged.\n\nThis recording uses a release build of zarc to archive the 525 MiB Linux 4.0.1 source tree, add an edited Makefile as a second commit, inspect the history, and extract the original Makefile from the first commit. The final cmp verifies it against the original. The displayed timings are from this one run and depend on the machine, storage, and cache state.\n\nThe release build of zarg can browse the same archive and select a commit:\n\nAn archive contains a container header followed by one or more commits. Each commit carries data blocks and a header describing its changes; offset fields connect the commits. This simplified diagram shows their physical order:\n\nCurrent contents are the files you see when the commit changes are applied in order through the latest commit. Retained history lets you inspect or extract an earlier state, even after a later commit updates or removes a file. Compaction with join combines a chosen contiguous range of commits into one, keeping the state at the end of that range but discarding the individual intermediate states within it. Custom archive-level key/value metadata is also stored in commits; later values replace earlier ones, and removals hide earlier values. Metadata updates append a commit with no file changes rather than rewriting existing commits. This is separate from optional per-entry metadata such as permissions and timestamps.\n\nRun these commands in a new, empty directory. The shown commit IDs are for this fresh archive; use zarc info to find the IDs in an existing archive.\n\nremove changes the archive, not the original files on disk. Now compact all three commits:",
-      "source": {
-        "name": "Show HN·独立开发者变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a553d86c67753161125918ef4",
-        "original": "https://github.com/brmmm3/zar-rs"
-      },
-      "publishedAt": "2026-11-30T16:23:12.000Z",
-      "discoveredAt": "2026-12-01T00:25:39.896Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「显示 HN：ZAR – 一种具有历史记录、重…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a553d86c67753161125918ef4"
-      }
-    },
-    {
-      "id": "accc1614f38f277c3db8cabe3",
-      "title": "【独立变现】Show HN: Dictate，一款 iPhone 听写键盘，可清理设备上的文本",
-      "originalTitle": "Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device",
-      "summary": "说话，然后在 iPhone 上的任何应用程序中输入一条整洁的消息。一切都在手机上运行：语音由苹果设备上的语音模型转录，填充物和错误信息由手机上的小型语言模型清理，并且不会将任何内容发送到服务器。（来源：Show HN·独立开发者变现榜）",
-      "content": "说话，然后在 iPhone 上的任何应用程序中输入一条整洁的消息。一切都在手机上运行：语音由苹果设备上的语音模型转录，填充物和错误信息由手机上的小型语言模型清理，并且不会将任何内容发送到服务器。\n\n它最初是作为 Wispr Flow 等云听写应用程序的私人替代品，用于在 Telegram 和 WhatsApp 中输入长消息。\n\n根据一个人的听写进行测量：与 Wispr Flow 为同一演讲生成的内容相比，有 77 个录音（41 分钟）和 119 条最多 150 个单词的消息。\n\n这些是来自单个扬声器的小样本。将它们视为健全性检查，而不是基准。",
-      "paragraphs": [
-        "说话，然后在 iPhone 上的任何应用程序中输入一条整洁的消息。一切都在手机上运行：语音由苹果设备上的语音模型转录，填充物和错误信息由手机上的小型语言模型清理，并且不会将任何内容发送到服务器。",
-        "它最初是作为 Wispr Flow 等云听写应用程序的私人替代品，用于在 Telegram 和 WhatsApp 中输入长消息。",
-        "根据一个人的听写进行测量：与 Wispr Flow 为同一演讲生成的内容相比，有 77 个录音（41 分钟）和 119 条最多 150 个单词的消息。",
-        "这些是来自单个扬声器的小样本。将它们视为健全性检查，而不是基准。"
-      ],
-      "originalContent": "Speak, and get a tidy message typed into any app on your iPhone. Everything runs on the phone: the speech is transcribed by Apple's on-device speech model, the fillers and stumbles are cleaned up by a small language model on the phone, and nothing is sent to a server.\n\nIt started as a private alternative to cloud dictation apps such as Wispr Flow, for typing long messages in Telegram and WhatsApp.\n\nMeasured on one person's dictations: 77 recordings (41 minutes) and 119 messages of up to 150 words, compared with what Wispr Flow produced for the same speech.\n\nThese are small samples from a single speaker. Treat them as a sanity check, not a benchmark.\n\nYou need a Mac with Xcode (built with 27.2; older versions untested), an iPhone on iOS 26 or later with Apple Intelligence turned on (for Apple's model), and an Apple ID. A free account works, but apps signed with it stop opening after 7 days and need Developer Mode on the phone.\n\nEdit Config/Signing.xcconfig: your team ID and a bundle prefix you own. Then:\n\nRun the Dictate scheme on your phone. MLX doesn't run in the simulator. Launch with -uiTestFakes there to get scripted speech and cleanup.\n\nThe engine (recording state, store, cleanup checker, dictionary, keyboard link) is a Swift package with its own tests:\n\nOn-device dictation for iPhone: speak, get a tidy message typed into any app. Apple speech model + Qwen3.5 2B via MLX, nothing leaves the phone.",
-      "source": {
-        "name": "Show HN·独立开发者变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/accc1614f38f277c3db8cabe3",
-        "original": "https://github.com/satviksinha/dictate"
-      },
-      "publishedAt": "2026-11-30T16:04:30.000Z",
-      "discoveredAt": "2026-12-01T00:25:41.503Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "端侧",
-        "部署/工程",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN: Dictate，一款 iP…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/accc1614f38f277c3db8cabe3"
-      }
-    },
-    {
-      "id": "a5de282a5936f2d2acdce1994",
-      "title": "【独立创造】一些 3d 场景好玩的尝试",
-      "originalTitle": null,
-      "summary": "最近做了两个 3d 场景，使用的 gpt-6.2 astra ultra heigh 模式，我是一位技术开发但是并没有 TA 基础。借助 gpt 然后自己去看渲染相关的技术名词以及方案，得到两个感觉还可以的结果 链接展示的是其中一个，这是模仿赛博朋克风格做的场景，这种场景感觉做起来细节太多了，现在的这个链接效果我感觉勉强 60 分吧。",
-      "content": "最近做了两个 3d 场景，使用的 gpt-6.2 astra ultra heigh 模式，我是一位技术开发但是并没有 TA 基础。借助 gpt 然后自己去看渲染相关的技术名词以及方案，得到两个感觉还可以的结果\n\n链接展示的是其中一个，这是模仿赛博朋克风格做的场景，这种场景感觉做起来细节太多了，现在的这个链接效果我感觉勉强 60 分吧。很多细节还没有调，后续会调整的\n\nhttps://3d.yi-flow.com/?layout=platform#deck\n\n还有一个场景是机场，这种场景的重点是飞机，相对城市建筑来说就小很多，细节上可以更加方便把控\n\n想法：通过两个场景的渲染，我觉得最大的乐趣就是能将自己想到的或者喜欢的场景变为一个可交互的 3d 场景，也了解到了很多渲染方面的技术（hdr,pbr,lod,ftt 水体渲染,光追等）对于 AI 加持的时代来说，可以快速渲染喜欢的场景并且做一些动画还是很好玩的",
-      "paragraphs": [
-        "最近做了两个 3d 场景，使用的 gpt-6.2 astra ultra heigh 模式，我是一位技术开发但是并没有 TA 基础。借助 gpt 然后自己去看渲染相关的技术名词以及方案，得到两个感觉还可以的结果",
-        "链接展示的是其中一个，这是模仿赛博朋克风格做的场景，这种场景感觉做起来细节太多了，现在的这个链接效果我感觉勉强 60 分吧。很多细节还没有调，后续会调整的",
-        "https://3d.yi-flow.com/?layout=platform#deck",
-        "还有一个场景是机场，这种场景的重点是飞机，相对城市建筑来说就小很多，细节上可以更加方便把控",
-        "想法：通过两个场景的渲染，我觉得最大的乐趣就是能将自己想到的或者喜欢的场景变为一个可交互的 3d 场景，也了解到了很多渲染方面的技术（hdr,pbr,lod,ftt 水体渲染,光追等）对于 AI 加持的时代来说，可以快速渲染喜欢的场景并且做一些动画还是很好玩的"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5de282a5936f2d2acdce1994",
-        "original": "https://www.v2ex.com/t/1261094#reply1"
-      },
-      "publishedAt": "2026-11-30T15:40:12.000Z",
-      "discoveredAt": "2026-12-01T01:25:39.759Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "前沿模型演进：评估「一些 3d 场景好玩的尝试」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5de282a5936f2d2acdce1994"
-      }
-    },
-    {
-      "id": "a035ce2ecd9ff2f0321ad3fc6",
-      "title": "【独立创造】一些 3d 场景好玩的尝试",
-      "originalTitle": null,
-      "summary": "最近做了两个 3d 场景，使用的 gpt-6.2 astra ultra heigh 模式，我是一位技术开发但是并没有 TA 基础。借助 gpt 然后自己去看渲染相关的技术名词以及方案，得到两个感觉还可以的结果 链接展示的是其中一个，这是模仿赛博朋克风格做的场景，这种场景感觉做起来细节太多了，现在的这个链接效果我感觉勉强 60 分吧。",
-      "content": "最近做了两个 3d 场景，使用的 gpt-6.2 astra ultra heigh 模式，我是一位技术开发但是并没有 TA 基础。借助 gpt 然后自己去看渲染相关的技术名词以及方案，得到两个感觉还可以的结果\n\n链接展示的是其中一个，这是模仿赛博朋克风格做的场景，这种场景感觉做起来细节太多了，现在的这个链接效果我感觉勉强 60 分吧。很多细节还没有调，后续会调整的\n\nhttps://3d.yi-flow.com/?layout=platform#deck\n\n还有一个场景是机场，这种场景的重点是飞机，相对城市建筑来说就小很多，细节上可以更加方便把控\n\n想法：通过两个场景的渲染，我觉得最大的乐趣就是能将自己想到的或者喜欢的场景变为一个可交互的 3d 场景，也了解到了很多渲染方面的技术（hdr,pbr,lod,ftt 水体渲染,光追等）对于 AI 加持的时代来说，可以快速渲染喜欢的场景并且做一些动画还是很好玩的",
-      "paragraphs": [
-        "最近做了两个 3d 场景，使用的 gpt-6.2 astra ultra heigh 模式，我是一位技术开发但是并没有 TA 基础。借助 gpt 然后自己去看渲染相关的技术名词以及方案，得到两个感觉还可以的结果",
-        "链接展示的是其中一个，这是模仿赛博朋克风格做的场景，这种场景感觉做起来细节太多了，现在的这个链接效果我感觉勉强 60 分吧。很多细节还没有调，后续会调整的",
-        "https://3d.yi-flow.com/?layout=platform#deck",
-        "还有一个场景是机场，这种场景的重点是飞机，相对城市建筑来说就小很多，细节上可以更加方便把控",
-        "想法：通过两个场景的渲染，我觉得最大的乐趣就是能将自己想到的或者喜欢的场景变为一个可交互的 3d 场景，也了解到了很多渲染方面的技术（hdr,pbr,lod,ftt 水体渲染,光追等）对于 AI 加持的时代来说，可以快速渲染喜欢的场景并且做一些动画还是很好玩的"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a035ce2ecd9ff2f0321ad3fc6",
-        "original": "https://www.v2ex.com/t/1261094#reply0"
-      },
-      "publishedAt": "2026-11-30T15:40:12.000Z",
-      "discoveredAt": "2026-12-01T00:25:36.723Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "前沿模型演进：评估「一些 3d 场景好玩的尝试」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a035ce2ecd9ff2f0321ad3fc6"
-      }
-    },
-    {
-      "id": "a3cd3da78df08a775daf30f70",
-      "title": "【独立变现】Show HN：Local Bakery：用于开放和云 AI 模型的本地 AI 视频生成器",
-      "originalTitle": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
-      "summary": "Local Bakery 是一家 AI 创意工作室，可让您使用本地或云模型直接从桌面生成、编辑和发布照片、视频和音乐。（来源：Show HN·独立开发者变现榜）",
-      "content": "Local Bakery 是一家 AI 创意工作室，可让您使用本地或云模型直接从桌面生成、编辑和发布照片、视频和音乐。\n\n在您自己的机器上运行开放重量模型，没有每个剪辑的成本。\n\n从应用程序内部启动云 GPU。闲置机器在 30 分钟后停止。\n\n使用您已在 14 个提供商中支付的模型帐户。",
-      "paragraphs": [
-        "Local Bakery 是一家 AI 创意工作室，可让您使用本地或云模型直接从桌面生成、编辑和发布照片、视频和音乐。",
-        "在您自己的机器上运行开放重量模型，没有每个剪辑的成本。",
-        "从应用程序内部启动云 GPU。闲置机器在 30 分钟后停止。",
-        "使用您已在 14 个提供商中支付的模型帐户。"
-      ],
-      "originalContent": "Local Bakery is an AI creative studio that lets you generate, edit and publish photos, videos and music right from your desktop using local or cloud models.\n\nRun open-weight models on your own machine, with no per-clip cost.\n\nStart a cloud GPU from inside the app. Idle machines stop after 30 minutes.\n\nUse the model accounts you already pay for, across 14 providers.\n\nMost AI video tools stop at the render. Local Bakery keeps going: edit it, score it, brand it, and ship it to every account you run.\n\nText, image and reference-to-video. Start and end frames, keyframes, camera moves, seed control. Long videos are chained from continued segments.\n\nA real timeline with tracks, keyframes, transitions, captions and color. Then AI finishing on top.\n\nMusic, sound effects, voiceover and lip sync without leaving the project.\n\nUp to 100 images or 24 videos per batch, with prompt permutations like {red|blue}. Rate, compare side by side, keep the keepers.\n\nTurns a one-liner into production direction. Plans storyboards, describes references, drafts captions, finds highlight clips in transcripts.",
-      "source": {
-        "name": "Show HN·独立开发者变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3cd3da78df08a775daf30f70",
-        "original": "https://localbakery.co"
-      },
-      "publishedAt": "2026-11-30T15:30:36.000Z",
-      "discoveredAt": "2026-12-01T00:25:44.278Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "视频",
-        "部署/工程",
-        "模型发布",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：Local Bakery：用…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3cd3da78df08a775daf30f70"
-      }
-    },
-    {
-      "id": "ad11a813313366c5c6ef99e2d",
-      "title": "【独立创造】《丝之歌》免费 DLC《悲恸之海》12 月 11 日上线，整理了一份发售前存档备战清单与预告拆解",
-      "originalTitle": null,
-      "summary": "11 月底 Cherry Time! 公布了《空洞骑士：丝之歌》首个免费扩展《悲恸之海（Sea of Sorrow）》，定档 12 月 11 日全平台免费更新。 看预告片里海盗入侵城镇、潜艇深潜、钓鱼和新反击纹章的信息挺杂，网上不少搬运把官方确认和社区猜测混在一起，就趁这几天顺手做了个非官方的小站，方便上线前整理存档和备战： 中文入口： https://seaofsorrow.com/zh 主站（英文）： https://seaofsorrow.com 目前做了这几块内容： …",
-      "content": "11 月底 Cherry Time! 公布了《空洞骑士：丝之歌》首个免费扩展《悲恸之海（Sea of Sorrow）》，定档 12 月 11 日全平台免费更新。\n\n看预告片里海盗入侵城镇、潜艇深潜、钓鱼和新反击纹章的信息挺杂，网上不少搬运把官方确认和社区猜测混在一起，就趁这几天顺手做了个非官方的小站，方便上线前整理存档和备战：\n\n中文入口：https://seaofsorrow.com/zh 主站（英文）：https://seaofsorrow.com\n\n本地时区倒计时 + 一键加日历：自动识别当前时区，支持直接导出到 Google 日历、Outlook 或下载 .ics 文件。\n\n10 项交互式备战 / 首日解锁清单：分成「发售前准备」（备份主力档、重访钟心镇渔夫小屋与东部海岸边界、囤念珠和甲壳碎片等）和「12/11 首日解锁」两栏。纯浏览器 localStorage 本地保存，免注册登录，点「复制进度摘要」可以导出 Markdown。\n\n4 篇前瞻专题（严格区分已确认事实与实机推测）： 各时区解锁时间与全平台获取说明 老存档 vs 新开档的利弊，以及纺络湾入口线索 预告片尾钓鱼玩法与鱼竿机制的逐帧梳理 新格挡反击纹章（左侧抵消伤害点数、下劈手感）拆解\n\n做了英 / 中 / 日 / 西四种语言，无弹窗无广告，手机和电脑都能直接打开。等 12 月 11 日正式上线后，再把实测的入口触发条件和解锁路线补全。\n\n还在等 DLC 的 V 友欢迎体验，界面或内容上有任何槽点欢迎直接拍砖！",
-      "paragraphs": [
-        "11 月底 Cherry Time! 公布了《空洞骑士：丝之歌》首个免费扩展《悲恸之海（Sea of Sorrow）》，定档 12 月 11 日全平台免费更新。",
-        "看预告片里海盗入侵城镇、潜艇深潜、钓鱼和新反击纹章的信息挺杂，网上不少搬运把官方确认和社区猜测混在一起，就趁这几天顺手做了个非官方的小站，方便上线前整理存档和备战：",
-        "中文入口：https://seaofsorrow.com/zh 主站（英文）：https://seaofsorrow.com",
-        "本地时区倒计时 + 一键加日历：自动识别当前时区，支持直接导出到 Google 日历、Outlook 或下载 .ics 文件。",
-        "10 项交互式备战 / 首日解锁清单：分成「发售前准备」（备份主力档、重访钟心镇渔夫小屋与东部海岸边界、囤念珠和甲壳碎片等）和「12/11 首日解锁」两栏。纯浏览器 localStorage 本地保存，免注册登录，点「复制进度摘要」可以导出 Markdown。",
-        "4 篇前瞻专题（严格区分已确认事实与实机推测）： 各时区解锁时间与全平台获取说明 老存档 vs 新开档的利弊，以及纺络湾入口线索 预告片尾钓鱼玩法与鱼竿机制的逐帧梳理 新格挡反击纹章（左侧抵消伤害点数、下劈手感）拆解",
-        "做了英 / 中 / 日 / 西四种语言，无弹窗无广告，手机和电脑都能直接打开。等 12 月 11 日正式上线后，再把实测的入口触发条件和解锁路线补全。",
-        "还在等 DLC 的 V 友欢迎体验，界面或内容上有任何槽点欢迎直接拍砖！"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad11a813313366c5c6ef99e2d",
-        "original": "https://www.v2ex.com/t/1261093#reply0"
-      },
-      "publishedAt": "2026-11-30T15:20:29.000Z",
-      "discoveredAt": "2026-12-01T00:25:37.505Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「《丝之歌》免费 DLC《悲恸之海》12 月 …」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad11a813313366c5c6ef99e2d"
-      }
-    },
-    {
-      "id": "a88c1394883866c7df2e5866e",
-      "title": "【独立创造】给 Krillion 做了个可以连玩的网页：同一道题，答案越冷门，潜得越深",
-      "originalTitle": null,
-      "summary": "「说出一样有盖子的东西。」给你 25 秒，用英文答，你会填什么？ 这是 Krillion 里的一道题。填 teapot （茶壶）能拿 30 分，下潜 300 米。同一道题，如果你想到一个更冷门、又确实符合题意的答案，单题最多能潜 1200 米。有意思的是，明明已经想到了一个稳妥的答案，还是会盯着倒计时，想再憋一个。 我给这个英文小游戏做了个独立页面，把公开的游戏播放器、玩法和计分说明放在一起。打开就能免费玩，不用注册。经典模式一局 7 题，玩完可以马上再开一局；",
-      "content": "「说出一样有盖子的东西。」给你 25 秒，用英文答，你会填什么？\n\n这是 Krillion 里的一道题。填 teapot（茶壶）能拿 30 分，下潜 300 米。同一道题，如果你想到一个更冷门、又确实符合题意的答案，单题最多能潜 1200 米。有意思的是，明明已经想到了一个稳妥的答案，还是会盯着倒计时，想再憋一个。\n\n我给这个英文小游戏做了个独立页面，把公开的游戏播放器、玩法和计分说明放在一起。打开就能免费玩，不用注册。经典模式一局 7 题，玩完可以马上再开一局；想慢慢琢磨英文词，也可以在设置里关掉倒计时。\n\n游戏地址：krillion-unlimited.top\n\n想看看 V 友的脑回路：就拿开头那道「有盖子的东西」来说，你觉得哪个英文答案能比 teapot 潜得更深？",
-      "paragraphs": [
-        "「说出一样有盖子的东西。」给你 25 秒，用英文答，你会填什么？",
-        "这是 Krillion 里的一道题。填 teapot（茶壶）能拿 30 分，下潜 300 米。同一道题，如果你想到一个更冷门、又确实符合题意的答案，单题最多能潜 1200 米。有意思的是，明明已经想到了一个稳妥的答案，还是会盯着倒计时，想再憋一个。",
-        "我给这个英文小游戏做了个独立页面，把公开的游戏播放器、玩法和计分说明放在一起。打开就能免费玩，不用注册。经典模式一局 7 题，玩完可以马上再开一局；想慢慢琢磨英文词，也可以在设置里关掉倒计时。",
-        "游戏地址：krillion-unlimited.top",
-        "想看看 V 友的脑回路：就拿开头那道「有盖子的东西」来说，你觉得哪个英文答案能比 teapot 潜得更深？"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a88c1394883866c7df2e5866e",
-        "original": "https://www.v2ex.com/t/1261092#reply0"
-      },
-      "publishedAt": "2026-11-30T15:14:51.000Z",
-      "discoveredAt": "2026-12-01T00:25:38.293Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「给 Krillion 做了个可以连玩的网页：…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a88c1394883866c7df2e5866e"
-      }
-    },
-    {
-      "id": "a141220d4063d38b32f0ec60c",
-      "title": "【独立创造】做了个整理桌面和下载文件夹的小工具 Owlsort（Mac / Windows）：先看预览再动手，随时能撤销",
-      "originalTitle": null,
-      "summary": "大家好，我是 Owlsort 的开发者，独立开发，再一次在 V2EX 发自己的东西。 起因 我的桌面和下载文件夹常年堆着截图、PDF、装完忘删的安装包、解压过的压缩包。试过 Hazel 这类规则工具，很强，但要自己一条条写；也写过脚本，可每次都不太敢跑：不知道它会把什么挪走，挪错了也不好找回来。 所以 Owlsort 只坚持两件事： 动手之前让你看清楚会发生什么；动完之后随时能退回去。 Mac 和 Windows 两个版本，界面和规则一致，一份授权两边都能用。",
-      "content": "大家好，我是 Owlsort 的开发者，独立开发，再一次在 V2EX 发自己的东西。\n\n我的桌面和下载文件夹常年堆着截图、PDF、装完忘删的安装包、解压过的压缩包。试过 Hazel 这类规则工具，很强，但要自己一条条写；也写过脚本，可每次都不太敢跑：不知道它会把什么挪走，挪错了也不好找回来。\n\n所以 Owlsort 只坚持两件事：动手之前让你看清楚会发生什么；动完之后随时能退回去。\n\nMac 和 Windows 两个版本，界面和规则一致，一份授权两边都能用。\n\n打开就检查你选的文件夹（默认桌面、下载、文稿/文档），告诉你有多少文件可以整理。\n\n拖动滑块预览：看着你自己的文件飞进目标文件夹。不点按钮，什么都不会动。\n\n每次整理在历史里记一行，最近一次一键撤销，每个文件回到原来的位置。\n\n开箱就有规则：截图（按文件名识别，支持 30 多种语言的系统截图命名和常见截图工具）、PDF、安装包、压缩包默认打开；Office 文档、其他图片、录屏、音视频准备好了但默认关闭。\n\n只整理文件夹最外层的散落文件，你自己建的子文件夹不碰；项目文件夹（含 .git、package.json、Xcode 工程等）和 24 小时内新建的文件夹自动跳过。\n\n收尾：整理完之后，列出最外层剩下的东西——空文件夹、和原件逐字节相同的「合同 (1).pdf」、已经装好的安装包（Mac 上是 dmg，Windows 上是 msi）、已经解压过的 zip。只放进废纸篓/回收站，整批可撤销。Mac 版刚加了「没有原件的副本」和「90 天没打开过的下载」两类，拿不准的默认不勾，由你决定；Windows 版之后跟上。",
-      "paragraphs": [
-        "大家好，我是 Owlsort 的开发者，独立开发，再一次在 V2EX 发自己的东西。",
-        "我的桌面和下载文件夹常年堆着截图、PDF、装完忘删的安装包、解压过的压缩包。试过 Hazel 这类规则工具，很强，但要自己一条条写；也写过脚本，可每次都不太敢跑：不知道它会把什么挪走，挪错了也不好找回来。",
-        "所以 Owlsort 只坚持两件事：动手之前让你看清楚会发生什么；动完之后随时能退回去。",
-        "Mac 和 Windows 两个版本，界面和规则一致，一份授权两边都能用。",
-        "打开就检查你选的文件夹（默认桌面、下载、文稿/文档），告诉你有多少文件可以整理。",
-        "拖动滑块预览：看着你自己的文件飞进目标文件夹。不点按钮，什么都不会动。",
-        "每次整理在历史里记一行，最近一次一键撤销，每个文件回到原来的位置。",
-        "开箱就有规则：截图（按文件名识别，支持 30 多种语言的系统截图命名和常见截图工具）、PDF、安装包、压缩包默认打开；Office 文档、其他图片、录屏、音视频准备好了但默认关闭。",
-        "只整理文件夹最外层的散落文件，你自己建的子文件夹不碰；项目文件夹（含 .git、package.json、Xcode 工程等）和 24 小时内新建的文件夹自动跳过。",
-        "收尾：整理完之后，列出最外层剩下的东西——空文件夹、和原件逐字节相同的「合同 (1).pdf」、已经装好的安装包（Mac 上是 dmg，Windows 上是 msi）、已经解压过的 zip。只放进废纸篓/回收站，整批可撤销。Mac 版刚加了「没有原件的副本」和「90 天没打开过的下载」两类，拿不准的默认不勾，由你决定；Windows 版之后跟上。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a141220d4063d38b32f0ec60c",
-        "original": "https://www.v2ex.com/t/1261088#reply2"
-      },
-      "publishedAt": "2026-11-30T14:42:07.000Z",
-      "discoveredAt": "2026-12-01T00:56:06.286Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「做了个整理桌面和下载文件夹的小工具 Owls…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a141220d4063d38b32f0ec60c"
-      }
-    },
-    {
-      "id": "aa54b7363da0e922396115103",
-      "title": "【独立变现】显示 HN：Symphony – 您像门票一样管理的沙盒编码代理",
-      "originalTitle": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
-      "summary": "写一张票，按“开始”，然后走开。 Symphony 克隆存储库，在沙箱中运行 OpenCode、OMP 或 pi，然后在票证上发布回复。当您有时间时，可以在办公桌或手机上接听。（来源：Show HN·独立开发者变现榜）",
-      "content": "写一张票，按“开始”，然后走开。 Symphony 克隆存储库，在沙箱中运行 OpenCode、OMP 或 pi，然后在票证上发布回复。当您有时间时，可以在办公桌或手机上接听。\n\n需要 git 和一个已登录的编码代理，以及沙箱的 bubblewrap。第一次运行会打印地址和密码。\n\n选择一个项目，描述任务，然后按“开始”。票证文本是提示。\n\nSymphony 克隆存储库并在 bubblewrap 沙箱中运行您的代理。工单页面显示了轮流运行时客服人员的步骤。",
-      "paragraphs": [
-        "写一张票，按“开始”，然后走开。 Symphony 克隆存储库，在沙箱中运行 OpenCode、OMP 或 pi，然后在票证上发布回复。当您有时间时，可以在办公桌或手机上接听。",
-        "需要 git 和一个已登录的编码代理，以及沙箱的 bubblewrap。第一次运行会打印地址和密码。",
-        "选择一个项目，描述任务，然后按“开始”。票证文本是提示。",
-        "Symphony 克隆存储库并在 bubblewrap 沙箱中运行您的代理。工单页面显示了轮流运行时客服人员的步骤。"
-      ],
-      "originalContent": "Write a ticket, press Start, and walk away. Symphony clones the repository, runs OpenCode, OMP, or pi on it in a sandbox, and posts the reply on the ticket. Answer when you have a moment, from your desk or your phone.\n\nNeeds git and one coding agent that is already logged in, plus bubblewrap for the sandbox. The first run prints the address and a password.\n\nChoose a project, describe the task, and press Start. The ticket text is the prompt.\n\nSymphony clones the repository and runs your agent in a bubblewrap sandbox. The ticket page shows the agent's steps while the turn runs.\n\nThe reply arrives as a comment, and its questions are cards that you answer with a tap. Your reply resumes the same agent session with its full context.\n\nEach turn runs in bubblewrap. It can write to its own checkout and to your tool caches. The rest of the machine is read-only, and your SSH keys, the usual cloud credential directories, and every other ticket are hidden. What is and is not hidden\n\nSeveral turns run at once, each in its own clone of the repository and, by default, on its own branch.\n\nUse OpenCode, OMP, or pi, with the login it already has. Give your models short names and pick one for each ticket.\n\nThe agent's questions show as cards with options. Tap an answer, or write your own.\n\nWhile a turn runs, the ticket page shows what the agent says and which tools it calls.",
-      "source": {
-        "name": "Show HN·独立开发者变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa54b7363da0e922396115103",
-        "original": "https://symphony.stavros.io"
-      },
-      "publishedAt": "2026-11-30T13:12:59.000Z",
-      "discoveredAt": "2026-12-01T00:25:45.715Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "Agent",
-        "模型发布",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「显示 HN：Symphony – 您像门票一…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa54b7363da0e922396115103"
-      }
-    },
-    {
-      "id": "ab51cecd4191e8f11e5540586",
-      "title": "【独立创造】第一次给大型开源项目（KataGo）提 PR，居然被 Merge 了",
-      "originalTitle": null,
-      "summary": "起因是自己做 Qi: AI Go Review 接 KataGo 的 macOS CoreML 加速时，发现每次启动引擎都会漏 100MB 左右的临时文件不回收。追源码定位到是苹果 MLModel.compileModel 不认 TMPDIR，把编译产物落到宿主管不到的目录去了。 本来只打算本地打个补丁算了，但那样以后升级 KataGo 很麻烦。在 AI 的建议下，干脆直接去 KataGo 上游提了个 PR。",
-      "content": "起因是自己做 Qi: AI Go Review 接 KataGo 的 macOS CoreML 加速时，发现每次启动引擎都会漏 100MB 左右的临时文件不回收。追源码定位到是苹果 MLModel.compileModel 不认 TMPDIR，把编译产物落到宿主管不到的目录去了。\n\n本来只打算本地打个补丁算了，但那样以后升级 KataGo 很麻烦。在 AI 的建议下，干脆直接去 KataGo 上游提了个 PR。过程也是一波三折，本以为就几十行的小改动，结果对方审查比想象中严格得多，实现方式来回打磨，聊了 11 条评论、改了 3 次 commit 才最终合并。\n\n虽然改动量不大，代码也是 AI 辅助写的，但第一次把 PR 合进这种体量的开源项目里，感觉有点上头。",
-      "paragraphs": [
-        "起因是自己做 Qi: AI Go Review 接 KataGo 的 macOS CoreML 加速时，发现每次启动引擎都会漏 100MB 左右的临时文件不回收。追源码定位到是苹果 MLModel.compileModel 不认 TMPDIR，把编译产物落到宿主管不到的目录去了。",
-        "本来只打算本地打个补丁算了，但那样以后升级 KataGo 很麻烦。在 AI 的建议下，干脆直接去 KataGo 上游提了个 PR。过程也是一波三折，本以为就几十行的小改动，结果对方审查比想象中严格得多，实现方式来回打磨，聊了 11 条评论、改了 3 次 commit 才最终合并。",
-        "虽然改动量不大，代码也是 AI 辅助写的，但第一次把 PR 合进这种体量的开源项目里，感觉有点上头。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立创造与副业变现"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab51cecd4191e8f11e5540586",
-        "original": "https://www.v2ex.com/t/1261073#reply3"
-      },
-      "publishedAt": "2026-11-30T13:09:21.000Z",
-      "discoveredAt": "2026-12-01T01:33:13.692Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
         "产品更新"
       ],
       "score": 96,
       "selected": true,
-      "reason": "开源工程价值：「第一次给大型开源项目（KataGo）提 PR…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "生产力范式转移：聚焦「做了一个轻量的工具，改善 iPad 配合 A…」在智能体自主规划与工具链协同上的演进。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab51cecd4191e8f11e5540586"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a40de4b363cd5b7dfde62b07d"
       }
     },
     {
-      "id": "ac81b9c1ea635326ceb0858c6",
-      "title": "【独立变现】显示 HN：gh-stats – 一张用于 GitHub 配置文件自述文件的自托管 SVG 卡",
-      "originalTitle": "Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README",
-      "summary": "Show HN·独立开发者变现榜一手报道：Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README。全球独立开发者在 Hacker News 发布的真实创业项目、微 SaaS 与商业化工具。（来源：Show HN·独立开发者变现榜）",
-      "content": "Show HN·独立开发者变现榜一手报道：Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README。全球独立开发者在 Hacker News 发布的真实创业项目、微 SaaS 与商业化工具。\n\n开源工程价值：「Show HN: gh-stats – on…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "paragraphs": [
-        "Show HN·独立开发者变现榜一手报道：Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README。全球独立开发者在 Hacker News 发布的真实创业项目、微 SaaS 与商业化工具。",
-        "开源工程价值：「Show HN: gh-stats – on…」技术方案与实测表现，可直接赋能开发者低成本落地。"
-      ],
-      "originalContent": "Show HN·独立开发者变现榜一手报道：Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README。全球独立开发者在 Hacker News 发布的真实创业项目、微 SaaS 与商业化工具。\n\n开源工程价值：「Show HN: gh-stats – on…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "source": {
-        "name": "Show HN·独立开发者变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac81b9c1ea635326ceb0858c6",
-        "original": "https://gh-stats.com/"
-      },
-      "publishedAt": "2026-11-30T13:05:36.000Z",
-      "discoveredAt": "2026-12-01T01:25:46.979Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "开源生态",
-        "模型发布",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "开源工程价值：「显示 HN：gh-stats – 一张用于 …」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac81b9c1ea635326ceb0858c6"
-      }
-    },
-    {
-      "id": "aea8a3f7cf3bb47dddd1fed7c",
-      "title": "【独立变现】Show HN：用于通过 MIDI 文件练习钢琴的 Web 应用程序",
-      "originalTitle": "Show HN: Web app to practice piano from a MIDI file",
-      "summary": "在学习弹钢琴时，我尝试了一些可以连接钢琴以获得实时反馈的应用程序。这很有趣，但大多数应用程序的订阅涉及有限的歌曲列表和不一致的功能。（来源：Show HN·独立开发者变现榜）",
-      "content": "在学习弹钢琴时，我尝试了一些可以连接钢琴以获得实时反馈的应用程序。这很有趣，但大多数应用程序的订阅涉及有限的歌曲列表和不一致的功能。\n\n我很早就想构建其中一个，但一直没有时间，我尝试使用人工智能来看看我能走多远，我对结果非常满意。\n\n它的工作原理是选择一个 MIDI 文件作为输入，显示钢琴上落下的音符（类似于 Synthesia，但在网络上）。\n\n最有用的功能是循环播放可由钢琴本身控制的部分（以重新启动循环）。这对我计划添加更多快捷方式非常有帮助。",
-      "paragraphs": [
-        "在学习弹钢琴时，我尝试了一些可以连接钢琴以获得实时反馈的应用程序。这很有趣，但大多数应用程序的订阅涉及有限的歌曲列表和不一致的功能。",
-        "我很早就想构建其中一个，但一直没有时间，我尝试使用人工智能来看看我能走多远，我对结果非常满意。",
-        "它的工作原理是选择一个 MIDI 文件作为输入，显示钢琴上落下的音符（类似于 Synthesia，但在网络上）。",
-        "最有用的功能是循环播放可由钢琴本身控制的部分（以重新启动循环）。这对我计划添加更多快捷方式非常有帮助。"
-      ],
-      "originalContent": "While learning to play piano, I have tried a few apps that allow connecting it to get live feedback. This is fun but most apps have subscriptions involved with a limited song list + inconsistent features.\n\nI wanted to build one of these for a long time but never had the time, I tried AI to see how far I can go and I'm very happy with the result.\n\nThis works by selecting a MIDI file as input, showing falling notes over a piano (like Synthesia but on the web).\n\nThe most helpful feature is looping over a section which can be controlled by the piano itself (to restart the loop). This has been super helpful that I'm planning to add more shortcuts.\n\nThe app includes a few experiments like a sight-reading practice mode, and a song library that reads a local folder of MIDI files and cover images.\n\nThe main limitation is that Web MIDI needs Chrome. The UI also has too many controls.\n\n- 90s Demo video: https://youtu.be/PszlmVDgZvo\n\n- Source: https://github.com/AlexITC/piano-practice-app",
-      "source": {
-        "name": "Show HN·独立开发者变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aea8a3f7cf3bb47dddd1fed7c",
-        "original": "https://piano.alexitc.com"
-      },
-      "publishedAt": "2026-11-30T12:49:23.000Z",
-      "discoveredAt": "2026-12-01T01:25:48.045Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：用于通过 MIDI 文件练习…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aea8a3f7cf3bb47dddd1fed7c"
-      }
-    },
-    {
-      "id": "abcade9fc255543282f31db38",
-      "title": "【独立创造】做了个开源免费的 midi 可视化工具，有对音乐感兴趣的佬们欢迎使用共建",
+      "id": "aaa3280c8e2629bed36665c8c",
+      "title": "【独立创造】最近做了一个星布谷地 Petit Planet 的英文 Wiki / Guide 站",
       "originalTitle": null,
-      "summary": "最近业余时间用 AI 写了个纯浏览器端的 MIDI 可视化与录制项目 ChordVis ，已经开源，发出来和 V 友们交流下，顺便求点反馈和建议。 GitHub 地址： https://github.com/alex1504/chordvis 为什么做这个 个人平时比较喜欢弹电钢琴，想把 MIDI 文件做成钢琴瀑布流（Falling-note）视频，或者接上电钢录一段带视觉效果的演奏，把市面上常见的工具试用了一圈，发现各有各的痛点： 工具 痛点 SeeMusic 画面精致、原…",
-      "content": "最近业余时间用 AI 写了个纯浏览器端的 MIDI 可视化与录制项目 ChordVis，已经开源，发出来和 V 友们交流下，顺便求点反馈和建议。\n\nGitHub 地址： https://github.com/alex1504/chordvis\n\n个人平时比较喜欢弹电钢琴，想把 MIDI 文件做成钢琴瀑布流（Falling-note）视频，或者接上电钢录一段带视觉效果的演奏，把市面上常见的工具试用了一圈，发现各有各的痛点：\n\n既然想要一个免费、视觉现代、打开浏览器就能本地出片的工具，索性自己用 Web 技术栈撸了一个。所有音频合成、画面渲染和视频导出全在浏览器本地完成，不依赖后端算力，也没什么付费门槛。\n\n瀑布流可视化与现代主题：内置多套视觉模板和主题，支持自定义配色与画面风格，开箱即用。\n\n多轨控制：导入 MIDI 后可对不同音轨单独控制（如区分左右手、独立开关音轨等）。\n\n实时输入与录制：支持通过 Web MIDI 直连实体 MIDI 键盘/电钢实时演奏，也支持用电脑键盘直接弹奏并录制。\n\n本地无水印导出：支持直接导出 1080p MP4 视频（发 B 站、YouTube、小红书刚好够用）以及标准的 .mid 文件。\n\n纯本地运行：底层基于 WebGL 渲染和 Web Audio 合成，无需上传文件到服务端，速度快也无隐私顾虑。\n\n目前核心功能已经跑通，接下来会继续优化渲染性能，并补充更多视觉特效和模板。",
+      "summary": "最近在做一个和 HoYoverse 新游戏 Petit Planet 有关的小项目，域名是 https://petitplanet.guide/。 主要是因为游戏快上线了（12 月 4 日），所以想趁上线前做一个英文版的 Wiki / Guide，把一些分散的信息整理到一起。 目前做的内容主要有： 游戏发布日期、下载平台和预下载信息 新手指南和常见问题 官方兑换码及有效期 Neighbor 角色资料 游戏活动和测试相关信息 做这个站的时候，我比较在意信息来源的问题。",
+      "content": "最近在做一个和 HoYoverse 新游戏 Petit Planet 有关的小项目，域名是 https://petitplanet.guide/。\n\n主要是因为游戏快上线了（12 月 4 日），所以想趁上线前做一个英文版的 Wiki / Guide，把一些分散的信息整理到一起。\n\n做这个站的时候，我比较在意信息来源的问题。因为游戏还没正式上线，有些攻略、配方、鱼类资料其实还没有得到正式版本验证，所以暂时不会直接拿测试服的信息当成正式攻略发布。后续等游戏上线，再慢慢补充这些内容。\n\n目前网站已经有一个基本框架，后续应该还会持续更新。\n\n项目地址：https://petitplanet.guide/\n\n如果有对这款游戏感兴趣的朋友，也欢迎看看。也想听听大家对这种独立游戏资料站有什么建议。",
       "paragraphs": [
-        "最近业余时间用 AI 写了个纯浏览器端的 MIDI 可视化与录制项目 ChordVis，已经开源，发出来和 V 友们交流下，顺便求点反馈和建议。",
-        "GitHub 地址： https://github.com/alex1504/chordvis",
-        "个人平时比较喜欢弹电钢琴，想把 MIDI 文件做成钢琴瀑布流（Falling-note）视频，或者接上电钢录一段带视觉效果的演奏，把市面上常见的工具试用了一圈，发现各有各的痛点：",
-        "既然想要一个免费、视觉现代、打开浏览器就能本地出片的工具，索性自己用 Web 技术栈撸了一个。所有音频合成、画面渲染和视频导出全在浏览器本地完成，不依赖后端算力，也没什么付费门槛。",
-        "瀑布流可视化与现代主题：内置多套视觉模板和主题，支持自定义配色与画面风格，开箱即用。",
-        "多轨控制：导入 MIDI 后可对不同音轨单独控制（如区分左右手、独立开关音轨等）。",
-        "实时输入与录制：支持通过 Web MIDI 直连实体 MIDI 键盘/电钢实时演奏，也支持用电脑键盘直接弹奏并录制。",
-        "本地无水印导出：支持直接导出 1080p MP4 视频（发 B 站、YouTube、小红书刚好够用）以及标准的 .mid 文件。",
-        "纯本地运行：底层基于 WebGL 渲染和 Web Audio 合成，无需上传文件到服务端，速度快也无隐私顾虑。",
-        "目前核心功能已经跑通，接下来会继续优化渲染性能，并补充更多视觉特效和模板。"
+        "最近在做一个和 HoYoverse 新游戏 Petit Planet 有关的小项目，域名是 https://petitplanet.guide/。",
+        "主要是因为游戏快上线了（12 月 4 日），所以想趁上线前做一个英文版的 Wiki / Guide，把一些分散的信息整理到一起。",
+        "做这个站的时候，我比较在意信息来源的问题。因为游戏还没正式上线，有些攻略、配方、鱼类资料其实还没有得到正式版本验证，所以暂时不会直接拿测试服的信息当成正式攻略发布。后续等游戏上线，再慢慢补充这些内容。",
+        "目前网站已经有一个基本框架，后续应该还会持续更新。",
+        "项目地址：https://petitplanet.guide/",
+        "如果有对这款游戏感兴趣的朋友，也欢迎看看。也想听听大家对这种独立游戏资料站有什么建议。"
       ],
       "originalContent": null,
       "source": {
-        "name": "V2EX·独立创造与副业变现"
+        "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abcade9fc255543282f31db38",
-        "original": "https://www.v2ex.com/t/1261061#reply1"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aaa3280c8e2629bed36665c8c",
+        "original": "https://www.v2ex.com/t/1261389#reply0"
       },
-      "publishedAt": "2026-11-30T12:35:39.000Z",
-      "discoveredAt": "2026-12-01T01:33:13.846Z",
+      "publishedAt": "2026-12-01T14:07:11.000Z",
+      "discoveredAt": "2026-12-01T14:25:44.727Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "开源生态",
+        "模型发布",
         "产品更新"
       ],
-      "score": 97,
+      "score": 93,
       "selected": true,
-      "reason": "开源工程价值：「做了个开源免费的 midi 可视化工具，有对…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "V2EX精选研判：聚焦「最近做了一个星布谷地 Petit Plane…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abcade9fc255543282f31db38"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aaa3280c8e2629bed36665c8c"
       }
     },
     {
-      "id": "a27a679e2400fede37af4c87f",
-      "title": "【独立创造】GPT Ads、Google Ads、Meta Ads、Microsoft Ads、Amazon Ads 和 TikTok Ads 全平台覆盖的 MCP",
+      "id": "ab4e51f56e683318f8882d0be",
+      "title": "【独立创造】独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码",
       "originalTitle": null,
-      "summary": "大家好，我们是 OCTER 团队。最近做了一个广告 MCP，已经上架 WorkBuddy 连接器市场，想分享给平时要看投放数据、做广告周报的朋友。 做周报时，经常得打开几个广告后台，选账号和日期，再把数据拉出来。",
-      "content": "大家好，我们是 OCTER 团队。最近做了一个广告 MCP，已经上架 WorkBuddy 连接器市场，想分享给平时要看投放数据、做广告周报的朋友。\n\n做周报时，经常得打开几个广告后台，选账号和日期，再把数据拉出来。其实一开始想知道的可能就一件事：这周花费涨了，主要是哪些广告系列在涨？\n\n接入 OCTER Ads MCP 后，可以在 WorkBuddy、Codex、Claude Code 或 DeepSeek Harness 里直接问：\n\n查一下这个 Google Ads 账号最近 7 天的花费、点击和转化，跟前 7 天对比。列出花费增加最多的 3 个广告系列，标出哪些系列的转化反而下降了。\n\n目前支持 GPT Ads、Google Ads、Meta Ads、Microsoft Ads、Amazon Ads 和 TikTok Ads。比如，可以查 Amazon 商品推广的花费、点击和归因购买，也可以按天看 TikTok 广告系列的花费变化。\n\n打开 WorkBuddy 的「连接器」，搜索 OCTER Ads，连接后按提示完成授权，再回到对话里查投放数据。下面这段约 2 分 20 秒的实录演示了从授权到查数的过程，点击图片即可播放。\n\n只想查报表的话，可以在 OCTER 里设为只读权限。MCP 永久免费接入，广告费由各广告平台结算。\n\n也想请教一下做投放的朋友：你们每周复盘时，哪张报表最费时间？欢迎贴一句你平时会问同事的原话，我们想用真实问题试试现在的报表够不够用。",
+      "summary": "大家好，我是 AuraPlayer 的作者。 家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+      "content": "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。\n\nApp Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）\n\n文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。\n\nMKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。\n\nSMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。\n\nFLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。\n\n哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。\n\n帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶\n\n把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱\n\n优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用",
       "paragraphs": [
-        "大家好，我们是 OCTER 团队。最近做了一个广告 MCP，已经上架 WorkBuddy 连接器市场，想分享给平时要看投放数据、做广告周报的朋友。",
-        "做周报时，经常得打开几个广告后台，选账号和日期，再把数据拉出来。其实一开始想知道的可能就一件事：这周花费涨了，主要是哪些广告系列在涨？",
-        "接入 OCTER Ads MCP 后，可以在 WorkBuddy、Codex、Claude Code 或 DeepSeek Harness 里直接问：",
-        "查一下这个 Google Ads 账号最近 7 天的花费、点击和转化，跟前 7 天对比。列出花费增加最多的 3 个广告系列，标出哪些系列的转化反而下降了。",
-        "目前支持 GPT Ads、Google Ads、Meta Ads、Microsoft Ads、Amazon Ads 和 TikTok Ads。比如，可以查 Amazon 商品推广的花费、点击和归因购买，也可以按天看 TikTok 广告系列的花费变化。",
-        "打开 WorkBuddy 的「连接器」，搜索 OCTER Ads，连接后按提示完成授权，再回到对话里查投放数据。下面这段约 2 分 20 秒的实录演示了从授权到查数的过程，点击图片即可播放。",
-        "只想查报表的话，可以在 OCTER 里设为只读权限。MCP 永久免费接入，广告费由各广告平台结算。",
-        "也想请教一下做投放的朋友：你们每周复盘时，哪张报表最费时间？欢迎贴一句你平时会问同事的原话，我们想用真实问题试试现在的报表够不够用。"
+        "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+        "App Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）",
+        "文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。",
+        "MKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。",
+        "SMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。",
+        "FLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。",
+        "哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。",
+        "帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶",
+        "把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱",
+        "优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用"
       ],
       "originalContent": null,
       "source": {
-        "name": "V2EX·独立创造与副业变现"
+        "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a27a679e2400fede37af4c87f",
-        "original": "https://www.v2ex.com/t/1261047#reply2"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab4e51f56e683318f8882d0be",
+        "original": "https://www.v2ex.com/t/1261381#reply7"
       },
-      "publishedAt": "2026-11-30T11:42:58.000Z",
-      "discoveredAt": "2026-12-01T01:33:14.001Z",
+      "publishedAt": "2026-12-01T13:38:31.000Z",
+      "discoveredAt": "2026-12-01T13:55:54.575Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "视频",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「独立开发做了个 NAS 播放器 AuraPl…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab4e51f56e683318f8882d0be"
+      }
+    },
+    {
+      "id": "a85f75f89da362099b2073e24",
+      "title": "【独立创造】独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码",
+      "originalTitle": null,
+      "summary": "大家好，我是 AuraPlayer 的作者。 家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+      "content": "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。\n\nApp Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）\n\n文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。\n\nMKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。\n\nSMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。\n\nFLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。\n\n哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。\n\n帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶\n\n把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱\n\n优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用",
+      "paragraphs": [
+        "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+        "App Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）",
+        "文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。",
+        "MKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。",
+        "SMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。",
+        "FLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。",
+        "哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。",
+        "帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶",
+        "把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱",
+        "优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a85f75f89da362099b2073e24",
+        "original": "https://www.v2ex.com/t/1261381#reply27"
+      },
+      "publishedAt": "2026-12-01T13:38:31.000Z",
+      "discoveredAt": "2026-12-01T14:55:41.398Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "视频",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「独立开发做了个 NAS 播放器 AuraPl…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a85f75f89da362099b2073e24"
+      }
+    },
+    {
+      "id": "a465f5fd9882f7ebe8d8139a3",
+      "title": "【独立创造】独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码",
+      "originalTitle": null,
+      "summary": "大家好，我是 AuraPlayer 的作者。 家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+      "content": "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。\n\nApp Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）\n\n文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。\n\nMKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。\n\nSMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。\n\nFLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。\n\n哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。\n\n帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶\n\n把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱\n\n优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用",
+      "paragraphs": [
+        "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+        "App Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）",
+        "文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。",
+        "MKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。",
+        "SMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。",
+        "FLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。",
+        "哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。",
+        "帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶",
+        "把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱",
+        "优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a465f5fd9882f7ebe8d8139a3",
+        "original": "https://www.v2ex.com/t/1261381#reply39"
+      },
+      "publishedAt": "2026-12-01T13:38:31.000Z",
+      "discoveredAt": "2026-12-01T17:25:31.182Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "视频",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「独立开发做了个 NAS 播放器 AuraPl…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a465f5fd9882f7ebe8d8139a3"
+      }
+    },
+    {
+      "id": "aae64c36e7e4392d81fc66585",
+      "title": "【独立创造】独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码",
+      "originalTitle": null,
+      "summary": "大家好，我是 AuraPlayer 的作者。 家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+      "content": "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。\n\nApp Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）\n\n文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。\n\nMKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。\n\nSMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。\n\nFLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。\n\n哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。\n\n帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶\n\n把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱\n\n优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用",
+      "paragraphs": [
+        "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+        "App Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）",
+        "文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。",
+        "MKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。",
+        "SMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。",
+        "FLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。",
+        "哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。",
+        "帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶",
+        "把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱",
+        "优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aae64c36e7e4392d81fc66585",
+        "original": "https://www.v2ex.com/t/1261381#reply19"
+      },
+      "publishedAt": "2026-12-01T13:38:31.000Z",
+      "discoveredAt": "2026-12-01T14:25:45.511Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "视频",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「独立开发做了个 NAS 播放器 AuraPl…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aae64c36e7e4392d81fc66585"
+      }
+    },
+    {
+      "id": "a1b7d7088109ff0882f0f44f8",
+      "title": "【独立创造】独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码",
+      "originalTitle": null,
+      "summary": "大家好，我是 AuraPlayer 的作者。 家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+      "content": "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。\n\nApp Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）\n\n文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。\n\nMKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。\n\nSMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。\n\nFLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。\n\n哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。\n\n帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶\n\n把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱\n\n优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用",
+      "paragraphs": [
+        "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+        "App Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）",
+        "文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。",
+        "MKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。",
+        "SMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。",
+        "FLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。",
+        "哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。",
+        "帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶",
+        "把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱",
+        "优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1b7d7088109ff0882f0f44f8",
+        "original": "https://www.v2ex.com/t/1261381#reply36"
+      },
+      "publishedAt": "2026-12-01T13:38:31.000Z",
+      "discoveredAt": "2026-12-01T16:55:33.954Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "视频",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「独立开发做了个 NAS 播放器 AuraPl…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1b7d7088109ff0882f0f44f8"
+      }
+    },
+    {
+      "id": "ac4c00f9df06a230e6fa81b2f",
+      "title": "【独立创造】独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码",
+      "originalTitle": null,
+      "summary": "大家好，我是 AuraPlayer 的作者。 家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+      "content": "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。\n\nApp Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）\n\n文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。\n\nMKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。\n\nSMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。\n\nFLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。\n\n哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。\n\n帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶\n\n把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱\n\n优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用",
+      "paragraphs": [
+        "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+        "App Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）",
+        "文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。",
+        "MKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。",
+        "SMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。",
+        "FLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。",
+        "哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。",
+        "帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶",
+        "把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱",
+        "优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac4c00f9df06a230e6fa81b2f",
+        "original": "https://www.v2ex.com/t/1261381#reply31"
+      },
+      "publishedAt": "2026-12-01T13:38:31.000Z",
+      "discoveredAt": "2026-12-01T15:25:32.585Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "视频",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「独立开发做了个 NAS 播放器 AuraPl…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac4c00f9df06a230e6fa81b2f"
+      }
+    },
+    {
+      "id": "a52e3325fba1e8dd28de6cf09",
+      "title": "【独立创造】独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码",
+      "originalTitle": null,
+      "summary": "大家好，我是 AuraPlayer 的作者。 家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+      "content": "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。\n\nApp Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）\n\n文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。\n\nMKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。\n\nSMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。\n\nFLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。\n\n哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。\n\n帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶\n\n把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱\n\n优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用",
+      "paragraphs": [
+        "家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。",
+        "App Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）",
+        "文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。",
+        "MKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。",
+        "SMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。",
+        "FLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。",
+        "哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。",
+        "帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送终身，共 20 个名额，到第 200 楼封顶",
+        "把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：echo -n '你的邮箱' | base64），中奖的层主，我会把兑换码发到你邮箱",
+        "优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a52e3325fba1e8dd28de6cf09",
+        "original": "https://www.v2ex.com/t/1261381#reply33"
+      },
+      "publishedAt": "2026-12-01T13:38:31.000Z",
+      "discoveredAt": "2026-12-01T15:55:41.317Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "视频",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「独立开发做了个 NAS 播放器 AuraPl…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a52e3325fba1e8dd28de6cf09"
+      }
+    },
+    {
+      "id": "a948ac8c5c887b20e9761d3f7",
+      "title": "【独立创造】做了个 Token 年鉴：一看才发现，今年和 AI 聊掉了 225.56 亿 Token",
+      "originalTitle": null,
+      "summary": "音乐有年度歌单，支付有年度账单。天天陪我写代码的 AI，也该有一份年度报告了。 于是做了个小工具： Token 年鉴 。 先拿自己的记录试了一下：截至 12 月 1 日，已经用了 225.56 亿 Token 。按 API 单价折算约 $20,811.88 ，页面直接给我换算成了「1 辆小汽车」。 车没开上，Token 倒是跑了不少 😂 先说明：这里的金额是 API 价格折算，不是实际支付的账单 ；汽车只是一个趣味类比。",
+      "content": "音乐有年度歌单，支付有年度账单。天天陪我写代码的 AI，也该有一份年度报告了。\n\n先拿自己的记录试了一下：截至 12 月 1 日，已经用了 225.56 亿 Token。按 API 单价折算约 $20,811.88，页面直接给我换算成了「1 辆小汽车」。\n\n先说明：这里的金额是 API 价格折算，不是实际支付的账单；汽车只是一个趣味类比。\n\n比总数更有意思的是回头看节奏：188 个有用量的日子，最长连续 13 天。热力图一铺开，哪几个月在猛用、哪几个月歇了歇，就很直观了。\n\n还能看看谁是自己的「年度搭档」。我的 Codex 占了 89.8%，其他工具负责组队。\n\n整个年鉴是 7 页可以翻看的年度故事，最后能生成一张分享卡，换颜色、改署名、保存图片。Token 多不代表产出高，主要是给这一年的折腾留个纪念。\n\n不用注册，可以先看示例。制作自己的年鉴时，把首页提示词交给本机的 Coding Agent，它会一次性整理已有用量记录；也支持手动导入 JSON / CSV。支持 Codex、Claude Code、Gemini CLI、OpenCode 等工具。\n\n原始聊天和日志不上传，只把脱敏的用量汇总发到本站生成独立链接，72 小时后自动清理；不会安装常驻采集程序。统计能读到的已有记录，删掉的日志没法补回来。\n\n欢迎试试看，也想知道大家的年度搭档是谁。我的结果已经很明确了：Codex，明年也请继续多多干活。",
+      "paragraphs": [
+        "音乐有年度歌单，支付有年度账单。天天陪我写代码的 AI，也该有一份年度报告了。",
+        "先拿自己的记录试了一下：截至 12 月 1 日，已经用了 225.56 亿 Token。按 API 单价折算约 $20,811.88，页面直接给我换算成了「1 辆小汽车」。",
+        "先说明：这里的金额是 API 价格折算，不是实际支付的账单；汽车只是一个趣味类比。",
+        "比总数更有意思的是回头看节奏：188 个有用量的日子，最长连续 13 天。热力图一铺开，哪几个月在猛用、哪几个月歇了歇，就很直观了。",
+        "还能看看谁是自己的「年度搭档」。我的 Codex 占了 89.8%，其他工具负责组队。",
+        "整个年鉴是 7 页可以翻看的年度故事，最后能生成一张分享卡，换颜色、改署名、保存图片。Token 多不代表产出高，主要是给这一年的折腾留个纪念。",
+        "不用注册，可以先看示例。制作自己的年鉴时，把首页提示词交给本机的 Coding Agent，它会一次性整理已有用量记录；也支持手动导入 JSON / CSV。支持 Codex、Claude Code、Gemini CLI、OpenCode 等工具。",
+        "原始聊天和日志不上传，只把脱敏的用量汇总发到本站生成独立链接，72 小时后自动清理；不会安装常驻采集程序。统计能读到的已有记录，删掉的日志没法补回来。",
+        "欢迎试试看，也想知道大家的年度搭档是谁。我的结果已经很明确了：Codex，明年也请继续多多干活。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a948ac8c5c887b20e9761d3f7",
+        "original": "https://www.v2ex.com/t/1261361#reply3"
+      },
+      "publishedAt": "2026-12-01T11:57:25.000Z",
+      "discoveredAt": "2026-12-01T15:55:42.106Z",
       "category": "money",
       "tags": [
         "搞钱变现",
@@ -871,117 +713,370 @@
         "MCP/工具调用",
         "产品更新"
       ],
-      "score": 94,
+      "score": 95,
       "selected": true,
-      "reason": "生产力范式转移：聚焦「GPT Ads、Google Ads、Met…」在智能体自主规划与工具链协同上的演进。",
+      "reason": "V2EX精选研判：聚焦「做了个 Token 年鉴：一看才发现，今年和…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a27a679e2400fede37af4c87f"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a948ac8c5c887b20e9761d3f7"
       }
     },
     {
-      "id": "a53379f2977339e50a2b393f2",
-      "title": "【PH首发】Google Ads 的并行 AI",
-      "originalTitle": "Parallel AI for Google Ads",
-      "summary": "停止燃烧广告支出。安全审核、构建和运行营销活动（来源：Product Hunt·全球首发搞钱工具）",
-      "content": "停止燃烧广告支出。安全审核、构建和运行营销活动",
+      "id": "a466d3ff021b10b15d3f61faa",
+      "title": "【独立创造】做了个 Token 年鉴：一看才发现，今年和 AI 聊掉了 225.56 亿 Token",
+      "originalTitle": null,
+      "summary": "音乐有年度歌单，支付有年度账单。天天陪我写代码的 AI，也该有一份年度报告了。 于是做了个小工具： Token 年鉴 。 先拿自己的记录试了一下：截至 12 月 1 日，已经用了 225.56 亿 Token 。按 API 单价折算约 $20,811.88 ，页面直接给我换算成了「1 辆小汽车」。 车没开上，Token 倒是跑了不少 😂 先说明：这里的金额是 API 价格折算，不是实际支付的账单 ；汽车只是一个趣味类比。",
+      "content": "音乐有年度歌单，支付有年度账单。天天陪我写代码的 AI，也该有一份年度报告了。\n\n先拿自己的记录试了一下：截至 12 月 1 日，已经用了 225.56 亿 Token。按 API 单价折算约 $20,811.88，页面直接给我换算成了「1 辆小汽车」。\n\n先说明：这里的金额是 API 价格折算，不是实际支付的账单；汽车只是一个趣味类比。\n\n比总数更有意思的是回头看节奏：188 个有用量的日子，最长连续 13 天。热力图一铺开，哪几个月在猛用、哪几个月歇了歇，就很直观了。\n\n还能看看谁是自己的「年度搭档」。我的 Codex 占了 89.8%，其他工具负责组队。\n\n整个年鉴是 7 页可以翻看的年度故事，最后能生成一张分享卡，换颜色、改署名、保存图片。Token 多不代表产出高，主要是给这一年的折腾留个纪念。\n\n不用注册，可以先看示例。制作自己的年鉴时，把首页提示词交给本机的 Coding Agent，它会一次性整理已有用量记录；也支持手动导入 JSON / CSV。支持 Codex、Claude Code、Gemini CLI、OpenCode 等工具。\n\n原始聊天和日志不上传，只把脱敏的用量汇总发到本站生成独立链接，72 小时后自动清理；不会安装常驻采集程序。统计能读到的已有记录，删掉的日志没法补回来。\n\n欢迎试试看，也想知道大家的年度搭档是谁。我的结果已经很明确了：Codex，明年也请继续多多干活。",
       "paragraphs": [
-        "停止燃烧广告支出。安全审核、构建和运行营销活动"
+        "音乐有年度歌单，支付有年度账单。天天陪我写代码的 AI，也该有一份年度报告了。",
+        "先拿自己的记录试了一下：截至 12 月 1 日，已经用了 225.56 亿 Token。按 API 单价折算约 $20,811.88，页面直接给我换算成了「1 辆小汽车」。",
+        "先说明：这里的金额是 API 价格折算，不是实际支付的账单；汽车只是一个趣味类比。",
+        "比总数更有意思的是回头看节奏：188 个有用量的日子，最长连续 13 天。热力图一铺开，哪几个月在猛用、哪几个月歇了歇，就很直观了。",
+        "还能看看谁是自己的「年度搭档」。我的 Codex 占了 89.8%，其他工具负责组队。",
+        "整个年鉴是 7 页可以翻看的年度故事，最后能生成一张分享卡，换颜色、改署名、保存图片。Token 多不代表产出高，主要是给这一年的折腾留个纪念。",
+        "不用注册，可以先看示例。制作自己的年鉴时，把首页提示词交给本机的 Coding Agent，它会一次性整理已有用量记录；也支持手动导入 JSON / CSV。支持 Codex、Claude Code、Gemini CLI、OpenCode 等工具。",
+        "原始聊天和日志不上传，只把脱敏的用量汇总发到本站生成独立链接，72 小时后自动清理；不会安装常驻采集程序。统计能读到的已有记录，删掉的日志没法补回来。",
+        "欢迎试试看，也想知道大家的年度搭档是谁。我的结果已经很明确了：Codex，明年也请继续多多干活。"
       ],
-      "originalContent": "Stop burning ad spend. Audit, build & run campaigns safely",
+      "originalContent": null,
       "source": {
-        "name": "Product Hunt·全球首发搞钱工具"
+        "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a53379f2977339e50a2b393f2",
-        "original": "https://www.producthunt.com/products/parallel-4"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a466d3ff021b10b15d3f61faa",
+        "original": "https://www.v2ex.com/t/1261361#reply1"
       },
-      "publishedAt": "2026-11-30T02:55:07.000Z",
-      "discoveredAt": "2026-12-01T00:25:38.522Z",
+      "publishedAt": "2026-12-01T11:57:25.000Z",
+      "discoveredAt": "2026-12-01T12:25:29.330Z",
       "category": "money",
       "tags": [
         "搞钱变现",
-        "产品更新",
-        "Agent",
-        "安全/对齐",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Google Ads 的并行 AI」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a53379f2977339e50a2b393f2"
-      }
-    },
-    {
-      "id": "acf4f237159b0ea05232c9fc6",
-      "title": "【独立变现】Show HN：一个 30 万行的 Zig 桌面环境，带有自己的合成器、GUI 工具包",
-      "originalTitle": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
-      "summary": "细分： - 30 万行 Zig — 核心桌面和应用程序。 - 21k 行 C — 支持实现。 - 61k 行 Python — 测试基础设施。（来源：Show HN·独立开发者变现榜）",
-      "content": "细分： - 30 万行 Zig — 核心桌面和应用程序。 - 21k 行 C — 支持实现。 - 61k 行 Python — 测试基础设施。\n\nrediwm.redios.org 如果您想要视觉之旅。",
-      "paragraphs": [
-        "细分： - 30 万行 Zig — 核心桌面和应用程序。 - 21k 行 C — 支持实现。 - 61k 行 Python — 测试基础设施。",
-        "rediwm.redios.org 如果您想要视觉之旅。"
-      ],
-      "originalContent": "the breakdown: - 300k lines of Zig — core desktop and applications. - 21k lines of C — supporting implementation. - 61k lines of Python — test infrastructure.\n\nrediwm.redios.org if you want a visual tour.",
-      "source": {
-        "name": "Show HN·独立开发者变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acf4f237159b0ea05232c9fc6",
-        "original": "https://github.com/oxydizer/rediwm"
-      },
-      "publishedAt": "2026-11-29T23:12:16.000Z",
-      "discoveredAt": "2026-12-01T01:25:49.079Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
+        "教程/实践",
         "编码",
-        "教程/实践"
+        "MCP/工具调用",
+        "产品更新"
       ],
-      "score": 98,
+      "score": 95,
       "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：一个 30 万行的 Zig …」的产品定位、冷启动获客与商业变现闭环。",
+      "reason": "V2EX精选研判：聚焦「做了个 Token 年鉴：一看才发现，今年和…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acf4f237159b0ea05232c9fc6"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a466d3ff021b10b15d3f61faa"
       }
     },
     {
-      "id": "a29cc68d44123a438dbf939a1",
-      "title": "【PH首发】八月网络",
-      "originalTitle": "August Cyber",
-      "summary": "查找并修复软件中真正的安全错误（来源：Product Hunt·全球首发搞钱工具）",
-      "content": "查找并修复软件中真正的安全错误",
+      "id": "a2cfd8b2cd31f6eed165c8044",
+      "title": "【独立创造】做了个 Token 年鉴：一看才发现，今年和 AI 聊掉了 225.56 亿 Token",
+      "originalTitle": null,
+      "summary": "音乐有年度歌单，支付有年度账单。天天陪我写代码的 AI，也该有一份年度报告了。 于是做了个小工具： Token 年鉴 。 先拿自己的记录试了一下：截至 12 月 1 日，已经用了 225.56 亿 Token 。按 API 单价折算约 $20,811.88 ，页面直接给我换算成了「1 辆小汽车」。 车没开上，Token 倒是跑了不少 😂 先说明：这里的金额是 API 价格折算，不是实际支付的账单 ；汽车只是一个趣味类比。",
+      "content": "音乐有年度歌单，支付有年度账单。天天陪我写代码的 AI，也该有一份年度报告了。\n\n先拿自己的记录试了一下：截至 12 月 1 日，已经用了 225.56 亿 Token。按 API 单价折算约 $20,811.88，页面直接给我换算成了「1 辆小汽车」。\n\n先说明：这里的金额是 API 价格折算，不是实际支付的账单；汽车只是一个趣味类比。\n\n比总数更有意思的是回头看节奏：188 个有用量的日子，最长连续 13 天。热力图一铺开，哪几个月在猛用、哪几个月歇了歇，就很直观了。\n\n还能看看谁是自己的「年度搭档」。我的 Codex 占了 89.8%，其他工具负责组队。\n\n整个年鉴是 7 页可以翻看的年度故事，最后能生成一张分享卡，换颜色、改署名、保存图片。Token 多不代表产出高，主要是给这一年的折腾留个纪念。\n\n不用注册，可以先看示例。制作自己的年鉴时，把首页提示词交给本机的 Coding Agent，它会一次性整理已有用量记录；也支持手动导入 JSON / CSV。支持 Codex、Claude Code、Gemini CLI、OpenCode 等工具。\n\n原始聊天和日志不上传，只把脱敏的用量汇总发到本站生成独立链接，72 小时后自动清理；不会安装常驻采集程序。统计能读到的已有记录，删掉的日志没法补回来。\n\n欢迎试试看，也想知道大家的年度搭档是谁。我的结果已经很明确了：Codex，明年也请继续多多干活。",
       "paragraphs": [
-        "查找并修复软件中真正的安全错误"
+        "音乐有年度歌单，支付有年度账单。天天陪我写代码的 AI，也该有一份年度报告了。",
+        "先拿自己的记录试了一下：截至 12 月 1 日，已经用了 225.56 亿 Token。按 API 单价折算约 $20,811.88，页面直接给我换算成了「1 辆小汽车」。",
+        "先说明：这里的金额是 API 价格折算，不是实际支付的账单；汽车只是一个趣味类比。",
+        "比总数更有意思的是回头看节奏：188 个有用量的日子，最长连续 13 天。热力图一铺开，哪几个月在猛用、哪几个月歇了歇，就很直观了。",
+        "还能看看谁是自己的「年度搭档」。我的 Codex 占了 89.8%，其他工具负责组队。",
+        "整个年鉴是 7 页可以翻看的年度故事，最后能生成一张分享卡，换颜色、改署名、保存图片。Token 多不代表产出高，主要是给这一年的折腾留个纪念。",
+        "不用注册，可以先看示例。制作自己的年鉴时，把首页提示词交给本机的 Coding Agent，它会一次性整理已有用量记录；也支持手动导入 JSON / CSV。支持 Codex、Claude Code、Gemini CLI、OpenCode 等工具。",
+        "原始聊天和日志不上传，只把脱敏的用量汇总发到本站生成独立链接，72 小时后自动清理；不会安装常驻采集程序。统计能读到的已有记录，删掉的日志没法补回来。",
+        "欢迎试试看，也想知道大家的年度搭档是谁。我的结果已经很明确了：Codex，明年也请继续多多干活。"
       ],
-      "originalContent": "Find and fix real security bugs in your software",
+      "originalContent": null,
       "source": {
-        "name": "Product Hunt·全球首发搞钱工具"
+        "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a29cc68d44123a438dbf939a1",
-        "original": "https://www.producthunt.com/products/august-cyber"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2cfd8b2cd31f6eed165c8044",
+        "original": "https://www.v2ex.com/t/1261361#reply2"
       },
-      "publishedAt": "2026-11-29T20:28:16.000Z",
-      "discoveredAt": "2026-12-01T01:25:38.965Z",
+      "publishedAt": "2026-12-01T11:57:25.000Z",
+      "discoveredAt": "2026-12-01T12:55:30.600Z",
       "category": "money",
       "tags": [
         "搞钱变现",
-        "产品更新",
-        "Agent",
-        "安全/对齐",
-        "教程/实践"
+        "教程/实践",
+        "编码",
+        "MCP/工具调用",
+        "产品更新"
       ],
-      "score": 98,
+      "score": 95,
       "selected": true,
-      "reason": "搞钱实战参考：拆解「八月网络」的产品定位、冷启动获客与商业变现闭环。",
+      "reason": "V2EX精选研判：聚焦「做了个 Token 年鉴：一看才发现，今年和…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a29cc68d44123a438dbf939a1"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2cfd8b2cd31f6eed165c8044"
+      }
+    },
+    {
+      "id": "a5c8017e216545f39f0ab71b3",
+      "title": "【独立创造】RemoHop：开源的点对点远程控制工具，远程桌面 / 终端 / 文件 / VPN 一个 Go 程序全包，可自建服务器，不需要账号",
+      "originalTitle": null,
+      "summary": "大家好，这里是 RemoHop 。RemoHop 是一个开源（AGPL-3.0）的点对点远程控制工具，代码在 GitHub ，下载见 官网 ，iOS 版在 App Store ，Android 版 Google Play 同步上架中。 RemoHop 是什么 一个静态链接的 Go 程序 remohop ，同时是命令行客户端、被控机守护进程、汇合服务器（让两台机器找到彼此）、浏览器网关，以及给 AI 代理用的 MCP 服务器。",
+      "content": "大家好，这里是 RemoHop。RemoHop 是一个开源（AGPL-3.0）的点对点远程控制工具，代码在 GitHub，下载见 官网，iOS 版在 App Store，Android 版 Google Play 同步上架中。\n\n一个静态链接的 Go 程序 remohop，同时是命令行客户端、被控机守护进程、汇合服务器（让两台机器找到彼此）、浏览器网关，以及给 AI 代理用的 MCP 服务器。另外有 Windows / macOS / Linux 桌面应用和 iOS / Android 应用。\n\n端到端加密：QUIC 内部是 TLS 1.3，登录时用密码做带认证的密钥交换（CPace），主机密钥首次登录时固定\n\n默认两台机器直连；中继只有在汇合服务器运营者开启、并且直连不通时才用，走的仍是同一条加密会话\n\n没有内置的默认服务器，服务器自己搭（一条 remohop signal）；账号可选，也不授予任何访问权\n\n远程桌面：在浏览器或桌面应用里看和控制屏幕，H.264 / AV1，支持音频、多显示器和录制\n\n持久的交互式 shell 和断开后继续跑的后台任务（Windows 被控端上是 PowerShell）\n\nTCP / UDP 端口转发、TCP 反向转发、网络唤醒\n\n会话内 VPN；把多台设备连成带名字的私有网状网络（如 nas.remohop），可以和 Tailscale 同时用\n\n远程串口、USB/IP（Linux）、剪贴板双向同步（文本和图片）",
+      "paragraphs": [
+        "大家好，这里是 RemoHop。RemoHop 是一个开源（AGPL-3.0）的点对点远程控制工具，代码在 GitHub，下载见 官网，iOS 版在 App Store，Android 版 Google Play 同步上架中。",
+        "一个静态链接的 Go 程序 remohop，同时是命令行客户端、被控机守护进程、汇合服务器（让两台机器找到彼此）、浏览器网关，以及给 AI 代理用的 MCP 服务器。另外有 Windows / macOS / Linux 桌面应用和 iOS / Android 应用。",
+        "端到端加密：QUIC 内部是 TLS 1.3，登录时用密码做带认证的密钥交换（CPace），主机密钥首次登录时固定",
+        "默认两台机器直连；中继只有在汇合服务器运营者开启、并且直连不通时才用，走的仍是同一条加密会话",
+        "没有内置的默认服务器，服务器自己搭（一条 remohop signal）；账号可选，也不授予任何访问权",
+        "远程桌面：在浏览器或桌面应用里看和控制屏幕，H.264 / AV1，支持音频、多显示器和录制",
+        "持久的交互式 shell 和断开后继续跑的后台任务（Windows 被控端上是 PowerShell）",
+        "TCP / UDP 端口转发、TCP 反向转发、网络唤醒",
+        "会话内 VPN；把多台设备连成带名字的私有网状网络（如 nas.remohop），可以和 Tailscale 同时用",
+        "远程串口、USB/IP（Linux）、剪贴板双向同步（文本和图片）"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c8017e216545f39f0ab71b3",
+        "original": "https://www.v2ex.com/t/1261344#reply5"
+      },
+      "publishedAt": "2026-12-01T10:26:57.000Z",
+      "discoveredAt": "2026-12-01T13:55:55.562Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "开源生态",
+        "部署/工程",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「RemoHop：开源的点对点远程控制工具，远…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c8017e216545f39f0ab71b3"
+      }
+    },
+    {
+      "id": "a413e8cf1eb1d27ed18741e62",
+      "title": "【独立创造】RemoHop：开源的点对点远程控制工具，远程桌面 / 终端 / 文件 / VPN 一个 Go 程序全包，可自建服务器，不需要账号",
+      "originalTitle": null,
+      "summary": "大家好，这里是 RemoHop 。RemoHop 是一个开源（AGPL-3.0）的点对点远程控制工具，代码在 GitHub ，下载见 官网 ，iOS 版在 App Store ，Android 版 Google Play 同步上架中。 RemoHop 是什么 一个静态链接的 Go 程序 remohop ，同时是命令行客户端、被控机守护进程、汇合服务器（让两台机器找到彼此）、浏览器网关，以及给 AI 代理用的 MCP 服务器。",
+      "content": "大家好，这里是 RemoHop。RemoHop 是一个开源（AGPL-3.0）的点对点远程控制工具，代码在 GitHub，下载见 官网，iOS 版在 App Store，Android 版 Google Play 同步上架中。\n\n一个静态链接的 Go 程序 remohop，同时是命令行客户端、被控机守护进程、汇合服务器（让两台机器找到彼此）、浏览器网关，以及给 AI 代理用的 MCP 服务器。另外有 Windows / macOS / Linux 桌面应用和 iOS / Android 应用。\n\n端到端加密：QUIC 内部是 TLS 1.3，登录时用密码做带认证的密钥交换（CPace），主机密钥首次登录时固定\n\n默认两台机器直连；中继只有在汇合服务器运营者开启、并且直连不通时才用，走的仍是同一条加密会话\n\n没有内置的默认服务器，服务器自己搭（一条 remohop signal）；账号可选，也不授予任何访问权\n\n远程桌面：在浏览器或桌面应用里看和控制屏幕，H.264 / AV1，支持音频、多显示器和录制\n\n持久的交互式 shell 和断开后继续跑的后台任务（Windows 被控端上是 PowerShell）\n\nTCP / UDP 端口转发、TCP 反向转发、网络唤醒\n\n会话内 VPN；把多台设备连成带名字的私有网状网络（如 nas.remohop），可以和 Tailscale 同时用\n\n远程串口、USB/IP（Linux）、剪贴板双向同步（文本和图片）",
+      "paragraphs": [
+        "大家好，这里是 RemoHop。RemoHop 是一个开源（AGPL-3.0）的点对点远程控制工具，代码在 GitHub，下载见 官网，iOS 版在 App Store，Android 版 Google Play 同步上架中。",
+        "一个静态链接的 Go 程序 remohop，同时是命令行客户端、被控机守护进程、汇合服务器（让两台机器找到彼此）、浏览器网关，以及给 AI 代理用的 MCP 服务器。另外有 Windows / macOS / Linux 桌面应用和 iOS / Android 应用。",
+        "端到端加密：QUIC 内部是 TLS 1.3，登录时用密码做带认证的密钥交换（CPace），主机密钥首次登录时固定",
+        "默认两台机器直连；中继只有在汇合服务器运营者开启、并且直连不通时才用，走的仍是同一条加密会话",
+        "没有内置的默认服务器，服务器自己搭（一条 remohop signal）；账号可选，也不授予任何访问权",
+        "远程桌面：在浏览器或桌面应用里看和控制屏幕，H.264 / AV1，支持音频、多显示器和录制",
+        "持久的交互式 shell 和断开后继续跑的后台任务（Windows 被控端上是 PowerShell）",
+        "TCP / UDP 端口转发、TCP 反向转发、网络唤醒",
+        "会话内 VPN；把多台设备连成带名字的私有网状网络（如 nas.remohop），可以和 Tailscale 同时用",
+        "远程串口、USB/IP（Linux）、剪贴板双向同步（文本和图片）"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a413e8cf1eb1d27ed18741e62",
+        "original": "https://www.v2ex.com/t/1261344#reply6"
+      },
+      "publishedAt": "2026-12-01T10:26:57.000Z",
+      "discoveredAt": "2026-12-01T17:25:32.160Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "开源生态",
+        "部署/工程",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「RemoHop：开源的点对点远程控制工具，远…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a413e8cf1eb1d27ed18741e62"
+      }
+    },
+    {
+      "id": "af786c075ccd936e81a21849d",
+      "title": "【独立创造】RemoHop：开源的点对点远程控制工具，远程桌面 / 终端 / 文件 / VPN 一个 Go 程序全包，可自建服务器，不需要账号",
+      "originalTitle": null,
+      "summary": "大家好，这里是 RemoHop 。RemoHop 是一个开源（AGPL-3.0）的点对点远程控制工具，代码在 GitHub ，下载见 官网 ，iOS 版在 App Store ，Android 版 Google Play 同步上架中。 RemoHop 是什么 一个静态链接的 Go 程序 remohop ，同时是命令行客户端、被控机守护进程、汇合服务器（让两台机器找到彼此）、浏览器网关，以及给 AI 代理用的 MCP 服务器。",
+      "content": "大家好，这里是 RemoHop。RemoHop 是一个开源（AGPL-3.0）的点对点远程控制工具，代码在 GitHub，下载见 官网，iOS 版在 App Store，Android 版 Google Play 同步上架中。\n\n一个静态链接的 Go 程序 remohop，同时是命令行客户端、被控机守护进程、汇合服务器（让两台机器找到彼此）、浏览器网关，以及给 AI 代理用的 MCP 服务器。另外有 Windows / macOS / Linux 桌面应用和 iOS / Android 应用。\n\n端到端加密：QUIC 内部是 TLS 1.3，登录时用密码做带认证的密钥交换（CPace），主机密钥首次登录时固定\n\n默认两台机器直连；中继只有在汇合服务器运营者开启、并且直连不通时才用，走的仍是同一条加密会话\n\n没有内置的默认服务器，服务器自己搭（一条 remohop signal）；账号可选，也不授予任何访问权\n\n远程桌面：在浏览器或桌面应用里看和控制屏幕，H.264 / AV1，支持音频、多显示器和录制\n\n持久的交互式 shell 和断开后继续跑的后台任务（Windows 被控端上是 PowerShell）\n\nTCP / UDP 端口转发、TCP 反向转发、网络唤醒\n\n会话内 VPN；把多台设备连成带名字的私有网状网络（如 nas.remohop），可以和 Tailscale 同时用\n\n远程串口、USB/IP（Linux）、剪贴板双向同步（文本和图片）",
+      "paragraphs": [
+        "大家好，这里是 RemoHop。RemoHop 是一个开源（AGPL-3.0）的点对点远程控制工具，代码在 GitHub，下载见 官网，iOS 版在 App Store，Android 版 Google Play 同步上架中。",
+        "一个静态链接的 Go 程序 remohop，同时是命令行客户端、被控机守护进程、汇合服务器（让两台机器找到彼此）、浏览器网关，以及给 AI 代理用的 MCP 服务器。另外有 Windows / macOS / Linux 桌面应用和 iOS / Android 应用。",
+        "端到端加密：QUIC 内部是 TLS 1.3，登录时用密码做带认证的密钥交换（CPace），主机密钥首次登录时固定",
+        "默认两台机器直连；中继只有在汇合服务器运营者开启、并且直连不通时才用，走的仍是同一条加密会话",
+        "没有内置的默认服务器，服务器自己搭（一条 remohop signal）；账号可选，也不授予任何访问权",
+        "远程桌面：在浏览器或桌面应用里看和控制屏幕，H.264 / AV1，支持音频、多显示器和录制",
+        "持久的交互式 shell 和断开后继续跑的后台任务（Windows 被控端上是 PowerShell）",
+        "TCP / UDP 端口转发、TCP 反向转发、网络唤醒",
+        "会话内 VPN；把多台设备连成带名字的私有网状网络（如 nas.remohop），可以和 Tailscale 同时用",
+        "远程串口、USB/IP（Linux）、剪贴板双向同步（文本和图片）"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af786c075ccd936e81a21849d",
+        "original": "https://www.v2ex.com/t/1261344#reply3"
+      },
+      "publishedAt": "2026-12-01T10:26:57.000Z",
+      "discoveredAt": "2026-12-01T11:25:36.760Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "开源生态",
+        "部署/工程",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「RemoHop：开源的点对点远程控制工具，远…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af786c075ccd936e81a21849d"
+      }
+    },
+    {
+      "id": "a089d63b51eb08218ff09c15b",
+      "title": "【独立创造】RemoHop：开源的点对点远程控制工具，远程桌面 / 终端 / 文件 / VPN 一个 Go 程序全包，可自建服务器，不需要账号",
+      "originalTitle": null,
+      "summary": "大家好，这里是 RemoHop 。RemoHop 是一个开源（AGPL-3.0）的点对点远程控制工具，代码在 GitHub ，下载见 官网 ，iOS 版在 App Store ，Android 版 Google Play 同步上架中。 RemoHop 是什么 一个静态链接的 Go 程序 remohop ，同时是命令行客户端、被控机守护进程、汇合服务器（让两台机器找到彼此）、浏览器网关，以及给 AI 代理用的 MCP 服务器。",
+      "content": "大家好，这里是 RemoHop。RemoHop 是一个开源（AGPL-3.0）的点对点远程控制工具，代码在 GitHub，下载见 官网，iOS 版在 App Store，Android 版 Google Play 同步上架中。\n\n一个静态链接的 Go 程序 remohop，同时是命令行客户端、被控机守护进程、汇合服务器（让两台机器找到彼此）、浏览器网关，以及给 AI 代理用的 MCP 服务器。另外有 Windows / macOS / Linux 桌面应用和 iOS / Android 应用。\n\n端到端加密：QUIC 内部是 TLS 1.3，登录时用密码做带认证的密钥交换（CPace），主机密钥首次登录时固定\n\n默认两台机器直连；中继只有在汇合服务器运营者开启、并且直连不通时才用，走的仍是同一条加密会话\n\n没有内置的默认服务器，服务器自己搭（一条 remohop signal）；账号可选，也不授予任何访问权\n\n远程桌面：在浏览器或桌面应用里看和控制屏幕，H.264 / AV1，支持音频、多显示器和录制\n\n持久的交互式 shell 和断开后继续跑的后台任务（Windows 被控端上是 PowerShell）\n\nTCP / UDP 端口转发、TCP 反向转发、网络唤醒\n\n会话内 VPN；把多台设备连成带名字的私有网状网络（如 nas.remohop），可以和 Tailscale 同时用\n\n远程串口、USB/IP（Linux）、剪贴板双向同步（文本和图片）",
+      "paragraphs": [
+        "大家好，这里是 RemoHop。RemoHop 是一个开源（AGPL-3.0）的点对点远程控制工具，代码在 GitHub，下载见 官网，iOS 版在 App Store，Android 版 Google Play 同步上架中。",
+        "一个静态链接的 Go 程序 remohop，同时是命令行客户端、被控机守护进程、汇合服务器（让两台机器找到彼此）、浏览器网关，以及给 AI 代理用的 MCP 服务器。另外有 Windows / macOS / Linux 桌面应用和 iOS / Android 应用。",
+        "端到端加密：QUIC 内部是 TLS 1.3，登录时用密码做带认证的密钥交换（CPace），主机密钥首次登录时固定",
+        "默认两台机器直连；中继只有在汇合服务器运营者开启、并且直连不通时才用，走的仍是同一条加密会话",
+        "没有内置的默认服务器，服务器自己搭（一条 remohop signal）；账号可选，也不授予任何访问权",
+        "远程桌面：在浏览器或桌面应用里看和控制屏幕，H.264 / AV1，支持音频、多显示器和录制",
+        "持久的交互式 shell 和断开后继续跑的后台任务（Windows 被控端上是 PowerShell）",
+        "TCP / UDP 端口转发、TCP 反向转发、网络唤醒",
+        "会话内 VPN；把多台设备连成带名字的私有网状网络（如 nas.remohop），可以和 Tailscale 同时用",
+        "远程串口、USB/IP（Linux）、剪贴板双向同步（文本和图片）"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a089d63b51eb08218ff09c15b",
+        "original": "https://www.v2ex.com/t/1261344#reply1"
+      },
+      "publishedAt": "2026-12-01T10:26:57.000Z",
+      "discoveredAt": "2026-12-01T10:55:23.087Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "开源生态",
+        "部署/工程",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「RemoHop：开源的点对点远程控制工具，远…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a089d63b51eb08218ff09c15b"
+      }
+    },
+    {
+      "id": "a37866fe7d9fd05eff0490c16",
+      "title": "【独立创造】免费无限量收录大家独立开发者的产品，完全免费，做产品、聊产品、分享产品，都在产品派",
+      "originalTitle": null,
+      "summary": "各位 v 友好 花了大半年持续打磨优化的平台，产品派 chanpinpai.com 独立开发者产品分享平台。 我是创作者：想被看见 · 上产品派 我是用户：想找新鲜 · 逛产品派 我们相信，每一个好产品都值得被看见，每一份真实反馈都能让产品变得更好。 在产品派，创作者可以发布产品、记录每一次版本更新、收集早期用户的真实评价；用户可以发现新鲜有趣的新产品、AI 工具与创意项目，用评价和讨论影响它们成长。",
+      "content": "花了大半年持续打磨优化的平台，产品派 chanpinpai.com 独立开发者产品分享平台。\n\n我们相信，每一个好产品都值得被看见，每一份真实反馈都能让产品变得更好。\n\n在产品派，创作者可以发布产品、记录每一次版本更新、收集早期用户的真实评价；用户可以发现新鲜有趣的新产品、AI 工具与创意项目，用评价和讨论影响它们成长。\n\n[发现好产品] 每日上新持续更新，热门榜单基于互动与质量算法实时排名，AI 工具榜聚焦前沿 AI 产品，每周精选由编辑团队深度筛选，科技资讯频道聚合日报、周报与月报，帮你第一时间掌握行业动态。\n\n[发布与成长] 三步发布产品，支持版本更新记录、优惠码发放；投票、抽奖、盲盒等互动玩法让发布不再单向；数据徽章与评价墙可一键嵌入官网，让产品口碑随处可见。\n\n[真实评价社区] 每一条评价都来自真实使用体验，评分体系综合多维反馈；话题社区覆盖产品讨论、行业交流，你也可以关注感兴趣的话题与创作者，构建自己的信息流。\n\n[积分与激励] 签到、发帖、评价、邀请好友均可获得积分，任务中心每日更新；优质内容有机会进入每周精选与月度榜单，获得全站曝光。\n\n[多端同步] 提供 Web、iOS/Android App、鸿蒙 App 与微信小程序客户端，登录状态与内容多端同步，随时随地发现和分享好产品。",
+      "paragraphs": [
+        "花了大半年持续打磨优化的平台，产品派 chanpinpai.com 独立开发者产品分享平台。",
+        "我们相信，每一个好产品都值得被看见，每一份真实反馈都能让产品变得更好。",
+        "在产品派，创作者可以发布产品、记录每一次版本更新、收集早期用户的真实评价；用户可以发现新鲜有趣的新产品、AI 工具与创意项目，用评价和讨论影响它们成长。",
+        "[发现好产品] 每日上新持续更新，热门榜单基于互动与质量算法实时排名，AI 工具榜聚焦前沿 AI 产品，每周精选由编辑团队深度筛选，科技资讯频道聚合日报、周报与月报，帮你第一时间掌握行业动态。",
+        "[发布与成长] 三步发布产品，支持版本更新记录、优惠码发放；投票、抽奖、盲盒等互动玩法让发布不再单向；数据徽章与评价墙可一键嵌入官网，让产品口碑随处可见。",
+        "[真实评价社区] 每一条评价都来自真实使用体验，评分体系综合多维反馈；话题社区覆盖产品讨论、行业交流，你也可以关注感兴趣的话题与创作者，构建自己的信息流。",
+        "[积分与激励] 签到、发帖、评价、邀请好友均可获得积分，任务中心每日更新；优质内容有机会进入每周精选与月度榜单，获得全站曝光。",
+        "[多端同步] 提供 Web、iOS/Android App、鸿蒙 App 与微信小程序客户端，登录状态与内容多端同步，随时随地发现和分享好产品。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a37866fe7d9fd05eff0490c16",
+        "original": "https://www.v2ex.com/t/1261340#reply0"
+      },
+      "publishedAt": "2026-12-01T10:14:27.000Z",
+      "discoveredAt": "2026-12-01T10:25:30.241Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「免费无限量收录大家独立开发者的产品，完全免费…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a37866fe7d9fd05eff0490c16"
+      }
+    },
+    {
+      "id": "a3688b46318adad26af8933df",
+      "title": "【独立创造】免费无限量收录大家独立开发者的产品，完全免费，做产品、聊产品、分享产品，都在产品派",
+      "originalTitle": null,
+      "summary": "各位 v 友好 花了大半年持续打磨优化的平台，产品派 chanpinpai.com 独立开发者产品分享平台。 我是创作者：想被看见 · 上产品派 我是用户：想找新鲜 · 逛产品派 我们相信，每一个好产品都值得被看见，每一份真实反馈都能让产品变得更好。 在产品派，创作者可以发布产品、记录每一次版本更新、收集早期用户的真实评价；用户可以发现新鲜有趣的新产品、AI 工具与创意项目，用评价和讨论影响它们成长。",
+      "content": "花了大半年持续打磨优化的平台，产品派 chanpinpai.com 独立开发者产品分享平台。\n\n我们相信，每一个好产品都值得被看见，每一份真实反馈都能让产品变得更好。\n\n在产品派，创作者可以发布产品、记录每一次版本更新、收集早期用户的真实评价；用户可以发现新鲜有趣的新产品、AI 工具与创意项目，用评价和讨论影响它们成长。\n\n[发现好产品] 每日上新持续更新，热门榜单基于互动与质量算法实时排名，AI 工具榜聚焦前沿 AI 产品，每周精选由编辑团队深度筛选，科技资讯频道聚合日报、周报与月报，帮你第一时间掌握行业动态。\n\n[发布与成长] 三步发布产品，支持版本更新记录、优惠码发放；投票、抽奖、盲盒等互动玩法让发布不再单向；数据徽章与评价墙可一键嵌入官网，让产品口碑随处可见。\n\n[真实评价社区] 每一条评价都来自真实使用体验，评分体系综合多维反馈；话题社区覆盖产品讨论、行业交流，你也可以关注感兴趣的话题与创作者，构建自己的信息流。\n\n[积分与激励] 签到、发帖、评价、邀请好友均可获得积分，任务中心每日更新；优质内容有机会进入每周精选与月度榜单，获得全站曝光。\n\n[多端同步] 提供 Web、iOS/Android App、鸿蒙 App 与微信小程序客户端，登录状态与内容多端同步，随时随地发现和分享好产品。",
+      "paragraphs": [
+        "花了大半年持续打磨优化的平台，产品派 chanpinpai.com 独立开发者产品分享平台。",
+        "我们相信，每一个好产品都值得被看见，每一份真实反馈都能让产品变得更好。",
+        "在产品派，创作者可以发布产品、记录每一次版本更新、收集早期用户的真实评价；用户可以发现新鲜有趣的新产品、AI 工具与创意项目，用评价和讨论影响它们成长。",
+        "[发现好产品] 每日上新持续更新，热门榜单基于互动与质量算法实时排名，AI 工具榜聚焦前沿 AI 产品，每周精选由编辑团队深度筛选，科技资讯频道聚合日报、周报与月报，帮你第一时间掌握行业动态。",
+        "[发布与成长] 三步发布产品，支持版本更新记录、优惠码发放；投票、抽奖、盲盒等互动玩法让发布不再单向；数据徽章与评价墙可一键嵌入官网，让产品口碑随处可见。",
+        "[真实评价社区] 每一条评价都来自真实使用体验，评分体系综合多维反馈；话题社区覆盖产品讨论、行业交流，你也可以关注感兴趣的话题与创作者，构建自己的信息流。",
+        "[积分与激励] 签到、发帖、评价、邀请好友均可获得积分，任务中心每日更新；优质内容有机会进入每周精选与月度榜单，获得全站曝光。",
+        "[多端同步] 提供 Web、iOS/Android App、鸿蒙 App 与微信小程序客户端，登录状态与内容多端同步，随时随地发现和分享好产品。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3688b46318adad26af8933df",
+        "original": "https://www.v2ex.com/t/1261340#reply1"
+      },
+      "publishedAt": "2026-12-01T10:14:27.000Z",
+      "discoveredAt": "2026-12-01T11:25:37.541Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「免费无限量收录大家独立开发者的产品，完全免费…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3688b46318adad26af8933df"
       }
     }
   ]
