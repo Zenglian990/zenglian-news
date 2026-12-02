@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T18:56:23.199Z",
+  "generatedAt": "2026-12-02T15:34:12.002Z",
   "query": {
     "mode": "selected",
     "category": "tech",
@@ -11,171 +11,178 @@
   },
   "items": [
     {
-      "id": "a35486d519d1427f28b79c44a",
-      "title": "【前沿AI】亚马逊发布首款开放重量模型 Ergo，保护企业“废气”",
-      "originalTitle": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "summary": "亚马逊周二宣布推出 Ergo，这是其第一个内部开发的开放权重人工智能模型。 Ergo 是一个拥有 1.1 万亿参数的模型，专为长期任务而设计，使其特别适合与 AI 代理一起使用。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "亚马逊周二宣布推出 Ergo，这是其第一个内部开发的开放权重人工智能模型。 Ergo 是一个拥有 1.1 万亿参数的模型，专为长期任务而设计，使其特别适合与 AI 代理一起使用。\n\n该公司表示，作为一个开放权重模型，Ergo 可以在企业自己的基础设施上下载和运行，或者通过 SGLang 和 vLLM（运行开放权重模型最流行的工具）提供服务。但一开始还不清楚这有多容易。尔格（Ergo）经过优化，可以在亚马逊自主研发的芯片和人工智能系统上运行，这或许并不令人意外。\n\n尽管如此，与亚马逊硬件的紧密结合才是 Ergo 最大的性能主张：当通过 AWS 的 AI 服务 Amazon Bedrock 提供服务并在 AWS 自主研发的 Trainium3 芯片上运行时，Ergo 每秒生成超过 400 个输出令牌。\n\n但还有一种“涡轮模式”，每秒可以输出五倍的令牌：“我们还有涡轮模式，可以实现每秒超过 2,000 个输出令牌——每秒 2,200 个输出令牌。这是一个疯狂的速度，”AWS 芯片副总裁 Ron Diamant 在最近的一次采访中告诉 TechCrunch。",
+      "id": "af3887b9d6331820ca1adbd55",
+      "title": "【本土科技】我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 2 日消息，据央视新闻报道，工业和信息化部 12 月 2 日发布公示，将公开征求《人形机器人伦理设计要求》强制性国家标准制修订计划项目意见。 本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系， 补齐国内人形机器人伦理领域强制标准空白 。 当前人形机器人依托大模型、多模态感知与云边端协同技术快速渗透家庭陪护、养老医疗、儿童看护、公共服务等高频人机贴身交互场景，行业长期缺少统一刚性伦理规范。",
+      "content": "IT之家 12 月 2 日消息，据央视新闻报道，工业和信息化部 12 月 2 日发布公示，将公开征求《人形机器人伦理设计要求》强制性国家标准制修订计划项目意见。\n\n本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内人形机器人伦理领域强制标准空白。\n\n当前人形机器人依托大模型、多模态感知与云边端协同技术快速渗透家庭陪护、养老医疗、儿童看护、公共服务等高频人机贴身交互场景，行业长期缺少统一刚性伦理规范。\n\nIT之家获悉，本次拟制定的标准将围绕人形机器人伦理治理需求，制定覆盖数据隐私、算法、人机交互、社会公平、责任追溯等伦理设计规范，划定研发、生产、运营、监管、回收各方管理框架，规范数据隐私全流程管控，落实知情授权、私密场景自动防护、生物特征加密存储、数据限时清理、报废整机数据不可逆销毁等强制条款，明确人机交互硬性边界，要求开机持续提示机器人身份、限制过度情感陪伴、亲密肢体交互需用户主动确认、配备情感模式一键关闭功能、禁止诱导用户产生情感依赖，要求设备绑定唯一不可篡改编码等。\n\n此外，还同时将公开征求《人形机器人电气安全要求》《人形机器人机械安全要求》等 8 项强制性国家标准制修订计划项目意见。公示时间为 12 月 3 日至 9 日。",
       "paragraphs": [
-        "亚马逊周二宣布推出 Ergo，这是其第一个内部开发的开放权重人工智能模型。 Ergo 是一个拥有 1.1 万亿参数的模型，专为长期任务而设计，使其特别适合与 AI 代理一起使用。",
-        "该公司表示，作为一个开放权重模型，Ergo 可以在企业自己的基础设施上下载和运行，或者通过 SGLang 和 vLLM（运行开放权重模型最流行的工具）提供服务。但一开始还不清楚这有多容易。尔格（Ergo）经过优化，可以在亚马逊自主研发的芯片和人工智能系统上运行，这或许并不令人意外。",
-        "尽管如此，与亚马逊硬件的紧密结合才是 Ergo 最大的性能主张：当通过 AWS 的 AI 服务 Amazon Bedrock 提供服务并在 AWS 自主研发的 Trainium3 芯片上运行时，Ergo 每秒生成超过 400 个输出令牌。",
-        "但还有一种“涡轮模式”，每秒可以输出五倍的令牌：“我们还有涡轮模式，可以实现每秒超过 2,000 个输出令牌——每秒 2,200 个输出令牌。这是一个疯狂的速度，”AWS 芯片副总裁 Ron Diamant 在最近的一次采访中告诉 TechCrunch。"
+        "IT之家 12 月 2 日消息，据央视新闻报道，工业和信息化部 12 月 2 日发布公示，将公开征求《人形机器人伦理设计要求》强制性国家标准制修订计划项目意见。",
+        "本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内人形机器人伦理领域强制标准空白。",
+        "当前人形机器人依托大模型、多模态感知与云边端协同技术快速渗透家庭陪护、养老医疗、儿童看护、公共服务等高频人机贴身交互场景，行业长期缺少统一刚性伦理规范。",
+        "IT之家获悉，本次拟制定的标准将围绕人形机器人伦理治理需求，制定覆盖数据隐私、算法、人机交互、社会公平、责任追溯等伦理设计规范，划定研发、生产、运营、监管、回收各方管理框架，规范数据隐私全流程管控，落实知情授权、私密场景自动防护、生物特征加密存储、数据限时清理、报废整机数据不可逆销毁等强制条款，明确人机交互硬性边界，要求开机持续提示机器人身份、限制过度情感陪伴、亲密肢体交互需用户主动确认、配备情感模式一键关闭功能、禁止诱导用户产生情感依赖，要求设备绑定唯一不可篡改编码等。",
+        "此外，还同时将公开征求《人形机器人电气安全要求》《人形机器人机械安全要求》等 8 项强制性国家标准制修订计划项目意见。公示时间为 12 月 3 日至 9 日。"
       ],
-      "originalContent": "Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model. Ergo is a 1.1 trillion-parameter model specifically designed for long-horizon tasks, making it particularly suited for use with AI agents.\n\nAs an open-weight model, Ergo can be downloaded and run on an enterprise’s own infrastructure or served via SGLang and vLLM, the most popular tools for running open-weight models, the company said. But it’s a little unclear how easy that will be to do at first. Ergo has, perhaps unsurprisingly, been optimized to run on Amazon’s homegrown chips and AI systems.\n\nStill, that tight coupling with Amazon’s hardware is where Ergo’s biggest performance claims live: Ergo generates more than 400 output tokens per second when served up through AWS’s AI service, Amazon Bedrock, and run on AWS’s homegrown Trainium3 chip.\n\nBut there’s also a “turbo mode” that can crank out five times as many tokens per second: “We also have turbo mode that achieves more than a 2,000 output tokens per second — 2,200 output tokens per second. That’s an insane speed,” AWS chips vice president Ron Diamant told TechCrunch in a recent interview.\n\nErgo is intended to offer a faster option for agentic tasks, or a lower cost-per-task option, depending on the mode chosen, to the proprietary reasoning models also served on Amazon’s cloud such as Anthropic’s Claude and OpenAI’s GPT.\n\n“There are cases where we like using Claude, and again, there are cases where the time per task and cost per task are the main objective for us to to optimize for, and then then we use our Ergo,” Diamant said about the use of AI models within Amazon’s own engineering teams.\n\nErgo is already geared for coding tasks, but as an open-weight model, it can be trained by enterprises for other long-horizon tasks of their choosing.\n\nMore importantly, Amazon designed its first open-weight model to address the need for a U.S.-made model that allows enterprises to protect their prompts and data, otherwise known as “context exhaust.”\n\nInterestingly, enterprises were first warned not to trust proprietary model makers with their prompts and data last summer by Amazon’s arch cloud rival, Microsoft CEO Satya Nadella. Microsoft is also building its own models on its own hardware. It, like AWS, advocates for enterprise customers to separate their use of model from their choice of harnesses, authentication and security systems, and other scaffolding required to use AI.\n\nThe accusation is that model makers can’t be fully trusted not to take context exhaust and use it for their own gain, with potential uses ranging from building competing products to sharing a company’s ideas with other model users.",
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af3887b9d6331820ca1adbd55",
+        "original": "https://www.ithome.com/1/036/037.htm"
+      },
+      "publishedAt": "2026-12-02T15:02:44.000Z",
+      "discoveredAt": "2026-12-02T15:33:30.661Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "多模态",
+        "具身智能",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "前沿模型演进：评估「我国拟制定标准规范人形机器人伦理设计要求：开…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af3887b9d6331820ca1adbd55"
+      }
+    },
+    {
+      "id": "a4f1b582846dce2eb42c9375b",
+      "title": "【本土科技】OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，ChatGPT 移动端将新增专属入口",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 2 日消息，据外媒 CNET 今天报道， OpenAI 正在向 ChatGPT Plus 订阅用户 、 企业版用户及欧洲地区用户开放 Dots 智能体 ，未来 ChatGPT 移动版应用将迎来重新设计，让用户能更方便地访问 Dots。 OpenAI 于今年 9 月的 DevDay 开发者大会上首次推出 Dots。该产品基于 GPT-6 Astra 期间模型，是一款可以主动、独立完成任务的智能体，无需人工持续监督。",
+      "content": "IT之家 12 月 2 日消息，据外媒 CNET 今天报道，OpenAI 正在向 ChatGPT Plus 订阅用户、企业版用户及欧洲地区用户开放 Dots 智能体，未来 ChatGPT 移动版应用将迎来重新设计，让用户能更方便地访问 Dots。\n\nOpenAI 于今年 9 月的 DevDay 开发者大会上首次推出 Dots。该产品基于 GPT-6 Astra 期间模型，是一款可以主动、独立完成任务的智能体，无需人工持续监督。\n\n后来，OpenAI 为 Dots 增加了更多能力，例如可以使用 Apple CarPlay 发送短信、拨打电话。美国符合条件的 Plus 和 Pro 订阅用户，还可以通过 ChatGPT Wallet 授权智能体进行购买。\n\n同时，重新设计的 ChatGPT 移动版应用将把 Dots 放在更加显眼的位置。新版应用底部导航栏新增了 Dots 标签页，方便用户直接与智能体交流，同时还提供全新的活动视图，让用户能够监控智能体的运行情况。\n\nOpenAI 表示，未来计划为每个 Dots 智能体分配独立的电子邮件地址，并允许用户直接将其加入线上工作会议。",
+      "paragraphs": [
+        "IT之家 12 月 2 日消息，据外媒 CNET 今天报道，OpenAI 正在向 ChatGPT Plus 订阅用户、企业版用户及欧洲地区用户开放 Dots 智能体，未来 ChatGPT 移动版应用将迎来重新设计，让用户能更方便地访问 Dots。",
+        "OpenAI 于今年 9 月的 DevDay 开发者大会上首次推出 Dots。该产品基于 GPT-6 Astra 期间模型，是一款可以主动、独立完成任务的智能体，无需人工持续监督。",
+        "后来，OpenAI 为 Dots 增加了更多能力，例如可以使用 Apple CarPlay 发送短信、拨打电话。美国符合条件的 Plus 和 Pro 订阅用户，还可以通过 ChatGPT Wallet 授权智能体进行购买。",
+        "同时，重新设计的 ChatGPT 移动版应用将把 Dots 放在更加显眼的位置。新版应用底部导航栏新增了 Dots 标签页，方便用户直接与智能体交流，同时还提供全新的活动视图，让用户能够监控智能体的运行情况。",
+        "OpenAI 表示，未来计划为每个 Dots 智能体分配独立的电子邮件地址，并允许用户直接将其加入线上工作会议。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4f1b582846dce2eb42c9375b",
+        "original": "https://www.ithome.com/1/036/035.htm"
+      },
+      "publishedAt": "2026-12-02T14:59:52.000Z",
+      "discoveredAt": "2026-12-02T15:33:30.946Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "Agent",
+        "编码",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「OpenAI 向更多 ChatGPT 用户开…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4f1b582846dce2eb42c9375b"
+      }
+    },
+    {
+      "id": "a9ab1cdfd119129a3b0291c6a",
+      "title": "【前沿AI】OpenAI 向 ChatGPT Plus 推出 Dots 代理",
+      "originalTitle": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "summary": "该公司表示，欧洲经济区 (EEA)、英国和瑞士的用户也将能够使用 Dots。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "该公司表示，欧洲经济区 (EEA)、英国和瑞士的用户也将能够使用 Dots。\n\nDots 有自己的虚拟计算机，可以通过它获取和执行任务。助手使用您之前与 ChatGPT 和 Codex 对话的上下文来记住您的偏好。\n\n该代理可以使用超过 10,000 个插件，包括 Slack、Google Drive、Gmail、OpenTable、Figma、Atlassian 和 Instacart，甚至可以使用这些服务中的数据。例如，Dots 可以为您预订餐桌、订购杂货或代表您起草有关特定主题的电子邮件。它还可以监控页面或帐户以标记更新；时间表的变化；收集客户反馈，或观察价格下降。\n\n该公司表示，Dots 很快就会拥有自己的电子邮件地址，这样他们就可以做一些事情，比如管理对话线程中的日程安排、阅读用户转发的电子邮件，或者参加会议并主动回答问题。",
+      "paragraphs": [
+        "该公司表示，欧洲经济区 (EEA)、英国和瑞士的用户也将能够使用 Dots。",
+        "Dots 有自己的虚拟计算机，可以通过它获取和执行任务。助手使用您之前与 ChatGPT 和 Codex 对话的上下文来记住您的偏好。",
+        "该代理可以使用超过 10,000 个插件，包括 Slack、Google Drive、Gmail、OpenTable、Figma、Atlassian 和 Instacart，甚至可以使用这些服务中的数据。例如，Dots 可以为您预订餐桌、订购杂货或代表您起草有关特定主题的电子邮件。它还可以监控页面或帐户以标记更新；时间表的变化；收集客户反馈，或观察价格下降。",
+        "该公司表示，Dots 很快就会拥有自己的电子邮件地址，这样他们就可以做一些事情，比如管理对话线程中的日程安排、阅读用户转发的电子邮件，或者参加会议并主动回答问题。"
+      ],
+      "originalContent": "Users in the European Economic Area (EEA), the UK, and Switzerland will also be able to use Dots, the company said.\n\nDots has its own virtual computer through which it can fetch and execute tasks. The assistant uses context from your previous conversations with ChatGPT and Codex to remember your preferences.\n\nThe agent can use more than 10,000 plugins, including Slack, Google Drive, Gmail, OpenTable, Figma, Atlassian and Instacart, and can even use data from those services. For instance, Dots can book a table for you, order groceries or draft an email on your behalf on a specific topic. It can also monitor pages or accounts to flag updates; changes in schedules; collect customer feedback, or watch for price drops.\n\nThe company said Dots will soon have their own email addresses so they can do stuff like managing schedules in a conversation thread, read emails that users forward, or join meetings and answer questions proactively.\n\nNotably, ChatGPT already has a meeting recording feature, but OpenAI wants to offer live assistance with Dots in meetings instead of simply providing summaries and post-conversational insights.\n\nOpenAI is also rolling out a new ChatGPT experience on mobile, which was under testing, with a new tab for Dots, and the ability to pin a function to the tab bar.\n\nWe’re also working on a new mobile experience for ChatGPT! It’s easier to get to your favorite features and discover what you can do in ChatGPT. We’re starting with Pro users who have a dot or are eligible to create one. Your dot gets its own tab, and you can pin Codex,… https://t.co/hdCXKT7GCf pic.twitter.com/F3JNQtTYVf\n\nOpenAI is still keeping the ability to text Dots limited to some Pro users in the U.S., Canada, and Mexico.\n\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.\n\nIvan covers global consumer tech developments at TechCrunch. He is based out of India and has previously worked at publications including Huffington Post and The Next Web.",
       "source": {
         "name": "TechCrunch·硅谷AI"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a35486d519d1427f28b79c44a",
-        "original": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9ab1cdfd119129a3b0291c6a",
+        "original": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
       },
-      "publishedAt": "2026-12-01T17:45:00.000Z",
-      "discoveredAt": "2026-12-01T17:55:18.045Z",
+      "publishedAt": "2026-12-02T14:35:00.000Z",
+      "discoveredAt": "2026-12-02T14:39:25.073Z",
       "category": "tech",
       "tags": [
         "硬核科技",
         "产品更新",
         "模型发布",
         "Agent",
-        "开源生态",
         "现象/趋势"
       ],
       "score": 98,
       "selected": true,
-      "reason": "开源工程价值：「亚马逊发布首款开放重量模型 Ergo，保护企…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "前沿模型演进：评估「OpenAI 向 ChatGPT Plus …」在模型能力边界、推理成本与应用生态上的突破。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a35486d519d1427f28b79c44a"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9ab1cdfd119129a3b0291c6a"
       }
     },
     {
-      "id": "a449dbabef31adb8e4ca80afa",
-      "title": "【前沿AI】美国法官告诫“几乎完全依赖”法庭上实时人工智能使用的律师",
-      "originalTitle": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-      "summary": "美国地区法官 Nancy Rosenstengel “认为不言而喻”，律师在法庭上提出论点时不应积极使用人工智能。事实证明她错了。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "美国地区法官 Nancy Rosenstengel “认为不言而喻”，律师在法庭上提出论点时不应积极使用人工智能。事实证明她错了。\n\n在伊利诺伊州南区联邦法院关于工作场所残疾纠纷的听证会上，罗森斯坦格尔注意到，几乎每次她向原告律师汤姆·阿普尔怀特提问时，他都会在手机中输入一些内容，等待回复，然后从屏幕上读一些内容。\n\n当法官询问他的这种行为时，他承认使用了人工智能。她敦促他亲自为案件辩护，而不是依赖人工智能生成的回应。\n\n“令人惊讶的是，原告的律师似乎在听证会期间继续使用人工智能来回答问题，”罗森斯坦格尔在一份法庭文件中写道。",
-      "paragraphs": [
-        "美国地区法官 Nancy Rosenstengel “认为不言而喻”，律师在法庭上提出论点时不应积极使用人工智能。事实证明她错了。",
-        "在伊利诺伊州南区联邦法院关于工作场所残疾纠纷的听证会上，罗森斯坦格尔注意到，几乎每次她向原告律师汤姆·阿普尔怀特提问时，他都会在手机中输入一些内容，等待回复，然后从屏幕上读一些内容。",
-        "当法官询问他的这种行为时，他承认使用了人工智能。她敦促他亲自为案件辩护，而不是依赖人工智能生成的回应。",
-        "“令人惊讶的是，原告的律师似乎在听证会期间继续使用人工智能来回答问题，”罗森斯坦格尔在一份法庭文件中写道。"
-      ],
-      "originalContent": "U.S. District Judge Nancy Rosenstengel “thought [it] went without saying” that attorneys should not actively use AI while presenting an argument in court. She was proven wrong.\n\nAt a hearing in Illinois’s Southern District federal court about a workplace disability dispute, Rosenstengel noticed that almost every time she asked the plaintiff’s lawyer Tom Applewhite a question, he would type something into his phone, wait for a response, and then read something off of his screen.\n\nHe admitted to using AI when the judge asked him about this behavior. She pushed him to argue the case himself, instead of relying on AI-generated responses.\n\n“Stunningly, Plaintiff’s counsel seemed to continue using AI to answer questions for the duration of the hearing,” Rosenstengel wrote in a court filing.\n\nAccording to the filing, the lawyer responded: “What I will say, Judge, is that I very carefully prepared even through last night to make it so my system, which does use AI to pull from my records, is accurate, but that’s part of the preparation that I’ve had, because […] that’s the way I’ve prepared to address you today, Judge.”\n\nApplewhite represented the plaintiff Darren Huffman, who sued his former employer U.S. Steel over its alleged failure to accommodate his disability, as well as alleged retaliation for filing suit.\n\nIn a later interview with Reuters, Applewhite explained that he was using an AI trained on a decade of case records, which was not connected to the internet. He said that he sees AI as a tool to level the playing field in workplace disputes, since an employee may be challenging a more resourced employer.\n\n“In its discretion (and, frankly, bewilderment), the Court did not address the issue again during the hearing. But the Court’s concerns remain,” Rosenstengel wrote. “Contrary to some of his statements at the hearing, Plaintiff’s counsel was not using AI merely to expedite his search through the record; he was almost entirely dependent on it to address the court.”\n\nThe Illinois Supreme Court does not require the disclosure of AI use, but expects that any AI-generated materials will be thoroughly reviewed and checked for accuracy before they are submitted to court.\n\nAccording to analysis by Thomson Reuters Westlaw, citations of non-existent legal cases — likely due to AI hallucination — have remained pervasive in courts, especially among litigants who represent themselves. The legal research platform found 22 different cases that cited non-existent cases between June 30 and August 1, 2025.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a449dbabef31adb8e4ca80afa",
-        "original": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
-      },
-      "publishedAt": "2026-12-01T17:15:52.000Z",
-      "discoveredAt": "2026-12-01T17:25:19.170Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "TechCrunch精选研判：聚焦「美国法官告诫“几乎完全依赖”法庭上实时人工智…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a449dbabef31adb8e4ca80afa"
-      }
-    },
-    {
-      "id": "ab89344b9a8af4b45fa18952a",
-      "title": "【OpenAI官宣】OpenAI 和 AWS 在 re:Invent 上扩大合作伙伴关系",
-      "originalTitle": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "今天，我们正在扩大与 AWS 的合作，帮助企业加强网络防御，并通过 Amazon Bedrock 上的网络模型、合格客户的积分以及联合工程支持将 AI 投入生产。在 Bedrock 上运行不到 6 个月的时间里，OpenAI 模型的增长速度比任何其他提供商都快。（来源：OpenAI·官方一手）",
-      "content": "今天，我们正在扩大与 AWS 的合作，帮助企业加强网络防御，并通过 Amazon Bedrock 上的网络模型、合格客户的积分以及联合工程支持将 AI 投入生产。在 Bedrock 上运行不到 6 个月的时间里，OpenAI 模型的增长速度比任何其他提供商都快。\n\n上个月，我们让公司可以更轻松地通过 AWS Marketplace 购买 ChatGPT Enterprise。这是我们与 AWS 更广泛合作的一部分：帮助客户将 OpenAI 在他们已经信任的环境中运行。开发人员可以使用 Astra 和我们的其他前沿模型进行构建，并在 Amazon Bedrock 上使用 Codex。 Amazon Bedrock Managed Agents for OpenAI 现已推出公共预览版，可帮助团队构建能够长期维护上下文的代理\n\n符合条件的 AWS 客户现在可以通过 Daybreak Red 访问 GPT-6 Cyber​​，通过 Daybreak Blue 访问 GPT-6 Sol 和 GPT-6 Luna，以查找应用程序中可利用的缺陷并测试其防御。 GPT‑6.2 Cyber​​ 即将登陆 Bedrock，在网络任务上具有更强大的性能和更高效的代币使用。\n\n例如，摩根大通正在将 OpenAI Cyber​​ 模型应用到 Amazon Bedrock 上，以进行红队和渗透测试。该银行的安全团队旨在更快地从发现潜在弱点转向评估响应。团队决定进行哪些更改。",
-      "paragraphs": [
-        "今天，我们正在扩大与 AWS 的合作，帮助企业加强网络防御，并通过 Amazon Bedrock 上的网络模型、合格客户的积分以及联合工程支持将 AI 投入生产。在 Bedrock 上运行不到 6 个月的时间里，OpenAI 模型的增长速度比任何其他提供商都快。",
-        "上个月，我们让公司可以更轻松地通过 AWS Marketplace 购买 ChatGPT Enterprise。这是我们与 AWS 更广泛合作的一部分：帮助客户将 OpenAI 在他们已经信任的环境中运行。开发人员可以使用 Astra 和我们的其他前沿模型进行构建，并在 Amazon Bedrock 上使用 Codex。 Amazon Bedrock Managed Agents for OpenAI 现已推出公共预览版，可帮助团队构建能够长期维护上下文的代理",
-        "符合条件的 AWS 客户现在可以通过 Daybreak Red 访问 GPT-6 Cyber​​，通过 Daybreak Blue 访问 GPT-6 Sol 和 GPT-6 Luna，以查找应用程序中可利用的缺陷并测试其防御。 GPT‑6.2 Cyber​​ 即将登陆 Bedrock，在网络任务上具有更强大的性能和更高效的代币使用。",
-        "例如，摩根大通正在将 OpenAI Cyber​​ 模型应用到 Amazon Bedrock 上，以进行红队和渗透测试。该银行的安全团队旨在更快地从发现潜在弱点转向评估响应。团队决定进行哪些更改。"
-      ],
-      "originalContent": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support. In less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider.\n\nLast month, we made it easier for companies to buy ChatGPT Enterprise through AWS Marketplace. This is part of our broader partnership with AWS: helping customers put OpenAI to work in the environments they already trust. Developers can build with Astra and our other frontier models, and use Codex on Amazon Bedrock. Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks. AWS engineering teams are using Codex to build internal tools and keep code changes moving through review.\n\nEligible AWS customers can now access GPT‑6 Cyber through Daybreak Red and GPT‑6 Sol and GPT‑6 Luna through Daybreak Blue to find exploitable flaws in their applications and test their defenses. GPT‑6.2 Cyber is coming soon to Bedrock, with stronger performance on cyber tasks and more efficient token use.\n\nFor example, JPMorgan Chase is putting OpenAI Cyber models to work on Amazon Bedrock for red teaming and penetration testing. The bank’s security team aims to move faster from spotting a potential weakness to evaluating a response. The team decides what changes to make.\n\nWe will also connect AWS Continuum for code vulnerabilities with Daybreak to help teams decide which vulnerabilities need attention first and test fixes before they ship. A flaw in a public-facing service with access to customer records may warrant an immediate fix. That same flaw may be unreachable in an isolated test environment. AWS Continuum uses evidence from the customer’s AWS environment, including network paths and access permissions, to validate which vulnerabilities are exploitable before prioritizing them. This helps security teams decide when a risk justifies interrupting planned engineering work.\n\nDevelopers with AWS Continuum access can bring a finding and the evidence behind it into Codex through Daybreak. When Continuum proposes a patch, the developer can adapt it to the affected code and test whether it closes the vulnerability while preserving the behavior customers rely on. Before deciding whether to merge, the developer can see both why the fix matters and what the tests showed.\n\nEnterprise customers have asked us to work with AWS to bring their AI projects into production. We’re introducing a joint engineering program to help them do that. AWS and OpenAI are the first cloud provider and AI lab to jointly staff and deliver forward deployed engineering inside the customer’s own environment, helping enterprises put AI into production and drive measurable business results. FDEs from AWS, OpenAI, and OpenAI Deployment Company will work alongside customers to tackle high-value business problems in their own AWS environments, with their data, systems, and controls.",
-      "source": {
-        "name": "OpenAI·官方一手"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab89344b9a8af4b45fa18952a",
-        "original": "https://openai.com/index/openai-aws-reinvent-2026"
-      },
-      "publishedAt": "2026-12-01T16:30:00.000Z",
-      "discoveredAt": "2026-12-01T16:55:23.251Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "基本面研判：从「OpenAI 和 AWS 在 re:Inve…」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab89344b9a8af4b45fa18952a"
-      }
-    },
-    {
-      "id": "a7d97736ce925a03610379ae1",
-      "title": "【前沿AI】随着搜索流量枯竭，谷歌为出版商扩展了工具",
-      "originalTitle": "Google expands its tools for publishers as search traffic dries up",
-      "summary": "今年夏天早些时候，谷歌为在线出版商提供了一种新的方式来应对人工智能驱动的流量损失，推出了一项名为“首选来源”的功能，让人们可以在搜索、发现和谷歌新闻中更突出地看到他们最喜欢的新闻媒体和出版商。周二，该公司表示正在扩大这一个性化选项并将其重命名为“收藏夹”。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "今年夏天早些时候，谷歌为在线出版商提供了一种新的方式来应对人工智能驱动的流量损失，推出了一项名为“首选来源”的功能，让人们可以在搜索、发现和谷歌新闻中更突出地看到他们最喜欢的新闻媒体和出版商。周二，该公司表示正在扩大这一个性化选项并将其重命名为“收藏夹”。\n\n谷歌还正在向全球受众扩展其搜索配置文件（这是出版商展示其作品的一种方式），并在出版商的 Search Console 帐户中推出新的分析功能，以便他们可以看到来自人工智能搜索功能等的点击。\n\n这些变化是在人工智能时代网络的运作方式以及人们在线搜索信息的方式发生剧变之后发生的。随着越来越多用户的问题通过人工智能概述和人工智能模式等人工智能功能直接在谷歌平台上得到解答，出版商一直在损失大量流量。该公司最新财报显示，这个问题甚至影响到了谷歌的盈利；谷歌报告称人工智能搜索比传统搜索赚的钱更少\n\n谷歌针对这一问题的解决方案之一是允许网络搜索者指定他们喜欢阅读的新闻媒体和网络出版商，因此，如果他们真的愿意点击链接而不仅仅是阅读人工智能的答案，那么他们至少会访问他们关心的网站。",
-      "paragraphs": [
-        "今年夏天早些时候，谷歌为在线出版商提供了一种新的方式来应对人工智能驱动的流量损失，推出了一项名为“首选来源”的功能，让人们可以在搜索、发现和谷歌新闻中更突出地看到他们最喜欢的新闻媒体和出版商。周二，该公司表示正在扩大这一个性化选项并将其重命名为“收藏夹”。",
-        "谷歌还正在向全球受众扩展其搜索配置文件（这是出版商展示其作品的一种方式），并在出版商的 Search Console 帐户中推出新的分析功能，以便他们可以看到来自人工智能搜索功能等的点击。",
-        "这些变化是在人工智能时代网络的运作方式以及人们在线搜索信息的方式发生剧变之后发生的。随着越来越多用户的问题通过人工智能概述和人工智能模式等人工智能功能直接在谷歌平台上得到解答，出版商一直在损失大量流量。该公司最新财报显示，这个问题甚至影响到了谷歌的盈利；谷歌报告称人工智能搜索比传统搜索赚的钱更少",
-        "谷歌针对这一问题的解决方案之一是允许网络搜索者指定他们喜欢阅读的新闻媒体和网络出版商，因此，如果他们真的愿意点击链接而不仅仅是阅读人工智能的答案，那么他们至少会访问他们关心的网站。"
-      ],
-      "originalContent": "Earlier this summer, Google gave online publishers what it hoped would be a new way to fight AI-driven traffic losses, with the launch of a feature called “Preferred Sources” that allows people to see their favorite news outlets and publishers more prominently featured across Search, Discover, and Google News. On Tuesday, the company said it’s expanding this personalization option and renaming it “Favorites.”\n\nGoogle is also expanding its search profiles — a way for publishers to showcase their work — to global audiences, and is rolling out new analytics in publishers’ Search Console accounts so they can see clicks from AI Search features and more.\n\nThe changes follow an upheaval in how the web works and the way people search for information online in the AI era. Publishers have been losing significant traffic, as more users’ questions are answered directly on Google’s platform through its AI features, like AI Overviews and AI Mode. The problem is even affecting Google’s bottom line, the company’s latest earnings revealed; Google reported that AI Search makes it less money than traditional search—a problem it’s “fixing” by increasing the ad load.\n\nOne of Google’s solutions to this debacle was to allow web searchers to designate which news outlets and web publishers they preferred to read, so if they actually bothered to click through on a link instead of just reading AI’s answer, they’d at least be visiting a site they cared about.\n\nNow, the company says it’s rebranding this “Preferred Sources” feature as “Favorites” and bringing it to more places across Google. This renewed effort will combine those sources with publishers people have “followed” in Google Discover. That means they’ll now see their favorite sources across Search (and its AI features, AI Overviews and AI Mode), Discover, News, Top Stories, and more.\n\nThe idea is that simplifying the experience will allow Google to better personalize its services to cater to users’ tastes in news and media.\n\nGoogle touts that the feature’s usage has grown more than sevenfold this year and that people are twice as likely to click through to a site when they’ve designated it as a preferred source. Publishers, however, have not seen the benefit — their traffic is still falling. Axios reported in July that Google Search traffic to publishers was down 34% over the past year. By October, that number was 40.2%. Another report, “The Future of Publishing 2026,” based on survey data, found that 73% of publishers had seen Google traffic fall over the past year.\n\nWith another change, Google is attempting to quantify the traffic publishers do receive from its AI features.\n\nThe company says that, starting today, publishers will be able to see clicks and click-through rates from Google Search AI features, including AI Overviews and AI Mode, alongside impressions. Search Console will also offer other data, like Query Groups, which will show publishers the broader topics people are searching for when their sites appear in AI Search results. Plus, publishers will be able to see AI impression shares for these groups and track the performance of their social and video content in AI Search.\n\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7d97736ce925a03610379ae1",
-        "original": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
-      },
-      "publishedAt": "2026-12-01T16:01:24.000Z",
-      "discoveredAt": "2026-12-01T16:25:25.419Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "TechCrunch精选研判：聚焦「随着搜索流量枯竭，谷歌为出版商扩展了工具」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7d97736ce925a03610379ae1"
-      }
-    },
-    {
-      "id": "abeb5820f3703dce321eb393d",
-      "title": "【国内财经】首届超级智能体大赛（中国·广州）各奖项揭晓",
+      "id": "a54dc522c08e92532fdb49f30",
+      "title": "【本土科技】Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
       "originalTitle": null,
-      "summary": "中新网广州12月1日电 (记者 程景伟)“广新杯·首届超级智能体大赛(中国·广州)”产业对接大会12月1日在广州知识城国际会展中心举行。会上，大赛各奖项揭晓，“图纸译解者·行业智脑——AI+智能建造认知智能体项目”摘得冠军。",
-      "content": "中新网广州12月1日电 (记者 程景伟)“广新杯·首届超级智能体大赛(中国·广州)”产业对接大会12月1日在广州知识城国际会展中心举行。会上，大赛各奖项揭晓，“图纸译解者·行业智脑——AI+智能建造认知智能体项目”摘得冠军。\n\n大赛由广州市人工智能产业发展办公室、广东省广新控股集团有限公司共同主办，自今年6月启幕，吸引全国各地(含香港团队)300余支队伍参与。\n\n“这次大赛以‘可运行、可追溯、可检验’为标准，恰恰抓住了要害——智能体的价值不在于回答得多漂亮，而在于能否在真实业务流程里跑通、能否被追溯与检验。”大赛评委代表、华为人工智能行业解决方案高级总监周凡珂说，参赛团队拿出的不是泛泛的通用助手，而是扎进医疗、教育、制造、城市治理等具体业务流程里的垂直智能体。\n\n冠军项目中，城市里的历史设计图纸可转化为直接施工的工程数据资产，精准切中工程建造数字化的关键痛点。\n\n同期颁出的5项“最具价值奖”，则勾勒出智能体向多元高价值场景渗透的图景，这些获奖项目在智能终端、商业营销、法律政务、个人办公与生命科学研发等领域展现出了实用价值。\n\n获得“最佳单项奖”的4个项目，从空间模态编码生成3D空间数据、打通从原始数据到论文图表的科研绘图全流程，再到实现楼宇数据采集、诊断与报告，以及推动高质量腹膜透析管理向基层普及，凸显出不同维度的创新亮点。\n\n纵览获奖项目，多智能体分工协作已成为显著趋势，智能体正从单一对话交互走向任务拆解、工具调用与业务闭环执行，在真实行业流程中发挥实际效能。\n\n当天，技术与产业的“双向奔赴”接连上演。依托“广新AI加速营”，20支队伍进行封闭式实战开发，最终有12个项目达成合作意向。\n\n当天，“广智能”2.0公共服务平台与广州市粤港澳大湾区人工智能应用赋能中心双双上线发布。前者作为数字化公共服务底座，汇聚项目与资源；后者则打通线下实体转化通道，合力推动AI应用实现从“无到有”向“从有到用”跨越。(完)\n\n“中餐”申遗成功！我国第46个列入联合国教科文组织非遗名录名册的项目来了！",
+      "summary": "IT之家 12 月 2 日消息，亚马逊 AWS 今天宣布，Amazon Bedrock 现已联合 Anthropic 推出 Claude Managed Agents 全托管服务，用户可在信任的 AWS 环境中运行 Claude 智能体。 IT之家了解到， 开发者可借助这项服务构建长期运行的自主 Claude 智能体 ，让它们自主规划任务、编写和运行代码、调用工具，并处理耗时较长的多步骤任务。",
+      "content": "IT之家 12 月 2 日消息，亚马逊 AWS 今天宣布，Amazon Bedrock 现已联合 Anthropic 推出 Claude Managed Agents 全托管服务，用户可在信任的 AWS 环境中运行 Claude 智能体。\n\nIT之家了解到，开发者可借助这项服务构建长期运行的自主 Claude 智能体，让它们自主规划任务、编写和运行代码、调用工具，并处理耗时较长的多步骤任务。智能体的输入和输出数据均保留在 AWS 环境中，访问权限则由用户现有的 AWS 身份认证和权限管理体系控制。\n\n通过 Claude Managed Agents，企业可以自动化处理多种工作，例如改造旧有系统、管理安全事件、开展研究实验以及收集审计证据，同时继续沿用现有的安全控制机制。\n\nClaude Managed Agents for Amazon Bedrock 目前已在 14 个 AWS 区域提供服务，覆盖北美、南美、欧洲和亚太地区。\n\nClaude Managed Agents 本身无需额外付费，用户只需为智能体实际使用的 Claude 模型和 AWS 资源付费。",
       "paragraphs": [
-        "中新网广州12月1日电 (记者 程景伟)“广新杯·首届超级智能体大赛(中国·广州)”产业对接大会12月1日在广州知识城国际会展中心举行。会上，大赛各奖项揭晓，“图纸译解者·行业智脑——AI+智能建造认知智能体项目”摘得冠军。",
-        "大赛由广州市人工智能产业发展办公室、广东省广新控股集团有限公司共同主办，自今年6月启幕，吸引全国各地(含香港团队)300余支队伍参与。",
-        "“这次大赛以‘可运行、可追溯、可检验’为标准，恰恰抓住了要害——智能体的价值不在于回答得多漂亮，而在于能否在真实业务流程里跑通、能否被追溯与检验。”大赛评委代表、华为人工智能行业解决方案高级总监周凡珂说，参赛团队拿出的不是泛泛的通用助手，而是扎进医疗、教育、制造、城市治理等具体业务流程里的垂直智能体。",
-        "冠军项目中，城市里的历史设计图纸可转化为直接施工的工程数据资产，精准切中工程建造数字化的关键痛点。",
-        "同期颁出的5项“最具价值奖”，则勾勒出智能体向多元高价值场景渗透的图景，这些获奖项目在智能终端、商业营销、法律政务、个人办公与生命科学研发等领域展现出了实用价值。",
-        "获得“最佳单项奖”的4个项目，从空间模态编码生成3D空间数据、打通从原始数据到论文图表的科研绘图全流程，再到实现楼宇数据采集、诊断与报告，以及推动高质量腹膜透析管理向基层普及，凸显出不同维度的创新亮点。",
-        "纵览获奖项目，多智能体分工协作已成为显著趋势，智能体正从单一对话交互走向任务拆解、工具调用与业务闭环执行，在真实行业流程中发挥实际效能。",
-        "当天，技术与产业的“双向奔赴”接连上演。依托“广新AI加速营”，20支队伍进行封闭式实战开发，最终有12个项目达成合作意向。",
-        "当天，“广智能”2.0公共服务平台与广州市粤港澳大湾区人工智能应用赋能中心双双上线发布。前者作为数字化公共服务底座，汇聚项目与资源；后者则打通线下实体转化通道，合力推动AI应用实现从“无到有”向“从有到用”跨越。(完)",
+        "IT之家 12 月 2 日消息，亚马逊 AWS 今天宣布，Amazon Bedrock 现已联合 Anthropic 推出 Claude Managed Agents 全托管服务，用户可在信任的 AWS 环境中运行 Claude 智能体。",
+        "IT之家了解到，开发者可借助这项服务构建长期运行的自主 Claude 智能体，让它们自主规划任务、编写和运行代码、调用工具，并处理耗时较长的多步骤任务。智能体的输入和输出数据均保留在 AWS 环境中，访问权限则由用户现有的 AWS 身份认证和权限管理体系控制。",
+        "通过 Claude Managed Agents，企业可以自动化处理多种工作，例如改造旧有系统、管理安全事件、开展研究实验以及收集审计证据，同时继续沿用现有的安全控制机制。",
+        "Claude Managed Agents for Amazon Bedrock 目前已在 14 个 AWS 区域提供服务，覆盖北美、南美、欧洲和亚太地区。",
+        "Claude Managed Agents 本身无需额外付费，用户只需为智能体实际使用的 Claude 模型和 AWS 资源付费。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a54dc522c08e92532fdb49f30",
+        "original": "https://www.ithome.com/1/036/008.htm"
+      },
+      "publishedAt": "2026-12-02T14:24:45.000Z",
+      "discoveredAt": "2026-12-02T14:39:11.320Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "Agent",
+        "编码",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「Anthropic 与亚马逊推出 Claud…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a54dc522c08e92532fdb49f30"
+      }
+    },
+    {
+      "id": "abf6a0d014c6af1e8a8f5b744",
+      "title": "【国内财经】中国首个“合规+金融”具身智能数据出海服务载体落地天津",
+      "originalTitle": null,
+      "summary": "中新社天津12月2日电 (记者 周亚强)记者2日从天津东疆综合保税区获悉，中国首个聚焦“合规+金融”的具身智能数据出海服务载体落地东疆，将推动数据出境合规与跨境金融配套集成办理，为具身智能企业拓展国际市场提供全链条服务支撑。",
+      "content": "中新社天津12月2日电 (记者 周亚强)记者2日从天津东疆综合保税区获悉，中国首个聚焦“合规+金融”的具身智能数据出海服务载体落地东疆，将推动数据出境合规与跨境金融配套集成办理，为具身智能企业拓展国际市场提供全链条服务支撑。\n\n该中心名为天津东疆具身智能数据出海全链条服务中心，2日在北京举行的2026(第二届)“人工智能+”产业生态大会·AI+工业智能体网络互联论坛上，由天津东疆综合保税区管理委员会、中国信息通信研究院工业互联网与物联网研究所、星忆科技(北京)有限公司(简称“星忆智能”)共同发布。\n\n中心构建“专业评测+片区通道+场景验证”联合机制。合规服务方面，专业机构开展数据质量评估和安全检测；东疆依托天津自贸试验区数据出境负面清单制度，提供政策咨询和备案受理；企业以真实业务场景数据完成全流程验证。\n\n跨境金融配套方面，目前东疆租赁资产规模超1.7万亿元人民币。中心探索运用融资租赁模式，对接具身智能企业机器人本体、算力设备等出海需求，拓宽融资渠道、助力设备出海，并联动金融机构提供跨境结算、收付汇服务。\n\n据悉，东疆已于今年5月落地中国首例具身智能数据出境创新业务。参与中心建设的星忆智能孵化于清华大学计算机系，将作为首批试点企业参与数据跨境贸易全流程实践。(完)\n\n“中餐”申遗成功！我国第46个列入联合国教科文组织非遗名录名册的项目来了！",
+      "paragraphs": [
+        "中新社天津12月2日电 (记者 周亚强)记者2日从天津东疆综合保税区获悉，中国首个聚焦“合规+金融”的具身智能数据出海服务载体落地东疆，将推动数据出境合规与跨境金融配套集成办理，为具身智能企业拓展国际市场提供全链条服务支撑。",
+        "该中心名为天津东疆具身智能数据出海全链条服务中心，2日在北京举行的2026(第二届)“人工智能+”产业生态大会·AI+工业智能体网络互联论坛上，由天津东疆综合保税区管理委员会、中国信息通信研究院工业互联网与物联网研究所、星忆科技(北京)有限公司(简称“星忆智能”)共同发布。",
+        "中心构建“专业评测+片区通道+场景验证”联合机制。合规服务方面，专业机构开展数据质量评估和安全检测；东疆依托天津自贸试验区数据出境负面清单制度，提供政策咨询和备案受理；企业以真实业务场景数据完成全流程验证。",
+        "跨境金融配套方面，目前东疆租赁资产规模超1.7万亿元人民币。中心探索运用融资租赁模式，对接具身智能企业机器人本体、算力设备等出海需求，拓宽融资渠道、助力设备出海，并联动金融机构提供跨境结算、收付汇服务。",
+        "据悉，东疆已于今年5月落地中国首例具身智能数据出境创新业务。参与中心建设的星忆智能孵化于清华大学计算机系，将作为首批试点企业参与数据跨境贸易全流程实践。(完)",
         "“中餐”申遗成功！我国第46个列入联合国教科文组织非遗名录名册的项目来了！"
       ],
       "originalContent": null,
@@ -183,94 +190,845 @@
         "name": "中新网·国内财经"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abeb5820f3703dce321eb393d",
-        "original": "https://www.chinanews.com.cn/cj/2026/12-01/10741028.shtml"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abf6a0d014c6af1e8a8f5b744",
+        "original": "https://www.chinanews.com.cn/cj/2026/12-02/10741664.shtml"
       },
-      "publishedAt": "2026-12-01T15:36:10.000Z",
-      "discoveredAt": "2026-12-01T15:55:11.768Z",
+      "publishedAt": "2026-12-02T13:27:04.000Z",
+      "discoveredAt": "2026-12-02T14:09:21.755Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "宏观经济",
+        "行业动态",
+        "具身智能",
+        "安全/对齐",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「中国首个“合规+金融”具身智能数据出海服务载…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abf6a0d014c6af1e8a8f5b744"
+      }
+    },
+    {
+      "id": "a7fd466ab3bd9324d063ad0a1",
+      "title": "【MIT科技评论】下载：英伟达承认芯片走私和噪音伤害动物",
+      "originalTitle": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "summary": "这是今天版本的《下载》，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。（来源：MIT科技评论·底层科技突破）",
+      "content": "这是今天版本的《下载》，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。\n\n在多次否认英伟达芯片被转移到中国的说法后，黄仁勋昨天首次承认存在走私行为。\n\n黄仁勋承认这一点之际，英伟达正试图向立法者保证，它可以不让自己的芯片落入中国之手。上个月，《麻省理工科技评论》透露，该公司已私下确认可以追踪其芯片以打击走私，尽管整个行业都质疑这是否可行。\n\n这个问题可能会威胁开源人工智能的未来。正如我们最近报道的那样，有证据表明英伟达芯片已进入中国，再加上商务部的一项新规定，正在给保持人工智能开发开放的雄心带来压力。这些指控还凸显了更广泛的地缘政治风险。英伟达几乎完全依赖台湾台积电生产其最先进的芯片，这使得台湾对于全球人工智能供应链至关重要。但麻省理工学院技术",
+      "paragraphs": [
+        "这是今天版本的《下载》，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。",
+        "在多次否认英伟达芯片被转移到中国的说法后，黄仁勋昨天首次承认存在走私行为。",
+        "黄仁勋承认这一点之际，英伟达正试图向立法者保证，它可以不让自己的芯片落入中国之手。上个月，《麻省理工科技评论》透露，该公司已私下确认可以追踪其芯片以打击走私，尽管整个行业都质疑这是否可行。",
+        "这个问题可能会威胁开源人工智能的未来。正如我们最近报道的那样，有证据表明英伟达芯片已进入中国，再加上商务部的一项新规定，正在给保持人工智能开发开放的雄心带来压力。这些指控还凸显了更广泛的地缘政治风险。英伟达几乎完全依赖台湾台积电生产其最先进的芯片，这使得台湾对于全球人工智能供应链至关重要。但麻省理工学院技术"
+      ],
+      "originalContent": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.\n\nAfter repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that smuggling had occurred.\n\nHuang’s admission comes as Nvidia seeks to reassure lawmakers that it can keep its chips out of China’s hands. Last month, MIT Technology Review revealed that the company had privately confirmed it could track its chips to fight smuggling, despite questions across the industry about whether that was feasible.\n\nThe issue could threaten the future of open-source AI. As we recently reported, evidence that Nvidia chips have reached China, alongside a new Commerce Department rule, is putting pressure on ambitions to keep AI development open.The allegations also highlight the broader geopolitical stakes. Nvidia relies almost entirely on Taiwan’s TSMC to manufacture its most advanced chips, making the island critical to the global AI supply chain. But MIT Technology Review found that the so-called “silicon shield” protecting Taiwan from invasion could be weakening.\n\nThe possibility that those same chips are finding their way into China illegally adds another source of uncertainty to an already volatile AI industry.\n\nAs human society has expanded, animals have started struggling to hear one another. For many birds, the noise has grown so loud that they’ve begun to sing with faster trills. Now, their mating calls aren’t as effective.\n\nThe growing hubbub can also increase bird-on-bird conflict, and entire species that can’t handle urban clamor simply leave town for good. But technological solutions to the harmful noises have emerged—and they could help humans, too.\n\nThis is our latest story to become an MIT Technology Review Narrated podcast, which we publish each week on Spotify and Apple Podcasts. Just navigate to MIT Technology Review Narrated on either platform, and follow us to get all our new content as it’s released.\n\nWhat were the biggest storylines in AI and climate tech in 2026? And what should we expect in the year ahead? At an exclusive MIT Technology Review Roundtables event next week, our reporters will explore these questions.\n\nJoin executive editor Niall Firth in conversation with climate reporter Casey Crownhart and AI reporter Grace Huckins for the subscriber-only discussion next Thursday.",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7fd466ab3bd9324d063ad0a1",
+        "original": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
+      },
+      "publishedAt": "2026-12-02T13:10:00.000Z",
+      "discoveredAt": "2026-12-02T14:09:33.589Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "模型发布"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「下载：英伟达承认芯片走私和噪音伤害动物」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7fd466ab3bd9324d063ad0a1"
+      }
+    },
+    {
+      "id": "ac99b4f5048d69f5feab0ff0e",
+      "title": "【前沿AI】安巴尼 (Ambani) 旗下 Jio 与埃森哲 (Accenture) 合资 4.8 亿美元，瞄准美国企业人工智能市场",
+      "originalTitle": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "summary": "Jio Platforms 是印度亿万富翁穆克什·安巴尼 (Mukesh Ambani) 旗下信实工业 (Reliance Industries) 的子公司，该公司正与埃森哲 (Accenture) 合作成立一家价值 4.8 亿美元的合资企业，专门开发用于美国和欧洲企业自动化运营的人工智能产品。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "Jio Platforms 是印度亿万富翁穆克什·安巴尼 (Mukesh Ambani) 旗下信实工业 (Reliance Industries) 的子公司，该公司正与埃森哲 (Accenture) 合作成立一家价值 4.8 亿美元的合资企业，专门开发用于美国和欧洲企业自动化运营的人工智能产品。\n\n埃森哲和 Jio 表示，他们将各自向新公司投入 2.4 亿美元，新公司将在 Reliance 庞大的电信、零售和能源业务中开发和测试人工智能产品，然后再将其应用于其他客户。两家公司在一份联合声明中表示，该合资企业预计将于 2027 年中后期开始运营。\n\n两家公司表示，通过新合资企业开发的产品将在客户现有的软件系统之上运行，该合资企业的工程师将与客户自己的团队一起使用预定义的工作流程和控制来集成、配置和测试它们。\n\n例如，在电信领域，埃森哲和 Jio 计划实现从网络管理到客户服务等一系列运营的自动化；在零售方面，产品将涵盖采购、供应链、实体店和在线商务。",
+      "paragraphs": [
+        "Jio Platforms 是印度亿万富翁穆克什·安巴尼 (Mukesh Ambani) 旗下信实工业 (Reliance Industries) 的子公司，该公司正与埃森哲 (Accenture) 合作成立一家价值 4.8 亿美元的合资企业，专门开发用于美国和欧洲企业自动化运营的人工智能产品。",
+        "埃森哲和 Jio 表示，他们将各自向新公司投入 2.4 亿美元，新公司将在 Reliance 庞大的电信、零售和能源业务中开发和测试人工智能产品，然后再将其应用于其他客户。两家公司在一份联合声明中表示，该合资企业预计将于 2027 年中后期开始运营。",
+        "两家公司表示，通过新合资企业开发的产品将在客户现有的软件系统之上运行，该合资企业的工程师将与客户自己的团队一起使用预定义的工作流程和控制来集成、配置和测试它们。",
+        "例如，在电信领域，埃森哲和 Jio 计划实现从网络管理到客户服务等一系列运营的自动化；在零售方面，产品将涵盖采购、供应链、实体店和在线商务。"
+      ],
+      "originalContent": "Jio Platforms, a subsidiary of Indian billionaire Mukesh Ambani’s Reliance Industries, is teaming up with Accenture to set up a $480 million joint venture that will develop AI products for automating operations at enterprises in the U.S. and Europe.\n\nAccenture and Jio said they would each commit $240 million to the new company, which will develop and test AI products within Reliance’s sprawling telecom, retail, and energy businesses before adapting them for other customers. The venture is expected to begin operations by mid-to-late 2027, the companies said in a joint statement.\n\nThe products developed through the new venture will run on top of customers’ existing software systems, and the venture’s engineers will work alongside customers’ own teams to integrate, configure, and test them using predefined workflows and controls, the companies said.\n\nIn telecom, for instance, Accenture and Jio plan to automate operations ranging from network management to customer service; in retail, the products will cover sourcing, supply chains, physical stores, and online commerce.\n\nAmbani said Reliance’s experience running large businesses would inform the development of the new venture’s products, which he described as “enterprise-grade autonomous products proven at scale within Reliance group companies.”\n\nAccenture, which serves more than 9,000 clients globally, will bring its existing customer relationships and industry expertise to the venture. Both companies will also license their technology to the new business.\n\nSenthil Ramani, who previously served as Accenture’s chief offerings and products officer, will lead the new company. The venture, Ramani said, would commit to specific business outcomes for customers upfront, though the companies did not disclose how they would price the products.\n\nAccenture is the latest U.S. technology company to partner with Reliance to build AI products. Last year, the Indian conglomerate announced a $100 million joint venture with Meta to develop enterprise AI software using the Facebook parent’s Llama models, primarily for Indian businesses. Reliance also struck a separate deal with Meta in June to build a 168-megawatt data center in Jamnagar in western India.\n\nReliance also partnered with Google last year to establish a cloud region in Jamnagar, and has been building its own AI computing infrastructure using Nvidia chips. Both Meta and Google have invested in Jio Platforms since 2020.\n\nThe products would “earn autonomy in stages and keep humans in the lead,” Accenture CEO Julie Sweet (pictured above, left) said. The companies did not specify how much of a customer’s operations the software would automate.",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac99b4f5048d69f5feab0ff0e",
+        "original": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+      },
+      "publishedAt": "2026-12-02T13:01:50.000Z",
+      "discoveredAt": "2026-12-02T13:25:21.396Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「安巴尼 (Ambani) 旗下 Jio 与埃…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac99b4f5048d69f5feab0ff0e"
+      }
+    },
+    {
+      "id": "a166da315a78339cf82dc9113",
+      "title": "【前沿AI】红杉资本、Index 和 Bessemer 支持 Ora 的 7500 万美元赌注，让网络为 AI 代理做好准备",
+      "originalTitle": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "summary": "随着硅谷竞相构建更强大的人工智能代理，互联网本身也需要做出调整，让它们代表用户完成任务。 Ora 是一家总部位于旧金山的初创公司，它从红杉资本 (Sequoia Capital)、Index Ventures 和 Bessemer Venture Partners 等知名投资者那里获得了 7500 万美元的资金，以应对这一挑战。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "随着硅谷竞相构建更强大的人工智能代理，互联网本身也需要做出调整，让它们代表用户完成任务。 Ora 是一家总部位于旧金山的初创公司，它从红杉资本 (Sequoia Capital)、Index Ventures 和 Bessemer Venture Partners 等知名投资者那里获得了 7500 万美元的资金，以应对这一挑战。\n\n该轮融资包括由红杉资本和 Index 牵头的种子轮融资以及由 Bessemer 牵头的 A 轮融资，现有投资者均加倍投资后者。吴恩达 (Andrew Ng)、马克·贝尼奥夫 (Marc Benioff)、达米什·沙阿 (Dharmesh Shah)、阿拉文德·斯里尼瓦斯 (Aravind Srinivas) 和吉列尔莫·劳赫 (Guillermo Rauch) 等著名企业家也参加了会议。联合创始人兼首席执行官 Assaf Elovic（上图右）在接受采访时表示，投资后 Ora 的估值为 4.35 亿美元。\n\n几十年来，在线服务一直围绕人们如何浏览、发现产品和购买而设计。然而，人工智能代理越来越多地承担这些任务，但通常必须通过打开浏览器、单击按钮和浏览网页来模仿人类行为。即使代理确切地知道用户想要什么，这些额外的步骤也会使相对简单的任务变得缓慢、昂贵且不可靠地完成。\n\n埃洛维奇将这种低效率称为“代理税”。他告诉 TechCrunch，代理会消耗大量的计算能力和代币（人工智能模型处理的数据单位），只是为了以人类的方式执行任务。他援引内部研究称，Ora 发现，浏览专为人类设计的网站的代理所消耗的代币数量是使用针对代理优化的网站的代理的 45 倍。",
+      "paragraphs": [
+        "随着硅谷竞相构建更强大的人工智能代理，互联网本身也需要做出调整，让它们代表用户完成任务。 Ora 是一家总部位于旧金山的初创公司，它从红杉资本 (Sequoia Capital)、Index Ventures 和 Bessemer Venture Partners 等知名投资者那里获得了 7500 万美元的资金，以应对这一挑战。",
+        "该轮融资包括由红杉资本和 Index 牵头的种子轮融资以及由 Bessemer 牵头的 A 轮融资，现有投资者均加倍投资后者。吴恩达 (Andrew Ng)、马克·贝尼奥夫 (Marc Benioff)、达米什·沙阿 (Dharmesh Shah)、阿拉文德·斯里尼瓦斯 (Aravind Srinivas) 和吉列尔莫·劳赫 (Guillermo Rauch) 等著名企业家也参加了会议。联合创始人兼首席执行官 Assaf Elovic（上图右）在接受采访时表示，投资后 Ora 的估值为 4.35 亿美元。",
+        "几十年来，在线服务一直围绕人们如何浏览、发现产品和购买而设计。然而，人工智能代理越来越多地承担这些任务，但通常必须通过打开浏览器、单击按钮和浏览网页来模仿人类行为。即使代理确切地知道用户想要什么，这些额外的步骤也会使相对简单的任务变得缓慢、昂贵且不可靠地完成。",
+        "埃洛维奇将这种低效率称为“代理税”。他告诉 TechCrunch，代理会消耗大量的计算能力和代币（人工智能模型处理的数据单位），只是为了以人类的方式执行任务。他援引内部研究称，Ora 发现，浏览专为人类设计的网站的代理所消耗的代币数量是使用针对代理优化的网站的代理的 45 倍。"
+      ],
+      "originalContent": "As Silicon Valley races to build more capable AI agents, the internet itself needs to adapt to let them complete tasks on users’ behalf. Ora, a San Francisco-based startup, has emerged from stealth with $75 million in funding from marquee investors including Sequoia Capital, Index Ventures, and Bessemer Venture Partners to address that challenge.\n\nThe funding comprises a seed round led by Sequoia and Index and a Series A led by Bessemer, with both existing investors doubling down in the latter. Prominent entrepreneurs including Andrew Ng, Marc Benioff, Dharmesh Shah, Aravind Srinivas, and Guillermo Rauch also participated. Ora is valued at $435 million after the investment, co-founder and CEO Assaf Elovic (pictured above, right) said in an interview.\n\nFor decades, online services have been designed around how people browse, discover products, and make purchases. AI agents, however, are increasingly taking on these tasks but often have to mimic human behavior by opening browsers, clicking buttons, and navigating webpages. Even when agents know exactly what a user wants, these extra steps can make relatively simple tasks slow, expensive, and unreliable to complete.\n\nElovic calls this inefficiency an “agent tax.” He told TechCrunch that agents consume significant amounts of computing power and tokens — the units of data AI models process — simply to perform tasks the way humans do. Citing internal research, he said Ora found that agents navigating websites designed for humans can consume 45 times as many tokens as those using websites optimized for agents.\n\nOra hopes to encourage businesses to address this problem by deploying AI agents on their websites to identify where they struggle to access information or complete tasks. It then enables these businesses to adapt their existing services for agents without having to rebuild their websites. The startup also monitors incoming agent traffic and automatically improves the experience for agents as AI models and protocols evolve.\n\n“I’ve been obsessed for a decade about how to make machines usable for people,” Elovic said. “Ora is for the first time looking at the other side of that equation.”\n\nBusinesses can enter their website address into Ora’s online tool to get a score based on how well AI agents can use their services, along with feedback on areas that need improvement. For enterprise customers, Ora also provides benchmarks based on their goals, such as increasing sign-ups or helping agents find accurate information more quickly.\n\nElovic saw the problem firsthand at Tavily, a search engine for AI agents that he co-founded and that Nebius acquired in February. While Tavily helped agents find information on the web, they often struggled to use the services they discovered.\n\nIn May, Elovic started Ora with Liad Yosef (pictured above, left), who previously led agentic commerce at Shopify and co-created MCP Apps, an open standard that lets businesses serve interactive experiences within AI assistants. Yosef is also a member of the Model Context Protocol (MCP) steering committee and chairs the World Wide Web Consortium’s (W3C) Agentic Web working group.\n\nWithin the six months since its founding, Ora has signed up dozens of paying customers, including MongoDB and Vercel, and is generating revenue, though Elovic declined to disclose how much. More than 160,000 businesses have used Ora’s scoring tool multiple times to assess and improve how well their services work for AI agents, he said.",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a166da315a78339cf82dc9113",
+        "original": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+      },
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "discoveredAt": "2026-12-02T13:25:23.868Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "Agent",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「红杉资本、Index 和 Bessemer …」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a166da315a78339cf82dc9113"
+      }
+    },
+    {
+      "id": "ad4dddee5043cd3fe21982778",
+      "title": "【前沿AI】Motional 在拉斯维加斯实现无人驾驶",
+      "originalTitle": "Motional goes driverless in Las Vegas",
+      "summary": "现代汽车集团控股的自动驾驶汽车公司 Motional 将于周三通过 Uber 在拉斯维加斯推出完全无人驾驶的机器人出租车服务。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "现代汽车集团控股的自动驾驶汽车公司 Motional 将于周三通过 Uber 在拉斯维加斯推出完全无人驾驶的机器人出租车服务。\n\n此次发布不仅仅是 Motional 的一个商业里程碑。这是两年多前做出的一项关乎生死存亡的决定的回报，即停止计划中的商业部署，转而采用人工智能优先的方法来改造其自动驾驶系统技术。它也是 Uber 自动驾驶汽车雄心的重要驱动力，该雄心勃勃地与至少 30 家公司合作，将这项技术应用于机器人出租车，\n\nMotional 首席执行官 Laura Major 将其成果描述为一款为普通人而不仅仅是早期采用者打造的机器人出租车。\n\n“我们确实在努力为日常乘客提供服务，”梅杰在无人驾驶发布前夕告诉 TechCrunch。她补充说，这意味着避免早期 AV 采用者可能遇到的一些要求，例如下载独立应用程序、加入候补名单以及前往指定的接送点。",
+      "paragraphs": [
+        "现代汽车集团控股的自动驾驶汽车公司 Motional 将于周三通过 Uber 在拉斯维加斯推出完全无人驾驶的机器人出租车服务。",
+        "此次发布不仅仅是 Motional 的一个商业里程碑。这是两年多前做出的一项关乎生死存亡的决定的回报，即停止计划中的商业部署，转而采用人工智能优先的方法来改造其自动驾驶系统技术。它也是 Uber 自动驾驶汽车雄心的重要驱动力，该雄心勃勃地与至少 30 家公司合作，将这项技术应用于机器人出租车，",
+        "Motional 首席执行官 Laura Major 将其成果描述为一款为普通人而不仅仅是早期采用者打造的机器人出租车。",
+        "“我们确实在努力为日常乘客提供服务，”梅杰在无人驾驶发布前夕告诉 TechCrunch。她补充说，这意味着避免早期 AV 采用者可能遇到的一些要求，例如下载独立应用程序、加入候补名单以及前往指定的接送点。"
+      ],
+      "originalContent": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, is launching a fully driverless robotaxi service on Wednesday in Las Vegas through Uber.\n\nThe launch is more than just a commercial milestone for Motional. It’s the payoff from an existential decision made more than two years ago to hit the brakes on a planned commercial deployment and instead overhaul its technology with an AI-first approach to its self-driving system. It’s also an important driver of Uber’s autonomous vehicle ambitions, which span partnerships with at least 30 companies that are applying the technology to robotaxis, self-driving trucks, sidewalk delivery bots, and drones.\n\nThe result is what Motional CEO Laura Major describes as a robotaxi built for ordinary people, not just early adopters.\n\n“We’re really trying to serve everyday riders,” Major told TechCrunch on the eve of the driverless launch. That means avoiding some of the requirements early AV adopters may have experienced, such as downloading a standalone app, joining a waitlist, and going to designated pick-up and drop-off points, she added.\n\n“For us, it’s about providing extraordinary rides, but a part of ordinary life,” Major said. “So you open your Uber app, and you want to go from one point to another, if our car can serve it, it will show up, and it will provide you with a great passenger experience where you can control what that experience is like.”\n\nWhile the launch delivers on a promise Motional made at the beginning of the year, the work of providing a reliable commercial service is just beginning. (Motional robotaxis joined the Uber app in March, but with a human driver behind the wheel.) The stakes are high for any autonomous vehicle company promising to provide a great passenger experience while also being safer than a human driver. And in Las Vegas, Motional faces competition.\n\nAmazon-owned Zoox has operated a standalone service with its own app in Las Vegas since August and, last month, added its robotaxis to the Uber app. This means Las Vegas is the first U.S. city where riders can access two fully driverless partners through the Uber app.\n\nEventually, riders will be able to choose between a robot or a human driver in the app. Uber CEO Dara Khosrowshahi said last month that the company plans to introduce a dedicated autonomous option in its app as “availability and reliability improve.”\n\nTesla and Waymo also plan to launch commercial services in Las Vegas through their own standalone apps. The Nevada Transportation Authority unanimously approved three permits that allow Tesla, Uber, and Waymo to operate commercial robotaxi services in Clark County, home to Las Vegas. Together, these permits would allow up to 7,000 robotaxis to be deployed across the county over the next 12 months, although industry watchers and sources familiar with the companies who spoke to TechCrunch don’t believe any company will hit those numbers in 2027.\n\nMotional robotaxis first joined the Uber app in March, but with a human driver behind the wheel. Starting Wednesday, the vehicles will operate with no one at the wheel. Uber riders in Las Vegas who request UberX, Uber Comfort, Uber Electric, or Uber Comfort Electric may be matched with a Motional Hyundai Ioniq 5 robotaxi at no additional cost. Matched riders can accept the robotaxi or choose a human-driven vehicle instead. Riders who prefer a robotaxi can improve their odds of getting one by opting in under ride preferences in the Uber app’s settings.",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad4dddee5043cd3fe21982778",
+        "original": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+      },
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "discoveredAt": "2026-12-02T13:25:26.116Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "具身智能",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「Motional 在拉斯维加斯实现无人驾驶」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad4dddee5043cd3fe21982778"
+      }
+    },
+    {
+      "id": "a54b6f3f81c8c6de26261733d",
+      "title": "【国内财经】新疆克拉玛依“十四五”时期GDP破千亿 算力规模居西北前列",
+      "originalTitle": null,
+      "summary": "中新网乌鲁木齐12月2日电 (张家伟)12月2日，新疆维吾尔自治区人民政府新闻办公室举行新闻发布会，克拉玛依市委副书记、市长余兴国在会上称，“十四五”时期，克拉玛依地区生产总值突破千亿元大关，年均增长5.6%；一般公共预算收入突破百亿元。同时，这座传统的“油城”在数字经济领域异军突起，算力规模居全疆首位、西北前列。",
+      "content": "中新网乌鲁木齐12月2日电 (张家伟)12月2日，新疆维吾尔自治区人民政府新闻办公室举行新闻发布会，克拉玛依市委副书记、市长余兴国在会上称，“十四五”时期，克拉玛依地区生产总值突破千亿元大关，年均增长5.6%；一般公共预算收入突破百亿元。同时，这座传统的“油城”在数字经济领域异军突起，算力规模居全疆首位、西北前列。\n\n发布会上披露，克拉玛依已建成投运智能算力2.32万P，其中90%以上的算力服务于疆外市场。依托强大的算力底座，《流浪地球》《长津湖》等数十部影视大作在此完成渲染。此外，当地算力也落到基层，打造的“兽医智疗”AI服务平台，已为全疆5.9万农牧民提供AI兽医服务，让算力真正赋能产业、惠及民生。\n\n在传统产业方面，克拉玛依建成了全国最大的高档白油和环烷基润滑油生产基地，化工产品拓展至16大类500多种。油气当量实现5连升，突破2000万吨。与此同时，当地新能源发展迅猛，“十四五”末全市新能源装机规模达587万千瓦，比“十三五”末增长26倍。单晶硅棒、聚酯新材料等一批重大项目相继投产，“一主多元”现代化产业体系建设稳步推进。\n\n“十四五”期间，克拉玛依将财政支出的70%以上用于保障和改善民生，累计投入超600亿元。就业、教育、医疗等公共服务保持全疆领先水平。数据显示，当地城镇居民人均可支配收入达6.4万元，居全疆第一，增长近40%。\n\n面向“十五五”，余兴国表示，克拉玛依将因地制宜培育绿色算力、新能源、新材料等新质生产力。力争到2030年，全市能源总当量突破3000万吨，智能算力突破10万P，地区生产总值突破1700亿元，闯出一条资源型城市转型创新发展的新路子。(完)\n\n“中餐”申遗成功！我国第46个列入联合国教科文组织非遗名录名册的项目来了！",
+      "paragraphs": [
+        "中新网乌鲁木齐12月2日电 (张家伟)12月2日，新疆维吾尔自治区人民政府新闻办公室举行新闻发布会，克拉玛依市委副书记、市长余兴国在会上称，“十四五”时期，克拉玛依地区生产总值突破千亿元大关，年均增长5.6%；一般公共预算收入突破百亿元。同时，这座传统的“油城”在数字经济领域异军突起，算力规模居全疆首位、西北前列。",
+        "发布会上披露，克拉玛依已建成投运智能算力2.32万P，其中90%以上的算力服务于疆外市场。依托强大的算力底座，《流浪地球》《长津湖》等数十部影视大作在此完成渲染。此外，当地算力也落到基层，打造的“兽医智疗”AI服务平台，已为全疆5.9万农牧民提供AI兽医服务，让算力真正赋能产业、惠及民生。",
+        "在传统产业方面，克拉玛依建成了全国最大的高档白油和环烷基润滑油生产基地，化工产品拓展至16大类500多种。油气当量实现5连升，突破2000万吨。与此同时，当地新能源发展迅猛，“十四五”末全市新能源装机规模达587万千瓦，比“十三五”末增长26倍。单晶硅棒、聚酯新材料等一批重大项目相继投产，“一主多元”现代化产业体系建设稳步推进。",
+        "“十四五”期间，克拉玛依将财政支出的70%以上用于保障和改善民生，累计投入超600亿元。就业、教育、医疗等公共服务保持全疆领先水平。数据显示，当地城镇居民人均可支配收入达6.4万元，居全疆第一，增长近40%。",
+        "面向“十五五”，余兴国表示，克拉玛依将因地制宜培育绿色算力、新能源、新材料等新质生产力。力争到2030年，全市能源总当量突破3000万吨，智能算力突破10万P，地区生产总值突破1700亿元，闯出一条资源型城市转型创新发展的新路子。(完)",
+        "“中餐”申遗成功！我国第46个列入联合国教科文组织非遗名录名册的项目来了！"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·国内财经"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a54b6f3f81c8c6de26261733d",
+        "original": "https://www.chinanews.com.cn/cj/2026/12-02/10741601.shtml"
+      },
+      "publishedAt": "2026-12-02T11:56:39.000Z",
+      "discoveredAt": "2026-12-02T12:25:08.071Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "宏观经济",
+        "行业动态",
+        "部署/工程",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "基本面研判：从「新疆克拉玛依“十四五”时期GDP破千亿 算力…」关键财务指标洞察行业龙头商业化变现能力。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a54b6f3f81c8c6de26261733d"
+      }
+    },
+    {
+      "id": "a8e7de3201884dc5bcd543ef0",
+      "title": "【本土科技】5999 → 4499 元：努比亚 NaviX Ultra 第二代豆包手机直降，赠百万安全保障服务",
+      "originalTitle": null,
+      "summary": "努比亚 NaviX Ultra 手机今日正式发布，也就是大家俗称的第二代豆包手机。 售价 5999 元起，首发国补到手价 5499 元起。 今日京东直降千元，低至 4599 元即可入手： 京东 努比亚 NaviX Ultra 12 期免息 含上述赠品 国补后 4499 元起 直达链接 另外下单加赠： 399 元 1 年期 AI 手机百万安全保障服务（AI 手机使用过程中泄密 → 导致账户资金损失 → 至高赔偿 100 万元） PLUS 会员加赠 189 元 DOUBLE TU…",
+      "content": "努比亚 NaviX Ultra 手机今日正式发布，也就是大家俗称的第二代豆包手机。\n\n售价 5999 元起，首发国补到手价 5499 元起。\n\n399 元 1 年期 AI 手机百万安全保障服务（AI 手机使用过程中泄密 → 导致账户资金损失 → 至高赔偿 100 万元）\n\n399 元 1 年期 AI 手机百万安全保障服务（AI 手机使用过程中泄密 → 导致账户资金损失 → 至高赔偿 100 万元）\n\nPLUS 会员加赠 189 元 DOUBLE TUNE 耳夹式耳机\n\nPLUS 会员加赠 189 元 DOUBLE TUNE 耳夹式耳机\n\n努比亚 NaviX Ultra 可选幻梦、蓝境、黑色、白色四款配色，搭载第五代骁龙 8 至尊版移动平台，支持豆包手机助手带来生成式 AI 和智能体 AI 体验。\n\n努比亚 NaviX Ultra 将搭载集成指纹识别的独立 AI 按键，支持方言识别能力、语音唤醒能力，并内置 Seed 最新全双工语音大模型，按键位置也进行了优化，更方便操作。\n\n屏幕方面，努比亚 NaviX Ultra 搭载 6.78 英寸 1~144Hz LTPO 2.0 自适应刷新率屏幕，支持 100% DCI-P3 色域、4500 尼特峰值亮度，搭载 Q10+ 发光材料，还有 DC 调光 + 2160Hz PWM 调光。\n\n2 亿像素主摄、5000 万像素超广角、6400 万像素潜望长焦摄像头，配备 AI 影像大师、语音导拍功能；",
+      "paragraphs": [
+        "努比亚 NaviX Ultra 手机今日正式发布，也就是大家俗称的第二代豆包手机。",
+        "售价 5999 元起，首发国补到手价 5499 元起。",
+        "399 元 1 年期 AI 手机百万安全保障服务（AI 手机使用过程中泄密 → 导致账户资金损失 → 至高赔偿 100 万元）",
+        "399 元 1 年期 AI 手机百万安全保障服务（AI 手机使用过程中泄密 → 导致账户资金损失 → 至高赔偿 100 万元）",
+        "PLUS 会员加赠 189 元 DOUBLE TUNE 耳夹式耳机",
+        "PLUS 会员加赠 189 元 DOUBLE TUNE 耳夹式耳机",
+        "努比亚 NaviX Ultra 可选幻梦、蓝境、黑色、白色四款配色，搭载第五代骁龙 8 至尊版移动平台，支持豆包手机助手带来生成式 AI 和智能体 AI 体验。",
+        "努比亚 NaviX Ultra 将搭载集成指纹识别的独立 AI 按键，支持方言识别能力、语音唤醒能力，并内置 Seed 最新全双工语音大模型，按键位置也进行了优化，更方便操作。",
+        "屏幕方面，努比亚 NaviX Ultra 搭载 6.78 英寸 1~144Hz LTPO 2.0 自适应刷新率屏幕，支持 100% DCI-P3 色域、4500 尼特峰值亮度，搭载 Q10+ 发光材料，还有 DC 调光 + 2160Hz PWM 调光。",
+        "2 亿像素主摄、5000 万像素超广角、6400 万像素潜望长焦摄像头，配备 AI 影像大师、语音导拍功能；"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8e7de3201884dc5bcd543ef0",
+        "original": "https://www.ithome.com/1/035/929.htm"
+      },
+      "publishedAt": "2026-12-02T11:07:25.000Z",
+      "discoveredAt": "2026-12-02T11:25:15.701Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "安全/对齐",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "IT之家精选研判：聚焦「5999 → 4499 元：努比亚 Navi…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8e7de3201884dc5bcd543ef0"
+      }
+    },
+    {
+      "id": "a9c26488cd1e014360f5ef384",
+      "title": "【本土科技】消息称腾讯、阿里巴巴、字节跳动将 2027 年用于英伟达芯片的部分采购预算转向国产芯片",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 2 日消息，据路透社今日报道，四位知情人士透露，中国科技巨头腾讯、阿里巴巴和字节跳动将他们 2027 年预算中用于英伟达芯片和计算服务的部分资金转向了国内替代产品 。 据两位消息人士透露，腾讯正在考虑将至少一半用于租用英伟达芯片及相关硬件的预算转向国内供应商。他们补充说，如果腾讯完全无法获得英伟达的芯片供应，那么这笔开支的大部分都将由国内供应商承接。 报道还称，腾讯可能会将更多的资金投入到其支持的芯片制造商 —— 燧原科技 身上。",
+      "content": "IT之家 12 月 2 日消息，据路透社今日报道，四位知情人士透露，中国科技巨头腾讯、阿里巴巴和字节跳动将他们 2027 年预算中用于英伟达芯片和计算服务的部分资金转向了国内替代产品。\n\n据两位消息人士透露，腾讯正在考虑将至少一半用于租用英伟达芯片及相关硬件的预算转向国内供应商。他们补充说，如果腾讯完全无法获得英伟达的芯片供应，那么这笔开支的大部分都将由国内供应商承接。\n\n报道还称，腾讯可能会将更多的资金投入到其支持的芯片制造商 —— 燧原科技身上。\n\n有消息称，腾讯原计划明年在英伟达芯片方面至少支出 300 亿元人民币。此外，有消息指出，华为预计将在 2027 年继续成为腾讯最大的国内芯片供应商。\n\n据两位消息人士透露，阿里巴巴计划在海外市场上投入更多的资金用于购买英伟达芯片及相关硬件，其投入金额甚至超过了腾讯。目前，阿里巴巴将部分预算转向了国内芯片的采购，并计划增加对其自研 AI 芯片平头哥的投入。\n\n字节跳动也在进行类似的转型。报道提到，字节跳动计划在投入更多资金研发自己的 AI 芯片的同时，继续从长期合作的供应商（如华为和寒武纪）采购相关产品。\n\n据消息人士透露，这三家科技巨头尚未决定如何重新分配资金，因为他们还在等待关于华盛顿将如何严格执行新规则的明确信息。\n\n综合IT之家此前报道，全球 AI 计算卡巨头英伟达于当地时间 11 月 30 日宣布扩大其国家安全和出口管制合规项目，以加强对其技术在全球范围内销售、部署和获取方式的监管。\n\n当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，强调英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在转移芯片行为的客户出售受限芯片。",
+      "paragraphs": [
+        "IT之家 12 月 2 日消息，据路透社今日报道，四位知情人士透露，中国科技巨头腾讯、阿里巴巴和字节跳动将他们 2027 年预算中用于英伟达芯片和计算服务的部分资金转向了国内替代产品。",
+        "据两位消息人士透露，腾讯正在考虑将至少一半用于租用英伟达芯片及相关硬件的预算转向国内供应商。他们补充说，如果腾讯完全无法获得英伟达的芯片供应，那么这笔开支的大部分都将由国内供应商承接。",
+        "报道还称，腾讯可能会将更多的资金投入到其支持的芯片制造商 —— 燧原科技身上。",
+        "有消息称，腾讯原计划明年在英伟达芯片方面至少支出 300 亿元人民币。此外，有消息指出，华为预计将在 2027 年继续成为腾讯最大的国内芯片供应商。",
+        "据两位消息人士透露，阿里巴巴计划在海外市场上投入更多的资金用于购买英伟达芯片及相关硬件，其投入金额甚至超过了腾讯。目前，阿里巴巴将部分预算转向了国内芯片的采购，并计划增加对其自研 AI 芯片平头哥的投入。",
+        "字节跳动也在进行类似的转型。报道提到，字节跳动计划在投入更多资金研发自己的 AI 芯片的同时，继续从长期合作的供应商（如华为和寒武纪）采购相关产品。",
+        "据消息人士透露，这三家科技巨头尚未决定如何重新分配资金，因为他们还在等待关于华盛顿将如何严格执行新规则的明确信息。",
+        "综合IT之家此前报道，全球 AI 计算卡巨头英伟达于当地时间 11 月 30 日宣布扩大其国家安全和出口管制合规项目，以加强对其技术在全球范围内销售、部署和获取方式的监管。",
+        "当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，强调英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在转移芯片行为的客户出售受限芯片。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9c26488cd1e014360f5ef384",
+        "original": "https://www.ithome.com/1/035/829.htm"
+      },
+      "publishedAt": "2026-12-02T10:07:19.000Z",
+      "discoveredAt": "2026-12-02T10:25:11.766Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「消息称腾讯、阿里巴巴、字节跳动将 2027 …」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9c26488cd1e014360f5ef384"
+      }
+    },
+    {
+      "id": "a7607186b73fca5425f480260",
+      "title": "【MIT科技评论】圆桌会议：什么是有效的、什么是变化的、2027 年的下一步是什么",
+      "originalTitle": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "summary": "2026 年 12 月 10 日，星期四（来源：MIT科技评论·底层科技突破）",
+      "content": "2026 年 12 月 10 日，星期四\n\n2026 年即将结束，人工智能和气候技术领域最重要的故事情节是什么？ 2027 年将会发生什么？与《麻省理工科技评论》执行主编 Niall Firth 一起与高级气候记者 Casey Crownhart 和 AI 记者 Grace Huckins 进行对话，剖析所发生的事情并展望未来。\n\n格林威治标准时间 17:30/东部标准时间中午 12:30/太平洋标准时间上午 9:30 上线\n\n2026 年 10 项突破性技术",
+      "paragraphs": [
+        "2026 年 12 月 10 日，星期四",
+        "2026 年即将结束，人工智能和气候技术领域最重要的故事情节是什么？ 2027 年将会发生什么？与《麻省理工科技评论》执行主编 Niall Firth 一起与高级气候记者 Casey Crownhart 和 AI 记者 Grace Huckins 进行对话，剖析所发生的事情并展望未来。",
+        "格林威治标准时间 17:30/东部标准时间中午 12:30/太平洋标准时间上午 9:30 上线",
+        "2026 年 10 项突破性技术"
+      ],
+      "originalContent": "Thursday, December 10, 2026\n\nAs 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look ahead.\n\nGoing live at 17:30 GMT / 12:30pm EST / 9:30am PST\n\n10 Breakthrough Technologies of 2026",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7607186b73fca5425f480260",
+        "original": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
+      },
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "discoveredAt": "2026-12-02T10:25:23.531Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "模型发布"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "MIT科技评论精选研判：聚焦「圆桌会议：什么是有效的、什么是变化的、202…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7607186b73fca5425f480260"
+      }
+    },
+    {
+      "id": "a0b5cc0e899d3cc0780494b13",
+      "title": "【本土科技】消息称三星人形机器人将采用双电池组设计，续航 2-4 小时",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 2 日消息，据韩媒 The Elec 今天报道，业内人士透露，三星电子计划明年推出的人形机器人将采用双电池组设计，电芯将由三星 SDI 提供。 IT之家从原报道了解到， 该机器人或将使用 2170 圆柱电池 ，直径为 21 毫米，高度为 70 毫米，每组电池约包含 40 颗电芯。单颗电芯容量为 5000mAh，每组电池的能量约为 700 至 800Wh。安装两组电池后，机器人的总电池容量预计将达到 1.4 至 1.6kWh。",
+      "content": "IT之家 12 月 2 日消息，据韩媒 The Elec 今天报道，业内人士透露，三星电子计划明年推出的人形机器人将采用双电池组设计，电芯将由三星 SDI 提供。\n\nIT之家从原报道了解到，该机器人或将使用 2170 圆柱电池，直径为 21 毫米，高度为 70 毫米，每组电池约包含 40 颗电芯。单颗电芯容量为 5000mAh，每组电池的能量约为 700 至 800Wh。安装两组电池后，机器人的总电池容量预计将达到 1.4 至 1.6kWh。\n\n考虑到该人形机器人的续航时间约为 2 至 4 小时，采用双电池组设计，应该能够较好地胜任长时间工作需求。如果附近设有充电站，更换电池大约需要 10 分钟。\n\n三星 SDI 生产的电芯主要面向电动工具和无线吸尘器等产品。其中，50S 型号适用于高功率应用。据悉，三星 SDI 未来还计划采用无极耳结构。",
+      "paragraphs": [
+        "IT之家 12 月 2 日消息，据韩媒 The Elec 今天报道，业内人士透露，三星电子计划明年推出的人形机器人将采用双电池组设计，电芯将由三星 SDI 提供。",
+        "IT之家从原报道了解到，该机器人或将使用 2170 圆柱电池，直径为 21 毫米，高度为 70 毫米，每组电池约包含 40 颗电芯。单颗电芯容量为 5000mAh，每组电池的能量约为 700 至 800Wh。安装两组电池后，机器人的总电池容量预计将达到 1.4 至 1.6kWh。",
+        "考虑到该人形机器人的续航时间约为 2 至 4 小时，采用双电池组设计，应该能够较好地胜任长时间工作需求。如果附近设有充电站，更换电池大约需要 10 分钟。",
+        "三星 SDI 生产的电芯主要面向电动工具和无线吸尘器等产品。其中，50S 型号适用于高功率应用。据悉，三星 SDI 未来还计划采用无极耳结构。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0b5cc0e899d3cc0780494b13",
+        "original": "https://www.ithome.com/1/035/803.htm"
+      },
+      "publishedAt": "2026-12-02T09:16:00.000Z",
+      "discoveredAt": "2026-12-02T09:25:04.088Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "具身智能",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「消息称三星人形机器人将采用双电池组设计，续航…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0b5cc0e899d3cc0780494b13"
+      }
+    },
+    {
+      "id": "a4b8b4c3f0bbf7828b0ff45ab",
+      "title": "【本土科技】阿里云升级 AgentCore 并推出多款新工具，每单交付耗时降低约 75%",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 2 日消息，12 月 2 日，阿里云在上海举行“码上 2027”大会，宣布升级企业级 Agent 构建与治理平台 AgentCore，并推出上下文数据湖 Context Lake、智能研发平台 AutoWonder 等产品，进一步推动 AI Coding 从编程提速走向研发交付提效。 阿里云云原生应用平台负责人周琦在会上表示，一个功能从需求到上线大约需要 20 天，其中编码仅占 2 天，即便编码效率提升 10 倍，整个交付周期仍需 18 天以上。",
+      "content": "IT之家 12 月 2 日消息，12 月 2 日，阿里云在上海举行“码上 2027”大会，宣布升级企业级 Agent 构建与治理平台 AgentCore，并推出上下文数据湖 Context Lake、智能研发平台 AutoWonder 等产品，进一步推动 AI Coding 从编程提速走向研发交付提效。\n\n阿里云云原生应用平台负责人周琦在会上表示，一个功能从需求到上线大约需要 20 天，其中编码仅占 2 天，即便编码效率提升 10 倍，整个交付周期仍需 18 天以上。要将个人编码效率的提升转化为团队交付效率的提升，还需要改善需求对齐、质量验证和流程衔接等环节。\n\n此次 AgentCore 升级主要涉及接入、追踪、研发流程和调优四个方面，为企业级 Agent 规模化应用提供算力、沙箱、记忆管理、安全防护和编排治理等能力，支持 Agent 7×24 小时持续运行和迭代。\n\n具体来看，AgentCore 新增高代码创建、托管 Harness、纳管智能体和注册智能体等接入方式，并支持主流开源 Harness；同时支持跨 Agent、跨会话任务追踪，帮助企业定位执行失败和等待环节，分析模型与工具调用耗时及 Token 消耗。\n\n研发流程方面，阿里云推出智能研发平台 AutoWonder（开源版）和 Agentic SDLC Platform（商业版），将需求、Agent 与现有工单系统、代码仓库、测试及发布流水线集成到统一的研发流程中。据阿里云介绍，实测可降低每单交付耗时约 75%。\n\n此外，AgentCore 还支持自动多轮优化及 Agent、Skill 多版本择优，通过评估结果定位问题，并结合回归验证和版本比较，判断优化效果。\n\n会上，阿里云还发布了上下文数据湖 Context Lake，可将企业知识库、业务系统数据、多模态数据资产、对话记录和 Agent 执行反馈组织为可调用、可持续更新的上下文，并通过 Skill、MCP、API 等方式提供给 Qoder、千问办公及企业自建 Agent。在权限控制下，不同 Agent 可以共享业务知识，减少重复整理资料和补充背景信息的工作。\n\n据阿里云披露，目前母婴零售企业孩子王已基于 Context Lake 支撑 300 多个业务 Agent，覆盖 400 多个业务场景，客均 GMV 提升近 6.6%；小红书则基于 Context Lake 将任务和审核经验转化为团队知识，重复问题处理耗时降低 30%。",
+      "paragraphs": [
+        "IT之家 12 月 2 日消息，12 月 2 日，阿里云在上海举行“码上 2027”大会，宣布升级企业级 Agent 构建与治理平台 AgentCore，并推出上下文数据湖 Context Lake、智能研发平台 AutoWonder 等产品，进一步推动 AI Coding 从编程提速走向研发交付提效。",
+        "阿里云云原生应用平台负责人周琦在会上表示，一个功能从需求到上线大约需要 20 天，其中编码仅占 2 天，即便编码效率提升 10 倍，整个交付周期仍需 18 天以上。要将个人编码效率的提升转化为团队交付效率的提升，还需要改善需求对齐、质量验证和流程衔接等环节。",
+        "此次 AgentCore 升级主要涉及接入、追踪、研发流程和调优四个方面，为企业级 Agent 规模化应用提供算力、沙箱、记忆管理、安全防护和编排治理等能力，支持 Agent 7×24 小时持续运行和迭代。",
+        "具体来看，AgentCore 新增高代码创建、托管 Harness、纳管智能体和注册智能体等接入方式，并支持主流开源 Harness；同时支持跨 Agent、跨会话任务追踪，帮助企业定位执行失败和等待环节，分析模型与工具调用耗时及 Token 消耗。",
+        "研发流程方面，阿里云推出智能研发平台 AutoWonder（开源版）和 Agentic SDLC Platform（商业版），将需求、Agent 与现有工单系统、代码仓库、测试及发布流水线集成到统一的研发流程中。据阿里云介绍，实测可降低每单交付耗时约 75%。",
+        "此外，AgentCore 还支持自动多轮优化及 Agent、Skill 多版本择优，通过评估结果定位问题，并结合回归验证和版本比较，判断优化效果。",
+        "会上，阿里云还发布了上下文数据湖 Context Lake，可将企业知识库、业务系统数据、多模态数据资产、对话记录和 Agent 执行反馈组织为可调用、可持续更新的上下文，并通过 Skill、MCP、API 等方式提供给 Qoder、千问办公及企业自建 Agent。在权限控制下，不同 Agent 可以共享业务知识，减少重复整理资料和补充背景信息的工作。",
+        "据阿里云披露，目前母婴零售企业孩子王已基于 Context Lake 支撑 300 多个业务 Agent，覆盖 400 多个业务场景，客均 GMV 提升近 6.6%；小红书则基于 Context Lake 将任务和审核经验转化为团队知识，重复问题处理耗时降低 30%。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4b8b4c3f0bbf7828b0ff45ab",
+        "original": "https://www.ithome.com/1/035/801.htm"
+      },
+      "publishedAt": "2026-12-02T09:12:03.000Z",
+      "discoveredAt": "2026-12-02T09:25:05.062Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "Agent",
+        "编码",
+        "部署/工程",
+        "模型发布",
+        "教程/实践",
+        "现象/趋势"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「阿里云升级 AgentCore 并推出多款新…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4b8b4c3f0bbf7828b0ff45ab"
+      }
+    },
+    {
+      "id": "a469a594719578fd7547bb616",
+      "title": "【界面产经】住建部等九部门发文，到2030年打造一批高水平“城市治理智能体”",
+      "originalTitle": null,
+      "summary": "《意见》提出，鼓励各地探索多渠道投入机制，积极引导创业投资基金、社会资本参与场景开发与运营。",
+      "content": "《意见》提出，鼓励各地探索多渠道投入机制，积极引导创业投资基金、社会资本参与场景开发与运营。\n\n据住房城乡建设部周三发布消息，住建部、国家发改委等九个部门联合印发《关于实施“人工智能+城市治理”行动的意见》（以下简称《意见》），从提升城市智慧高效治理水平、创新人工智能赋能应用等方面提出一系列具体举措。\n\n《意见》提出，到2030年，建成一批“人工智能+城市治理”标志性创新工程，打造一批高水平、自主可控的“城市治理智能体”，总结一批创新民生服务的新场景，形成一批高水平运营、高效能治理、可持续可复制的城市治理新模式。\n\n在提升城市智慧高效治理水平方面，《意见》首先提出，加快城市感知能力数智化升级。按照统一规划、集约高效、急用先行、有序推进原则，实施城市基础设施数字化改造。\n\n《意见》还提到，建立健全跨部门、跨层级的城市治理数据汇聚治理与动态更新机制，制定统一的数据标准与接口规范，形成城市治理数据资源“一本账”。深化城市房屋建筑、市政设施等领域数据治理，建设城市更新、工程监管、城市房屋建筑和市政设施管理等高质量数据集。\n\n此外，《意见》提出，深入推进城市基础设施生命线安全工程建设，在对燃气、供水、排水、热力、桥梁、隧道、管廊等设施科学布设物联感知设备的基础上，探索应用人工智能、大数据等技术，加强风险隐患监测分析，健全风险预警和处置机制，持续增强城市运行风险防控能力。\n\n在创新人工智能赋能应用方面，《意见》提到，推动智慧城市和智能网联汽车协同发展，深化交通拥堵治理，推动交通流量实时预测、公交优先调度等场景规模化应用，提升城市规划、建设与治理环节智能化水平。\n\n《意见》特别提出，推动人工智能赋能“好房子”建设，提升居住智能化水平。积极探索社区党组织领导下的居民委员会、业主委员会、物业服务企业协调运行新模式，以人工智能赋能物业服务提质增效。结合完整社区、无障碍环境建设等，推动开展社区安防、物业服务、便民设施等智能化改造，发展房车网融合新能源、居家机器人、环卫机器人等个性化服务应用。\n\n此外，《意见》提出，鼓励建筑、房地产、制造等传统产业数智化转型升级，支持企业在生产经营中深度集成人工智能技术，建设行业大模型和企业智能体。深化人工智能赋能绿色低碳发展，推动水环境智慧监测、碳足迹模拟等与城市治理业务场景深度融合。\n\n具体保障措施方面，《意见》提到，统筹利用现有资金渠道，对符合条件的关键技术攻关、重大项目建设、试点等给予支持。开展“人工智能+城市治理”试点城市建设。鼓励各地探索多渠道投入机制，积极引导创业投资基金、社会资本参与场景开发与运营。",
+      "paragraphs": [
+        "《意见》提出，鼓励各地探索多渠道投入机制，积极引导创业投资基金、社会资本参与场景开发与运营。",
+        "据住房城乡建设部周三发布消息，住建部、国家发改委等九个部门联合印发《关于实施“人工智能+城市治理”行动的意见》（以下简称《意见》），从提升城市智慧高效治理水平、创新人工智能赋能应用等方面提出一系列具体举措。",
+        "《意见》提出，到2030年，建成一批“人工智能+城市治理”标志性创新工程，打造一批高水平、自主可控的“城市治理智能体”，总结一批创新民生服务的新场景，形成一批高水平运营、高效能治理、可持续可复制的城市治理新模式。",
+        "在提升城市智慧高效治理水平方面，《意见》首先提出，加快城市感知能力数智化升级。按照统一规划、集约高效、急用先行、有序推进原则，实施城市基础设施数字化改造。",
+        "《意见》还提到，建立健全跨部门、跨层级的城市治理数据汇聚治理与动态更新机制，制定统一的数据标准与接口规范，形成城市治理数据资源“一本账”。深化城市房屋建筑、市政设施等领域数据治理，建设城市更新、工程监管、城市房屋建筑和市政设施管理等高质量数据集。",
+        "此外，《意见》提出，深入推进城市基础设施生命线安全工程建设，在对燃气、供水、排水、热力、桥梁、隧道、管廊等设施科学布设物联感知设备的基础上，探索应用人工智能、大数据等技术，加强风险隐患监测分析，健全风险预警和处置机制，持续增强城市运行风险防控能力。",
+        "在创新人工智能赋能应用方面，《意见》提到，推动智慧城市和智能网联汽车协同发展，深化交通拥堵治理，推动交通流量实时预测、公交优先调度等场景规模化应用，提升城市规划、建设与治理环节智能化水平。",
+        "《意见》特别提出，推动人工智能赋能“好房子”建设，提升居住智能化水平。积极探索社区党组织领导下的居民委员会、业主委员会、物业服务企业协调运行新模式，以人工智能赋能物业服务提质增效。结合完整社区、无障碍环境建设等，推动开展社区安防、物业服务、便民设施等智能化改造，发展房车网融合新能源、居家机器人、环卫机器人等个性化服务应用。",
+        "此外，《意见》提出，鼓励建筑、房地产、制造等传统产业数智化转型升级，支持企业在生产经营中深度集成人工智能技术，建设行业大模型和企业智能体。深化人工智能赋能绿色低碳发展，推动水环境智慧监测、碳足迹模拟等与城市治理业务场景深度融合。",
+        "具体保障措施方面，《意见》提到，统筹利用现有资金渠道，对符合条件的关键技术攻关、重大项目建设、试点等给予支持。开展“人工智能+城市治理”试点城市建设。鼓励各地探索多渠道投入机制，积极引导创业投资基金、社会资本参与场景开发与运营。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "界面新闻·国内政经"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a469a594719578fd7547bb616",
+        "original": "https://www.jiemian.com/article/15400897.html"
+      },
+      "publishedAt": "2026-12-02T08:46:47.000Z",
+      "discoveredAt": "2026-12-02T08:55:09.600Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "持牌财经",
+        "行业动态",
+        "Agent",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「住建部等九部门发文，到2030年打造一批高水…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a469a594719578fd7547bb616"
+      }
+    },
+    {
+      "id": "aa7ebf890bf239c69517db7ce",
+      "title": "【本土科技】砍掉昂贵雷达硬件！英伟达推出 Aerial Sense，用现有 5G 信号就能实现空间感知",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 1 日消息，美国当地时间 12 月 1 日在华盛顿召开的 GTC 活动中，英伟达发布全新开源技术组合 NVIDIA Aerial Sense。该技术无需额外部署专用雷达硬件， 可利用 5G 及未来 6G 通信信号，对物体进行检测、追踪和定位，推动无线网络从连接工具向实体人工智能感知平台演进。 IT之家援引博文介绍，Aerial Sense 整合了无线数据接入、GPU 加速信号处理和人工智能感知算法，可将 AI 无线接入网基础设施转化为高保真感知平台。",
+      "content": "IT之家 12 月 1 日消息，美国当地时间 12 月 1 日在华盛顿召开的 GTC 活动中，英伟达发布全新开源技术组合 NVIDIA Aerial Sense。该技术无需额外部署专用雷达硬件，可利用 5G 及未来 6G 通信信号，对物体进行检测、追踪和定位，推动无线网络从连接工具向实体人工智能感知平台演进。\n\nIT之家援引博文介绍，Aerial Sense 整合了无线数据接入、GPU 加速信号处理和人工智能感知算法，可将 AI 无线接入网基础设施转化为高保真感知平台。该组合包含软件、开发者工具、数据集及示例应用，帮助开发者构建和评估无线感知服务。\n\n在技术能力上，Aerial Sense 采用包括神经网络动目标指示（Neural MTI）在内的人工智能方法，用于识别和追踪移动目标。英伟达估算，相较于未经加速的通信感知一体化方法，其目标检测准确率最高可达到后者的 1.4 倍。\n\n该技术提供用户设备感知、分布式单元感知、多模态感知及无线单元感知四类开发入口，可融合射频信号与摄像头、红外等数据，支持开发者面向不同场景构建应用。英伟达表示，相关能力有望应用于政府运营、机器人导航和体育场馆体验等领域。\n\n业内认为，通信感知一体化是 5G 向 6G 演进的重要方向之一。若通信基站与终端信号能够在承载通信业务的同时承担部分感知功能，运营商或可在不大规模新增专用雷达设备的条件下，拓展交通监测、环境感知、智能安防及低空经济等应用场景。",
+      "paragraphs": [
+        "IT之家 12 月 1 日消息，美国当地时间 12 月 1 日在华盛顿召开的 GTC 活动中，英伟达发布全新开源技术组合 NVIDIA Aerial Sense。该技术无需额外部署专用雷达硬件，可利用 5G 及未来 6G 通信信号，对物体进行检测、追踪和定位，推动无线网络从连接工具向实体人工智能感知平台演进。",
+        "IT之家援引博文介绍，Aerial Sense 整合了无线数据接入、GPU 加速信号处理和人工智能感知算法，可将 AI 无线接入网基础设施转化为高保真感知平台。该组合包含软件、开发者工具、数据集及示例应用，帮助开发者构建和评估无线感知服务。",
+        "在技术能力上，Aerial Sense 采用包括神经网络动目标指示（Neural MTI）在内的人工智能方法，用于识别和追踪移动目标。英伟达估算，相较于未经加速的通信感知一体化方法，其目标检测准确率最高可达到后者的 1.4 倍。",
+        "该技术提供用户设备感知、分布式单元感知、多模态感知及无线单元感知四类开发入口，可融合射频信号与摄像头、红外等数据，支持开发者面向不同场景构建应用。英伟达表示，相关能力有望应用于政府运营、机器人导航和体育场馆体验等领域。",
+        "业内认为，通信感知一体化是 5G 向 6G 演进的重要方向之一。若通信基站与终端信号能够在承载通信业务的同时承担部分感知功能，运营商或可在不大规模新增专用雷达设备的条件下，拓展交通监测、环境感知、智能安防及低空经济等应用场景。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa7ebf890bf239c69517db7ce",
+        "original": "https://www.ithome.com/1/035/208.htm"
+      },
+      "publishedAt": "2026-12-02T06:59:50.000Z",
+      "discoveredAt": "2026-12-02T07:25:10.302Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "开源生态",
+        "部署/工程",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「砍掉昂贵雷达硬件！英伟达推出 Aerial …」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa7ebf890bf239c69517db7ce"
+      }
+    },
+    {
+      "id": "a0b079c58b16026fcbd37e448",
+      "title": "【本土科技】OpenAI Codex 云端升级，可借助浏览器与桌面环境开发并测试应用",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 2 日消息，OpenAI 今日宣布升级 Codex Cloud。如今 Codex 除了编写和执行代码 ，还可以在云端环境中使用浏览器和桌面 。 借助原生的浏览器和计算机操作能力，Codex 现可直接使用浏览器打开应用、与各种 UI 元素进行交互，帮助用户查出漏洞、修改代码，整个过程不需要电脑一直开着。 除了新增的浏览器和计算机操作能力，OpenAI 最近几周一直对 Codex Cloud 进行一系列改进，以提升整体体验。",
+      "content": "IT之家 12 月 2 日消息，OpenAI 今日宣布升级 Codex Cloud。如今 Codex 除了编写和执行代码，还可以在云端环境中使用浏览器和桌面。\n\n借助原生的浏览器和计算机操作能力，Codex 现可直接使用浏览器打开应用、与各种 UI 元素进行交互，帮助用户查出漏洞、修改代码，整个过程不需要电脑一直开着。\n\n除了新增的浏览器和计算机操作能力，OpenAI 最近几周一直对 Codex Cloud 进行一系列改进，以提升整体体验。\n\nChatGPT Plus、Pro 和 Business 订阅用户现在可以直接在默认云端环境中启动项目，无需连接现有代码仓库。他们还可以从桌面端保存环境配置，并直接通过 iPhone 创建或编辑云端环境。\n\n同时，OpenAI 缩短了云端环境初始连接的耗时，从 2.54 秒降至 1.52 秒。如今 Codex Cloud 已经支持 GitLab 和 GitHub Enterprise Cloud 等代码仓库。启用相关功能后，开发者甚至可以通过 SSH 将现有代码编辑器或终端连接到云端计算机。\n\n开发者还可以通过 OpenID Connect（OIDC）向 Codex 提供临时凭证，并允许它使用 Tailscale 访问私有数据库。此外，在签订符合要求的业务伙伴协议（BAA）后，Codex Cloud 也可用于受 HIPAA 监管的工作负载。",
+      "paragraphs": [
+        "IT之家 12 月 2 日消息，OpenAI 今日宣布升级 Codex Cloud。如今 Codex 除了编写和执行代码，还可以在云端环境中使用浏览器和桌面。",
+        "借助原生的浏览器和计算机操作能力，Codex 现可直接使用浏览器打开应用、与各种 UI 元素进行交互，帮助用户查出漏洞、修改代码，整个过程不需要电脑一直开着。",
+        "除了新增的浏览器和计算机操作能力，OpenAI 最近几周一直对 Codex Cloud 进行一系列改进，以提升整体体验。",
+        "ChatGPT Plus、Pro 和 Business 订阅用户现在可以直接在默认云端环境中启动项目，无需连接现有代码仓库。他们还可以从桌面端保存环境配置，并直接通过 iPhone 创建或编辑云端环境。",
+        "同时，OpenAI 缩短了云端环境初始连接的耗时，从 2.54 秒降至 1.52 秒。如今 Codex Cloud 已经支持 GitLab 和 GitHub Enterprise Cloud 等代码仓库。启用相关功能后，开发者甚至可以通过 SSH 将现有代码编辑器或终端连接到云端计算机。",
+        "开发者还可以通过 OpenID Connect（OIDC）向 Codex 提供临时凭证，并允许它使用 Tailscale 访问私有数据库。此外，在签订符合要求的业务伙伴协议（BAA）后，Codex Cloud 也可用于受 HIPAA 监管的工作负载。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0b079c58b16026fcbd37e448",
+        "original": "https://www.ithome.com/1/035/649.htm"
+      },
+      "publishedAt": "2026-12-02T06:42:50.000Z",
+      "discoveredAt": "2026-12-02T06:55:11.934Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "部署/工程",
+        "安全/对齐",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "前沿模型演进：评估「OpenAI Codex 云端升级，可借助浏…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0b079c58b16026fcbd37e448"
+      }
+    },
+    {
+      "id": "abd156fd4d5b82ee53e17fde9",
+      "title": "【界面产经】算力板块盘中持续走高，燧原科技20cm涨停",
+      "originalTitle": null,
+      "summary": "算力板块盘中持续走高，燧原科技20cm涨停，此前大胜达涨停，沐曦股份涨超11%，云天励飞、摩尔线程、景嘉微、旋极信息等跟涨。",
+      "content": "算力板块盘中持续走高，燧原科技20cm涨停，此前大胜达涨停，沐曦股份涨超11%，云天励飞、摩尔线程、景嘉微、旋极信息等跟涨。",
+      "paragraphs": [
+        "算力板块盘中持续走高，燧原科技20cm涨停，此前大胜达涨停，沐曦股份涨超11%，云天励飞、摩尔线程、景嘉微、旋极信息等跟涨。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "界面新闻·国内政经"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abd156fd4d5b82ee53e17fde9",
+        "original": "https://www.jiemian.com/article/15400022.html"
+      },
+      "publishedAt": "2026-12-02T06:34:48.000Z",
+      "discoveredAt": "2026-12-02T06:55:15.972Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "持牌财经",
+        "行业动态",
+        "部署/工程",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「算力板块盘中持续走高，燧原科技20cm涨停」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abd156fd4d5b82ee53e17fde9"
+      }
+    },
+    {
+      "id": "a705e59bb442520c87840ccb7",
+      "title": "【量子位AI】刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "就在刚刚，云计算一哥（亚马逊云科技）很突然地就发了自家首个开源的前沿模型——Amazon Ergo。\n\n这个模型是由亚马逊云科技高级副总裁Peter DeSantis在今年的re:Invent 2026发布的，他话音刚落，现场观众的反应be like：\n\n我敢打赌，你们今天早上起床的时候，肯定没想到还能带着一套全新的模型权重回家。\n\n因为Ergo采用的是MoE架构，总参数量高达1.1万亿，单Token激活参数量为550亿，上下文窗口达到了100万Token，最大输出长度也有128K。\n\n至于它的实力，根据现场公布的成绩来看，在DeepSWE、AutomationBench-AA这两项测试中，Ergo均拿下了参评模型中的第二名，仅次于Kimi K3.1 Pro，甚至超过了Claude Opus 5.5和GPT-6 Astra。\n\n而在亚马逊此次披露的7项编程能力测试中，Ergo全部拿下了参评美国开放权重模型的第一名。\n\n在Amazon Bedrock上，Ergo标准模式的输出速度就已经超过了400 Token/s；而在开启Turbo模式之后，速度还能再往上翻将近5倍。\n\n价格方面，Ergo标准模式下每百万Token的输入和输出价格分别为1美元和3美元，缓存输入更是只要0.03美元。\n\n例如在亚马逊云科技内部的一项软件工程任务测试中，Ergo平均完成一个任务只需要14.3分钟，花费1.41美元；相较于Kimi K3.1 Pro，Ergo的任务完成速度快了约50%，成本还低了约10%。\n\n目前，Ergo的模型权重已经可以在Hugging Face上下载，开发者可以通过SGLang、vLLM在自己的硬件上运行它，也可以根据自身业务需求对模型进行微调。",
+      "paragraphs": [
+        "就在刚刚，云计算一哥（亚马逊云科技）很突然地就发了自家首个开源的前沿模型——Amazon Ergo。",
+        "这个模型是由亚马逊云科技高级副总裁Peter DeSantis在今年的re:Invent 2026发布的，他话音刚落，现场观众的反应be like：",
+        "我敢打赌，你们今天早上起床的时候，肯定没想到还能带着一套全新的模型权重回家。",
+        "因为Ergo采用的是MoE架构，总参数量高达1.1万亿，单Token激活参数量为550亿，上下文窗口达到了100万Token，最大输出长度也有128K。",
+        "至于它的实力，根据现场公布的成绩来看，在DeepSWE、AutomationBench-AA这两项测试中，Ergo均拿下了参评模型中的第二名，仅次于Kimi K3.1 Pro，甚至超过了Claude Opus 5.5和GPT-6 Astra。",
+        "而在亚马逊此次披露的7项编程能力测试中，Ergo全部拿下了参评美国开放权重模型的第一名。",
+        "在Amazon Bedrock上，Ergo标准模式的输出速度就已经超过了400 Token/s；而在开启Turbo模式之后，速度还能再往上翻将近5倍。",
+        "价格方面，Ergo标准模式下每百万Token的输入和输出价格分别为1美元和3美元，缓存输入更是只要0.03美元。",
+        "例如在亚马逊云科技内部的一项软件工程任务测试中，Ergo平均完成一个任务只需要14.3分钟，花费1.41美元；相较于Kimi K3.1 Pro，Ergo的任务完成速度快了约50%，成本还低了约10%。",
+        "目前，Ergo的模型权重已经可以在Hugging Face上下载，开发者可以通过SGLang、vLLM在自己的硬件上运行它，也可以根据自身业务需求对模型进行微调。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a705e59bb442520c87840ccb7",
+        "original": "https://www.qbitai.com/2026/12/514404.html"
+      },
+      "publishedAt": "2026-12-02T06:22:10.000Z",
+      "discoveredAt": "2026-12-02T08:25:20.940Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "具身智能",
+        "开源生态",
+        "部署/工程",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "开源工程价值：「刚刚，「云计算一哥」首个开源大模型发布！有美…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a705e59bb442520c87840ccb7"
+      }
+    },
+    {
+      "id": "a0ca03c914e062f6e58ea9111",
+      "title": "【量子位AI】OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "originalTitle": null,
+      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "content": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地\n\n从数字智能走向物理智能，从底层模型创新走向产业基础设施建设，OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地。\n\n近日，OmAI联汇再获资本青睐，宣布完成新一轮融资，本轮融资获得多家产业资本及专业投资机构的共同支持。这是公司继此前今年8月份数亿元融资后再度获得资本市场认可，进一步助其加速领跑物理AI基础模型，也充分彰显了其技术路线的前瞻性、商业化能力及长期产业价值。\n\n当数字AI进入到物理AI，人工智能产业正迎来新一轮范式革命。如果说大语言模型重塑了数字世界的生产力，那么物理 AI 将进一步重塑实体世界的生产与运营方式。当机器从被动执行指令走向自主感知、理解、决策与行动，具备持续感知、实时推理和自主决策能力的端侧原生多模态基础模型，将成为连接人工智能与物理世界的关键基础设施。\n\n作为国内最早布局端侧视觉多模态基础模型的企业之一，OmAI始终坚持面向物理世界的原生技术路线。自2020年起，公司持续深耕多模态人工智能领域，从跨模态统一表征、开放词汇感知，到流式视频理解、空间推理与自主决策，逐步构建起 VLX 端侧原生多模态基础模型体系。今年11月发布的 VLX-Seek 1.6，以3B参数规模在公开测试条件下实现了对多款30B以上国际领军多模态大模型的性能超越，同时大幅度降低token的消耗体量，进一步验证了公司在模型泛化能力与运行效率方面的技术领先优势。\n\n从单一终端智能化走向跨终端智能基础设施，是 OmAI 长期战略价值的核心所在。 依托统一的模型基座，公司已实现从 AI PC、IoT 等静态智能终端向无人机、四足机器人等动态智能终端的商业化拓展，持续验证模型从感知、理解与记忆到自主决策与行动的能力闭环。跨终端的技术复用与规模化落地，使公司的产业价值突破单一产品与垂直场景的边界。随着物理 AI 产业走向成熟，智能硬件形态将日益多元，具备跨终端复用与持续演进能力的基础模型，有望成为产业链中最具长期价值的核心环节之一。\n\n本轮融资完成后，OmAI 将持续深化底层模型创新与产业生态建设，进一步巩固在物理 AI 基础模型领域的全球领跑优势，推动产业规模化发展。\n\n从让机器看懂世界，到让机器理解世界、在世界中自主行动，OmAI将携手生态伙伴推进场景复制，推动物理AI产业落地提速， 致力于成为物理 AI 时代智能基础设施的建设者与产业发展的引领者。\n\n量子位 QbitAI 版权所有©北京极客伙伴科技有限公司 京ICP备17005886号-1",
+      "paragraphs": [
+        "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+        "从数字智能走向物理智能，从底层模型创新走向产业基础设施建设，OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地。",
+        "近日，OmAI联汇再获资本青睐，宣布完成新一轮融资，本轮融资获得多家产业资本及专业投资机构的共同支持。这是公司继此前今年8月份数亿元融资后再度获得资本市场认可，进一步助其加速领跑物理AI基础模型，也充分彰显了其技术路线的前瞻性、商业化能力及长期产业价值。",
+        "当数字AI进入到物理AI，人工智能产业正迎来新一轮范式革命。如果说大语言模型重塑了数字世界的生产力，那么物理 AI 将进一步重塑实体世界的生产与运营方式。当机器从被动执行指令走向自主感知、理解、决策与行动，具备持续感知、实时推理和自主决策能力的端侧原生多模态基础模型，将成为连接人工智能与物理世界的关键基础设施。",
+        "作为国内最早布局端侧视觉多模态基础模型的企业之一，OmAI始终坚持面向物理世界的原生技术路线。自2020年起，公司持续深耕多模态人工智能领域，从跨模态统一表征、开放词汇感知，到流式视频理解、空间推理与自主决策，逐步构建起 VLX 端侧原生多模态基础模型体系。今年11月发布的 VLX-Seek 1.6，以3B参数规模在公开测试条件下实现了对多款30B以上国际领军多模态大模型的性能超越，同时大幅度降低token的消耗体量，进一步验证了公司在模型泛化能力与运行效率方面的技术领先优势。",
+        "从单一终端智能化走向跨终端智能基础设施，是 OmAI 长期战略价值的核心所在。 依托统一的模型基座，公司已实现从 AI PC、IoT 等静态智能终端向无人机、四足机器人等动态智能终端的商业化拓展，持续验证模型从感知、理解与记忆到自主决策与行动的能力闭环。跨终端的技术复用与规模化落地，使公司的产业价值突破单一产品与垂直场景的边界。随着物理 AI 产业走向成熟，智能硬件形态将日益多元，具备跨终端复用与持续演进能力的基础模型，有望成为产业链中最具长期价值的核心环节之一。",
+        "本轮融资完成后，OmAI 将持续深化底层模型创新与产业生态建设，进一步巩固在物理 AI 基础模型领域的全球领跑优势，推动产业规模化发展。",
+        "从让机器看懂世界，到让机器理解世界、在世界中自主行动，OmAI将携手生态伙伴推进场景复制，推动物理AI产业落地提速， 致力于成为物理 AI 时代智能基础设施的建设者与产业发展的引领者。",
+        "量子位 QbitAI 版权所有©北京极客伙伴科技有限公司 京ICP备17005886号-1"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0ca03c914e062f6e58ea9111",
+        "original": "https://www.qbitai.com/2026/12/514400.html"
+      },
+      "publishedAt": "2026-12-02T06:04:44.000Z",
+      "discoveredAt": "2026-12-02T07:25:24.562Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "多模态",
+        "端侧",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「OmAI联汇再获资本青睐完成新一轮融资，加速…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0ca03c914e062f6e58ea9111"
+      }
+    },
+    {
+      "id": "a3145c2068f1f416e28d87e4a",
+      "title": "【国内财经】495万个智能体“上岗” AI开始自己干活了",
+      "originalTitle": null,
+      "summary": "课堂上，学生一句话，智能体把唐诗变成画面；地铁大屏前，智能体比对设备数据和监控视频，自己判断故障；工厂里，一位AI“老师傅”跟着产品出海，在120多个国家随时响应售后。这些过去要教师、运维人员、资深专家完成的工作，如今正由智能体独立接手。",
+      "content": "课堂上，学生一句话，智能体把唐诗变成画面；地铁大屏前，智能体比对设备数据和监控视频，自己判断故障；工厂里，一位AI“老师傅”跟着产品出海，在120多个国家随时响应售后。这些过去要教师、运维人员、资深专家完成的工作，如今正由智能体独立接手。\n\n2026年，我国活跃智能体已达495万余个，AI正从“听指令的工具”，变成“能干活的数字员工”。\n\n智能体指的是能感知环境、自主决策并执行任务的人工智能系统，它以大模型为“大脑”，搭配工具和记忆模块，能像数字员工一样主动完成复杂工作。\n\n广州执信中学化学课堂上，教师在讲水解和电离的区别，学生可以用嵌入课件的智能体自主生成动画和可视化的天平，化学反应过程更好理解。语文课堂上，学生也根据自己的理解向智能体发出指令，将古诗词生成为图片，智能体自动解析、上传群组并引导学生进行课堂讨论。学生施岚馨说：“让离我们非常遥远的唐诗能够通过图片具象化，使我们更加身临其境”。\n\n课前，智能体可以智慧排课、辅助教师备课；课后，它还能帮助学生进行个性化复盘，多维度讲评作业。广州执信中学英语科副科组长伞瑶介绍，智能体加入了教师对课标的理解和最新评价标准，把需要学生掌握的内容反复更新进智能体，更好地满足学生需求，实现因材施教。\n\n在交通领域，在大屏幕上，广州多座地铁站的设备数据都有呈现，以往设备出现任何的异常，工作人员在看到报警信号后，基本都要联系现场运维人员排查，如今在智能体辅助下，工作人员制定决策更快、人员空跑大大减少。\n\n广州佳都科技集团人工智能研究院院长王玥邈说：“智能体起到的是把各个关键环节串联到一起的作用，因为我们既有设备本身运行的数据，也有现场运行视频的数据等，它可以通过交叉比对的方式，把设备是否故障快速判断出来，可以减少15%至20%的全年运维成本。”据介绍，目前它在广州已经应用在超过110座车站，并且在长沙、成都、重庆也有一些应用。\n\n在工业领域，智能体也在加速上岗。目前，我国工业互联网体系化发展走在全球前列，重点平台工业设备连接数超1亿台(套)，其中积累的数据正加速转化成推动生产的新动能。\n\n在广东佛山的这家高分子材料生产企业，一卷卷功能薄膜正被生产出来。设备一端架着一排摄像头，所拍摄的图片快速上传后台，智能体实时分析。\n\n广东佛山广新集团佛塑科技公司数字中心副总经理叶朝阳介绍，主要能实时识别瑕疵，实时捕捉各生产线、各工序的运行参数、产量、质量、能耗等核心数据。",
+      "paragraphs": [
+        "课堂上，学生一句话，智能体把唐诗变成画面；地铁大屏前，智能体比对设备数据和监控视频，自己判断故障；工厂里，一位AI“老师傅”跟着产品出海，在120多个国家随时响应售后。这些过去要教师、运维人员、资深专家完成的工作，如今正由智能体独立接手。",
+        "2026年，我国活跃智能体已达495万余个，AI正从“听指令的工具”，变成“能干活的数字员工”。",
+        "智能体指的是能感知环境、自主决策并执行任务的人工智能系统，它以大模型为“大脑”，搭配工具和记忆模块，能像数字员工一样主动完成复杂工作。",
+        "广州执信中学化学课堂上，教师在讲水解和电离的区别，学生可以用嵌入课件的智能体自主生成动画和可视化的天平，化学反应过程更好理解。语文课堂上，学生也根据自己的理解向智能体发出指令，将古诗词生成为图片，智能体自动解析、上传群组并引导学生进行课堂讨论。学生施岚馨说：“让离我们非常遥远的唐诗能够通过图片具象化，使我们更加身临其境”。",
+        "课前，智能体可以智慧排课、辅助教师备课；课后，它还能帮助学生进行个性化复盘，多维度讲评作业。广州执信中学英语科副科组长伞瑶介绍，智能体加入了教师对课标的理解和最新评价标准，把需要学生掌握的内容反复更新进智能体，更好地满足学生需求，实现因材施教。",
+        "在交通领域，在大屏幕上，广州多座地铁站的设备数据都有呈现，以往设备出现任何的异常，工作人员在看到报警信号后，基本都要联系现场运维人员排查，如今在智能体辅助下，工作人员制定决策更快、人员空跑大大减少。",
+        "广州佳都科技集团人工智能研究院院长王玥邈说：“智能体起到的是把各个关键环节串联到一起的作用，因为我们既有设备本身运行的数据，也有现场运行视频的数据等，它可以通过交叉比对的方式，把设备是否故障快速判断出来，可以减少15%至20%的全年运维成本。”据介绍，目前它在广州已经应用在超过110座车站，并且在长沙、成都、重庆也有一些应用。",
+        "在工业领域，智能体也在加速上岗。目前，我国工业互联网体系化发展走在全球前列，重点平台工业设备连接数超1亿台(套)，其中积累的数据正加速转化成推动生产的新动能。",
+        "在广东佛山的这家高分子材料生产企业，一卷卷功能薄膜正被生产出来。设备一端架着一排摄像头，所拍摄的图片快速上传后台，智能体实时分析。",
+        "广东佛山广新集团佛塑科技公司数字中心副总经理叶朝阳介绍，主要能实时识别瑕疵，实时捕捉各生产线、各工序的运行参数、产量、质量、能耗等核心数据。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·国内财经"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3145c2068f1f416e28d87e4a",
+        "original": "https://www.chinanews.com.cn/cj/2026/12-02/10741256.shtml"
+      },
+      "publishedAt": "2026-12-02T04:32:29.000Z",
+      "discoveredAt": "2026-12-02T04:55:08.171Z",
       "category": "tech",
       "tags": [
         "国内前沿",
         "宏观经济",
         "行业动态",
         "Agent",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「首届超级智能体大赛（中国·广州）各奖项揭晓」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abeb5820f3703dce321eb393d"
-      }
-    },
-    {
-      "id": "a089c7ea95037470fbec04100",
-      "title": "【前沿AI】黄仁勋捍卫中国芯片战略，否认侵犯国家安全",
-      "originalTitle": "Huang defends China chip strategy, denies national security violations",
-      "summary": "英伟达首席执行官黄仁勋坚信，向中国出售芯片（但有限制）是确保美国在人工智能基础设施领域占据主导地位的最佳策略。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "英伟达首席执行官黄仁勋坚信，向中国出售芯片（但有限制）是确保美国在人工智能基础设施领域占据主导地位的最佳策略。\n\n黄在周二的国会证词中写道：“限制美国供应商可以为华为等公司提供一个受保护的国内市场，以扩大规模，开发与我们竞争的技术和标准，并扩大中国在世界各地的影响力。”\n\n这份长达五页的声明是在黄与众议院外交事务和中国特别委员会负责人开始闭门听证会前几分钟发表的。在听证会上，预计黄仁勋将回答有关他与 Megaspeed 前高管 Alice Huang 的恋情的问题，以及有关 Megaspeed 通过东南亚将受限制的 Nvidia AI 芯片转移到中国的指控。\n\n关于英伟达可能被 Megaspeed 转移芯片的问题，黄仁勋表示，英伟达“遵守了所有适用的出口管制和国家安全法律”，并且没有向“任何它认为正在转移或将把芯片转移到中国的客户”出售受限制的芯片。据他所知，他否认 Megaspeed 将芯片转移到中国。",
-      "paragraphs": [
-        "英伟达首席执行官黄仁勋坚信，向中国出售芯片（但有限制）是确保美国在人工智能基础设施领域占据主导地位的最佳策略。",
-        "黄在周二的国会证词中写道：“限制美国供应商可以为华为等公司提供一个受保护的国内市场，以扩大规模，开发与我们竞争的技术和标准，并扩大中国在世界各地的影响力。”",
-        "这份长达五页的声明是在黄与众议院外交事务和中国特别委员会负责人开始闭门听证会前几分钟发表的。在听证会上，预计黄仁勋将回答有关他与 Megaspeed 前高管 Alice Huang 的恋情的问题，以及有关 Megaspeed 通过东南亚将受限制的 Nvidia AI 芯片转移到中国的指控。",
-        "关于英伟达可能被 Megaspeed 转移芯片的问题，黄仁勋表示，英伟达“遵守了所有适用的出口管制和国家安全法律”，并且没有向“任何它认为正在转移或将把芯片转移到中国的客户”出售受限制的芯片。据他所知，他否认 Megaspeed 将芯片转移到中国。"
-      ],
-      "originalContent": "Nvidia CEO Jensen Huang doubled down on his belief that selling chips to China, with limitations, is the best strategy for ensuring American dominance in AI infrastructure.\n\n“Restricting U.S. suppliers can give companies such as Huawei a protected home market to build scale, develop technologies and standards that compete with ours, and expand Chinese influence around the world,” Huang wrote in his congressional testimony on Tuesday.\n\nThe five-page statement came minutes before Huang was set to begin his closed door hearing with the heads of the House Foreign Affairs and China Select Committees. During the hearing, Jensen Huang is expected to answer questions about his affair with Alice Huang, the former Megaspeed executive whom U.S. officials suspect of spying for Beijing, as well as allegations that Megaspeed diverted restricted Nvidia AI chips to China through Southeast Asia.\n\nOn the subject of Nvidia’s possible chip diversion by Megaspeed, Jensen Huang contended that Nvidia has “complied with all applicable export control and national security laws” and did not sell restricted chips to “any customer it believed was diverting or would divert chips to China.” He denied that Megaspeed had diverted chips to China, to the best of his knowledge.\n\nEarlier this week, Nvidia introduced a new set of controls on its chips, including tracking requirements.\n\nJensen Huang also said he did “not believe” he ever provided “sensitive or confidential information about Nvidia or anything else to Alice Huang.”\n\n“During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the U.S. government,” the statement continues.\n\nDefensive briefings are intended to warn potential targets of foreign intelligence operations. Secretary of State Marco Rubio reportedly warned senior U.S. officials about Jensen Huang’s relationship with a suspected Chinese asset earlier this year.\n\nFor years, Jensen Huang has lobbied for looser export control restrictions to China, arguing that by selling chips to China, it would hinder the country’s own industry and make it dependent on the United States. In his five-page statement on Tuesday, Huang admitted he doesn’t believe that every sale of chips should be permitted.\n\n“Access to advanced technology carries risks, and national security must set the boundaries. Within those boundaries, I believe America is stronger when US companies compete—and win,” he wrote, adding that the U.S. should always have access to the most advanced chips first.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a089c7ea95037470fbec04100",
-        "original": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
-      },
-      "publishedAt": "2026-12-01T15:10:22.000Z",
-      "discoveredAt": "2026-12-01T15:25:25.133Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
         "产品更新",
         "模型发布",
-        "安全/对齐",
         "现象/趋势"
       ],
       "score": 98,
       "selected": true,
-      "reason": "硬核科技底座：剖析「黄仁勋捍卫中国芯片战略，否认侵犯国家安全」对算力供应链与新一代智能硬件终端的传导效应。",
+      "reason": "生产力范式转移：聚焦「495万个智能体“上岗” AI开始自己干活了」在智能体自主规划与工具链协同上的演进。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a089c7ea95037470fbec04100"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3145c2068f1f416e28d87e4a"
       }
     },
     {
-      "id": "a2016527bbb25686ffc461bff",
-      "title": "【量子位AI】万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "id": "a66996e5dbbdb5522cb52593e",
+      "title": "【国内财经】美国AI“循环融资”正在放大债务泡沫——科技巨头如何以投资、订单和担保做大算力需求",
       "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "这些长尾场景既难以穷举，在真实驾驶数据中的占比也极低。也就是说，海量数据教会了AI如何正常开车，可要让它学会应付危险，光靠在马路上跑还不够。\n\n刚刚，国内无人配送头部玩家九识智能宣布，高阶防御驾驶方案全量上车，覆盖其售出、租出以及搭载九识智驾套件的车辆。\n\n按照官方披露的数据，在同类型场景的验证中，新方案的安全接管相关指标优化了40%，驾驶预期匹配度提升80%。\n\n而世界模型、VLA、因果推理这些AI领域的热门技术，如今也进入了万台级无人配送车队。\n\n更有意思的是，九识还在尝试改变无人驾驶训练的数据配方：目前使用的真实数据与仿真数据之比约为10:1，下一步希望达到1:1，未来甚至可能以仿真数据为主。\n\n而这一系列技术变化背后，是无人配送行业日益增长的规模，以及随之而来的新问题：\n\n那些在训练数据中仅占极小比例的长尾场景，一旦放到数万台日夜运转的无人车上，就可能成为影响整个车队安全、效率和成本的关键变量。\n\n这次九识高阶防御驾驶方案全量上车，主要通过软件和云端服务升级实现，因此不需要对现有车辆的硬件做大改，原有的双Orin计算平台也仍有算力余量。\n\n比如一辆大货车停在斑马线旁，挡住了右侧视线。对正要经过的无人车来说，前方道路畅通，感知范围内也没有行人。\n\n但有经验的司机通常会在此时下意识松开油门，因为货车后面可能随时窜出一个行人。",
+      "summary": "中新网北京12月2日电 美国人工智能(AI)泡沫风险正从股票市场的高估值，转向产业链内部的信用扩张。芯片商、云厂商、模型公司和算力服务商同时扮演投资者、客户、借款人和担保人，形成“供应商出资或增信—客户扩大采购—订单和估值上升—再融资扩产”的循环。美国AI产业出现明显的内生信用扩张和局部债务脆弱性。真正的风险不在合同金额有多大，而在终端AI收入能否覆盖长期采购、租赁、利息和折旧。",
+      "content": "中新网北京12月2日电 美国人工智能(AI)泡沫风险正从股票市场的高估值，转向产业链内部的信用扩张。芯片商、云厂商、模型公司和算力服务商同时扮演投资者、客户、借款人和担保人，形成“供应商出资或增信—客户扩大采购—订单和估值上升—再融资扩产”的循环。美国AI产业出现明显的内生信用扩张和局部债务脆弱性。真正的风险不在合同金额有多大，而在终端AI收入能否覆盖长期采购、租赁、利息和折旧。\n\n第一层是股权投资。芯片商或云厂商投资模型公司，模型公司再采购投资方的芯片或云服务。投资款可能成为采购资金的重要来源，供应商由此既分享客户估值上涨，又提前锁定产品需求。\n\n第二层是长期采购承诺。模型公司承诺未来数年购买算力，云厂商据此建设数据中心、采购芯片，并把合同额计入剩余履约义务(RPO)。RPO是尚未履行的合同金额，不是已经收到的现金，更不是已经实现的收入。订单越大，融资故事越容易讲，但也越依赖少数客户长期履约。\n\n第三层是真实债务和信用增级。算力服务商以长期包销合同为支持借款购买GPU；芯片商或云厂商再通过担保、延长账期、认股权证等方式降低客户融资难度。此时，供应商不再只是“卖货”，而是在帮助客户获得购买能力。\n\n第四层是项目公司和表外安排。科技公司把数据中心放进合资企业或特殊目的项目，由项目层发债、公司层承租。部分债务不直接体现在科技巨头资产负债表上，但租赁、残余价值担保和回购安排仍可能把风险带回表内。\n\n因此，所谓“互相借钱”只是通俗说法。其本质是产业内部以资本、订单和信用相互支持，把未来多年的AI收入提前转化为今天的芯片采购和数据中心投资。\n\n英伟达与OpenAI的安排最具代表性。2025年9月，双方签署意向书，计划部署至少10吉瓦英伟达系统，英伟达拟随部署进度投资最高1000亿美元。这里的1000亿美元是附条件的意向投资上限，不是已经发放的贷款，也不能直接计作英伟达收入。其机制却十分清楚：芯片供应商向潜在客户提供资本支持，客户再以新增资本扩大算力部署，芯片需求由此被前置和放大。\n\n英伟达2027财年二季度财报进一步显示，截至2026年7月26日，其生态股权投资已达990亿美元，另有250亿美元股权投资承诺；对部分投资级客户，公司还可提供90天至一年的较长付款期限。这表明其支持客户的方式已不限于一次性战略投资，而是逐渐变成“股权＋账期＋采购”的组合。\n\n信用支持还在向担保延伸。2026年8月，英伟达为SB Energy相关项目提供最高1050亿美元担保，支持OpenAI关联方在俄亥俄州建设约4.25吉瓦项目。担保随九期建设和租赁开始分阶段生效，对应20年租约，且只覆盖约定的部分租赁和电力付款，并非项目全部成本。OpenAI虽承诺补偿英伟达，但英伟达明确提示可能无法及时或足额追回。加上其他AI云担保，英伟达披露的最大担保敞口合计1085亿美元。这类担保目前不等于实际损失或全额账面债务，却把芯片销售与项目未来二十年的偿付能力联系起来。\n\n超威半导体公司(AMD)则采用认股权证绑定采购。2025年10月，AMD向OpenAI发行最高1.6亿股认股权证，行权价0.01美元，归属与1吉瓦至6吉瓦采购进度、股价目标及技术商业条件挂钩。AMD2026年二季度财报显示，截至2026年6月27日，相关权证尚未归属或可行权。这不是AMD借钱给OpenAI，而是以潜在股权让渡换取采购扩张：客户部署越多，获得股权利益越多，芯片供应商则以未来股权稀释换取市场份额。",
       "paragraphs": [
-        "这些长尾场景既难以穷举，在真实驾驶数据中的占比也极低。也就是说，海量数据教会了AI如何正常开车，可要让它学会应付危险，光靠在马路上跑还不够。",
-        "刚刚，国内无人配送头部玩家九识智能宣布，高阶防御驾驶方案全量上车，覆盖其售出、租出以及搭载九识智驾套件的车辆。",
-        "按照官方披露的数据，在同类型场景的验证中，新方案的安全接管相关指标优化了40%，驾驶预期匹配度提升80%。",
-        "而世界模型、VLA、因果推理这些AI领域的热门技术，如今也进入了万台级无人配送车队。",
-        "更有意思的是，九识还在尝试改变无人驾驶训练的数据配方：目前使用的真实数据与仿真数据之比约为10:1，下一步希望达到1:1，未来甚至可能以仿真数据为主。",
-        "而这一系列技术变化背后，是无人配送行业日益增长的规模，以及随之而来的新问题：",
-        "那些在训练数据中仅占极小比例的长尾场景，一旦放到数万台日夜运转的无人车上，就可能成为影响整个车队安全、效率和成本的关键变量。",
-        "这次九识高阶防御驾驶方案全量上车，主要通过软件和云端服务升级实现，因此不需要对现有车辆的硬件做大改，原有的双Orin计算平台也仍有算力余量。",
-        "比如一辆大货车停在斑马线旁，挡住了右侧视线。对正要经过的无人车来说，前方道路畅通，感知范围内也没有行人。",
-        "但有经验的司机通常会在此时下意识松开油门，因为货车后面可能随时窜出一个行人。"
+        "中新网北京12月2日电 美国人工智能(AI)泡沫风险正从股票市场的高估值，转向产业链内部的信用扩张。芯片商、云厂商、模型公司和算力服务商同时扮演投资者、客户、借款人和担保人，形成“供应商出资或增信—客户扩大采购—订单和估值上升—再融资扩产”的循环。美国AI产业出现明显的内生信用扩张和局部债务脆弱性。真正的风险不在合同金额有多大，而在终端AI收入能否覆盖长期采购、租赁、利息和折旧。",
+        "第一层是股权投资。芯片商或云厂商投资模型公司，模型公司再采购投资方的芯片或云服务。投资款可能成为采购资金的重要来源，供应商由此既分享客户估值上涨，又提前锁定产品需求。",
+        "第二层是长期采购承诺。模型公司承诺未来数年购买算力，云厂商据此建设数据中心、采购芯片，并把合同额计入剩余履约义务(RPO)。RPO是尚未履行的合同金额，不是已经收到的现金，更不是已经实现的收入。订单越大，融资故事越容易讲，但也越依赖少数客户长期履约。",
+        "第三层是真实债务和信用增级。算力服务商以长期包销合同为支持借款购买GPU；芯片商或云厂商再通过担保、延长账期、认股权证等方式降低客户融资难度。此时，供应商不再只是“卖货”，而是在帮助客户获得购买能力。",
+        "第四层是项目公司和表外安排。科技公司把数据中心放进合资企业或特殊目的项目，由项目层发债、公司层承租。部分债务不直接体现在科技巨头资产负债表上，但租赁、残余价值担保和回购安排仍可能把风险带回表内。",
+        "因此，所谓“互相借钱”只是通俗说法。其本质是产业内部以资本、订单和信用相互支持，把未来多年的AI收入提前转化为今天的芯片采购和数据中心投资。",
+        "英伟达与OpenAI的安排最具代表性。2025年9月，双方签署意向书，计划部署至少10吉瓦英伟达系统，英伟达拟随部署进度投资最高1000亿美元。这里的1000亿美元是附条件的意向投资上限，不是已经发放的贷款，也不能直接计作英伟达收入。其机制却十分清楚：芯片供应商向潜在客户提供资本支持，客户再以新增资本扩大算力部署，芯片需求由此被前置和放大。",
+        "英伟达2027财年二季度财报进一步显示，截至2026年7月26日，其生态股权投资已达990亿美元，另有250亿美元股权投资承诺；对部分投资级客户，公司还可提供90天至一年的较长付款期限。这表明其支持客户的方式已不限于一次性战略投资，而是逐渐变成“股权＋账期＋采购”的组合。",
+        "信用支持还在向担保延伸。2026年8月，英伟达为SB Energy相关项目提供最高1050亿美元担保，支持OpenAI关联方在俄亥俄州建设约4.25吉瓦项目。担保随九期建设和租赁开始分阶段生效，对应20年租约，且只覆盖约定的部分租赁和电力付款，并非项目全部成本。OpenAI虽承诺补偿英伟达，但英伟达明确提示可能无法及时或足额追回。加上其他AI云担保，英伟达披露的最大担保敞口合计1085亿美元。这类担保目前不等于实际损失或全额账面债务，却把芯片销售与项目未来二十年的偿付能力联系起来。",
+        "超威半导体公司(AMD)则采用认股权证绑定采购。2025年10月，AMD向OpenAI发行最高1.6亿股认股权证，行权价0.01美元，归属与1吉瓦至6吉瓦采购进度、股价目标及技术商业条件挂钩。AMD2026年二季度财报显示，截至2026年6月27日，相关权证尚未归属或可行权。这不是AMD借钱给OpenAI，而是以潜在股权让渡换取采购扩张：客户部署越多，获得股权利益越多，芯片供应商则以未来股权稀释换取市场份额。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·国内财经"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a66996e5dbbdb5522cb52593e",
+        "original": "https://www.chinanews.com.cn/cj/2026/12-02/10741228.shtml"
+      },
+      "publishedAt": "2026-12-02T03:58:27.000Z",
+      "discoveredAt": "2026-12-02T04:25:10.705Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "宏观经济",
+        "行业动态",
+        "部署/工程",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「美国AI“循环融资”正在放大债务泡沫——科技…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a66996e5dbbdb5522cb52593e"
+      }
+    },
+    {
+      "id": "aca5e9a9141d4a154156fcf3e",
+      "title": "【界面产经】北京：拓展空天技术关键应用，建设光学及雷达等商业遥感、太空算力、空间态势感知等数据集",
+      "originalTitle": null,
+      "summary": "界面新闻·国内产经一手报道：北京：拓展空天技术关键应用，建设光学及雷达等商业遥感、太空算力、空间态势感知等数据集。主流持牌财经媒体，深度追踪国内产业政策与本土龙头企业动态。",
+      "content": "北京市经信局印发《北京市高精尖产业数据高质量发展行动计划（2026—2028年）》，其中提出，拓展空天技术关键应用。打造空天领域多源融合大数据平台。建设光学及雷达等商业遥感、太空算力、空间态势感知等数据集，在产业集聚区形成数据汇聚及数据标注试点示范，服务城市管理、应急救灾、大模型在轨部署、空间碰撞预警等智能应用。",
+      "paragraphs": [
+        "北京市经信局印发《北京市高精尖产业数据高质量发展行动计划（2026—2028年）》，其中提出，拓展空天技术关键应用。打造空天领域多源融合大数据平台。建设光学及雷达等商业遥感、太空算力、空间态势感知等数据集，在产业集聚区形成数据汇聚及数据标注试点示范，服务城市管理、应急救灾、大模型在轨部署、空间碰撞预警等智能应用。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "界面新闻·国内政经"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aca5e9a9141d4a154156fcf3e",
+        "original": "https://www.jiemian.com/article/15399225.html"
+      },
+      "publishedAt": "2026-12-02T03:44:18.000Z",
+      "discoveredAt": "2026-12-02T03:55:08.833Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "持牌财经",
+        "行业动态",
+        "部署/工程",
+        "数据/训练",
+        "政策/监管",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「北京：拓展空天技术关键应用，建设光学及雷达等…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aca5e9a9141d4a154156fcf3e"
+      }
+    },
+    {
+      "id": "aad7d72e3ee07ff4ae6d5f9f7",
+      "title": "【量子位AI】倒计时7天！一年一度的AI年度大戏，不要错过！",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：倒计时7天！一年一度的AI年度大戏，不要错过！。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "因为AI圈一年一度绝对不容错过的科技盛宴马上就要来了——MEET2027智能未来大会。\n\n而且现在大会的最新议程和重磅阵容已经可以全面剧透，真就是光看名单就知道含金量有多高了：\n\n不仅有中科院自动化研究所副总工程师王金桥、中欧国际工商学院方跃等学界与智库大咖，产业界更是集齐了百度、蚂蚁集团、商汤科技、昆仑万维、网易有道等一众大厂领军者，还有面壁智能、无问芯穹、原力灵机、光轮智能等前沿独角兽与明星创业公司。\n\n不仅如此，今年大会的议题浓度也是相当之高——从递归自我进化（RSI）与通用循环模型，到物理AI与具身智能，再到国产异构算力、AI4S与量子计算，可以说是把当下最前沿的技术拐点与产业落地路线一网打尽。\n\n如果你也想在年终岁末看清技术收敛的方向、摸准明年AI商业化的真脉搏，那MEET2027绝对是你不容错过的风向标，包有收获和启发的～\n\n那么本届「智行合一·驭见未来」主题下的MEET2027智能未来大会还有哪些硬核亮点？我们继续往下看。\n\n如果说过去大家还在讨论大模型有多能对话，那么2026年，AI领域最显著的变化已经发生在真实交付现场：\n\n模型开始接手复杂任务，智能体被嵌进组织的日常工作流，机器人离开实验室舞台走进工厂产线，端侧智能也来到了规模撞线的前夜。\n\n面对技术路线收敛、产业格局重排与投资逻辑换挡的三线交汇，今年MEET2027直接以「智行合一·驭见未来」为主题，设置上午场「智·开新局」与下午场「行·见真章」两大高浓度板块。\n\n不灌鸡汤、不画大饼，从底层基础设施到千行百业真实业务结果，一站式聊透真问题。",
+      "paragraphs": [
+        "因为AI圈一年一度绝对不容错过的科技盛宴马上就要来了——MEET2027智能未来大会。",
+        "而且现在大会的最新议程和重磅阵容已经可以全面剧透，真就是光看名单就知道含金量有多高了：",
+        "不仅有中科院自动化研究所副总工程师王金桥、中欧国际工商学院方跃等学界与智库大咖，产业界更是集齐了百度、蚂蚁集团、商汤科技、昆仑万维、网易有道等一众大厂领军者，还有面壁智能、无问芯穹、原力灵机、光轮智能等前沿独角兽与明星创业公司。",
+        "不仅如此，今年大会的议题浓度也是相当之高——从递归自我进化（RSI）与通用循环模型，到物理AI与具身智能，再到国产异构算力、AI4S与量子计算，可以说是把当下最前沿的技术拐点与产业落地路线一网打尽。",
+        "如果你也想在年终岁末看清技术收敛的方向、摸准明年AI商业化的真脉搏，那MEET2027绝对是你不容错过的风向标，包有收获和启发的～",
+        "那么本届「智行合一·驭见未来」主题下的MEET2027智能未来大会还有哪些硬核亮点？我们继续往下看。",
+        "如果说过去大家还在讨论大模型有多能对话，那么2026年，AI领域最显著的变化已经发生在真实交付现场：",
+        "模型开始接手复杂任务，智能体被嵌进组织的日常工作流，机器人离开实验室舞台走进工厂产线，端侧智能也来到了规模撞线的前夜。",
+        "面对技术路线收敛、产业格局重排与投资逻辑换挡的三线交汇，今年MEET2027直接以「智行合一·驭见未来」为主题，设置上午场「智·开新局」与下午场「行·见真章」两大高浓度板块。",
+        "不灌鸡汤、不画大饼，从底层基础设施到千行百业真实业务结果，一站式聊透真问题。"
       ],
       "originalContent": null,
       "source": {
         "name": "量子位·AI大模型智库"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2016527bbb25686ffc461bff",
-        "original": "https://www.qbitai.com/2026/12/514312.html"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aad7d72e3ee07ff4ae6d5f9f7",
+        "original": "https://www.qbitai.com/2026/12/514391.html"
       },
-      "publishedAt": "2026-12-01T15:03:19.000Z",
-      "discoveredAt": "2026-12-01T16:55:23.063Z",
+      "publishedAt": "2026-12-02T03:17:08.000Z",
+      "discoveredAt": "2026-12-02T05:25:21.284Z",
       "category": "tech",
       "tags": [
         "硬核科技",
@@ -283,746 +1041,10 @@
       ],
       "score": 98,
       "selected": true,
-      "reason": "生产力范式转移：聚焦「万台无人车集体变身老司机！九识世界模型+VL…」在智能体自主规划与工具链协同上的演进。",
+      "reason": "生产力范式转移：聚焦「倒计时7天！一年一度的AI年度大戏，不要错过…」在智能体自主规划与工具链协同上的演进。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2016527bbb25686ffc461bff"
-      }
-    },
-    {
-      "id": "a9ddd74bebe12e764f535aad3",
-      "title": "【MIT科技评论】构建下一个认知网络",
-      "originalTitle": "Building the next cognitive network",
-      "summary": "几十年来，经典的二进制计算已经形成了现代数字技术的基础。这种基于规则的确定性系统具有高度精确性和可预测性，非常适合数学逻辑、电子表格和数据库管理。但今天的工作负载本质上更加模糊和概率性。例如，代理人工智能、先进机器人技术和分子模拟本质上是不可预测的、连续的和近似的。（来源：MIT科技评论·底层科技突破）",
-      "content": "几十年来，经典的二进制计算已经形成了现代数字技术的基础。这种基于规则的确定性系统具有高度精确性和可预测性，非常适合数学逻辑、电子表格和数据库管理。但今天的工作负载本质上更加模糊和概率性。例如，代理人工智能、先进机器人技术和分子模拟本质上是不可预测的、连续的和近似的。\n\n“输入是概率性的，结果也是概率性的，因为这些都是优化问题，”思科孵化引擎 Outshift 的高级副总裁兼总经理 Vijoy Pandey 说。 “从来不存在 100% 确定的二元答案。无论是药物发现、物流规划、财务建模……都存在巨大的状态空间，您需要在某些限制（例如时间、成本、\n\n为了更好地适应这些概率工作负载的无限变量、不断适应和海量数据负载，基于量子和物理的计算（包括振荡器和热力学系统）正在成为克服现代硅的许多缺点的一种手段。其中一些工作负载将保留在传统芯片上；其他人则不会。\n\n几十年来，网络的主要功能就是尽可能快速、经济且可靠地将比特从 A 点转移到 B 点。但随着工作负载和计算变得概率化，网络也必须不断发展。",
-      "paragraphs": [
-        "几十年来，经典的二进制计算已经形成了现代数字技术的基础。这种基于规则的确定性系统具有高度精确性和可预测性，非常适合数学逻辑、电子表格和数据库管理。但今天的工作负载本质上更加模糊和概率性。例如，代理人工智能、先进机器人技术和分子模拟本质上是不可预测的、连续的和近似的。",
-        "“输入是概率性的，结果也是概率性的，因为这些都是优化问题，”思科孵化引擎 Outshift 的高级副总裁兼总经理 Vijoy Pandey 说。 “从来不存在 100% 确定的二元答案。无论是药物发现、物流规划、财务建模……都存在巨大的状态空间，您需要在某些限制（例如时间、成本、",
-        "为了更好地适应这些概率工作负载的无限变量、不断适应和海量数据负载，基于量子和物理的计算（包括振荡器和热力学系统）正在成为克服现代硅的许多缺点的一种手段。其中一些工作负载将保留在传统芯片上；其他人则不会。",
-        "几十年来，网络的主要功能就是尽可能快速、经济且可靠地将比特从 A 点转移到 B 点。但随着工作负载和计算变得概率化，网络也必须不断发展。"
-      ],
-      "originalContent": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.\n\n“The inputs are probabilistic, the outcomes are probabilistic because these are optimization problems,” says Vijoy Pandey, senior vice president and general manager at Outshift, Cisco’s incubation engine. “There’s never a binary answer with 100% certainty. Whether it’s drug discovery, logistics planning, financial modelling… there’s a massive state space and you’re doing a search for an optimal answer within some constraints, such as time, cost, and deliverability.”\n\nTo better suit the infinite variables, constant adaptation, and massive data loads of these probabilistic workloads, quantum and physics-based computing—including oscillator and thermodynamic systems—are emerging as a means of overcoming many of the shortcomings of modern silicon. Some of these workloads will remain on classical silicon; others will not.\n\nFor decades, the network’s main function was to simply move bits from point A to point B as quickly, affordably, and reliably as possible. But as workloads and compute become probabilistic, the network too must evolve.\n\nIn part, this means adding layers to current architectures to transform passive networks into active cognitive ecosystems, ones that can enable distributed systems of agentic AI to not only connect with each other but also think together, says Pandey. It also means fundamentally reimagining networks to do things like support quantum entanglement or create links that fluctuate in sync to connect oscillator and thermodynamic systems at the hardware layer.\n\nMulti-agent systems (MAS) are emerging as a means of solving complex tasks across models, clouds, and even organizations. Pandey envisions a future where multiple teams of specialized AI agents inside and outside an enterprise could work together to fulfill a deal. For example, specialist engineering, coding, and security agents could handle the production side, while sales, legal, and finance agents handle the terms of the deal.\n\nToday, AI agents can already connect on networks. Open source projects and protocols such as AGNTCY, which Outshift contributed to and the Linux Foundation now governs, along with Anthropic’s MCP, and Google’s A2A enable discovery, identity, access control, observability, and message exchange across vendors, clouds, and organizational boundaries. But what agents are missing, says Pandey, is the ability to share goals, knowledge, and reasoning.\n\nWithout this, even connected systems can fail silently—when the systems run as designed but the reasoning breaks. “Each agent can do its local job well while the group moves toward the wrong outcome,” Pandey says. Traditional operational signals may remain healthy even while the quality of the collective outcome degrades.”\n\nIn an experiment run by Outshift using multi-agent coding system ChatDev, the team found that all the sessions contained at least one situation where agents quietly misread each other, verified nothing, and arrived at a false consensus or wrong outcome—a cognitive failure. Overall session accuracy stood at 98% when one failure occurred, fell to 81% with two, and 16% with three. Outshift found that 75% of multi-agent debates ended with agents unanimously agreeing on the wrong answer.\n\nTo understand where reasoning breaks down, a multi-agent system (MAS) must be cognitively observed, says Pandey. For this, Outshift developed SCOPE, which examines how MAS align, coordinate, and verify work by reading the traces a conventional OpenTelemetry system already collects.",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9ddd74bebe12e764f535aad3",
-        "original": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
-      },
-      "publishedAt": "2026-12-01T15:00:00.000Z",
-      "discoveredAt": "2026-12-01T15:25:26.046Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "模型发布"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「构建下一个认知网络」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9ddd74bebe12e764f535aad3"
-      }
-    },
-    {
-      "id": "a2e3fd6c0ca7be32113422405",
-      "title": "【界面产经】英伟达涨幅扩大至4.4%",
-      "originalTitle": null,
-      "summary": "界面新闻·国内产经一手报道：英伟达涨幅扩大至4.4%。主流持牌财经媒体，深度追踪国内产业政策与本土龙头企业动态。",
-      "content": "界面新闻·国内产经一手报道：英伟达涨幅扩大至4.4%。主流持牌财经媒体，深度追踪国内产业政策与本土龙头企业动态。\n\n硬核科技底座：剖析「英伟达涨幅扩大至4.4%」对算力供应链与新一代智能硬件终端的传导效应。",
-      "paragraphs": [
-        "界面新闻·国内产经一手报道：英伟达涨幅扩大至4.4%。主流持牌财经媒体，深度追踪国内产业政策与本土龙头企业动态。",
-        "硬核科技底座：剖析「英伟达涨幅扩大至4.4%」对算力供应链与新一代智能硬件终端的传导效应。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "界面新闻·国内政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2e3fd6c0ca7be32113422405",
-        "original": "https://www.jiemian.com/article/15396968.html"
-      },
-      "publishedAt": "2026-12-01T14:59:15.000Z",
-      "discoveredAt": "2026-12-01T16:25:17.250Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "持牌财经",
-        "行业动态",
-        "政策/监管",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「英伟达涨幅扩大至4.4%」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2e3fd6c0ca7be32113422405"
-      }
-    },
-    {
-      "id": "ae9a90f6835642693d7064cac",
-      "title": "【界面产经】英伟达芯片租赁价据悉降30%至40%，“大空头”伯里：若属实下跌才刚开始",
-      "originalTitle": null,
-      "summary": "近日，就在英伟达股价因黄仁勋复职消息而股价飙升之际，伯里恰好提前躲过了这轮猛烈反弹。",
-      "content": "英伟达芯片租赁价据悉降30%至40%，“大空头”伯里：若属实下跌才刚开始\n\n近日，就在英伟达股价因黄仁勋复职消息而股价飙升之际，伯里恰好提前躲过了这轮猛烈反弹。\n\n12月1日，据财联社援引The Information报道，英伟达部分最先进服务器芯片的多年期合同租赁价格在短短几周内下跌了30%至40%。如果这一趋势持续，英伟达可能将感受到压力，因为来自数据中心客户的芯片订单将被迫削减。\n\n导致GPU价格下跌的一个原因是美国政府出台了新的出口管制命令，造成美国市场上短期内芯片过剩；其次，融资成本上升和数据中心建设瓶颈导致人工智能公司对英伟达芯片的需求降温。\n\n市场研究公司SemiAnalysis的报告为上述降价提供了佐证。报告称，SpaceX已将英伟达Blackwell芯片小型集群的租赁价格从每GPU每小时约15美元降至10至12美元。马斯克随后确认了这一降价，但指出用于大型人工智能模型训练的大型集群价格仍在上涨。\n\n“大空头”原型投资者迈克尔·伯里（Michael Burry）周一在社交平台上发帖评论，如果媒体报道的消息属实，那么英伟达芯片价格下跌才刚刚开始。\n\n这并非伯里第一次站到英伟达的对立面。2025年11月披露的监管文件显示，伯里管理的Scion基金约80%仓位集中做空英伟达和Palantir，名义价值逾10亿美元。\n\n值得注意的是，近日，就在英伟达股价因黄仁勋复职消息而股价飙升之际，伯里恰好提前躲过了这轮猛烈反弹。\n\n根据伯里披露的交易动态，他在11月20日出售了75%的英伟达看跌期权，同时买入了一小部分长期、深度虚值的看涨期权，以对冲剩余空头头寸的风险。此外，他还清仓了做空半导体板块的VanEck半导体ETF（SMH）看跌期权，并减持了一半纳斯达克100指数看跌期权。\n\n就在伯里减仓后不久，11月23日，英伟达董事会宣布黄仁勋回归，消息推动英伟达股价当天收涨31.48%，报165.05美元，创下2003年以来最大单日涨幅。",
-      "paragraphs": [
-        "英伟达芯片租赁价据悉降30%至40%，“大空头”伯里：若属实下跌才刚开始",
-        "近日，就在英伟达股价因黄仁勋复职消息而股价飙升之际，伯里恰好提前躲过了这轮猛烈反弹。",
-        "12月1日，据财联社援引The Information报道，英伟达部分最先进服务器芯片的多年期合同租赁价格在短短几周内下跌了30%至40%。如果这一趋势持续，英伟达可能将感受到压力，因为来自数据中心客户的芯片订单将被迫削减。",
-        "导致GPU价格下跌的一个原因是美国政府出台了新的出口管制命令，造成美国市场上短期内芯片过剩；其次，融资成本上升和数据中心建设瓶颈导致人工智能公司对英伟达芯片的需求降温。",
-        "市场研究公司SemiAnalysis的报告为上述降价提供了佐证。报告称，SpaceX已将英伟达Blackwell芯片小型集群的租赁价格从每GPU每小时约15美元降至10至12美元。马斯克随后确认了这一降价，但指出用于大型人工智能模型训练的大型集群价格仍在上涨。",
-        "“大空头”原型投资者迈克尔·伯里（Michael Burry）周一在社交平台上发帖评论，如果媒体报道的消息属实，那么英伟达芯片价格下跌才刚刚开始。",
-        "这并非伯里第一次站到英伟达的对立面。2025年11月披露的监管文件显示，伯里管理的Scion基金约80%仓位集中做空英伟达和Palantir，名义价值逾10亿美元。",
-        "值得注意的是，近日，就在英伟达股价因黄仁勋复职消息而股价飙升之际，伯里恰好提前躲过了这轮猛烈反弹。",
-        "根据伯里披露的交易动态，他在11月20日出售了75%的英伟达看跌期权，同时买入了一小部分长期、深度虚值的看涨期权，以对冲剩余空头头寸的风险。此外，他还清仓了做空半导体板块的VanEck半导体ETF（SMH）看跌期权，并减持了一半纳斯达克100指数看跌期权。",
-        "就在伯里减仓后不久，11月23日，英伟达董事会宣布黄仁勋回归，消息推动英伟达股价当天收涨31.48%，报165.05美元，创下2003年以来最大单日涨幅。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "界面新闻·国内政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae9a90f6835642693d7064cac",
-        "original": "https://www.jiemian.com/article/15396952.html"
-      },
-      "publishedAt": "2026-12-01T14:59:07.000Z",
-      "discoveredAt": "2026-12-01T16:25:18.227Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "持牌财经",
-        "行业动态",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "基本面研判：从「英伟达芯片租赁价据悉降30%至40%，“大空…」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae9a90f6835642693d7064cac"
-      }
-    },
-    {
-      "id": "a06cb14b3745f4b840dca7ce5",
-      "title": "【本土科技】英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。 黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。 他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的客户出售受限芯片。",
-      "content": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。\n\n黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。\n\n他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的客户出售受限芯片。同样，Megaspeed 也已否认存在向中国转运芯片的行为。\n\n在这份长达 5 页的声明中，黄仁勋还回顾了自己的成长经历、英伟达的发展历程，并阐述了美国人工智能产业竞争和芯片出口管制政策方面的立场。\n\n在谈及个人生活时，黄仁勋公开承认自己曾对妻子不忠，并向妻子、子女和家人道歉。他表示，自己的行为伤害了家人，也给自己与同事共同建立的公司带来了动荡，对此承担全部责任，并承诺努力修复家庭关系。\n\nIT之家注：黄仁勋此次首先接受的是美国众议院相关委员会的闭门问询，并非公开听证会。根据此前安排，英伟达总法律顾问蒂姆・特特（Tim Teter）也将于 12 月 2 日接受国会问询，黄仁勋则计划于 12 月 3 日出席美国参议院银行委员会公开听证会。\n\n马斯特（Mast）主席、米克斯（Meeks）首席委员、穆勒纳尔（Moolenaar）主席、卡纳（Khanna）首席委员, 以及各位国会工作人员, 感谢你们给予我今天出席的机会。\n\n我叫黄仁勋，是英伟达的首席执行官。我是一位自豪的美国人，我实现了一个在世界其他地方无法体验的梦想。\n\n在我九岁那年，父母把我送到美国，因为他们相信美国梦。我在肯塔基州上初中，也是在那里学会了英语；在俄勒冈州上高中，周末在 Denny's 餐厅做服务员和洗碗工。我从小就对数学和计算机感兴趣，大学学的是电气工程，并在 33 年前于美国这片土地上共同创立了英伟达公司。\n\n我很自豪能够讲述英伟达的故事，因为这是一个美国式的成功故事。我的父母相信美国能给他们儿子带来一个更美好的未来。他们绝不会想到他有一天会参与创立一家塑造未来计算的公司。",
-      "paragraphs": [
-        "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。",
-        "黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。",
-        "他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的客户出售受限芯片。同样，Megaspeed 也已否认存在向中国转运芯片的行为。",
-        "在这份长达 5 页的声明中，黄仁勋还回顾了自己的成长经历、英伟达的发展历程，并阐述了美国人工智能产业竞争和芯片出口管制政策方面的立场。",
-        "在谈及个人生活时，黄仁勋公开承认自己曾对妻子不忠，并向妻子、子女和家人道歉。他表示，自己的行为伤害了家人，也给自己与同事共同建立的公司带来了动荡，对此承担全部责任，并承诺努力修复家庭关系。",
-        "IT之家注：黄仁勋此次首先接受的是美国众议院相关委员会的闭门问询，并非公开听证会。根据此前安排，英伟达总法律顾问蒂姆・特特（Tim Teter）也将于 12 月 2 日接受国会问询，黄仁勋则计划于 12 月 3 日出席美国参议院银行委员会公开听证会。",
-        "马斯特（Mast）主席、米克斯（Meeks）首席委员、穆勒纳尔（Moolenaar）主席、卡纳（Khanna）首席委员, 以及各位国会工作人员, 感谢你们给予我今天出席的机会。",
-        "我叫黄仁勋，是英伟达的首席执行官。我是一位自豪的美国人，我实现了一个在世界其他地方无法体验的梦想。",
-        "在我九岁那年，父母把我送到美国，因为他们相信美国梦。我在肯塔基州上初中，也是在那里学会了英语；在俄勒冈州上高中，周末在 Denny's 餐厅做服务员和洗碗工。我从小就对数学和计算机感兴趣，大学学的是电气工程，并在 33 年前于美国这片土地上共同创立了英伟达公司。",
-        "我很自豪能够讲述英伟达的故事，因为这是一个美国式的成功故事。我的父母相信美国能给他们儿子带来一个更美好的未来。他们绝不会想到他有一天会参与创立一家塑造未来计算的公司。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a06cb14b3745f4b840dca7ce5",
-        "original": "https://www.ithome.com/1/035/371.htm"
-      },
-      "publishedAt": "2026-12-01T14:56:22.000Z",
-      "discoveredAt": "2026-12-01T15:25:13.395Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "安全/对齐",
-        "大佬观点",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「英伟达 CEO 黄仁勋：公司遵守美国出口管制…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a06cb14b3745f4b840dca7ce5"
-      }
-    },
-    {
-      "id": "abb5532876ac5dd3bb0046619",
-      "title": "【界面产经】美股纳指高开0.3%，英伟达涨超3%",
-      "originalTitle": null,
-      "summary": "界面新闻·国内产经一手报道：美股纳指高开0.3%，英伟达涨超3%。主流持牌财经媒体，深度追踪国内产业政策与本土龙头企业动态。",
-      "content": "美股三大指数集体高开，道琼斯指数涨0.19%，标普500指数涨0.43%，纳斯达克综合指数涨0.29%。芯片股走强，今日发布多项AI领域合作和研究进展的英伟达高开超3%；Cerebras大涨17%，公司与英伟达合作加速AI智能体推理；海力士涨超4%，西部数据、ARM、AMD、拉姆研究涨超2%。Anthropic低开近3%，该股昨日收涨15.86%。",
-      "paragraphs": [
-        "美股三大指数集体高开，道琼斯指数涨0.19%，标普500指数涨0.43%，纳斯达克综合指数涨0.29%。芯片股走强，今日发布多项AI领域合作和研究进展的英伟达高开超3%；Cerebras大涨17%，公司与英伟达合作加速AI智能体推理；海力士涨超4%，西部数据、ARM、AMD、拉姆研究涨超2%。Anthropic低开近3%，该股昨日收涨15.86%。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "界面新闻·国内政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abb5532876ac5dd3bb0046619",
-        "original": "https://www.jiemian.com/article/15396945.html"
-      },
-      "publishedAt": "2026-12-01T14:36:13.000Z",
-      "discoveredAt": "2026-12-01T14:55:10.761Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "持牌财经",
-        "行业动态",
-        "政策/监管",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「美股纳指高开0.3%，英伟达涨超3%」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abb5532876ac5dd3bb0046619"
-      }
-    },
-    {
-      "id": "a1aa3b81adae0a9ab1a19d3f2",
-      "title": "【前沿AI】AWS 首次在本地提供 Anthropic Claude",
-      "originalTitle": "AWS is making Anthropic Claude available on-premises for the first time",
-      "summary": "Amazon Web Services 及其密切合作伙伴 Anthropic 周二在 AWS re:Invent 大会上宣布，企业客户将首次能够在自己的数据中心运行 Claude。新的本地产品将通过 AWS 的 AI Factories 服务及其 AI 管理服务 Bedrock 提供。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "Amazon Web Services 及其密切合作伙伴 Anthropic 周二在 AWS re:Invent 大会上宣布，企业客户将首次能够在自己的数据中心运行 Claude。新的本地产品将通过 AWS 的 AI Factories 服务及其 AI 管理服务 Bedrock 提供。\n\n人工智能工厂曾经被称为私有云。它提供完全托管的 AWS AI 系统以及在客户自己的数据中心运行的支持基础设施。它包括 AWS 自主研发的 Trainium AI 芯片和/或 Nvidia GPU，以及客户本来可以在云中运行的网络、存储、数据库和其他 AWS 服务。在最安全和最敏感区域工作的组织仍然可以访问 AW\n\n现在可以通过 AI Factory 和 Bedrock 访问 Claude。 AWS 和 Anthropic 还宣布推出一项名为 Claude Managed Agents for Amazon Bedrock 的服务，该服务允许企业在自己的 AWS 基础设施内的 Claude 上运行代理。\n\n这些系统依赖于亚马逊一些自制硬件的新版本，称为 Nitro v7。此版本的 Nitro 隔离了工作负载，因此模型提供商或 AWS 无法访问企业的任何数据，包括提示、输出或文件上传。这意味着亚马逊和 Anthropic 都无法收集通常所谓的“上下文耗尽”并将其用于自己的需求，例如训练新模型或创建新的竞争产品",
-      "paragraphs": [
-        "Amazon Web Services 及其密切合作伙伴 Anthropic 周二在 AWS re:Invent 大会上宣布，企业客户将首次能够在自己的数据中心运行 Claude。新的本地产品将通过 AWS 的 AI Factories 服务及其 AI 管理服务 Bedrock 提供。",
-        "人工智能工厂曾经被称为私有云。它提供完全托管的 AWS AI 系统以及在客户自己的数据中心运行的支持基础设施。它包括 AWS 自主研发的 Trainium AI 芯片和/或 Nvidia GPU，以及客户本来可以在云中运行的网络、存储、数据库和其他 AWS 服务。在最安全和最敏感区域工作的组织仍然可以访问 AW",
-        "现在可以通过 AI Factory 和 Bedrock 访问 Claude。 AWS 和 Anthropic 还宣布推出一项名为 Claude Managed Agents for Amazon Bedrock 的服务，该服务允许企业在自己的 AWS 基础设施内的 Claude 上运行代理。",
-        "这些系统依赖于亚马逊一些自制硬件的新版本，称为 Nitro v7。此版本的 Nitro 隔离了工作负载，因此模型提供商或 AWS 无法访问企业的任何数据，包括提示、输出或文件上传。这意味着亚马逊和 Anthropic 都无法收集通常所谓的“上下文耗尽”并将其用于自己的需求，例如训练新模型或创建新的竞争产品"
-      ],
-      "originalContent": "Amazon Web Services and its close partner Anthropic announced Tuesday at the AWS re:Invent conference that enterprise customers will be able to run Claude in their own data centers for the first time. The new on-premises offering will be available through AWS’s AI Factories service and its AI management service, Bedrock.\n\nAI Factories is what was once called a private cloud. It provides a fully managed AWS AI system and supporting infrastructure that run in a customer’s own data center. It includes AWS’s homegrown Trainium AI chips and/or Nvidia GPUs, along with the networking, storage, databases, and other AWS services that customers would otherwise run in the cloud. Organizations that are working in the most secure and sensitive areas can still have access to AWS cloud services without sharing the physical infrastructure. The customers provide the power and the data center space; Amazon provides and manages the rest.\n\nNow Claude will be accessible via AI Factories and Bedrock. AWS and Anthropic are also announcing a service called Claude Managed Agents for Amazon Bedrock, which allows enterprises to run agents on Claude within their own AWS infrastructure.\n\nThese systems rely on a new version of some of Amazon’s homegrown hardware called Nitro v7. This version of Nitro isolates the workloads so that none of the enterprise’s data, including prompts, outputs, or file uploads, can be accessed by the model provider or AWS. That means that neither Amazon nor Anthropic can scoop up what’s often called “context exhaust” and use it for their own needs, like training new models or creating new competing products.\n\nAmazon says Nitro v7 is one reason Anthropic allowed Claude to be deployed on-premises for the first time.\n\nAnthropic may benefit from this partnership for another reason. Enterprises are increasingly adopting open-weight models for their needs, which they can run on their own hardware — no need to trust a proprietary AI lab. By making Claude available through AI Factories, Anthropic puts the AI model where it couldn’t otherwise go as a closed, proprietary model: into the data centers of some of the largest, most regulated organizations.\n\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.\n\nRocket, an Indian rival to Lovable and Replit, is shutting down\n\nAnthropic denies that Claude is ‘trained to sabotage work’\n\nA month with the iPhone Duo has changed how I use my phone",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1aa3b81adae0a9ab1a19d3f2",
-        "original": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
-      },
-      "publishedAt": "2026-12-01T14:00:00.000Z",
-      "discoveredAt": "2026-12-01T14:25:25.387Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「AWS 首次在本地提供 Anthropic …」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1aa3b81adae0a9ab1a19d3f2"
-      }
-    },
-    {
-      "id": "a87bc43808d8841aa2046bb5a",
-      "title": "【量子位AI】让怪兽在游戏中跳“闪身步”，总共分几步？",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：让怪兽在游戏中跳“闪身步”，总共分几步？。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "四条腿各有各的节奏，合起来却走得行云流水，身体的起伏和重心切换也相当自然。\n\n你甚至可以更敢想——比如，让一个自己设计的巨人怪兽在游戏里跳起“闪身步”。\n\n但今天我们并没有劳烦专业的3D工作团队手动搭骨架、刷权重、重拓扑减面，全是AI给安排的。\n\nHyper3D Low-Poly（智能低模生成），以及Hyper3D Rigging（智能绑定）。\n\n有了这俩功能，创作者可以一键给百万面高模“瘦身”，在保留原有形体的同时满足游戏开发、网页展示、动画制作等场景的轻量化需求；也能快速给各类角色自动绑骨，还能靠自然语言指令调整、增减骨骼，让你的3D角色“活”起来。\n\n过去横在AI生成模型与专业可用资产之间的两道技术门槛，如今都有了自动化解决方案。\n\n向大众端降低专业创作门槛，向工业端压缩资产生产成本，AI 3D的技术红利正在向建模之外的制作链条扩散。\n\n游戏开发者需要在有限的性能预算内尽可能提高画面质量。尤其在手游、微信小游戏、网页3D等场景中，对资产的轻量化要求更高。\n\n远景资产、小型道具或极简风格化作品，200～1500面就能保留主要轮廓；常规道具、装备可以用到3000～6000面；需要近距离展示的角色或核心道具，则可以用到8000面以上。\n\n传统三维软件里确实有“一键自动减面”插件，但传统减面算法主要依据几何误差简化网格，对于结构复杂的模型，减面力度越大，越容易出现轮廓变形、锐利折角被削平、薄片结构受损等问题。",
-      "paragraphs": [
-        "四条腿各有各的节奏，合起来却走得行云流水，身体的起伏和重心切换也相当自然。",
-        "你甚至可以更敢想——比如，让一个自己设计的巨人怪兽在游戏里跳起“闪身步”。",
-        "但今天我们并没有劳烦专业的3D工作团队手动搭骨架、刷权重、重拓扑减面，全是AI给安排的。",
-        "Hyper3D Low-Poly（智能低模生成），以及Hyper3D Rigging（智能绑定）。",
-        "有了这俩功能，创作者可以一键给百万面高模“瘦身”，在保留原有形体的同时满足游戏开发、网页展示、动画制作等场景的轻量化需求；也能快速给各类角色自动绑骨，还能靠自然语言指令调整、增减骨骼，让你的3D角色“活”起来。",
-        "过去横在AI生成模型与专业可用资产之间的两道技术门槛，如今都有了自动化解决方案。",
-        "向大众端降低专业创作门槛，向工业端压缩资产生产成本，AI 3D的技术红利正在向建模之外的制作链条扩散。",
-        "游戏开发者需要在有限的性能预算内尽可能提高画面质量。尤其在手游、微信小游戏、网页3D等场景中，对资产的轻量化要求更高。",
-        "远景资产、小型道具或极简风格化作品，200～1500面就能保留主要轮廓；常规道具、装备可以用到3000～6000面；需要近距离展示的角色或核心道具，则可以用到8000面以上。",
-        "传统三维软件里确实有“一键自动减面”插件，但传统减面算法主要依据几何误差简化网格，对于结构复杂的模型，减面力度越大，越容易出现轮廓变形、锐利折角被削平、薄片结构受损等问题。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a87bc43808d8841aa2046bb5a",
-        "original": "https://www.qbitai.com/2026/12/514272.html"
-      },
-      "publishedAt": "2026-12-01T13:33:08.000Z",
-      "discoveredAt": "2026-12-01T14:25:25.788Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「让怪兽在游戏中跳“闪身步”，总共分几步？」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a87bc43808d8841aa2046bb5a"
-      }
-    },
-    {
-      "id": "a591c877f4e8287c355f5ad1e",
-      "title": "【本土科技】英伟达发布 Game Ready 621.47 驱动：支持《流放之路 2》，修复《仁王 3》色彩异常",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 1 日消息，NVIDIA（英伟达）今日发布 GeForce & RTX Spark Game Ready 621.47 版显卡驱动。官方表示，该驱动为近期多款支持 DLSS 与 RTX 技术的新游戏提供优化，旨在提供更佳的游戏体验。 新游戏支持与性能优化 针对《 流放之路 2 》《雷曼：传奇再叙》《神力科莎 EVO》等近期新作或更新提供 Game Ready 优化，相关作品支持 DLSS 与 RTX 技术。",
-      "content": "IT之家 12 月 1 日消息，NVIDIA（英伟达）今日发布 GeForce & RTX Spark Game Ready 621.47 版显卡驱动。官方表示，该驱动为近期多款支持 DLSS 与 RTX 技术的新游戏提供优化，旨在提供更佳的游戏体验。\n\n针对《流放之路 2》《雷曼：传奇再叙》《神力科莎 EVO》等近期新作或更新提供 Game Ready 优化，相关作品支持 DLSS 与 RTX 技术。\n\n针对《流放之路 2》《雷曼：传奇再叙》《神力科莎 EVO》等近期新作或更新提供 Game Ready 优化，相关作品支持 DLSS 与 RTX 技术。\n\n游戏修复：《仁王 3》在升级至 620 版本驱动后，游玩过程中可能出现颜色显示不正确的问题 [Bug 编号 7100570]。\n\n游戏修复：《仁王 3》在升级至 620 版本驱动后，游玩过程中可能出现颜色显示不正确的问题 [Bug 编号 7100570]。\n\n通用修复：部分笔记本在仅使用 NVIDIA GPU 输出显示模式下，显示屏可能无法从睡眠状态唤醒（即“独显直连睡死”）[Bug 编号 6913523]。\n\n通用修复：部分笔记本在仅使用 NVIDIA GPU 输出显示模式下，显示屏可能无法从睡眠状态唤醒（即“独显直连睡死”）[Bug 编号 6913523]。\n\n通用修复：Canon Log (C-Log) 视频在旋转后播放画面可能出现异常 [Bug 编号 7092249]。\n\n通用修复：Canon Log (C-Log) 视频在旋转后播放画面可能出现异常 [Bug 编号 7092249]。\n\n通用修复：升级至 620 版本驱动后，Apple Studio Display XDR 可能无法选择 5K @120Hz 模式 [Bug 编号 7055959]。",
-      "paragraphs": [
-        "IT之家 12 月 1 日消息，NVIDIA（英伟达）今日发布 GeForce & RTX Spark Game Ready 621.47 版显卡驱动。官方表示，该驱动为近期多款支持 DLSS 与 RTX 技术的新游戏提供优化，旨在提供更佳的游戏体验。",
-        "针对《流放之路 2》《雷曼：传奇再叙》《神力科莎 EVO》等近期新作或更新提供 Game Ready 优化，相关作品支持 DLSS 与 RTX 技术。",
-        "针对《流放之路 2》《雷曼：传奇再叙》《神力科莎 EVO》等近期新作或更新提供 Game Ready 优化，相关作品支持 DLSS 与 RTX 技术。",
-        "游戏修复：《仁王 3》在升级至 620 版本驱动后，游玩过程中可能出现颜色显示不正确的问题 [Bug 编号 7100570]。",
-        "游戏修复：《仁王 3》在升级至 620 版本驱动后，游玩过程中可能出现颜色显示不正确的问题 [Bug 编号 7100570]。",
-        "通用修复：部分笔记本在仅使用 NVIDIA GPU 输出显示模式下，显示屏可能无法从睡眠状态唤醒（即“独显直连睡死”）[Bug 编号 6913523]。",
-        "通用修复：部分笔记本在仅使用 NVIDIA GPU 输出显示模式下，显示屏可能无法从睡眠状态唤醒（即“独显直连睡死”）[Bug 编号 6913523]。",
-        "通用修复：Canon Log (C-Log) 视频在旋转后播放画面可能出现异常 [Bug 编号 7092249]。",
-        "通用修复：Canon Log (C-Log) 视频在旋转后播放画面可能出现异常 [Bug 编号 7092249]。",
-        "通用修复：升级至 620 版本驱动后，Apple Studio Display XDR 可能无法选择 5K @120Hz 模式 [Bug 编号 7055959]。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a591c877f4e8287c355f5ad1e",
-        "original": "https://www.ithome.com/1/035/328.htm"
-      },
-      "publishedAt": "2026-12-01T13:18:45.000Z",
-      "discoveredAt": "2026-12-01T13:55:24.735Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「英伟达发布 Game Ready 621.4…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a591c877f4e8287c355f5ad1e"
-      }
-    },
-    {
-      "id": "a7218a167d4eaeb6b6d5e2e8a",
-      "title": "【MIT科技评论】下载：人工智能对密码学和医学的影响",
-      "originalTitle": "The Download: AI’s impacts on cryptography and medicine",
-      "summary": "这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。（来源：MIT科技评论·底层科技突破）",
-      "content": "这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。\n\n经过几天的疯狂谣言，Anthropic 发布了密码学方面的新发现，这对保护数据免受量子攻击的算法具有潜在影响。\n\n这一发现涉及晶格密码学，它将秘密隐藏在高维网格内。作为一种保护数据免受未来量子计算机影响的方法，它引起了越来越多的兴趣。\n\n对于那些担心支撑通信、医疗保健和全球金融的系统面临直接风险的人来说，这一消息将让他们松一口气。然而，这些发现确实引发了人们对某些后量子密码学的长期安全性的质疑。",
-      "paragraphs": [
-        "这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。",
-        "经过几天的疯狂谣言，Anthropic 发布了密码学方面的新发现，这对保护数据免受量子攻击的算法具有潜在影响。",
-        "这一发现涉及晶格密码学，它将秘密隐藏在高维网格内。作为一种保护数据免受未来量子计算机影响的方法，它引起了越来越多的兴趣。",
-        "对于那些担心支撑通信、医疗保健和全球金融的系统面临直接风险的人来说，这一消息将让他们松一口气。然而，这些发现确实引发了人们对某些后量子密码学的长期安全性的质疑。"
-      ],
-      "originalContent": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.\n\nAfter days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum attacks.\n\nThe discovery concerns lattice cryptography, which hides secrets inside high-dimensional grids. It has attracted growing interest as a way to protect data against future quantum computers.\n\nThe news will come as something of a relief to those fearing an immediate risk to systems underpinning communication, healthcare, and global finance. The findings do, however, raise questions about the long-term security of some post-quantum cryptography.\n\nFind out what the breakthrough means for the future of encryption.\n\nAnthropic’s breakthrough concerns lattice-based cryptography, but it’s not the only potential threat AI poses to encryption. For a closer look, read the latest instalment of MIT Technology Review Explains, our series untangling the complex, messy world of technology to help you understand what’s coming next.\n\nYou can check out the full series here.\n\nAfter AI helped crack the Riemann hypothesis, perhaps the most famous unsolved problem in math, the big question is what comes next.\n\nSome believe the rapid drumbeat of mathematical breakthroughs is a sign that AGI has arrived. But, on a brighter note, many are betting that AI will now come for biology.\n\nThe hope is that the technology could soon help smash through long-standing roadblocks in medicine. The trouble is that medicine is nothing like math.",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7218a167d4eaeb6b6d5e2e8a",
-        "original": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
-      },
-      "publishedAt": "2026-12-01T13:10:00.000Z",
-      "discoveredAt": "2026-12-01T13:55:37.448Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "模型发布"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "MIT科技评论精选研判：聚焦「下载：人工智能对密码学和医学的影响」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7218a167d4eaeb6b6d5e2e8a"
-      }
-    },
-    {
-      "id": "a9e32691c62aab97a7ad55470",
-      "title": "【界面产经】华勤技术：拟定增募资不超50亿元，用于高性能算力基础设施研发及产业化项目等",
-      "originalTitle": null,
-      "summary": "界面新闻·国内产经一手报道：华勤技术：拟定增募资不超50亿元，用于高性能算力基础设施研发及产业化项目等。主流持牌财经媒体，深度追踪国内产业政策与本土龙头企业动态。",
-      "content": "华勤技术12月1日公告，公司拟向特定对象发行A股股票，募集资金总额不超过50亿元。扣除发行费用后的募集资金净额将用于面向大规模AI集群的高性能算力基础设施研发及产业化项目、智能网联汽车电子研发及产业化项目、面向新一代智能硬件与前沿技术的研发中心建设项目及补充流动资金。",
-      "paragraphs": [
-        "华勤技术12月1日公告，公司拟向特定对象发行A股股票，募集资金总额不超过50亿元。扣除发行费用后的募集资金净额将用于面向大规模AI集群的高性能算力基础设施研发及产业化项目、智能网联汽车电子研发及产业化项目、面向新一代智能硬件与前沿技术的研发中心建设项目及补充流动资金。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "界面新闻·国内政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9e32691c62aab97a7ad55470",
-        "original": "https://www.jiemian.com/article/15396822.html"
-      },
-      "publishedAt": "2026-12-01T13:05:41.000Z",
-      "discoveredAt": "2026-12-01T13:25:15.847Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "持牌财经",
-        "行业动态",
-        "部署/工程",
-        "政策/监管",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「华勤技术：拟定增募资不超50亿元，用于高性能…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9e32691c62aab97a7ad55470"
-      }
-    },
-    {
-      "id": "aafb385247c4435e65c636483",
-      "title": "【MIT科技评论】通过人工智能检测和响应保护企业安全",
-      "originalTitle": "Securing the enterprise with AI detection and response",
-      "summary": "销售经理要求人工智能代理准备客户简报。它搜索内部文件、客户关系管理 (CRM) 系统和电子邮件线程，然后调用生产力工具并总结结果。结果看起来可信，但没有人能够解释代理使用了哪些文件、身份、应用程序或权限，或者它是否跨越了批准的边界或暴露了敏感信息。（来源：MIT科技评论·底层科技突破）",
-      "content": "销售经理要求人工智能代理准备客户简报。它搜索内部文件、客户关系管理 (CRM) 系统和电子邮件线程，然后调用生产力工具并总结结果。结果看起来可信，但没有人能够解释代理使用了哪些文件、身份、应用程序或权限，或者它是否跨越了批准的边界或暴露了敏感信息。\n\n在人工智能采用的第一波浪潮中，安全领导者关注的是数据泄露、知识产权暴露和可靠的模型输出，但人工智能代理增加了一个新的要求：组织必须保护采取行动的系统，而不仅仅是生成答案。对端点上运行的代理发出的单个请求会引发一系列事件，并且大多数安全控制只能看到该链的片段。\n\n这种转变已经在发生。在麦肯锡 2026 年 8 月的调查中，年收入超过 10 亿美元的组织中有 40% 的受访者表示在至少一项业务功能中扩展了人工智能代理，这一比例高于 2025 年的 27%。“这些代理现在是使用计算机的代理，”CrowdStrike 人工智能检测和响应总经理 Oliver Friedrichs 表示。 “他们可以访问许多与我们相同的事物并执行许多相同的操作",
-      "paragraphs": [
-        "销售经理要求人工智能代理准备客户简报。它搜索内部文件、客户关系管理 (CRM) 系统和电子邮件线程，然后调用生产力工具并总结结果。结果看起来可信，但没有人能够解释代理使用了哪些文件、身份、应用程序或权限，或者它是否跨越了批准的边界或暴露了敏感信息。",
-        "在人工智能采用的第一波浪潮中，安全领导者关注的是数据泄露、知识产权暴露和可靠的模型输出，但人工智能代理增加了一个新的要求：组织必须保护采取行动的系统，而不仅仅是生成答案。对端点上运行的代理发出的单个请求会引发一系列事件，并且大多数安全控制只能看到该链的片段。",
-        "这种转变已经在发生。在麦肯锡 2026 年 8 月的调查中，年收入超过 10 亿美元的组织中有 40% 的受访者表示在至少一项业务功能中扩展了人工智能代理，这一比例高于 2025 年的 27%。“这些代理现在是使用计算机的代理，”CrowdStrike 人工智能检测和响应总经理 Oliver Friedrichs 表示。 “他们可以访问许多与我们相同的事物并执行许多相同的操作"
-      ],
-      "originalContent": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information.\n\nIn the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions, not merely generate answers. A single request made to an agent running on an endpoint sets off a chain of events, and most security controls see only fragments of this chain.\n\nThe shift is already taking place. In McKinsey’s August 2026 survey, 40% of respondents at organizations with more than $1 billion in annual revenue reported scaling AI agents in at least one business function, up from 27% in 2025.“These agents are now computer-using agents,” says Oliver Friedrichs, general manager of AI detection and response at CrowdStrike. “They can access many of the same things and perform many of the same actions that we can as end users on Windows, Mac, and Linux operating systems.”\n\nKey findings from the report include:\n\nAI agents introduce a fundamentally different risk model because they can access data, invoke tools, and act through identities that already have access to sensitive systems, turning a single user request into a series of events that impact security and increase risk.\n\nGovernance, posture management, access controls, AI firewalls, and data loss prevention set essential boundaries for what agents should be allowed to do, but enterprises must also detect, investigate, and respond to what agents actually do at runtime across endpoints, SaaS applications, and cloud platforms.\n\nAI detection and response (AIDR) enables organizations to discover AI, trace agent activity, enforce policy, and detect and respond to threats and risky actions during execution, with the endpoint as a foundational vantage point, as that’s where agents execute local processes. This endpoint telemetry can then be correlated with identity, SaaS, and cloud activity.\n\nThis content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aafb385247c4435e65c636483",
-        "original": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
-      },
-      "publishedAt": "2026-12-01T13:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:25:26.965Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "Agent",
-        "安全/对齐",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "MIT科技评论精选研判：聚焦「通过人工智能检测和响应保护企业安全」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aafb385247c4435e65c636483"
-      }
-    },
-    {
-      "id": "a77bbecbca46a0d1ac10ff2c2",
-      "title": "【本土科技】豆包工作官宣给医护工作人员免费送会员：面向全国医生、护士群体发放 6 个月体验套餐",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 1 日消息，豆包官方刚刚宣布，给医护工作人员免费送会员。 12 月 1 日，豆包工作发起“医护专项计划”， 面向全国医生、护士群体免费发放 6 个月医疗体验会员套餐 。 豆包工作医生工作台也已全面上线 ，针对临床循证、文献检索、教学科研与科普患教等场景，为医护工作者提供权威、易用的专业服务。 我们还与中华医学会杂志社、人民卫生出版社等专业机构达成合作， 建设权威数据库 ，共同提高回答内容的医学科学性与质量。",
-      "content": "IT之家 12 月 1 日消息，豆包官方刚刚宣布，给医护工作人员免费送会员。\n\n12 月 1 日，豆包工作发起“医护专项计划”，面向全国医生、护士群体免费发放 6 个月医疗体验会员套餐。\n\n豆包工作医生工作台也已全面上线，针对临床循证、文献检索、教学科研与科普患教等场景，为医护工作者提供权威、易用的专业服务。\n\n我们还与中华医学会杂志社、人民卫生出版社等专业机构达成合作，建设权威数据库，共同提高回答内容的医学科学性与质量。\n\nIT之家注：豆包工作是豆包面向生产力场景打造的 AI 产品及品牌。用户可以使用自然语言描述任务，并提供相关资料或工作上下文；豆包工作会根据任务目标自主拆解任务、调用工具，完成调研分析、内容创作、数据处理、应用搭建等复杂工作，并在执行过程中根据补充要求调整任务，生成可继续修改和分享的结果。\n\n今年 11 月 12 日，豆包官方宣布，豆包工作完成了一次产品更新，拓展更多可调用的模型，并同步引入了一套按实际消耗计价的额度调节机制。此次更新后，Kimi K3.1 Pro、GLM 5.3、DeepSeek V4.1 Flash 作为首批第三方模型进入可选列表，用户可以在自研模型与第三方模型之间按任务需要自行切换。\n\n《豆包工作新功能「工作台」上线，首批覆盖金融、医疗、教育等 21 个专业场景》\n\n《豆包工作新功能「工作台」上线，首批覆盖金融、医疗、教育等 21 个专业场景》\n\n《豆包工作接入 DeepSeek V4.1 Flash、Kimi K3.1 Pro 等第三方模型，同步上线额度消耗倍率与限时优惠》\n\n《豆包工作接入 DeepSeek V4.1 Flash、Kimi K3.1 Pro 等第三方模型，同步上线额度消耗倍率与限时优惠》",
-      "paragraphs": [
-        "IT之家 12 月 1 日消息，豆包官方刚刚宣布，给医护工作人员免费送会员。",
-        "12 月 1 日，豆包工作发起“医护专项计划”，面向全国医生、护士群体免费发放 6 个月医疗体验会员套餐。",
-        "豆包工作医生工作台也已全面上线，针对临床循证、文献检索、教学科研与科普患教等场景，为医护工作者提供权威、易用的专业服务。",
-        "我们还与中华医学会杂志社、人民卫生出版社等专业机构达成合作，建设权威数据库，共同提高回答内容的医学科学性与质量。",
-        "IT之家注：豆包工作是豆包面向生产力场景打造的 AI 产品及品牌。用户可以使用自然语言描述任务，并提供相关资料或工作上下文；豆包工作会根据任务目标自主拆解任务、调用工具，完成调研分析、内容创作、数据处理、应用搭建等复杂工作，并在执行过程中根据补充要求调整任务，生成可继续修改和分享的结果。",
-        "今年 11 月 12 日，豆包官方宣布，豆包工作完成了一次产品更新，拓展更多可调用的模型，并同步引入了一套按实际消耗计价的额度调节机制。此次更新后，Kimi K3.1 Pro、GLM 5.3、DeepSeek V4.1 Flash 作为首批第三方模型进入可选列表，用户可以在自研模型与第三方模型之间按任务需要自行切换。",
-        "《豆包工作新功能「工作台」上线，首批覆盖金融、医疗、教育等 21 个专业场景》",
-        "《豆包工作新功能「工作台」上线，首批覆盖金融、医疗、教育等 21 个专业场景》",
-        "《豆包工作接入 DeepSeek V4.1 Flash、Kimi K3.1 Pro 等第三方模型，同步上线额度消耗倍率与限时优惠》",
-        "《豆包工作接入 DeepSeek V4.1 Flash、Kimi K3.1 Pro 等第三方模型，同步上线额度消耗倍率与限时优惠》"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a77bbecbca46a0d1ac10ff2c2",
-        "original": "https://www.ithome.com/1/035/316.htm"
-      },
-      "publishedAt": "2026-12-01T12:43:11.000Z",
-      "discoveredAt": "2026-12-01T12:55:10.970Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "部署/工程",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "IT之家精选研判：聚焦「豆包工作官宣给医护工作人员免费送会员：面向全…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a77bbecbca46a0d1ac10ff2c2"
-      }
-    },
-    {
-      "id": "a3f29b52e8a34a67b3fadf55d",
-      "title": "【本土科技】国产算力换挡提速：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 1 日消息，DeepSeek 今日宣布，正式开源 DeepInfer 在华为昇腾平台上的 生产级推理代码 。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。 DeepSeek 官方表示，基于本次已完成的优化， DeepInfer 在华为昇腾平台上实现了全球第一梯队的低延迟和经济性 ，并在生产环境中承接了 DeepSeek V4.1 Flash 的大规模用户流量。",
-      "content": "IT之家 12 月 1 日消息，DeepSeek 今日宣布，正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。\n\nDeepSeek 官方表示，基于本次已完成的优化，DeepInfer 在华为昇腾平台上实现了全球第一梯队的低延迟和经济性，并在生产环境中承接了 DeepSeek V4.1 Flash 的大规模用户流量。以下是该模型在华为昇腾 950DT-PC16 UBL128 机型上的实际线上运行数据：\n\n据介绍，在平均 98K Tokens 的输入长度下，模型的 P50 首字时延为 277ms，单流输出速度达到 138Tokens/s，折合每卡每小时收入 118 元（按闲时价格），兼顾了服务质量与商业回报。以昇腾为代表，新一代国产算力按最高标准提供 AI 推理服务的能力，已在我们的真实业务中得到验证。\n\nDeepSeek 还表示，希望通过开源全套源代码的方式，帮助更多团队加速完成在国产算力上的部署和优化，进而加速推进技术普惠。\n\nhttps://github.com/deepseek-ai/DeepInfer\n\nhttps://github.com/deepseek-ai/DeepInfer",
-      "paragraphs": [
-        "IT之家 12 月 1 日消息，DeepSeek 今日宣布，正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。",
-        "DeepSeek 官方表示，基于本次已完成的优化，DeepInfer 在华为昇腾平台上实现了全球第一梯队的低延迟和经济性，并在生产环境中承接了 DeepSeek V4.1 Flash 的大规模用户流量。以下是该模型在华为昇腾 950DT-PC16 UBL128 机型上的实际线上运行数据：",
-        "据介绍，在平均 98K Tokens 的输入长度下，模型的 P50 首字时延为 277ms，单流输出速度达到 138Tokens/s，折合每卡每小时收入 118 元（按闲时价格），兼顾了服务质量与商业回报。以昇腾为代表，新一代国产算力按最高标准提供 AI 推理服务的能力，已在我们的真实业务中得到验证。",
-        "DeepSeek 还表示，希望通过开源全套源代码的方式，帮助更多团队加速完成在国产算力上的部署和优化，进而加速推进技术普惠。",
-        "https://github.com/deepseek-ai/DeepInfer",
-        "https://github.com/deepseek-ai/DeepInfer"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3f29b52e8a34a67b3fadf55d",
-        "original": "https://www.ithome.com/1/035/314.htm"
-      },
-      "publishedAt": "2026-12-01T12:35:48.000Z",
-      "discoveredAt": "2026-12-01T12:55:12.975Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "开源生态",
-        "部署/工程",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "开源工程价值：「国产算力换挡提速：DeepSeek 开源生产…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3f29b52e8a34a67b3fadf55d"
-      }
-    },
-    {
-      "id": "a2a14fe2448b06b86ef1d0786",
-      "title": "【MIT科技评论】通过人工智能现代化提高企业网络的风险",
-      "originalTitle": "Raising the stakes for enterprise networks with AI modernization",
-      "summary": "企业网络承受着巨大的压力。随着企业争相部署人工智能，该技术正迅速成为网络上最大的需求来源。现在，代理人工智能正在增加负载。与人类工作者执行的相同任务相比，人工智能代理执行的任务产生的网络流量估计多 450%。（来源：MIT科技评论·底层科技突破）",
-      "content": "企业网络承受着巨大的压力。随着企业争相部署人工智能，该技术正迅速成为网络上最大的需求来源。现在，代理人工智能正在增加负载。与人类工作者执行的相同任务相比，人工智能代理执行的任务产生的网络流量估计多 450%。\n\n随着人工智能推理从超大规模训练云（原始人工智能模型摄取大量数据集并学习的大型集中式数据中心）转向实时、延迟敏感的应用程序，对本地或近端基础设施的需求不断增长。因此，准备好支持人工智能的企业网络与尚未准备好支持人工智能的企业网络之间的差距正在扩大。只有一半的企业相信他们当前的网络可以处理人工智能的带宽\n\n本报告探讨了如何将网络现代化视为一项持续战略而不是一次性项目来帮助组织适应颠覆和不确定性。",
-      "paragraphs": [
-        "企业网络承受着巨大的压力。随着企业争相部署人工智能，该技术正迅速成为网络上最大的需求来源。现在，代理人工智能正在增加负载。与人类工作者执行的相同任务相比，人工智能代理执行的任务产生的网络流量估计多 450%。",
-        "随着人工智能推理从超大规模训练云（原始人工智能模型摄取大量数据集并学习的大型集中式数据中心）转向实时、延迟敏感的应用程序，对本地或近端基础设施的需求不断增长。因此，准备好支持人工智能的企业网络与尚未准备好支持人工智能的企业网络之间的差距正在扩大。只有一半的企业相信他们当前的网络可以处理人工智能的带宽",
-        "本报告探讨了如何将网络现代化视为一项持续战略而不是一次性项目来帮助组织适应颠覆和不确定性。"
-      ],
-      "originalContent": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers.\n\nAs AI inference shifts from hyperscale training clouds—the huge centralized data centers where raw AI models ingest vast datasets and learn—to real-time, latency-sensitive applications, the need for on-premises or near-premises infrastructure grows. As a result, the gap between enterprise networks that are ready to support AI and those that are not is widening. As few as half of enterprises believe their current networks can handle AI’s bandwidth and latency demands, according to a recent study.\n\nThis report explores how treating network modernization as an on-going strategy rather than a one-off project can help organizations adapt in the face of disruption and uncertainty.\n\nKey findings from the report include:\n\nAI may force companies to shift from a cloud-first approach to routing workloads. Training AI requires server-to-server data center architectures, while inference calls for low-latency connectivity close to users. Enterprises may need to fundamentally reconsider their network architecture to meet these requirements.\n\nAI inference is pushing infrastructure back on premises. Inference typically requires real-time processing and is sensitive to latency, making hosting such capabilities on distant hyperscale clouds neither economical nor practical. Inconsistent latency can lead to AI model failures, driving up queue wait times, saturating GPUs loads, and causing bottlenecks in data flows. Large enterprises may need on-premises or near-premises inference, which reverses years of cloud-first consolidation and forces new approaches to data center architecture, connectivity, and physical infrastructure.\n\nAI workloads are stressing physical network capacity in unexpected ways. The traffic increase from agentic AI, combined with inference moving on-premises, is exposing bandwidth bottlenecks in legacy underlay infrastructure.\n\nNetwork modernization is an ongoing project that requires a holistic approach, allowing companies to adapt with ease. A combination of strong architectural governance, reusable design templates, and retained internal expertise supports organizations in adapting to disruptive events without rebuilding their infrastructure from scratch each time. Such events could include mergers and acquisitions, changing vendors, or technology upgrades.\n\nNaaS and AI-driven observability can improve efficiency and reduce complexity in network operations. Network-as-a-service (NaaS) and AI-driven observability can offer companies benefits like faster, more flexible provisioning and lower costs.\n\nData sovereignty and sovereign AI will create infrastructure challenges for global enterprises. Regulators worldwide are passing laws requiring data and AI processing to remain within national borders. This conflicts with how multinational companies currently operate, requiring the build-out of sovereign-capable infrastructure for each geography, which will require significant new investment and complicate operations.",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2a14fe2448b06b86ef1d0786",
-        "original": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
-      },
-      "publishedAt": "2026-12-01T12:00:00.000Z",
-      "discoveredAt": "2026-12-01T12:25:22.689Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "Agent",
-        "模型发布"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "MIT科技评论精选研判：聚焦「通过人工智能现代化提高企业网络的风险」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2a14fe2448b06b86ef1d0786"
-      }
-    },
-    {
-      "id": "ac8deb8e7e2da805c1036f65e",
-      "title": "【本土科技】英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 1 日消息，英伟达今日在华盛顿 GTC 大会上宣布扩展其开源模型阵容，Nemotron 4 系列的首款模型 Nemotron 4 Super 将于 2027 年初发布，后续还将推出 Ultra 和 Lightning 两种规格。 该模型在编程、数学和多语言基准测试中的 Token 吞吐量最高可提升至 5 倍，同时保持前沿级准确性，面向长时间运行的编程与企业知识工作智能体。",
-      "content": "IT之家 12 月 1 日消息，英伟达今日在华盛顿 GTC 大会上宣布扩展其开源模型阵容，Nemotron 4 系列的首款模型 Nemotron 4 Super 将于 2027 年初发布，后续还将推出 Ultra 和 Lightning 两种规格。\n\n该模型在编程、数学和多语言基准测试中的 Token 吞吐量最高可提升至 5 倍，同时保持前沿级准确性，面向长时间运行的编程与企业知识工作智能体。\n\nIT之家注：Token 吞吐量指模型单位时间内处理或生成的词元数量，直接影响推理效率与单 GPU 可服务的用户规模。\n\n英伟达称，该模型面向长时间运行的企业级 AI Agent，在编程、数学和多语言基准测试中，Token 吞吐量最高可提升至 5 倍，同时保持前沿模型的准确率。\n\nNemotron 4 系列由英伟达与 Nemotron Coalition 合作伙伴共同开发，参与方包括 Mistral、Perplexity、Databricks、CrowdStrike，以及新加入的网络安全企业 ReversingLabs 和 Veracode。\n\n英伟达开放模型与软件副总裁 Kari Briski 表示，Nemotron 4 是面向长时间运行的编码和知识工作 Agent 的开放多模态模型系列，覆盖复杂规划、专业工作流和高频常规任务。企业可以利用相关模型、训练数据集、工具及技术，对模型进行后训练，同时将数据保留在本地基础设施中。\n\nBriski 表示：“开放模型对于美国保持领导地位至关重要。它们让开发者能够使用自己的数据自由构建，并根据自身需求定制技术。从加速科学突破到推动自动驾驶汽车发展，英伟达的开放模型正在为各个行业的创新提供动力。”\n\nNemotron 4 系列将分为 Super、Ultra 和 Lightning 三种规格。其中，Super 面向 Agent 工作负载，Ultra 侧重更复杂的任务，Lightning 则面向成本较低的常规任务。英伟达表示，Super 在编程、数学和多语言基准测试中的 Token 吞吐量最高可提升 5 倍。\n\n除 Nemotron 4 外，英伟达还公布了 Nemotron 3.5 Decision。这是一款拥有 80 亿参数、支持后训练的开放模型，计划于 12 月中旬推出，主要用于多 Agent 工作流中的快速决策。它可以对客服工单进行分类、选择合适的专业工具，或者判断复杂请求是否需要交由更大模型或人工处理，从而降低计算开销。\n\n英伟达还推出了 Model Risk Bench 模型风险评估框架，帮助企业评估和降低模型在网络安全、偏见及数据保护等方面的部署风险。该项目汇集了微软、Hugging Face、MITRE、Cisco、Scale AI 等机构及 Open Secure AI Alliance 成员的贡献，企业可以利用相关框架对模型进行基准测试和后训练，再部署为 NVIDIA NIM 微服务。",
-      "paragraphs": [
-        "IT之家 12 月 1 日消息，英伟达今日在华盛顿 GTC 大会上宣布扩展其开源模型阵容，Nemotron 4 系列的首款模型 Nemotron 4 Super 将于 2027 年初发布，后续还将推出 Ultra 和 Lightning 两种规格。",
-        "该模型在编程、数学和多语言基准测试中的 Token 吞吐量最高可提升至 5 倍，同时保持前沿级准确性，面向长时间运行的编程与企业知识工作智能体。",
-        "IT之家注：Token 吞吐量指模型单位时间内处理或生成的词元数量，直接影响推理效率与单 GPU 可服务的用户规模。",
-        "英伟达称，该模型面向长时间运行的企业级 AI Agent，在编程、数学和多语言基准测试中，Token 吞吐量最高可提升至 5 倍，同时保持前沿模型的准确率。",
-        "Nemotron 4 系列由英伟达与 Nemotron Coalition 合作伙伴共同开发，参与方包括 Mistral、Perplexity、Databricks、CrowdStrike，以及新加入的网络安全企业 ReversingLabs 和 Veracode。",
-        "英伟达开放模型与软件副总裁 Kari Briski 表示，Nemotron 4 是面向长时间运行的编码和知识工作 Agent 的开放多模态模型系列，覆盖复杂规划、专业工作流和高频常规任务。企业可以利用相关模型、训练数据集、工具及技术，对模型进行后训练，同时将数据保留在本地基础设施中。",
-        "Briski 表示：“开放模型对于美国保持领导地位至关重要。它们让开发者能够使用自己的数据自由构建，并根据自身需求定制技术。从加速科学突破到推动自动驾驶汽车发展，英伟达的开放模型正在为各个行业的创新提供动力。”",
-        "Nemotron 4 系列将分为 Super、Ultra 和 Lightning 三种规格。其中，Super 面向 Agent 工作负载，Ultra 侧重更复杂的任务，Lightning 则面向成本较低的常规任务。英伟达表示，Super 在编程、数学和多语言基准测试中的 Token 吞吐量最高可提升 5 倍。",
-        "除 Nemotron 4 外，英伟达还公布了 Nemotron 3.5 Decision。这是一款拥有 80 亿参数、支持后训练的开放模型，计划于 12 月中旬推出，主要用于多 Agent 工作流中的快速决策。它可以对客服工单进行分类、选择合适的专业工具，或者判断复杂请求是否需要交由更大模型或人工处理，从而降低计算开销。",
-        "英伟达还推出了 Model Risk Bench 模型风险评估框架，帮助企业评估和降低模型在网络安全、偏见及数据保护等方面的部署风险。该项目汇集了微软、Hugging Face、MITRE、Cisco、Scale AI 等机构及 Open Secure AI Alliance 成员的贡献，企业可以利用相关框架对模型进行基准测试和后训练，再部署为 NVIDIA NIM 微服务。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac8deb8e7e2da805c1036f65e",
-        "original": "https://www.ithome.com/1/035/306.htm"
-      },
-      "publishedAt": "2026-12-01T11:50:28.000Z",
-      "discoveredAt": "2026-12-01T12:25:11.133Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "Agent",
-        "编码",
-        "开源生态",
-        "模型发布",
-        "评测/基准",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "开源工程价值：「英伟达发布 Nemotron 4 Super…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac8deb8e7e2da805c1036f65e"
-      }
-    },
-    {
-      "id": "a7d077b689251d4c25ad42c18",
-      "title": "【硅谷AI一手】Show HN：用于润色编码代理编写的文本的 GUI",
-      "originalTitle": "Show HN: A GUI for polishing the text your coding agent writes",
-      "summary": "Apple 芯片、macOS 11 或更高版本 · Linux · Windows（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "Apple 芯片、macOS 11 或更高版本 · Linux · Windows\n\n在 macOS 上，安装下载后，选择 Draftmux › 安装命令行工具...，以便 Pi 和 Claude Code 可以运行 Draftmux。\n\n您的代理具有上下文，因此它应该编写 PR 描述、问题或 Slack 更新。然而，使用标准代理工具聊天 UI 来完善该消息很糟糕。\n\nDraftmux 是一个用代理迭代消息的编辑器，旁边是消息的实时预览。",
-      "paragraphs": [
-        "Apple 芯片、macOS 11 或更高版本 · Linux · Windows",
-        "在 macOS 上，安装下载后，选择 Draftmux › 安装命令行工具...，以便 Pi 和 Claude Code 可以运行 Draftmux。",
-        "您的代理具有上下文，因此它应该编写 PR 描述、问题或 Slack 更新。然而，使用标准代理工具聊天 UI 来完善该消息很糟糕。",
-        "Draftmux 是一个用代理迭代消息的编辑器，旁边是消息的实时预览。"
-      ],
-      "originalContent": "Apple silicon, macOS 11 or later · Linux · Windows\n\nOn macOS, after installing the download, choose Draftmux › Install Command Line Tool… so Pi and Claude Code can run draftmux.\n\nYour agent has the context, so it should write the PR description, the issue or the Slack update. However, refining that message with standard agent harness chat UI sucks.\n\nDraftmux is an editor for iterating on a message with an agent, next to a live preview of how it will look where it's going.\n\n/draftmux Slack update for the team forks the conversation, and the fork writes the first draft from what you've already discussed.\n\nWrite Markdown and see it as GitHub, Slack, rich text or plain text, the way it will look where it's going.\n\nSelect text to get alternatives, Shorten or Tighten. With text selected, a chat message changes only that part.\n\nAsk for changes in plain words. The agent knows the session the draft came from.\n\nCopy formatted for the target with ⌘⇧C, or tell your agent \"done, file the issue\".\n\ndraftmux README.md opens a file as a draft, with its own agent session in the file's directory.",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7d077b689251d4c25ad42c18",
-        "original": "https://draftmux.raine.dev/"
-      },
-      "publishedAt": "2026-12-01T11:29:50.000Z",
-      "discoveredAt": "2026-12-01T12:25:25.614Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "编码",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：用于润色编码代理编写的文本的…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7d077b689251d4c25ad42c18"
-      }
-    },
-    {
-      "id": "ab203c19338d0addd9aee6546",
-      "title": "【本土科技】梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 1 日消息，据投资界今日报道，有猎头人士透露 DeepSeek 团队正在招聘具身智能方向人才，岗位“除了模型，也有本体层面的”。 招聘消息在 11 月中旬流出，但 DeepSeek 官网投递通道暂未出现相关岗位，目前并未大范围推进。 IT之家注：具身智能指拥有物理实体、能与真实环境交互的智能系统，并不单指人形机器人。 一位尝试争取该岗位的应聘者表示，交流下来感觉对方想要做过大规模训练的人选。",
-      "content": "IT之家 12 月 1 日消息，据投资界今日报道，有猎头人士透露 DeepSeek 团队正在招聘具身智能方向人才，岗位“除了模型，也有本体层面的”。\n\n招聘消息在 11 月中旬流出，但 DeepSeek 官网投递通道暂未出现相关岗位，目前并未大范围推进。\n\nIT之家注：具身智能指拥有物理实体、能与真实环境交互的智能系统，并不单指人形机器人。\n\n一位尝试争取该岗位的应聘者表示，交流下来感觉对方想要做过大规模训练的人选。另有猎头人士称，当前具身方向招聘基本以实习、应届和校招背景较好的同学为主，不少具身方向在读博士或应届博士对此兴趣颇高。\n\n在此之前，2026 年 5 月，梁文锋曾在一场投资者交流会中描述 DeepSeek 的 AGI 路线：语言模型 → CoT 思维链 → Agent 智能体 → 持续学习 → 自我迭代 → 具身智能。“对于我们来讲，可能终点都是具身。”\n\n2026 年 10 月，DeepSeek 官网“多模态理解研究员”岗位描述已提到，AGI 绝不会止步于文本，关键在于让模型拥有理解物理世界的能力。\n\n2026 年 8 月，DeepSeek 现身宇树科技 IPO 战略配售名单，获配 93.34 万股，获配金额 1.41 亿元，限售期 36 个月。此后，业内传出梁文锋密集接触具身智能创业者，DeepSeek 被曝领投腾讯前科学家胡瀚创立的 Winverse AI 种子轮，并出现在前逐际动力基础模型负责人俞涛创业项目的投资方名单中。投资圈流传，对俞涛的投资是 DeepSeek 在一级市场具身领域的首次出手。\n\n资金层面，DeepSeek 第二轮融资于 2026 年 11 月完成工商变更，募资规模约 1000 亿元至 1055 亿元，投后估值约 6155 亿元；叠加首轮约 510 亿元融资，两轮累计资金超 1500 亿元。前高瓴创投合伙人严文韬已出任 DeepSeek CFO。有知情人士称，DeepSeek 后续在具身智能上会有更多动作。\n\n《DeepSeek 招聘新岗位，加码 AI 智能体开发》\n\n《DeepSeek 招聘新岗位，加码 AI 智能体开发》",
-      "paragraphs": [
-        "IT之家 12 月 1 日消息，据投资界今日报道，有猎头人士透露 DeepSeek 团队正在招聘具身智能方向人才，岗位“除了模型，也有本体层面的”。",
-        "招聘消息在 11 月中旬流出，但 DeepSeek 官网投递通道暂未出现相关岗位，目前并未大范围推进。",
-        "IT之家注：具身智能指拥有物理实体、能与真实环境交互的智能系统，并不单指人形机器人。",
-        "一位尝试争取该岗位的应聘者表示，交流下来感觉对方想要做过大规模训练的人选。另有猎头人士称，当前具身方向招聘基本以实习、应届和校招背景较好的同学为主，不少具身方向在读博士或应届博士对此兴趣颇高。",
-        "在此之前，2026 年 5 月，梁文锋曾在一场投资者交流会中描述 DeepSeek 的 AGI 路线：语言模型 → CoT 思维链 → Agent 智能体 → 持续学习 → 自我迭代 → 具身智能。“对于我们来讲，可能终点都是具身。”",
-        "2026 年 10 月，DeepSeek 官网“多模态理解研究员”岗位描述已提到，AGI 绝不会止步于文本，关键在于让模型拥有理解物理世界的能力。",
-        "2026 年 8 月，DeepSeek 现身宇树科技 IPO 战略配售名单，获配 93.34 万股，获配金额 1.41 亿元，限售期 36 个月。此后，业内传出梁文锋密集接触具身智能创业者，DeepSeek 被曝领投腾讯前科学家胡瀚创立的 Winverse AI 种子轮，并出现在前逐际动力基础模型负责人俞涛创业项目的投资方名单中。投资圈流传，对俞涛的投资是 DeepSeek 在一级市场具身领域的首次出手。",
-        "资金层面，DeepSeek 第二轮融资于 2026 年 11 月完成工商变更，募资规模约 1000 亿元至 1055 亿元，投后估值约 6155 亿元；叠加首轮约 510 亿元融资，两轮累计资金超 1500 亿元。前高瓴创投合伙人严文韬已出任 DeepSeek CFO。有知情人士称，DeepSeek 后续在具身智能上会有更多动作。",
-        "《DeepSeek 招聘新岗位，加码 AI 智能体开发》",
-        "《DeepSeek 招聘新岗位，加码 AI 智能体开发》"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab203c19338d0addd9aee6546",
-        "original": "https://www.ithome.com/1/035/296.htm"
-      },
-      "publishedAt": "2026-12-01T11:18:07.000Z",
-      "discoveredAt": "2026-12-01T12:25:13.706Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "具身智能",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「梁文锋加快布局物理 AI，DeepSeek …」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab203c19338d0addd9aee6546"
-      }
-    },
-    {
-      "id": "a44d1095b788c2aa890060d37",
-      "title": "【界面产经】特朗普据悉正考虑让美国政府入股英伟达",
-      "originalTitle": null,
-      "summary": "界面新闻·国内产经一手报道：特朗普据悉正考虑让美国政府入股英伟达。主流持牌财经媒体，深度追踪国内产业政策与本土龙头企业动态。",
-      "content": "界面新闻·国内产经一手报道：特朗普据悉正考虑让美国政府入股英伟达。主流持牌财经媒体，深度追踪国内产业政策与本土龙头企业动态。\n\n硬核科技底座：剖析「特朗普据悉正考虑让美国政府入股英伟达」对算力供应链与新一代智能硬件终端的传导效应。",
-      "paragraphs": [
-        "界面新闻·国内产经一手报道：特朗普据悉正考虑让美国政府入股英伟达。主流持牌财经媒体，深度追踪国内产业政策与本土龙头企业动态。",
-        "硬核科技底座：剖析「特朗普据悉正考虑让美国政府入股英伟达」对算力供应链与新一代智能硬件终端的传导效应。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "界面新闻·国内政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a44d1095b788c2aa890060d37",
-        "original": "https://www.jiemian.com/article/15396462.html"
-      },
-      "publishedAt": "2026-12-01T10:43:42.000Z",
-      "discoveredAt": "2026-12-01T10:55:10.027Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "持牌财经",
-        "行业动态",
-        "政策/监管",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「特朗普据悉正考虑让美国政府入股英伟达」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a44d1095b788c2aa890060d37"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aad7d72e3ee07ff4ae6d5f9f7"
       }
     }
   ]
