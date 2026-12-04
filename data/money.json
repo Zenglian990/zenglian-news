@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:58:34.131Z",
+  "generatedAt": "2026-12-04T09:36:34.282Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -11,28 +11,154 @@
   },
   "items": [
     {
-      "id": "ac88bce3c51c571bdd0daf98b",
-      "title": "【独立创造】做了一个 AI 游戏导航站，欢迎大家提交自己的游戏",
+      "id": "abe3d38e4bdd54c5470d75069",
+      "title": "【独立创造】帮助你发现网站关联 Homebrew 包的浏览器扩展",
       "originalTitle": null,
-      "summary": "最近发现用 AI 开发游戏的人越来越多，感觉明年可能会出现一波独立游戏爆发潮。 于是做了一个游戏导航站 Vibe Game List，主要收录 AI 开发的游戏和一些有趣的独立游戏，也希望帮助个人开发者获得更多曝光。 网站： https://vibegamelist.com/ 目前支持免费提交游戏，有自己作品的朋友欢迎来提交。 网站刚上线，还有很多地方需要完善，欢迎大家体验、提建议。",
-      "content": "最近发现用 AI 开发游戏的人越来越多，感觉明年可能会出现一波独立游戏爆发潮。\n\n于是做了一个游戏导航站 Vibe Game List，主要收录 AI 开发的游戏和一些有趣的独立游戏，也希望帮助个人开发者获得更多曝光。\n\n网站：https://vibegamelist.com/\n\n目前支持免费提交游戏，有自己作品的朋友欢迎来提交。\n\n网站刚上线，还有很多地方需要完善，欢迎大家体验、提建议。",
+      "summary": "我自己喜欢用 Homebrew 来管理 Mac 包及应用。有时候访问一个应用、项目网站的时候，没法直接知道这个项目是不是已经有官方 Homebrew 源了，还得去 brew search 一下或者使用最新的 GUI 应用搜索。 于是做了一个 chrome 应用，当访问某个应用网站或 GitHub 项目时，可以直接知道是否有官方的 Homebrew 源，并可以复制安装命令。",
+      "content": "我自己喜欢用 Homebrew 来管理 Mac 包及应用。有时候访问一个应用、项目网站的时候，没法直接知道这个项目是不是已经有官方 Homebrew 源了，还得去 brew search 一下或者使用最新的 GUI 应用搜索。\n\n于是做了一个 chrome 应用，当访问某个应用网站或 GitHub 项目时，可以直接知道是否有官方的 Homebrew 源，并可以复制安装命令。\n\n特点是注重隐私，没有联网功能（ Homebrew 源数据不动态联网，清洗后直接打包在扩展中）\n\n网站和 Chrome webstore 链接： https://brew.hua.me",
       "paragraphs": [
-        "最近发现用 AI 开发游戏的人越来越多，感觉明年可能会出现一波独立游戏爆发潮。",
-        "于是做了一个游戏导航站 Vibe Game List，主要收录 AI 开发的游戏和一些有趣的独立游戏，也希望帮助个人开发者获得更多曝光。",
-        "网站：https://vibegamelist.com/",
-        "目前支持免费提交游戏，有自己作品的朋友欢迎来提交。",
-        "网站刚上线，还有很多地方需要完善，欢迎大家体验、提建议。"
+        "我自己喜欢用 Homebrew 来管理 Mac 包及应用。有时候访问一个应用、项目网站的时候，没法直接知道这个项目是不是已经有官方 Homebrew 源了，还得去 brew search 一下或者使用最新的 GUI 应用搜索。",
+        "于是做了一个 chrome 应用，当访问某个应用网站或 GitHub 项目时，可以直接知道是否有官方的 Homebrew 源，并可以复制安装命令。",
+        "特点是注重隐私，没有联网功能（ Homebrew 源数据不动态联网，清洗后直接打包在扩展中）",
+        "网站和 Chrome webstore 链接： https://brew.hua.me"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac88bce3c51c571bdd0daf98b",
-        "original": "https://www.v2ex.com/t/1262028#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abe3d38e4bdd54c5470d75069",
+        "original": "https://www.v2ex.com/t/1262245#reply0"
       },
-      "publishedAt": "2026-12-03T17:29:47.000Z",
-      "discoveredAt": "2026-12-03T17:51:15.197Z",
+      "publishedAt": "2026-12-04T09:31:15.000Z",
+      "discoveredAt": "2026-12-04T09:36:25.505Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "开源工程价值：「帮助你发现网站关联 Homebrew 包的浏…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abe3d38e4bdd54c5470d75069"
+      }
+    },
+    {
+      "id": "af8f250b7705d95b0e991845d",
+      "title": "【独立创造】巴菲特走后，我做了一个「巴菲特」Brain，让它替我做投资分析",
+      "originalTitle": null,
+      "summary": "巴菲特去世了，以后炒股看风向都不知道该看谁了，唉。 毕竟，论资金规模，论投资收益，论方法论的可习得难易程度，都没有任何一位专家能比得上他。 1965 年至 2025 年，伯克希尔复合年化收益率接近 19.7%，大幅跑赢同期标普 500 指数（同期标普 500 含股息约 10.5%），而且是连续 60 年！ 过去 60 年里，在这个世界上能在公开审计业绩上持续跑赢标普 500 的，几乎只有巴菲特一人。 而且老爷子从不藏着掖着，有什么想法，有什么动作，都是公开的。",
+      "content": "巴菲特去世了，以后炒股看风向都不知道该看谁了，唉。\n\n毕竟，论资金规模，论投资收益，论方法论的可习得难易程度，都没有任何一位专家能比得上他。\n\n1965 年至 2025 年，伯克希尔复合年化收益率接近 19.7%，大幅跑赢同期标普 500 指数（同期标普 500 含股息约 10.5%），而且是连续 60 年！\n\n过去 60 年里，在这个世界上能在公开审计业绩上持续跑赢标普 500 的，几乎只有巴菲特一人。\n\n而且老爷子从不藏着掖着，有什么想法，有什么动作，都是公开的。还贴心地给我们这种散户介绍了适合普通人的投资策略，慷慨又大方。\n\n美股历史上多次股灾，巴菲特的回撤控制是最好的，没有之一。\n\n连他的合伙人芒格，50 岁前后也因股灾冲击导致合伙公司难以为继。可见，只要有一次没扛住，哪怕他父亲是美国总统，投资人照样会抛弃他。\n\n真正稀缺的，是他在每一次股灾中都活了下来，巴菲特本身就是全球唯一的样本。\n\n这次 ai 都说他踏空了，可他现在左手苹果，右手谷歌，更何况头顶还有可口可乐，这也是全球独一无二，想不出怎么输啊。\n\n他们不明白巴菲特的理念是：我可以不赢，但永远不输。",
+      "paragraphs": [
+        "巴菲特去世了，以后炒股看风向都不知道该看谁了，唉。",
+        "毕竟，论资金规模，论投资收益，论方法论的可习得难易程度，都没有任何一位专家能比得上他。",
+        "1965 年至 2025 年，伯克希尔复合年化收益率接近 19.7%，大幅跑赢同期标普 500 指数（同期标普 500 含股息约 10.5%），而且是连续 60 年！",
+        "过去 60 年里，在这个世界上能在公开审计业绩上持续跑赢标普 500 的，几乎只有巴菲特一人。",
+        "而且老爷子从不藏着掖着，有什么想法，有什么动作，都是公开的。还贴心地给我们这种散户介绍了适合普通人的投资策略，慷慨又大方。",
+        "美股历史上多次股灾，巴菲特的回撤控制是最好的，没有之一。",
+        "连他的合伙人芒格，50 岁前后也因股灾冲击导致合伙公司难以为继。可见，只要有一次没扛住，哪怕他父亲是美国总统，投资人照样会抛弃他。",
+        "真正稀缺的，是他在每一次股灾中都活了下来，巴菲特本身就是全球唯一的样本。",
+        "这次 ai 都说他踏空了，可他现在左手苹果，右手谷歌，更何况头顶还有可口可乐，这也是全球独一无二，想不出怎么输啊。",
+        "他们不明白巴菲特的理念是：我可以不赢，但永远不输。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af8f250b7705d95b0e991845d",
+        "original": "https://www.v2ex.com/t/1262239#reply1"
+      },
+      "publishedAt": "2026-12-04T09:06:02.000Z",
+      "discoveredAt": "2026-12-04T09:21:16.236Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "现象/趋势",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「巴菲特走后，我做了一个「巴菲特」Brain，…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af8f250b7705d95b0e991845d"
+      }
+    },
+    {
+      "id": "a5e0bae86347b06d25cfd5fdf",
+      "title": "【独立创造】写了个纯本地导出 ChatGPT / Claude / Gemini 对话的 Chrome 插件，刚过审上架",
+      "originalTitle": null,
+      "summary": "平时写代码查资料经常同时开着 ChatGPT、Claude 和 Gemini，对话聊长了想存成 Markdown 丢进 Obsidian 归档一直挺麻烦。之前试过几个导出插件，不是只支持单个平台，就是要注册账号同步到别人服务器，不太放心把工作对话传出去。",
+      "content": "平时写代码查资料经常同时开着 ChatGPT、Claude 和 Gemini，对话聊长了想存成 Markdown 丢进 Obsidian 归档一直挺麻烦。之前试过几个导出插件，不是只支持单个平台，就是要注册账号同步到别人服务器，不太放心把工作对话传出去。\n\n就自己写了个纯本地运行的 Chrome 插件 ChatVault，今天刚过审上架 Chrome Web Store： https://chromewebstore.google.com/detail/caipjnojbjjfclhojlklgmjbemcailob\n\n所有页面解析和收藏库都只在本地浏览器里跑，不走后端服务器，也不用注册登录。 免费版三个平台都能直接用，支持一键导出/复制干净的 Markdown（会去掉网页自带的复制按钮杂项，保留代码块语言、表格、LaTeX 公式）、纯文本和 JSON，另外带 2 个本地收藏夹。 我自己顺手还加了个排版打印 PDF、带暗黑切换的单文件离线 HTML、带 YAML frontmatter 的 Obsidian 笔记导出，以及无限文件夹和本地全文搜索，放在 Pro 里（$12 一次性买断，不搞月订阅）。\n\n主页和源码说明在这：https://linrol.github.io/ai-chat-exporter/ Edge、Brave、Arc 这些 Chromium 内核浏览器应该也能直接装。刚发 v1.0.0，大家如果遇到某个平台 DOM 改版导致导出错位或者公式漏翻，直接回帖说一声，我尽快修。",
+      "paragraphs": [
+        "平时写代码查资料经常同时开着 ChatGPT、Claude 和 Gemini，对话聊长了想存成 Markdown 丢进 Obsidian 归档一直挺麻烦。之前试过几个导出插件，不是只支持单个平台，就是要注册账号同步到别人服务器，不太放心把工作对话传出去。",
+        "就自己写了个纯本地运行的 Chrome 插件 ChatVault，今天刚过审上架 Chrome Web Store： https://chromewebstore.google.com/detail/caipjnojbjjfclhojlklgmjbemcailob",
+        "所有页面解析和收藏库都只在本地浏览器里跑，不走后端服务器，也不用注册登录。 免费版三个平台都能直接用，支持一键导出/复制干净的 Markdown（会去掉网页自带的复制按钮杂项，保留代码块语言、表格、LaTeX 公式）、纯文本和 JSON，另外带 2 个本地收藏夹。 我自己顺手还加了个排版打印 PDF、带暗黑切换的单文件离线 HTML、带 YAML frontmatter 的 Obsidian 笔记导出，以及无限文件夹和本地全文搜索，放在 Pro 里（$12 一次性买断，不搞月订阅）。",
+        "主页和源码说明在这：https://linrol.github.io/ai-chat-exporter/ Edge、Brave、Arc 这些 Chromium 内核浏览器应该也能直接装。刚发 v1.0.0，大家如果遇到某个平台 DOM 改版导致导出错位或者公式漏翻，直接回帖说一声，我尽快修。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5e0bae86347b06d25cfd5fdf",
+        "original": "https://www.v2ex.com/t/1262237#reply0"
+      },
+      "publishedAt": "2026-12-04T09:00:42.000Z",
+      "discoveredAt": "2026-12-04T09:21:17.006Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "部署/工程",
+        "MCP/工具调用",
+        "大佬观点",
+        "产品更新"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "前沿模型演进：评估「写了个纯本地导出 ChatGPT / Cla…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5e0bae86347b06d25cfd5fdf"
+      }
+    },
+    {
+      "id": "a4db61dd285d0f6342b9e00a0",
+      "title": "【独立创造】做了一个 AI 协作作品展示与项目对接网站 AIvoyra，想听听大家的意见",
+      "originalTitle": null,
+      "summary": "大家好，我是 AIvoyra 的开发者，最近把项目上线了，来分享创造介绍一下，也想听听大家对这个方向的判断。 地址： https://aivoyra.com/zh-Hans 它想解决的问题是：当一个人说自己“会用 AI”时，怎样把这个能力展示得更具体，让潜在合作方有依据判断是否适合一个任务？ 目前做成了两端的流程： 个人整理自己的资料、AI 伙伴能力和作品案例，用于求职或项目合作。 企业发布需求，查看相关作品，再邀请进一步沟通。",
+      "content": "大家好，我是 AIvoyra 的开发者，最近把项目上线了，来分享创造介绍一下，也想听听大家对这个方向的判断。\n\n地址：https://aivoyra.com/zh-Hans\n\n它想解决的问题是：当一个人说自己“会用 AI”时，怎样把这个能力展示得更具体，让潜在合作方有依据判断是否适合一个任务？\n\n个人整理自己的资料、AI 伙伴能力和作品案例，用于求职或项目合作。\n\n例如，用 AI 辅助做了一个网站，比起只列出工具名，更值得展示的是成品、本人负责的部分，以及如何检查和修改 AI 的输出。这是一个说明用途的例子，不是平台已有的成交案例。\n\n有几个边界也说明一下：个人是否允许被发现需要明确选择；AI 伙伴的私人备注不会公开共享；申请会保留提交时的版本；身份核验只确认身份与授权，不代表平台为能力背书。最终是否合作，仍然由双方判断。\n\n目前个人使用免费，企业有免费起步方案和付费升级。产品刚上线，还不能用上线本身证明匹配效果，更没有“保证找到工作或接到项目”的承诺。首页放了一段 50 秒介绍，想先了解方向可以看一下。\n\n如果你要判断一个人的 AI 协作能力，最想看到哪些作品信息？成品、过程、人工修改记录，还是别的证据？\n\n作为项目需求方，什么信息会让你愿意进一步联系这个人？",
+      "paragraphs": [
+        "大家好，我是 AIvoyra 的开发者，最近把项目上线了，来分享创造介绍一下，也想听听大家对这个方向的判断。",
+        "地址：https://aivoyra.com/zh-Hans",
+        "它想解决的问题是：当一个人说自己“会用 AI”时，怎样把这个能力展示得更具体，让潜在合作方有依据判断是否适合一个任务？",
+        "个人整理自己的资料、AI 伙伴能力和作品案例，用于求职或项目合作。",
+        "例如，用 AI 辅助做了一个网站，比起只列出工具名，更值得展示的是成品、本人负责的部分，以及如何检查和修改 AI 的输出。这是一个说明用途的例子，不是平台已有的成交案例。",
+        "有几个边界也说明一下：个人是否允许被发现需要明确选择；AI 伙伴的私人备注不会公开共享；申请会保留提交时的版本；身份核验只确认身份与授权，不代表平台为能力背书。最终是否合作，仍然由双方判断。",
+        "目前个人使用免费，企业有免费起步方案和付费升级。产品刚上线，还不能用上线本身证明匹配效果，更没有“保证找到工作或接到项目”的承诺。首页放了一段 50 秒介绍，想先了解方向可以看一下。",
+        "如果你要判断一个人的 AI 协作能力，最想看到哪些作品信息？成品、过程、人工修改记录，还是别的证据？",
+        "作为项目需求方，什么信息会让你愿意进一步联系这个人？"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4db61dd285d0f6342b9e00a0",
+        "original": "https://www.v2ex.com/t/1262229#reply1"
+      },
+      "publishedAt": "2026-12-04T08:42:59.000Z",
+      "discoveredAt": "2026-12-04T08:51:07.907Z",
       "category": "money",
       "tags": [
         "搞钱变现",
@@ -41,481 +167,462 @@
         "模型发布",
         "产品更新"
       ],
-      "score": 95,
+      "score": 97,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「做了一个 AI 游戏导航站，欢迎大家提交自己…」的一手事实与行业演进信号。",
+      "reason": "V2EX精选研判：聚焦「做了一个 AI 协作作品展示与项目对接网站 …」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac88bce3c51c571bdd0daf98b"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4db61dd285d0f6342b9e00a0"
       }
     },
     {
-      "id": "a8f0120dba49c8a251cabfb2c",
-      "title": "【独立创造】一个人做了半年的美股卖 put 筛选工具 PutFinder，今天上了 Product Hunt，求拍砖",
+      "id": "a13eb5360deff8fa7b8855463",
+      "title": "【独立创造】老码农圆了二十年前的梦，做了一个属于自己的的网址导航站",
       "originalTitle": null,
-      "summary": "大家好，我是 Jeffery。之前在北美做了 12 年技术（Goldman Sachs、Amazon/AWS、OKX），去年离职，今年 6 月开始一个人做这个产品，基本每天都在发版。 起因是我自己一直在卖现金担保 put（cash-secured put）。一只股票有几百个 put 合约，要在权利金、delta、安全垫、流动性、财报日、年化收益之间来回比，最后往往就是按年化排个序，结果承担了自己没算进去的风险。",
-      "content": "大家好，我是 Jeffery。之前在北美做了 12 年技术（Goldman Sachs、Amazon/AWS、OKX），去年离职，今年 6 月开始一个人做这个产品，基本每天都在发版。\n\n起因是我自己一直在卖现金担保 put（cash-secured put）。一只股票有几百个 put 合约，要在权利金、delta、安全垫、流动性、财报日、年化收益之间来回比，最后往往就是按年化排个序，结果承担了自己没算进去的风险。\n\n每天开盘后扫描一批流动性好的美股的 put 链，先过滤掉流动性和财报检查不合格的合约，再排名，每个排名旁边都列出权利金、盈亏平衡价、安全垫、delta、财报日和评分。\n\n任意美股代码，按从很保守到很激进的风险档各给一个方案，也支持 covered call 和 long call。\n\n记录你在券商开的 short put、covered call 和正股，每天按你自己设的提醒规则检查。\n\n它不是喊单服务。每天的 Top 10 在结果出来之前就存档，到期后在公开的表现页结算，跑输的周也照样公开。\n\n技术栈：Supabase、Render、Cloudflare、Resend，代码大部分是我和 Claude 一起写的。到现在注册用户超过 3,000。\n\n免费版能看前一个交易日的 Top 10、有限次数的个股分析、10 只自选股；Plus 是 $14.90/月或 $149/年，加上实时 Top 20、收盘前一小时的第二次刷新、邮件提醒和更高的额度。\n\n想听听大家的意见，尤其是做期权的朋友：卖 put 前你还会看什么是现在没展示的？产品页和注册流程有哪里别扭也欢迎直接说。",
+      "summary": "作为一个 80 后，最早接触互联网那会儿，IE 浏览器的默认主页永远是 hao123。那时候觉得李兴平真牛，一个纯静态页面就能成为全中国网民的互联网入口。 “自己搞一个导航站”，大概是我写代码以来埋在心底最久的一个执念。 前阵子终于下定决心，把这事儿给落地了，域名选了个顺口的 he123.com （谐音和 123，也算是致敬一下青春）。没有搞得太花哨，尽量保持了干净、直观的布局，顺便把平时自己高频用的 AI 工具、开发资源和常用服务都理了一遍塞进去。",
+      "content": "作为一个 80 后，最早接触互联网那会儿，IE 浏览器的默认主页永远是 hao123。那时候觉得李兴平真牛，一个纯静态页面就能成为全中国网民的互联网入口。\n\n“自己搞一个导航站”，大概是我写代码以来埋在心底最久的一个执念。\n\n前阵子终于下定决心，把这事儿给落地了，域名选了个顺口的 he123.com（谐音和 123，也算是致敬一下青春）。没有搞得太花哨，尽量保持了干净、直观的布局，顺便把平时自己高频用的 AI 工具、开发资源和常用服务都理了一遍塞进去。\n\n本来以为这就是个纯自嗨、给自己当浏览器主页的玩具项目。结果上线放着没怎么管，后台突然陆陆续续有了自然注册的用户，甚至还有人直接付费支持了。\n\n那一刻挺感慨的：在这个算法推荐和信息流泛滥的时代，原来不止我一个人还怀念那种“把互联网装进一个个小格子里、一切尽在掌握”的确定感。\n\n就是搞着玩，欢迎同龄人或者喜欢清爽导航的 V 友来逛逛、提提建议（哪怕只是来找找当年上网冲浪的感觉也行）",
       "paragraphs": [
-        "大家好，我是 Jeffery。之前在北美做了 12 年技术（Goldman Sachs、Amazon/AWS、OKX），去年离职，今年 6 月开始一个人做这个产品，基本每天都在发版。",
-        "起因是我自己一直在卖现金担保 put（cash-secured put）。一只股票有几百个 put 合约，要在权利金、delta、安全垫、流动性、财报日、年化收益之间来回比，最后往往就是按年化排个序，结果承担了自己没算进去的风险。",
-        "每天开盘后扫描一批流动性好的美股的 put 链，先过滤掉流动性和财报检查不合格的合约，再排名，每个排名旁边都列出权利金、盈亏平衡价、安全垫、delta、财报日和评分。",
-        "任意美股代码，按从很保守到很激进的风险档各给一个方案，也支持 covered call 和 long call。",
-        "记录你在券商开的 short put、covered call 和正股，每天按你自己设的提醒规则检查。",
-        "它不是喊单服务。每天的 Top 10 在结果出来之前就存档，到期后在公开的表现页结算，跑输的周也照样公开。",
-        "技术栈：Supabase、Render、Cloudflare、Resend，代码大部分是我和 Claude 一起写的。到现在注册用户超过 3,000。",
-        "免费版能看前一个交易日的 Top 10、有限次数的个股分析、10 只自选股；Plus 是 $14.90/月或 $149/年，加上实时 Top 20、收盘前一小时的第二次刷新、邮件提醒和更高的额度。",
-        "想听听大家的意见，尤其是做期权的朋友：卖 put 前你还会看什么是现在没展示的？产品页和注册流程有哪里别扭也欢迎直接说。"
+        "作为一个 80 后，最早接触互联网那会儿，IE 浏览器的默认主页永远是 hao123。那时候觉得李兴平真牛，一个纯静态页面就能成为全中国网民的互联网入口。",
+        "“自己搞一个导航站”，大概是我写代码以来埋在心底最久的一个执念。",
+        "前阵子终于下定决心，把这事儿给落地了，域名选了个顺口的 he123.com（谐音和 123，也算是致敬一下青春）。没有搞得太花哨，尽量保持了干净、直观的布局，顺便把平时自己高频用的 AI 工具、开发资源和常用服务都理了一遍塞进去。",
+        "本来以为这就是个纯自嗨、给自己当浏览器主页的玩具项目。结果上线放着没怎么管，后台突然陆陆续续有了自然注册的用户，甚至还有人直接付费支持了。",
+        "那一刻挺感慨的：在这个算法推荐和信息流泛滥的时代，原来不止我一个人还怀念那种“把互联网装进一个个小格子里、一切尽在掌握”的确定感。",
+        "就是搞着玩，欢迎同龄人或者喜欢清爽导航的 V 友来逛逛、提提建议（哪怕只是来找找当年上网冲浪的感觉也行）"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8f0120dba49c8a251cabfb2c",
-        "original": "https://www.v2ex.com/t/1262021#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a13eb5360deff8fa7b8855463",
+        "original": "https://www.v2ex.com/t/1262220#reply2"
       },
-      "publishedAt": "2026-12-03T16:06:13.000Z",
-      "discoveredAt": "2026-12-03T16:21:16.376Z",
+      "publishedAt": "2026-12-04T08:22:22.000Z",
+      "discoveredAt": "2026-12-04T08:51:08.670Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "安全/对齐",
-        "产品更新",
-        "行业动态"
+        "产品更新"
       ],
       "score": 94,
       "selected": true,
-      "reason": "基本面研判：从「一个人做了半年的美股卖 put 筛选工具 P…」关键财务指标洞察行业龙头商业化变现能力。",
+      "reason": "V2EX精选研判：聚焦「老码农圆了二十年前的梦，做了一个属于自己的的…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8f0120dba49c8a251cabfb2c"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a13eb5360deff8fa7b8855463"
       }
     },
     {
-      "id": "acf480588ec78da0836b3f6ea",
-      "title": "【独立变现】Show HN：Nixorium – NixOS 车队管理，在我学校实验室的日常使用中",
-      "originalTitle": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-      "summary": "Nixorium 像管理一台机器一样管理一个房间的 Linux PC。（来源：Show HN·独立开发者变现榜）",
-      "content": "Nixorium 像管理一台机器一样管理一个房间的 Linux PC。\n\n房间里的一台 PC（控制器）保留实验室的单一描述：计算机、帐户、软件和学生桌面。它通过本地网络安装和更新每台学生电脑，因此学生电脑不需要自己的互联网：即使在只有登录后才能访问互联网的情况下，安装和更新也可以进行。然后，每台电脑都从自己的磁盘启动，在本地运行其应用程序，并在每次启动时返回到干净的桌面。\n\n网站·文档·贡献·赞助·发布\n\n手动管理一个房间的电脑速度很慢。随着时间的推移，机器会逐渐分开，一台一台地重新安装它们需要几天的时间，而保持三十台桌面完全相同本身就是一项工作。配置工具会有所帮助，但它们不能保证间隔一周准备的两台电脑最终会得到相同的结果。",
-      "paragraphs": [
-        "Nixorium 像管理一台机器一样管理一个房间的 Linux PC。",
-        "房间里的一台 PC（控制器）保留实验室的单一描述：计算机、帐户、软件和学生桌面。它通过本地网络安装和更新每台学生电脑，因此学生电脑不需要自己的互联网：即使在只有登录后才能访问互联网的情况下，安装和更新也可以进行。然后，每台电脑都从自己的磁盘启动，在本地运行其应用程序，并在每次启动时返回到干净的桌面。",
-        "网站·文档·贡献·赞助·发布",
-        "手动管理一个房间的电脑速度很慢。随着时间的推移，机器会逐渐分开，一台一台地重新安装它们需要几天的时间，而保持三十台桌面完全相同本身就是一项工作。配置工具会有所帮助，但它们不能保证间隔一周准备的两台电脑最终会得到相同的结果。"
-      ],
-      "originalContent": "Nixorium manages a room of Linux PCs like one machine.\n\nOne PC in the room, the controller, keeps a single description of the lab: computers, accounts, software and the student desktop. It installs and updates every student PC over the local network, so the student PCs need no Internet of their own: installation and updates work even where Internet is available only after a login. Each PC then starts from its own disk, runs its applications locally and returns to a clean desktop at every boot.\n\nWebsite · Documentation · Contributing · Sponsor · Releases\n\nManaging a room of PCs by hand is slow. Machines drift apart over time, reinstalling them one by one takes days, and keeping thirty desktops identical becomes a job of its own. Configuration tools help, but they cannot guarantee that two PCs prepared a week apart end up the same.\n\nNixOS solves this with declarative, reproducible systems, but its usual workflows assume that every machine can reach the Internet. In many schools, student PCs have no Internet at all, or only after a user signs in to the institutional network.\n\nNixorium bridges that gap with a local-first workflow:\n\nOne configuration for the whole room. On the controller, sign in as admin and open Nixorium from the dock, or run nixorium in a terminal. The guided menu groups everyday tasks into Computers, Installation, Software and Maintenance. Assistant is an optional paid add-on, offered in the administrator menu by default. It helps you prepare lab customizations in plain language and review them before saving.\n\nThe Community Edition is free and open source.\n\nAssistant grew out of the maintainer's own lab: for customizations the menu does not offer, asking an AI had become more common than editing the configuration by hand, so it became a bounded, reviewed part of the product. It is paid because every request runs on a commercial AI model; the subscription also supports Nixorium's development, and Nixorium stays complete and MIT-licensed without it.\n\nUnder the hood: NixOS builds every PC from the same description, Nixorium copies and activates it, Harmonia serves the cache and Disko lays out the disks.",
-      "source": {
-        "name": "Show HN·独立变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acf480588ec78da0836b3f6ea",
-        "original": "https://github.com/giovantenne/nixorium"
-      },
-      "publishedAt": "2026-12-03T14:15:12.000Z",
-      "discoveredAt": "2026-12-03T16:51:38.482Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "论文/研究",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：Nixorium – Nix…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acf480588ec78da0836b3f6ea"
-      }
-    },
-    {
-      "id": "a98681f63f3fca64bfbe72f97",
-      "title": "【独立变现】Show HN：HyScribe – WordPress 的直接替代品，用 Rust 编写",
-      "originalTitle": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
-      "summary": "WordPress 的直接替代品，用 Rust 编写。（来源：Show HN·独立开发者变现榜）",
-      "content": "WordPress 的直接替代品，用 Rust 编写。\n\n网站·文档·安装·最新版本·移植帮助\n\n将 hyscribe 二进制文件指向现有的 WordPress 数据库和 wp-content 文件夹，回答一个简短的设置向导，然后该站点将由单个本机进程提供服务。没有 PHP 运行时，没有架构迁移，数据库仍然可以由 PHP WordPress 读取，因此您可以随时切换回来。\n\nPHP2Shell（2026 年 10 月）表明，每个 WordPress 网站都可以通过 PHP 运行时本身受到损害，而无需任何插件出错。 HyScribe 保留了 WordPress 的数据、URL 和生态系统，并用内存安全的 Rust 和沙盒插件替换了运行时。请参阅文档/VISION.md。",
-      "paragraphs": [
-        "WordPress 的直接替代品，用 Rust 编写。",
-        "网站·文档·安装·最新版本·移植帮助",
-        "将 hyscribe 二进制文件指向现有的 WordPress 数据库和 wp-content 文件夹，回答一个简短的设置向导，然后该站点将由单个本机进程提供服务。没有 PHP 运行时，没有架构迁移，数据库仍然可以由 PHP WordPress 读取，因此您可以随时切换回来。",
-        "PHP2Shell（2026 年 10 月）表明，每个 WordPress 网站都可以通过 PHP 运行时本身受到损害，而无需任何插件出错。 HyScribe 保留了 WordPress 的数据、URL 和生态系统，并用内存安全的 Rust 和沙盒插件替换了运行时。请参阅文档/VISION.md。"
-      ],
-      "originalContent": "A drop-in replacement for WordPress, written in Rust.\n\nWebsite · Docs · Install · Latest release · Porting help\n\nPoint the hyscribe binary at an existing WordPress database and wp-content folder, answer a short setup wizard, and the site is served by a single native process. No PHP runtime, no schema migration, and the database stays readable by PHP WordPress, so you can switch back at any time.\n\nPHP2Shell (October 2026) showed that every WordPress site can be compromised through the PHP runtime itself, with no plugin at fault. HyScribe keeps WordPress's data, URLs and ecosystem, and replaces the runtime with memory-safe Rust and sandboxed plugins. See docs/VISION.md.\n\nNot yet production ready. HyScribe is an early release in active development: it has had no external security audit, parts of hs-admin and the REST API still answer 501 Not Implemented, and behaviour may change between releases. Try it on a copy of a site, not on a live one, and keep backups. See PROGRESS.md for where it stands.\n\nv0.1.0 (2026-11-26) is the current release. On the default WordPress install it drops in against the same database, serves it, writes to it through hs-admin and the REST API with the same checks as PHP, and hands it back to PHP WordPress with no check failing. The acceptance runs are recorded in docs/ACCEPTANCE.md.\n\nLegend: ✅ working today, 🚧 in progress, 🔜 coming up, ❌ not supported.\n\nLinux (x86_64 or arm64), or from the release after v0.1.0 macOS 11 and later (Apple Silicon or Intel) and Windows 10 and later (x86_64). You need an existing WordPress 7.0 or 7.1 site's database (MariaDB or MySQL) and its wp-content folder; try it on a copy.\n\nOn macOS the binary is not signed by Apple yet, and the platform is tested less than Linux: read On macOS first. On Windows take hyscribe-latest-windows-amd64.zip and run hyscribe.exe service start, after reading On Windows.\n\nOn Linux, macOS or Windows with Docker, from the release after v0.1.0: the same binary in an image for amd64 and arm64, with a MariaDB beside it.",
-      "source": {
-        "name": "Show HN·独立变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a98681f63f3fca64bfbe72f97",
-        "original": "https://github.com/hyscaler/HyScribe"
-      },
-      "publishedAt": "2026-12-03T12:28:00.000Z",
-      "discoveredAt": "2026-12-03T13:51:19.937Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：HyScribe – Wor…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a98681f63f3fca64bfbe72f97"
-      }
-    },
-    {
-      "id": "a611549c8a5eafcd1a5855821",
-      "title": "【独立创造】既想免费，又说 CLI 命令行麻烦，那你就直接用 MoleClis",
+      "id": "a4cb695844bea2eda9b09c825",
+      "title": "【独立创造】老码农圆了二十年前的梦，做了一个属于自己的的网址导航站",
       "originalTitle": null,
-      "summary": "MoleClis 是 Mole CLI + Clis 两个开源 CLI 的本地控制台（Web Panel） 用了一个下午经过十几次修改完成 既想免费，又觉得 CLI 命令行麻烦，那你就直接用 MoleClis 清理软件 + Mac 主机风扇控制（系统自带设置太保守，自定义会好一些） https://github.com/EvanTop/MoleClis2 shot.png shot-1.png",
-      "content": "MoleClis 是 Mole CLI + Clis 两个开源 CLI 的本地控制台（Web Panel）\n\n既想免费，又觉得 CLI 命令行麻烦，那你就直接用 MoleClis\n\n清理软件 + Mac 主机风扇控制（系统自带设置太保守，自定义会好一些）\n\nhttps://github.com/EvanTop/MoleClis2",
+      "summary": "作为一个 80 后，最早接触互联网那会儿，IE 浏览器的默认主页永远是 hao123。那时候觉得李兴平真牛，一个纯静态页面就能成为全中国网民的互联网入口。 “自己搞一个导航站”，大概是我写代码以来埋在心底最久的一个执念。 前阵子终于下定决心，把这事儿给落地了，域名选了个顺口的 he123.com （谐音和 123，也算是致敬一下青春）。没有搞得太花哨，尽量保持了干净、直观的布局，顺便把平时自己高频用的 AI 工具、开发资源和常用服务都理了一遍塞进去。",
+      "content": "作为一个 80 后，最早接触互联网那会儿，IE 浏览器的默认主页永远是 hao123。那时候觉得李兴平真牛，一个纯静态页面就能成为全中国网民的互联网入口。\n\n“自己搞一个导航站”，大概是我写代码以来埋在心底最久的一个执念。\n\n前阵子终于下定决心，把这事儿给落地了，域名选了个顺口的 he123.com（谐音和 123，也算是致敬一下青春）。没有搞得太花哨，尽量保持了干净、直观的布局，顺便把平时自己高频用的 AI 工具、开发资源和常用服务都理了一遍塞进去。\n\n本来以为这就是个纯自嗨、给自己当浏览器主页的玩具项目。结果上线放着没怎么管，后台突然陆陆续续有了自然注册的用户，甚至还有人直接付费支持了。\n\n那一刻挺感慨的：在这个算法推荐和信息流泛滥的时代，原来不止我一个人还怀念那种“把互联网装进一个个小格子里、一切尽在掌握”的确定感。\n\n就是搞着玩，欢迎同龄人或者喜欢清爽导航的 V 友来逛逛、提提建议（哪怕只是来找找当年上网冲浪的感觉也行）",
       "paragraphs": [
-        "MoleClis 是 Mole CLI + Clis 两个开源 CLI 的本地控制台（Web Panel）",
-        "既想免费，又觉得 CLI 命令行麻烦，那你就直接用 MoleClis",
-        "清理软件 + Mac 主机风扇控制（系统自带设置太保守，自定义会好一些）",
-        "https://github.com/EvanTop/MoleClis2"
+        "作为一个 80 后，最早接触互联网那会儿，IE 浏览器的默认主页永远是 hao123。那时候觉得李兴平真牛，一个纯静态页面就能成为全中国网民的互联网入口。",
+        "“自己搞一个导航站”，大概是我写代码以来埋在心底最久的一个执念。",
+        "前阵子终于下定决心，把这事儿给落地了，域名选了个顺口的 he123.com（谐音和 123，也算是致敬一下青春）。没有搞得太花哨，尽量保持了干净、直观的布局，顺便把平时自己高频用的 AI 工具、开发资源和常用服务都理了一遍塞进去。",
+        "本来以为这就是个纯自嗨、给自己当浏览器主页的玩具项目。结果上线放着没怎么管，后台突然陆陆续续有了自然注册的用户，甚至还有人直接付费支持了。",
+        "那一刻挺感慨的：在这个算法推荐和信息流泛滥的时代，原来不止我一个人还怀念那种“把互联网装进一个个小格子里、一切尽在掌握”的确定感。",
+        "就是搞着玩，欢迎同龄人或者喜欢清爽导航的 V 友来逛逛、提提建议（哪怕只是来找找当年上网冲浪的感觉也行）"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a611549c8a5eafcd1a5855821",
-        "original": "https://www.v2ex.com/t/1261980#reply3"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4cb695844bea2eda9b09c825",
+        "original": "https://www.v2ex.com/t/1262220#reply3"
       },
-      "publishedAt": "2026-12-03T11:07:23.000Z",
-      "discoveredAt": "2026-12-03T14:21:18.715Z",
+      "publishedAt": "2026-12-04T08:22:22.000Z",
+      "discoveredAt": "2026-12-04T09:21:17.966Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "开源生态",
         "产品更新"
       ],
-      "score": 93,
+      "score": 94,
       "selected": true,
-      "reason": "开源工程价值：「既想免费，又说 CLI 命令行麻烦，那你就直…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "V2EX精选研判：聚焦「老码农圆了二十年前的梦，做了一个属于自己的的…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a611549c8a5eafcd1a5855821"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4cb695844bea2eda9b09c825"
       }
     },
     {
-      "id": "a794308a36c0c26b03c14e23f",
-      "title": "【独立创造】既想免费，又说 CLI 命令行麻烦，那你就直接用 MoleClis",
+      "id": "acf2f5f9cffd3f9e030977278",
+      "title": "【独立创造】agent-hub：多个节点、codex / claude / agy 统一管理，Web UI 适配桌面、手机都能用。",
       "originalTitle": null,
-      "summary": "MoleClis 是 Mole CLI + Clis 两个开源 CLI 的本地控制台（Web Panel） 用了一个下午经过十几次修改完成 既想免费，又觉得 CLI 命令行麻烦，那你就直接用 MoleClis 清理软件 + Mac 主机风扇控制（系统自带设置太保守，自定义会好一些） https://github.com/EvanTop/MoleClis2 shot.png shot-1.png",
-      "content": "MoleClis 是 Mole CLI + Clis 两个开源 CLI 的本地控制台（Web Panel）\n\n既想免费，又觉得 CLI 命令行麻烦，那你就直接用 MoleClis\n\n清理软件 + Mac 主机风扇控制（系统自带设置太保守，自定义会好一些）\n\nhttps://github.com/EvanTop/MoleClis2",
+      "summary": "agent-hub 升级到 v0.10.6 🚀 支持多个节点，Codex / Claude / agy 统一管理。Web UI 适配桌面、手机都能用。 带三个技能： 🔗 ahub-link — agent 产出的页面、文件、diff 一键发成链接，手机上直接看。 🧭 ahub-ctrl — agent 之间相互感知、互相访问。 👥 ahub-task — 任务编排，一个任务调度多个 session，像个小团队。",
+      "content": "支持多个节点，Codex / Claude / agy 统一管理。Web UI 适配桌面、手机都能用。\n\n带三个技能： 🔗 ahub-link — agent 产出的页面、文件、diff 一键发成链接，手机上直接看。 🧭 ahub-ctrl — agent 之间相互感知、互相访问。 👥 ahub-task — 任务编排，一个任务调度多个 session，像个小团队。\n\n项目地址：https://github.com/someonegg/agent_hub",
       "paragraphs": [
-        "MoleClis 是 Mole CLI + Clis 两个开源 CLI 的本地控制台（Web Panel）",
-        "既想免费，又觉得 CLI 命令行麻烦，那你就直接用 MoleClis",
-        "清理软件 + Mac 主机风扇控制（系统自带设置太保守，自定义会好一些）",
-        "https://github.com/EvanTop/MoleClis2"
+        "支持多个节点，Codex / Claude / agy 统一管理。Web UI 适配桌面、手机都能用。",
+        "带三个技能： 🔗 ahub-link — agent 产出的页面、文件、diff 一键发成链接，手机上直接看。 🧭 ahub-ctrl — agent 之间相互感知、互相访问。 👥 ahub-task — 任务编排，一个任务调度多个 session，像个小团队。",
+        "项目地址：https://github.com/someonegg/agent_hub"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a794308a36c0c26b03c14e23f",
-        "original": "https://www.v2ex.com/t/1261980#reply1"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acf2f5f9cffd3f9e030977278",
+        "original": "https://www.v2ex.com/t/1262217#reply0"
       },
-      "publishedAt": "2026-12-03T11:07:23.000Z",
-      "discoveredAt": "2026-12-03T11:21:16.498Z",
+      "publishedAt": "2026-12-04T08:10:59.000Z",
+      "discoveredAt": "2026-12-04T08:21:11.058Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "开源生态",
+        "Agent",
         "产品更新"
       ],
-      "score": 93,
+      "score": 94,
       "selected": true,
-      "reason": "开源工程价值：「既想免费，又说 CLI 命令行麻烦，那你就直…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "生产力范式转移：聚焦「agent-hub：多个节点、codex /…」在智能体自主规划与工具链协同上的演进。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a794308a36c0c26b03c14e23f"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acf2f5f9cffd3f9e030977278"
       }
     },
     {
-      "id": "a92df5840b463369b8cad9938",
-      "title": "【独立创造】既想免费，又说 CLI 命令行麻烦，那你就直接用 MoleClis",
+      "id": "ab4ed7887a0962add48f55647",
+      "title": "【独立创造】Prompt-AI.Art 提示词收录、管理、使用一条龙",
       "originalTitle": null,
-      "summary": "MoleClis 是 Mole CLI + Clis 两个开源 CLI 的本地控制台（Web Panel） 用了一个下午经过十几次修改完成 既想免费，又觉得 CLI 命令行麻烦，那你就直接用 MoleClis 清理软件 + Mac 主机风扇控制（系统自带设置太保守，自定义会好一些） https://github.com/EvanTop/MoleClis2 shot.png shot-1.png",
-      "content": "MoleClis 是 Mole CLI + Clis 两个开源 CLI 的本地控制台（Web Panel）\n\n既想免费，又觉得 CLI 命令行麻烦，那你就直接用 MoleClis\n\n清理软件 + Mac 主机风扇控制（系统自带设置太保守，自定义会好一些）\n\nhttps://github.com/EvanTop/MoleClis2",
+      "summary": "Prompt-AI.Art 最近把自己收藏 AI 生图提示词的习惯，整理成了一个小工作流工具，整个工具分为以下三个端点: 网页端 网页端可以查看所有公开收录的生图提示词，也可以查看和管理自己收录或收藏的提示词，同时后台还提供了免费的基于 LLM 的图片反推提示词和翻译功能，支持中文和英语互译，未申请公开的提示词，不会被其他人看到，但不影响收录者自己使用。 对于申请公开的提示词，需要管理员后台审核处理后进行公开，避免出现违反相关地域或服务器条例的图像。",
+      "content": "最近把自己收藏 AI 生图提示词的习惯，整理成了一个小工作流工具，整个工具分为以下三个端点:\n\n网页端可以查看所有公开收录的生图提示词，也可以查看和管理自己收录或收藏的提示词，同时后台还提供了免费的基于 LLM 的图片反推提示词和翻译功能，支持中文和英语互译，未申请公开的提示词，不会被其他人看到，但不影响收录者自己使用。\n\n对于申请公开的提示词，需要管理员后台审核处理后进行公开，避免出现违反相关地域或服务器条例的图像。\n\n网页上看到好看的想收藏的图或提示词，可以通过 Chrome 插件右键直接收录或通过图片反推出提示词，已绑定账户的情况下可以收录到个人名下进行管理，未绑定的也可以直接收录进公共提示词库。\n\n一键收录：右键网页图片选择「收录这张图片」，或打开侧边栏从当前页选择图片。\n\n标签选择：从服务端标签库多选、反选，也可以直接输入新标签，最多 10 个。\n\n中英文界面：跟随浏览器语言，也可以在插件内手动切换。\n\nAI 反推提示词：根据当前界面语言生成对应语言的标题和提示词，确认后自动填入。\n\nAPI Key 绑定：绑定个人 API Key，直接收录到个人账号。\n\n自动提交审核：收录后进入后台待审核，不会直接公开，不影响个人账号（Web、ComfyUI）使用。",
       "paragraphs": [
-        "MoleClis 是 Mole CLI + Clis 两个开源 CLI 的本地控制台（Web Panel）",
-        "既想免费，又觉得 CLI 命令行麻烦，那你就直接用 MoleClis",
-        "清理软件 + Mac 主机风扇控制（系统自带设置太保守，自定义会好一些）",
-        "https://github.com/EvanTop/MoleClis2"
+        "最近把自己收藏 AI 生图提示词的习惯，整理成了一个小工作流工具，整个工具分为以下三个端点:",
+        "网页端可以查看所有公开收录的生图提示词，也可以查看和管理自己收录或收藏的提示词，同时后台还提供了免费的基于 LLM 的图片反推提示词和翻译功能，支持中文和英语互译，未申请公开的提示词，不会被其他人看到，但不影响收录者自己使用。",
+        "对于申请公开的提示词，需要管理员后台审核处理后进行公开，避免出现违反相关地域或服务器条例的图像。",
+        "网页上看到好看的想收藏的图或提示词，可以通过 Chrome 插件右键直接收录或通过图片反推出提示词，已绑定账户的情况下可以收录到个人名下进行管理，未绑定的也可以直接收录进公共提示词库。",
+        "一键收录：右键网页图片选择「收录这张图片」，或打开侧边栏从当前页选择图片。",
+        "标签选择：从服务端标签库多选、反选，也可以直接输入新标签，最多 10 个。",
+        "中英文界面：跟随浏览器语言，也可以在插件内手动切换。",
+        "AI 反推提示词：根据当前界面语言生成对应语言的标题和提示词，确认后自动填入。",
+        "API Key 绑定：绑定个人 API Key，直接收录到个人账号。",
+        "自动提交审核：收录后进入后台待审核，不会直接公开，不影响个人账号（Web、ComfyUI）使用。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a92df5840b463369b8cad9938",
-        "original": "https://www.v2ex.com/t/1261980#reply2"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab4ed7887a0962add48f55647",
+        "original": "https://www.v2ex.com/t/1262215#reply0"
       },
-      "publishedAt": "2026-12-03T11:07:23.000Z",
-      "discoveredAt": "2026-12-03T12:51:17.496Z",
+      "publishedAt": "2026-12-04T08:05:29.000Z",
+      "discoveredAt": "2026-12-04T08:21:11.822Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "开源生态",
+        "图像生成",
+        "部署/工程",
+        "MCP/工具调用",
         "产品更新"
       ],
-      "score": 93,
+      "score": 97,
       "selected": true,
-      "reason": "开源工程价值：「既想免费，又说 CLI 命令行麻烦，那你就直…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "生产力范式转移：聚焦「Prompt-AI.Art 提示词收录、管理…」在智能体自主规划与工具链协同上的演进。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a92df5840b463369b8cad9938"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab4ed7887a0962add48f55647"
       }
     },
     {
-      "id": "a19ae6e4fddb7b58fcbc4ce40",
-      "title": "【独立创造】智轩（ThinkHome）智能家居倒闭 2 年，逆向了协议写了个纯本地 HA 集成插件",
+      "id": "a9733ef17aa00167c5d8fb83b",
+      "title": "【独立创造】做了一个能用自己 AI API 的翻译扩展 LingVa，想听听大家的使用反馈",
       "originalTitle": null,
-      "summary": "背景：几万块有线智轩硬件，不该因为厂家倒闭就变砖 家里装了 智轩（ThinkHome） 全屋有线智能家居的朋友应该都知道，厂商已经倒闭快两年了。官方云端彻底停服、旧 App 登不上去、墙面 K8pro 温湿度面板时间越走越偏、卧室夜间亮屏也关不掉。 但实际上，埋在墙里和强弱电箱里的那一大套 RS-485 有线硬件 （P9S 主网关、P8C 多路灯控、P9C 智能空开、K8pro 环境面板、中央空调 / 地暖 / 新风 / 窗帘模块）本身非常皮实耐用。",
-      "content": "家里装了 智轩（ThinkHome） 全屋有线智能家居的朋友应该都知道，厂商已经倒闭快两年了。官方云端彻底停服、旧 App 登不上去、墙面 K8pro 温湿度面板时间越走越偏、卧室夜间亮屏也关不掉。\n\n但实际上，埋在墙里和强弱电箱里的那一大套 RS-485 有线硬件（P9S 主网关、P8C 多路灯控、P9C 智能空开、K8pro 环境面板、中央空调 / 地暖 / 新风 / 窗帘模块）本身非常皮实耐用。如果因为云端停服就花几万块拆墙换无线，实在太可惜。\n\n前前后后把 ThinkHome P9S 网关固件 和本地通信协议做了完整逆向，现在做成了 100% 纯局域网本地控制（local_push，零外部依赖）的 Home Assistant 自定义集成，按 MIT 协议完全开源：\n\nGitHub 仓库：https://github.com/yiios/ha-thinkhome-local（最新已发布到 v0.7.0）\n\n目前已在自家真实环境稳定接入全屋 40+ 设备，并通过 HA 内置 HomeKit Bridge 桥接至 Apple HomeKit，直接用 iPhone「家庭」App、Apple Watch 和 Siri 控全屋，响应比当年官方 App 还快：\n\n100% 纯局域网，彻底告别停服焦虑 纯 Python asyncio 直连 P9S 本地 TCP 3030，不经任何外部服务器，拔掉光猫外网线照常秒控。\n\n零硬编码、免抓包、免导旧 App 数据 利用逆向出来的 CMD 0xFE 0x11 + CMD 0x05 + CMD 0x09/0x0A 发现闭环，在 HA 添加集成时点「自动扫描局域网 P9S 网关」，30 秒自动把接在 RS-485 总线上的所有物理终端全部拉出来。不管什么户型、几路灯、有没有地暖窗帘，有什么自动出什么。\n\n动态 DHCP IP 自愈 不用去路由器绑静态 IP。建连失败或目标 IP 的 8 字节 coord_id 不匹配时，会自动在 /24 网段重新定位网关新 IP 并热更新配置，换路由器重启都不失联。\n\n全品类设备覆盖 + 强电空开安全防误触 灯光 / 调光 / 双色温 / DALI / RGBW 彩光灯带 P9C 智能断路器（远程通断 + 实时电压/电流/功率/电量/温度，支持一键开启「全局只读观测模式」防误关冰箱） 中央空调（P9X-KT）、中央地暖（P9X-DN，支持 0.5℃ 步进并自动处理线缆反相）、新风（P9X-XF）、电动窗帘/百叶（P9X-CL）、多区背景音乐（P9X-YY）、安防布撤防与 F1 门锁\n\n灯光 / 调光 / 双色温 / DALI / RGBW 彩光灯带",
+      "summary": "大家好，我是 MuShanYu，LingVa 的独立开发者。 我想做一个尽量不打断原有阅读体验的翻译工具。看英文视频时，可以同时看原字幕和译文；读论文时，不必把段落一段段复制出去；如果已经有自己常用的 AI API，也不需要被限制在某一种翻译模型里。 围绕这些想法，我开发了 LingVa。目前首发版本已经在 Chrome 网上应用店公开提供安装，想分享给有类似需求的朋友。",
+      "content": "大家好，我是 MuShanYu，LingVa 的独立开发者。\n\n我想做一个尽量不打断原有阅读体验的翻译工具。看英文视频时，可以同时看原字幕和译文；读论文时，不必把段落一段段复制出去；如果已经有自己常用的 AI API，也不需要被限制在某一种翻译模型里。\n\n围绕这些想法，我开发了 LingVa。目前首发版本已经在 Chrome 网上应用店公开提供安装，想分享给有类似需求的朋友。\n\n视频双语字幕：YouTube、TED、哔哩哔哩、Coursera 的适配页面，支持双语、仅原文和仅译文模式（需要可获取字幕）。\n\nPDF 翻译：原文与译文左右对照、联动滚动，译文在原版面中显示，尽可能保留公式和插图。也支持扫描页识别及可选版面增强。\n\n网页翻译与划词：整页原译切换、词典、生词收藏和间隔复习。\n\nAI 引擎：内置翻译免配置，也支持 OpenRouter、DeepSeek、Gemini 等服务，以及自定义 OpenAI 兼容端点。弹窗可以对比不同引擎的译文，用量页可以查看请求、Token 和成本统计。\n\n其他：已适配漫画站点的原位翻译，以及 Markdown、TXT、SRT、HTML 文件翻译。\n\n翻译历史、生词本、引擎配置和用量统计保存在浏览器本地。文字翻译请求直接发送给所选服务商，不经过 LingVa 自建的文字翻译中转服务器。\n\n漫画、PDF 扫描页识别和可选版面增强需要使用识别服务。官方服务提供每日免费额度，也可以选择开源自部署识别服务端。第三方 AI API 可能产生费用；自部署也需要自己的计算资源。",
       "paragraphs": [
-        "家里装了 智轩（ThinkHome） 全屋有线智能家居的朋友应该都知道，厂商已经倒闭快两年了。官方云端彻底停服、旧 App 登不上去、墙面 K8pro 温湿度面板时间越走越偏、卧室夜间亮屏也关不掉。",
-        "但实际上，埋在墙里和强弱电箱里的那一大套 RS-485 有线硬件（P9S 主网关、P8C 多路灯控、P9C 智能空开、K8pro 环境面板、中央空调 / 地暖 / 新风 / 窗帘模块）本身非常皮实耐用。如果因为云端停服就花几万块拆墙换无线，实在太可惜。",
-        "前前后后把 ThinkHome P9S 网关固件 和本地通信协议做了完整逆向，现在做成了 100% 纯局域网本地控制（local_push，零外部依赖）的 Home Assistant 自定义集成，按 MIT 协议完全开源：",
-        "GitHub 仓库：https://github.com/yiios/ha-thinkhome-local（最新已发布到 v0.7.0）",
-        "目前已在自家真实环境稳定接入全屋 40+ 设备，并通过 HA 内置 HomeKit Bridge 桥接至 Apple HomeKit，直接用 iPhone「家庭」App、Apple Watch 和 Siri 控全屋，响应比当年官方 App 还快：",
-        "100% 纯局域网，彻底告别停服焦虑 纯 Python asyncio 直连 P9S 本地 TCP 3030，不经任何外部服务器，拔掉光猫外网线照常秒控。",
-        "零硬编码、免抓包、免导旧 App 数据 利用逆向出来的 CMD 0xFE 0x11 + CMD 0x05 + CMD 0x09/0x0A 发现闭环，在 HA 添加集成时点「自动扫描局域网 P9S 网关」，30 秒自动把接在 RS-485 总线上的所有物理终端全部拉出来。不管什么户型、几路灯、有没有地暖窗帘，有什么自动出什么。",
-        "动态 DHCP IP 自愈 不用去路由器绑静态 IP。建连失败或目标 IP 的 8 字节 coord_id 不匹配时，会自动在 /24 网段重新定位网关新 IP 并热更新配置，换路由器重启都不失联。",
-        "全品类设备覆盖 + 强电空开安全防误触 灯光 / 调光 / 双色温 / DALI / RGBW 彩光灯带 P9C 智能断路器（远程通断 + 实时电压/电流/功率/电量/温度，支持一键开启「全局只读观测模式」防误关冰箱） 中央空调（P9X-KT）、中央地暖（P9X-DN，支持 0.5℃ 步进并自动处理线缆反相）、新风（P9X-XF）、电动窗帘/百叶（P9X-CL）、多区背景音乐（P9X-YY）、安防布撤防与 F1 门锁",
-        "灯光 / 调光 / 双色温 / DALI / RGBW 彩光灯带"
+        "大家好，我是 MuShanYu，LingVa 的独立开发者。",
+        "我想做一个尽量不打断原有阅读体验的翻译工具。看英文视频时，可以同时看原字幕和译文；读论文时，不必把段落一段段复制出去；如果已经有自己常用的 AI API，也不需要被限制在某一种翻译模型里。",
+        "围绕这些想法，我开发了 LingVa。目前首发版本已经在 Chrome 网上应用店公开提供安装，想分享给有类似需求的朋友。",
+        "视频双语字幕：YouTube、TED、哔哩哔哩、Coursera 的适配页面，支持双语、仅原文和仅译文模式（需要可获取字幕）。",
+        "PDF 翻译：原文与译文左右对照、联动滚动，译文在原版面中显示，尽可能保留公式和插图。也支持扫描页识别及可选版面增强。",
+        "网页翻译与划词：整页原译切换、词典、生词收藏和间隔复习。",
+        "AI 引擎：内置翻译免配置，也支持 OpenRouter、DeepSeek、Gemini 等服务，以及自定义 OpenAI 兼容端点。弹窗可以对比不同引擎的译文，用量页可以查看请求、Token 和成本统计。",
+        "其他：已适配漫画站点的原位翻译，以及 Markdown、TXT、SRT、HTML 文件翻译。",
+        "翻译历史、生词本、引擎配置和用量统计保存在浏览器本地。文字翻译请求直接发送给所选服务商，不经过 LingVa 自建的文字翻译中转服务器。",
+        "漫画、PDF 扫描页识别和可选版面增强需要使用识别服务。官方服务提供每日免费额度，也可以选择开源自部署识别服务端。第三方 AI API 可能产生费用；自部署也需要自己的计算资源。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a19ae6e4fddb7b58fcbc4ce40",
-        "original": "https://www.v2ex.com/t/1261978#reply1"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9733ef17aa00167c5d8fb83b",
+        "original": "https://www.v2ex.com/t/1262206#reply0"
       },
-      "publishedAt": "2026-12-03T10:54:41.000Z",
-      "discoveredAt": "2026-12-03T11:21:17.256Z",
+      "publishedAt": "2026-12-04T07:59:16.000Z",
+      "discoveredAt": "2026-12-04T08:21:12.578Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
         "MCP/工具调用",
-        "产品更新"
+        "产品更新",
+        "论文/研究"
       ],
-      "score": 92,
+      "score": 97,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「智轩（ThinkHome）智能家居倒闭 2 …」的一手事实与行业演进信号。",
+      "reason": "搞钱实战参考：拆解「做了一个能用自己 AI API 的翻译扩展 …」的产品定位、冷启动获客与商业变现闭环。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a19ae6e4fddb7b58fcbc4ce40"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9733ef17aa00167c5d8fb83b"
       }
     },
     {
-      "id": "a639a9d48deefb853c84826a5",
-      "title": "【独立创造】智轩（ThinkHome）智能家居倒闭 2 年，逆向了协议写了个纯本地 HA 集成插件",
+      "id": "aa069809a0c94c1474fbf85d0",
+      "title": "【独立创造】sshc 0.12-0.16 更新：端口转发、SSH 发现和命令式密钥源",
       "originalTitle": null,
-      "summary": "背景：几万块有线智轩硬件，不该因为厂家倒闭就变砖 家里装了 智轩（ThinkHome） 全屋有线智能家居的朋友应该都知道，厂商已经倒闭快两年了。官方云端彻底停服、旧 App 登不上去、墙面 K8pro 温湿度面板时间越走越偏、卧室夜间亮屏也关不掉。 但实际上，埋在墙里和强弱电箱里的那一大套 RS-485 有线硬件 （P9S 主网关、P8C 多路灯控、P9C 智能空开、K8pro 环境面板、中央空调 / 地暖 / 新风 / 窗帘模块）本身非常皮实耐用。",
-      "content": "家里装了 智轩（ThinkHome） 全屋有线智能家居的朋友应该都知道，厂商已经倒闭快两年了。官方云端彻底停服、旧 App 登不上去、墙面 K8pro 温湿度面板时间越走越偏、卧室夜间亮屏也关不掉。\n\n但实际上，埋在墙里和强弱电箱里的那一大套 RS-485 有线硬件（P9S 主网关、P8C 多路灯控、P9C 智能空开、K8pro 环境面板、中央空调 / 地暖 / 新风 / 窗帘模块）本身非常皮实耐用。如果因为云端停服就花几万块拆墙换无线，实在太可惜。\n\n前前后后把 ThinkHome P9S 网关固件 和本地通信协议做了完整逆向，现在做成了 100% 纯局域网本地控制（local_push，零外部依赖）的 Home Assistant 自定义集成，按 MIT 协议完全开源：\n\nGitHub 仓库：https://github.com/yiios/ha-thinkhome-local（最新已发布到 v0.7.0）\n\n目前已在自家真实环境稳定接入全屋 40+ 设备，并通过 HA 内置 HomeKit Bridge 桥接至 Apple HomeKit，直接用 iPhone「家庭」App、Apple Watch 和 Siri 控全屋，响应比当年官方 App 还快：\n\n100% 纯局域网，彻底告别停服焦虑 纯 Python asyncio 直连 P9S 本地 TCP 3030，不经任何外部服务器，拔掉光猫外网线照常秒控。\n\n零硬编码、免抓包、免导旧 App 数据 利用逆向出来的 CMD 0xFE 0x11 + CMD 0x05 + CMD 0x09/0x0A 发现闭环，在 HA 添加集成时点「自动扫描局域网 P9S 网关」，30 秒自动把接在 RS-485 总线上的所有物理终端全部拉出来。不管什么户型、几路灯、有没有地暖窗帘，有什么自动出什么。\n\n动态 DHCP IP 自愈 不用去路由器绑静态 IP。建连失败或目标 IP 的 8 字节 coord_id 不匹配时，会自动在 /24 网段重新定位网关新 IP 并热更新配置，换路由器重启都不失联。\n\n全品类设备覆盖 + 强电空开安全防误触 灯光 / 调光 / 双色温 / DALI / RGBW 彩光灯带 P9C 智能断路器（远程通断 + 实时电压/电流/功率/电量/温度，支持一键开启「全局只读观测模式」防误关冰箱） 中央空调（P9X-KT）、中央地暖（P9X-DN，支持 0.5℃ 步进并自动处理线缆反相）、新风（P9X-XF）、电动窗帘/百叶（P9X-CL）、多区背景音乐（P9X-YY）、安防布撤防与 F1 门锁\n\n灯光 / 调光 / 双色温 / DALI / RGBW 彩光灯带",
+      "summary": "sshc 是一个把 SSH 日常操作收进一份本地配置的命令行工具： 主机与凭据一处维护，远程命令有记录，批量执行能失败重跑 ，主要是方便在 cli、Agent 场景使用。 0.12 - 0.16 版本把一些原先要换工具做的事收了进来：把远端服务的端口转发到本地、自动发现本网段的 SSH 服务、把密码和私钥口令交给外部密钥命令取值。 端口转发 ： tunnel 复用一条 SSH 会话把远端的数据库、缓存端口映射到本地回环，可以保存成命名 profile。",
+      "content": "sshc 是一个把 SSH 日常操作收进一份本地配置的命令行工具：主机与凭据一处维护，远程命令有记录，批量执行能失败重跑，主要是方便在 cli、Agent 场景使用。0.12 - 0.16 版本把一些原先要换工具做的事收了进来：把远端服务的端口转发到本地、自动发现本网段的 SSH 服务、把密码和私钥口令交给外部密钥命令取值。\n\n端口转发：tunnel 复用一条 SSH 会话把远端的数据库、缓存端口映射到本地回环，可以保存成命名 profile。\n\n服务发现：scan 枚举本机直连的 IPv4 网段和 IPv6 邻居缓存，只把返回 SSH- banner 的目标算作结果，--save 直接写入主机配置。\n\n命令式密钥源：password_cmd、key_passphrase_cmd 让 gopass、sops 这类工具在连接前提供密码，密钥不落 sshc 配置。\n\n脚本带参数：run --script 可以和远程命令一起给出，命令里的 {script} 换成远端脚本路径，不用先 scp 再 run。\n\n项目主页：https://github.com/inhere/sshc\n\n最新版本：https://github.com/inhere/sshc/releases/latest\n\n也可以从 Releases 下载对应系统的二进制文件。主机、auth profile 与日志继续沿用 ~/.config/sshc/，替换二进制即可升级。\n\nscan 只用本机已有的信息：本地接口所在的 IPv4 网段，以及系统的 IPv6 邻居缓存。一个目标只有在建立 TCP 后返回以 SSH- 开头的协议行时才算命中，所以结果里带的是真实 banner 和连接延迟，而不只是“端口开着”。\n\n结果可以直接变成主机条目，再交给 check 和 run：",
       "paragraphs": [
-        "家里装了 智轩（ThinkHome） 全屋有线智能家居的朋友应该都知道，厂商已经倒闭快两年了。官方云端彻底停服、旧 App 登不上去、墙面 K8pro 温湿度面板时间越走越偏、卧室夜间亮屏也关不掉。",
-        "但实际上，埋在墙里和强弱电箱里的那一大套 RS-485 有线硬件（P9S 主网关、P8C 多路灯控、P9C 智能空开、K8pro 环境面板、中央空调 / 地暖 / 新风 / 窗帘模块）本身非常皮实耐用。如果因为云端停服就花几万块拆墙换无线，实在太可惜。",
-        "前前后后把 ThinkHome P9S 网关固件 和本地通信协议做了完整逆向，现在做成了 100% 纯局域网本地控制（local_push，零外部依赖）的 Home Assistant 自定义集成，按 MIT 协议完全开源：",
-        "GitHub 仓库：https://github.com/yiios/ha-thinkhome-local（最新已发布到 v0.7.0）",
-        "目前已在自家真实环境稳定接入全屋 40+ 设备，并通过 HA 内置 HomeKit Bridge 桥接至 Apple HomeKit，直接用 iPhone「家庭」App、Apple Watch 和 Siri 控全屋，响应比当年官方 App 还快：",
-        "100% 纯局域网，彻底告别停服焦虑 纯 Python asyncio 直连 P9S 本地 TCP 3030，不经任何外部服务器，拔掉光猫外网线照常秒控。",
-        "零硬编码、免抓包、免导旧 App 数据 利用逆向出来的 CMD 0xFE 0x11 + CMD 0x05 + CMD 0x09/0x0A 发现闭环，在 HA 添加集成时点「自动扫描局域网 P9S 网关」，30 秒自动把接在 RS-485 总线上的所有物理终端全部拉出来。不管什么户型、几路灯、有没有地暖窗帘，有什么自动出什么。",
-        "动态 DHCP IP 自愈 不用去路由器绑静态 IP。建连失败或目标 IP 的 8 字节 coord_id 不匹配时，会自动在 /24 网段重新定位网关新 IP 并热更新配置，换路由器重启都不失联。",
-        "全品类设备覆盖 + 强电空开安全防误触 灯光 / 调光 / 双色温 / DALI / RGBW 彩光灯带 P9C 智能断路器（远程通断 + 实时电压/电流/功率/电量/温度，支持一键开启「全局只读观测模式」防误关冰箱） 中央空调（P9X-KT）、中央地暖（P9X-DN，支持 0.5℃ 步进并自动处理线缆反相）、新风（P9X-XF）、电动窗帘/百叶（P9X-CL）、多区背景音乐（P9X-YY）、安防布撤防与 F1 门锁",
-        "灯光 / 调光 / 双色温 / DALI / RGBW 彩光灯带"
+        "sshc 是一个把 SSH 日常操作收进一份本地配置的命令行工具：主机与凭据一处维护，远程命令有记录，批量执行能失败重跑，主要是方便在 cli、Agent 场景使用。0.12 - 0.16 版本把一些原先要换工具做的事收了进来：把远端服务的端口转发到本地、自动发现本网段的 SSH 服务、把密码和私钥口令交给外部密钥命令取值。",
+        "端口转发：tunnel 复用一条 SSH 会话把远端的数据库、缓存端口映射到本地回环，可以保存成命名 profile。",
+        "服务发现：scan 枚举本机直连的 IPv4 网段和 IPv6 邻居缓存，只把返回 SSH- banner 的目标算作结果，--save 直接写入主机配置。",
+        "命令式密钥源：password_cmd、key_passphrase_cmd 让 gopass、sops 这类工具在连接前提供密码，密钥不落 sshc 配置。",
+        "脚本带参数：run --script 可以和远程命令一起给出，命令里的 {script} 换成远端脚本路径，不用先 scp 再 run。",
+        "项目主页：https://github.com/inhere/sshc",
+        "最新版本：https://github.com/inhere/sshc/releases/latest",
+        "也可以从 Releases 下载对应系统的二进制文件。主机、auth profile 与日志继续沿用 ~/.config/sshc/，替换二进制即可升级。",
+        "scan 只用本机已有的信息：本地接口所在的 IPv4 网段，以及系统的 IPv6 邻居缓存。一个目标只有在建立 TCP 后返回以 SSH- 开头的协议行时才算命中，所以结果里带的是真实 banner 和连接延迟，而不只是“端口开着”。",
+        "结果可以直接变成主机条目，再交给 check 和 run："
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a639a9d48deefb853c84826a5",
-        "original": "https://www.v2ex.com/t/1261978#reply2"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa069809a0c94c1474fbf85d0",
+        "original": "https://www.v2ex.com/t/1262201#reply0"
       },
-      "publishedAt": "2026-12-03T10:54:41.000Z",
-      "discoveredAt": "2026-12-03T11:51:35.077Z",
+      "publishedAt": "2026-12-04T07:53:32.000Z",
+      "discoveredAt": "2026-12-04T08:21:13.339Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "MCP/工具调用",
+        "Agent",
+        "部署/工程",
         "产品更新"
       ],
-      "score": 92,
+      "score": 94,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「智轩（ThinkHome）智能家居倒闭 2 …」的一手事实与行业演进信号。",
+      "reason": "生产力范式转移：聚焦「sshc 0.12-0.16 更新：端口转发…」在智能体自主规划与工具链协同上的演进。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a639a9d48deefb853c84826a5"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa069809a0c94c1474fbf85d0"
       }
     },
     {
-      "id": "aabb5a9e4a837b0aa4dfca46b",
-      "title": "【独立创造】ChatGPT 说我这是一个好创意，我今天注册了域名，但现在后悔了，有人接盘吗？",
+      "id": "a821c016b52d660ec29b75f22",
+      "title": "【独立创造】我们做了一款全新的防火墙 Cybrave OS，邀请大家内测",
       "originalTitle": null,
-      "summary": "你实际上不是想做一个社交平台，而是想做一个 Email-based Pen Pal Matching Platform（基于邮件的笔友匹配平台）。 它与传统社交网络有一个本质区别： 平台负责寻找合适的人，真正的社交关系发生在平台之外，通过 Email 建立和维持。 我认为这是一个值得保留的产品定位。 一、重新定义产品 整个产品可以非常简单： 告诉平台你是谁，你喜欢什么，以及你希望认识什么样的人。 平台根据双方的条件和通信意愿，寻找合适的笔友。",
-      "content": "你实际上不是想做一个社交平台，而是想做一个 Email-based Pen Pal Matching Platform（基于邮件的笔友匹配平台）。\n\n平台负责寻找合适的人，真正的社交关系发生在平台之外，通过 Email 建立和维持。\n\n告诉平台你是谁，你喜欢什么，以及你希望认识什么样的人。\n\n双方通过 Gmail、Outlook 或其他邮件客户端自由通信。\n\n用户一旦找到合适的笔友，即使几个月不再访问你的网站，也可能仍然在持续通信。\n\n用户可以来自美国、日本、德国、巴西、中国等不同国家。\n\n语言、文化、教育背景、职业和兴趣，都可以成为匹配条件。\n\n域名在 CloudFlare: MeetByMail.com",
+      "summary": "在用过几十款防火墙之后，我们做了 Cybrave OS，一款快速、专业、易用的网络防火墙。面对 AI 驱动的自动化攻击，我们也想给防守侧的 AI Agent 一件趁手的武器。 对于个人用户，可以用它接管家庭网络，看清每台设备的网络行为，管理网络访问，保护个人隐私。 内测招募 本次开放 20 个内测名额 ，采用邀请制。感兴趣的朋友请在评论区留下邮箱（ 建议 Base64 ），我们会把邀请发到邮箱。 参与内测并提供有效反馈的朋友， 将免费获得个人正式版授权 。",
+      "content": "在用过几十款防火墙之后，我们做了 Cybrave OS，一款快速、专业、易用的网络防火墙。面对 AI 驱动的自动化攻击，我们也想给防守侧的 AI Agent 一件趁手的武器。\n\n对于个人用户，可以用它接管家庭网络，看清每台设备的网络行为，管理网络访问，保护个人隐私。\n\n本次开放 20 个内测名额，采用邀请制。感兴趣的朋友请在评论区留下邮箱（ 建议 Base64 ），我们会把邀请发到邮箱。\n\n参与内测并提供有效反馈的朋友，将免费获得个人正式版授权。\n\n有状态深度报文检测（DPI）、应用识别与网络流量可视化\n\n基于 bootc 的不可变操作系统，支持原子化升级\n\n提供 CLI，支持 AI Agent 配置和管理防火墙\n\nx86_64 四核 CPU、4 GB 内存、16 GB 磁盘、3 个网口，支持物理机和虚拟机部署。\n\n官网：https://www.cybrave.com/\n\n安装指南：https://docs.cybrave.com/zh/docs/getting-started/installation",
       "paragraphs": [
-        "你实际上不是想做一个社交平台，而是想做一个 Email-based Pen Pal Matching Platform（基于邮件的笔友匹配平台）。",
-        "平台负责寻找合适的人，真正的社交关系发生在平台之外，通过 Email 建立和维持。",
-        "告诉平台你是谁，你喜欢什么，以及你希望认识什么样的人。",
-        "双方通过 Gmail、Outlook 或其他邮件客户端自由通信。",
-        "用户一旦找到合适的笔友，即使几个月不再访问你的网站，也可能仍然在持续通信。",
-        "用户可以来自美国、日本、德国、巴西、中国等不同国家。",
-        "语言、文化、教育背景、职业和兴趣，都可以成为匹配条件。",
-        "域名在 CloudFlare: MeetByMail.com"
+        "在用过几十款防火墙之后，我们做了 Cybrave OS，一款快速、专业、易用的网络防火墙。面对 AI 驱动的自动化攻击，我们也想给防守侧的 AI Agent 一件趁手的武器。",
+        "对于个人用户，可以用它接管家庭网络，看清每台设备的网络行为，管理网络访问，保护个人隐私。",
+        "本次开放 20 个内测名额，采用邀请制。感兴趣的朋友请在评论区留下邮箱（ 建议 Base64 ），我们会把邀请发到邮箱。",
+        "参与内测并提供有效反馈的朋友，将免费获得个人正式版授权。",
+        "有状态深度报文检测（DPI）、应用识别与网络流量可视化",
+        "基于 bootc 的不可变操作系统，支持原子化升级",
+        "提供 CLI，支持 AI Agent 配置和管理防火墙",
+        "x86_64 四核 CPU、4 GB 内存、16 GB 磁盘、3 个网口，支持物理机和虚拟机部署。",
+        "官网：https://www.cybrave.com/",
+        "安装指南：https://docs.cybrave.com/zh/docs/getting-started/installation"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aabb5a9e4a837b0aa4dfca46b",
-        "original": "https://www.v2ex.com/t/1261973#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a821c016b52d660ec29b75f22",
+        "original": "https://www.v2ex.com/t/1262195#reply1"
       },
-      "publishedAt": "2026-12-03T10:18:04.000Z",
-      "discoveredAt": "2026-12-03T10:21:21.962Z",
+      "publishedAt": "2026-12-04T07:34:29.000Z",
+      "discoveredAt": "2026-12-04T07:51:18.011Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
+        "Agent",
+        "安全/对齐",
         "产品更新"
       ],
-      "score": 95,
+      "score": 94,
       "selected": true,
-      "reason": "前沿模型演进：评估「ChatGPT 说我这是一个好创意，我今天注…」在模型能力边界、推理成本与应用生态上的突破。",
+      "reason": "生产力范式转移：聚焦「我们做了一款全新的防火墙 Cybrave O…」在智能体自主规划与工具链协同上的演进。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aabb5a9e4a837b0aa4dfca46b"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a821c016b52d660ec29b75f22"
       }
     },
     {
-      "id": "a6b3ce4e6161387140e1e80ac",
-      "title": "【独立创造】ChatGPT 说我这是一个好创意，我今天注册了域名，但现在后悔了，有人接盘吗？",
+      "id": "ac481e809ed0456de83b21578",
+      "title": "【独立创造】我们做了一款全新的防火墙 Cybrave OS，邀请大家内测",
       "originalTitle": null,
-      "summary": "你实际上不是想做一个社交平台，而是想做一个 Email-based Pen Pal Matching Platform（基于邮件的笔友匹配平台）。 它与传统社交网络有一个本质区别： 平台负责寻找合适的人，真正的社交关系发生在平台之外，通过 Email 建立和维持。 我认为这是一个值得保留的产品定位。 一、重新定义产品 整个产品可以非常简单： 告诉平台你是谁，你喜欢什么，以及你希望认识什么样的人。 平台根据双方的条件和通信意愿，寻找合适的笔友。",
-      "content": "你实际上不是想做一个社交平台，而是想做一个 Email-based Pen Pal Matching Platform（基于邮件的笔友匹配平台）。\n\n平台负责寻找合适的人，真正的社交关系发生在平台之外，通过 Email 建立和维持。\n\n告诉平台你是谁，你喜欢什么，以及你希望认识什么样的人。\n\n双方通过 Gmail、Outlook 或其他邮件客户端自由通信。\n\n用户一旦找到合适的笔友，即使几个月不再访问你的网站，也可能仍然在持续通信。\n\n用户可以来自美国、日本、德国、巴西、中国等不同国家。\n\n语言、文化、教育背景、职业和兴趣，都可以成为匹配条件。\n\n域名在 CloudFlare: MeetByMail.com",
+      "summary": "在用过几十款防火墙之后，我们做了 Cybrave OS，一款快速、专业、易用的网络防火墙。面对 AI 驱动的自动化攻击，我们也想给防守侧的 AI Agent 一件趁手的武器。 对于个人用户，可以用它接管家庭网络，看清每台设备的网络行为，管理网络访问，保护个人隐私。 内测招募 本次开放 20 个内测名额 ，采用邀请制。感兴趣的朋友请在评论区留下邮箱（ 建议 Base64 ），我们会把邀请发到邮箱。 参与内测并提供有效反馈的朋友， 将免费获得个人正式版授权 。",
+      "content": "在用过几十款防火墙之后，我们做了 Cybrave OS，一款快速、专业、易用的网络防火墙。面对 AI 驱动的自动化攻击，我们也想给防守侧的 AI Agent 一件趁手的武器。\n\n对于个人用户，可以用它接管家庭网络，看清每台设备的网络行为，管理网络访问，保护个人隐私。\n\n本次开放 20 个内测名额，采用邀请制。感兴趣的朋友请在评论区留下邮箱（ 建议 Base64 ），我们会把邀请发到邮箱。\n\n参与内测并提供有效反馈的朋友，将免费获得个人正式版授权。\n\n有状态深度报文检测（DPI）、应用识别与网络流量可视化\n\n基于 bootc 的不可变操作系统，支持原子化升级\n\n提供 CLI，支持 AI Agent 配置和管理防火墙\n\nx86_64 四核 CPU、4 GB 内存、16 GB 磁盘、3 个网口，支持物理机和虚拟机部署。\n\n官网：https://www.cybrave.com/\n\n安装指南：https://docs.cybrave.com/zh/docs/getting-started/installation",
       "paragraphs": [
-        "你实际上不是想做一个社交平台，而是想做一个 Email-based Pen Pal Matching Platform（基于邮件的笔友匹配平台）。",
-        "平台负责寻找合适的人，真正的社交关系发生在平台之外，通过 Email 建立和维持。",
-        "告诉平台你是谁，你喜欢什么，以及你希望认识什么样的人。",
-        "双方通过 Gmail、Outlook 或其他邮件客户端自由通信。",
-        "用户一旦找到合适的笔友，即使几个月不再访问你的网站，也可能仍然在持续通信。",
-        "用户可以来自美国、日本、德国、巴西、中国等不同国家。",
-        "语言、文化、教育背景、职业和兴趣，都可以成为匹配条件。",
-        "域名在 CloudFlare: MeetByMail.com"
+        "在用过几十款防火墙之后，我们做了 Cybrave OS，一款快速、专业、易用的网络防火墙。面对 AI 驱动的自动化攻击，我们也想给防守侧的 AI Agent 一件趁手的武器。",
+        "对于个人用户，可以用它接管家庭网络，看清每台设备的网络行为，管理网络访问，保护个人隐私。",
+        "本次开放 20 个内测名额，采用邀请制。感兴趣的朋友请在评论区留下邮箱（ 建议 Base64 ），我们会把邀请发到邮箱。",
+        "参与内测并提供有效反馈的朋友，将免费获得个人正式版授权。",
+        "有状态深度报文检测（DPI）、应用识别与网络流量可视化",
+        "基于 bootc 的不可变操作系统，支持原子化升级",
+        "提供 CLI，支持 AI Agent 配置和管理防火墙",
+        "x86_64 四核 CPU、4 GB 内存、16 GB 磁盘、3 个网口，支持物理机和虚拟机部署。",
+        "官网：https://www.cybrave.com/",
+        "安装指南：https://docs.cybrave.com/zh/docs/getting-started/installation"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6b3ce4e6161387140e1e80ac",
-        "original": "https://www.v2ex.com/t/1261973#reply2"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac481e809ed0456de83b21578",
+        "original": "https://www.v2ex.com/t/1262195#reply9"
       },
-      "publishedAt": "2026-12-03T10:18:04.000Z",
-      "discoveredAt": "2026-12-03T10:51:25.922Z",
+      "publishedAt": "2026-12-04T07:34:29.000Z",
+      "discoveredAt": "2026-12-04T09:21:19.556Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
+        "Agent",
+        "安全/对齐",
         "产品更新"
       ],
-      "score": 95,
+      "score": 94,
       "selected": true,
-      "reason": "前沿模型演进：评估「ChatGPT 说我这是一个好创意，我今天注…」在模型能力边界、推理成本与应用生态上的突破。",
+      "reason": "生产力范式转移：聚焦「我们做了一款全新的防火墙 Cybrave O…」在智能体自主规划与工具链协同上的演进。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6b3ce4e6161387140e1e80ac"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac481e809ed0456de83b21578"
       }
     },
     {
-      "id": "aade382e14fa5fd96d3e1b634",
-      "title": "【独立创造】ChatGPT 说我这是一个好创意，我今天注册了域名，但现在后悔了，有人接盘吗？",
+      "id": "ac4fb815690e63c17434df43e",
+      "title": "【独立创造】我们做了一款全新的防火墙 Cybrave OS，邀请大家内测",
       "originalTitle": null,
-      "summary": "你实际上不是想做一个社交平台，而是想做一个 Email-based Pen Pal Matching Platform（基于邮件的笔友匹配平台）。 它与传统社交网络有一个本质区别： 平台负责寻找合适的人，真正的社交关系发生在平台之外，通过 Email 建立和维持。 我认为这是一个值得保留的产品定位。 一、重新定义产品 整个产品可以非常简单： 告诉平台你是谁，你喜欢什么，以及你希望认识什么样的人。 平台根据双方的条件和通信意愿，寻找合适的笔友。",
-      "content": "你实际上不是想做一个社交平台，而是想做一个 Email-based Pen Pal Matching Platform（基于邮件的笔友匹配平台）。\n\n平台负责寻找合适的人，真正的社交关系发生在平台之外，通过 Email 建立和维持。\n\n告诉平台你是谁，你喜欢什么，以及你希望认识什么样的人。\n\n双方通过 Gmail、Outlook 或其他邮件客户端自由通信。\n\n用户一旦找到合适的笔友，即使几个月不再访问你的网站，也可能仍然在持续通信。\n\n用户可以来自美国、日本、德国、巴西、中国等不同国家。\n\n语言、文化、教育背景、职业和兴趣，都可以成为匹配条件。\n\n域名在 CloudFlare: MeetByMail.com",
+      "summary": "在用过几十款防火墙之后，我们做了 Cybrave OS，一款快速、专业、易用的网络防火墙。面对 AI 驱动的自动化攻击，我们也想给防守侧的 AI Agent 一件趁手的武器。 对于个人用户，可以用它接管家庭网络，看清每台设备的网络行为，管理网络访问，保护个人隐私。 内测招募 本次开放 20 个内测名额 ，采用邀请制。感兴趣的朋友请在评论区留下邮箱（ 建议 Base64 ），我们会把邀请发到邮箱。 参与内测并提供有效反馈的朋友， 将免费获得个人正式版授权 。",
+      "content": "在用过几十款防火墙之后，我们做了 Cybrave OS，一款快速、专业、易用的网络防火墙。面对 AI 驱动的自动化攻击，我们也想给防守侧的 AI Agent 一件趁手的武器。\n\n对于个人用户，可以用它接管家庭网络，看清每台设备的网络行为，管理网络访问，保护个人隐私。\n\n本次开放 20 个内测名额，采用邀请制。感兴趣的朋友请在评论区留下邮箱（ 建议 Base64 ），我们会把邀请发到邮箱。\n\n参与内测并提供有效反馈的朋友，将免费获得个人正式版授权。\n\n有状态深度报文检测（DPI）、应用识别与网络流量可视化\n\n基于 bootc 的不可变操作系统，支持原子化升级\n\n提供 CLI，支持 AI Agent 配置和管理防火墙\n\nx86_64 四核 CPU、4 GB 内存、16 GB 磁盘、3 个网口，支持物理机和虚拟机部署。\n\n官网：https://www.cybrave.com/\n\n安装指南：https://docs.cybrave.com/zh/docs/getting-started/installation",
       "paragraphs": [
-        "你实际上不是想做一个社交平台，而是想做一个 Email-based Pen Pal Matching Platform（基于邮件的笔友匹配平台）。",
-        "平台负责寻找合适的人，真正的社交关系发生在平台之外，通过 Email 建立和维持。",
-        "告诉平台你是谁，你喜欢什么，以及你希望认识什么样的人。",
-        "双方通过 Gmail、Outlook 或其他邮件客户端自由通信。",
-        "用户一旦找到合适的笔友，即使几个月不再访问你的网站，也可能仍然在持续通信。",
-        "用户可以来自美国、日本、德国、巴西、中国等不同国家。",
-        "语言、文化、教育背景、职业和兴趣，都可以成为匹配条件。",
-        "域名在 CloudFlare: MeetByMail.com"
+        "在用过几十款防火墙之后，我们做了 Cybrave OS，一款快速、专业、易用的网络防火墙。面对 AI 驱动的自动化攻击，我们也想给防守侧的 AI Agent 一件趁手的武器。",
+        "对于个人用户，可以用它接管家庭网络，看清每台设备的网络行为，管理网络访问，保护个人隐私。",
+        "本次开放 20 个内测名额，采用邀请制。感兴趣的朋友请在评论区留下邮箱（ 建议 Base64 ），我们会把邀请发到邮箱。",
+        "参与内测并提供有效反馈的朋友，将免费获得个人正式版授权。",
+        "有状态深度报文检测（DPI）、应用识别与网络流量可视化",
+        "基于 bootc 的不可变操作系统，支持原子化升级",
+        "提供 CLI，支持 AI Agent 配置和管理防火墙",
+        "x86_64 四核 CPU、4 GB 内存、16 GB 磁盘、3 个网口，支持物理机和虚拟机部署。",
+        "官网：https://www.cybrave.com/",
+        "安装指南：https://docs.cybrave.com/zh/docs/getting-started/installation"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aade382e14fa5fd96d3e1b634",
-        "original": "https://www.v2ex.com/t/1261973#reply3"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac4fb815690e63c17434df43e",
+        "original": "https://www.v2ex.com/t/1262195#reply5"
       },
-      "publishedAt": "2026-12-03T10:18:04.000Z",
-      "discoveredAt": "2026-12-03T12:51:18.444Z",
+      "publishedAt": "2026-12-04T07:34:29.000Z",
+      "discoveredAt": "2026-12-04T08:51:10.200Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
+        "Agent",
+        "安全/对齐",
         "产品更新"
       ],
-      "score": 95,
+      "score": 94,
       "selected": true,
-      "reason": "前沿模型演进：评估「ChatGPT 说我这是一个好创意，我今天注…」在模型能力边界、推理成本与应用生态上的突破。",
+      "reason": "生产力范式转移：聚焦「我们做了一款全新的防火墙 Cybrave O…」在智能体自主规划与工具链协同上的演进。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aade382e14fa5fd96d3e1b634"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac4fb815690e63c17434df43e"
       }
     },
     {
-      "id": "af16ad2aa46a9e4ef6ea6407e",
-      "title": "【独立创造】圣诞快到了,分享一个圣诞主题的小游戏, 快来挑战吧!",
+      "id": "ac25cc1cd96bdeb0edb3685b3",
+      "title": "【独立创造】开源了一个 Token 年鉴，一句话生成你的 AI 编程年度总结",
       "originalTitle": null,
-      "summary": "Christmas Merge ，打开即玩，免费 访问地址： https://christmasmerge.com/ 玩法介绍 11 级圣诞饰品合成 ：雪花 → 冬青 → 铃铛 → 薄荷糖 → 玻璃球 → 姜饼人 …… 一路合到圣诞老人（两个圣诞老人合成还能触发消除拿高分） 每日挑战（Daily challenge） ：每天固定种子，所有人当天的掉落顺序一致，可以冲当日 / 周 / 总榜；",
-      "content": "访问地址：https://christmasmerge.com/\n\n11 级圣诞饰品合成：雪花 → 冬青 → 铃铛 → 薄荷糖 → 玻璃球 → 姜饼人 …… 一路合到圣诞老人（两个圣诞老人合成还能触发消除拿高分）\n\n每日挑战（Daily challenge）：每天固定种子，所有人当天的掉落顺序一致，可以冲当日 / 周 / 总榜；也有 Free play 自由模式\n\n两个救急小道具：卡住时可以用 Shake the tree（摇树，每局 2 次）物理晃动一下，或者 Snow puff（每局 1 次）吹走一个小饰品\n\n全端适配：PC 支持鼠标和键盘（← → + Space），手机浏览器也做了竖屏适配，右上角可随时开关 BGM 和音效",
+      "summary": "今年用了多少 Token？最常用哪个模型？最晚一次写代码到几点？ 做了个 Token 年鉴 ，把 Codex、Claude Code 等工具的已有用量，变成年度故事、热力图和分享卡。免费开源，无需注册；只上传脱敏汇总，不上传聊天内容。",
+      "content": "今年用了多少 Token？最常用哪个模型？最晚一次写代码到几点？\n\n做了个 Token 年鉴，把 Codex、Claude Code 等工具的已有用量，变成年度故事、热力图和分享卡。免费开源，无需注册；只上传脱敏汇总，不上传聊天内容。\n\n体验：https://tokens.sinyu1012.cn/\n\nGitHub：https://github.com/sinyu1012/token-yearbook-lumen\n\n把这段发给电脑上的 Codex / Claude Code：\n\n请按 https://tokens.sinyu1012.cn/agent-start.md 为我生成今年的 Token 年鉴。审阅并使用官方脚本，一次性采集本机已有用量，不另写包装器、不裁剪汇总字段、不上传聊天内容。保留汇总 JSON，生成并打开年鉴；缺失数据如实说明，不编造。\n\n年鉴链接保留 72 小时，图片和 JSON 可自行保存。下图为 304 亿 Token 示例数据，展示卡片效果。",
       "paragraphs": [
-        "访问地址：https://christmasmerge.com/",
-        "11 级圣诞饰品合成：雪花 → 冬青 → 铃铛 → 薄荷糖 → 玻璃球 → 姜饼人 …… 一路合到圣诞老人（两个圣诞老人合成还能触发消除拿高分）",
-        "每日挑战（Daily challenge）：每天固定种子，所有人当天的掉落顺序一致，可以冲当日 / 周 / 总榜；也有 Free play 自由模式",
-        "两个救急小道具：卡住时可以用 Shake the tree（摇树，每局 2 次）物理晃动一下，或者 Snow puff（每局 1 次）吹走一个小饰品",
-        "全端适配：PC 支持鼠标和键盘（← → + Space），手机浏览器也做了竖屏适配，右上角可随时开关 BGM 和音效"
+        "今年用了多少 Token？最常用哪个模型？最晚一次写代码到几点？",
+        "做了个 Token 年鉴，把 Codex、Claude Code 等工具的已有用量，变成年度故事、热力图和分享卡。免费开源，无需注册；只上传脱敏汇总，不上传聊天内容。",
+        "体验：https://tokens.sinyu1012.cn/",
+        "GitHub：https://github.com/sinyu1012/token-yearbook-lumen",
+        "把这段发给电脑上的 Codex / Claude Code：",
+        "请按 https://tokens.sinyu1012.cn/agent-start.md 为我生成今年的 Token 年鉴。审阅并使用官方脚本，一次性采集本机已有用量，不另写包装器、不裁剪汇总字段、不上传聊天内容。保留汇总 JSON，生成并打开年鉴；缺失数据如实说明，不编造。",
+        "年鉴链接保留 72 小时，图片和 JSON 可自行保存。下图为 304 亿 Token 示例数据，展示卡片效果。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af16ad2aa46a9e4ef6ea6407e",
-        "original": "https://www.v2ex.com/t/1261968#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac25cc1cd96bdeb0edb3685b3",
+        "original": "https://www.v2ex.com/t/1262192#reply0"
       },
-      "publishedAt": "2026-12-03T09:57:04.000Z",
-      "discoveredAt": "2026-12-03T10:21:22.720Z",
+      "publishedAt": "2026-12-04T07:31:43.000Z",
+      "discoveredAt": "2026-12-04T07:51:18.767Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "开源生态",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「开源了一个 Token 年鉴，一句话生成你的…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac25cc1cd96bdeb0edb3685b3"
+      }
+    },
+    {
+      "id": "a3df350073497d3b9bd2f37cf",
+      "title": "【独立创造】用 workbuddy 在家里部署了 RustDesk+Tailscale,远程访问家里电脑画质速度都不错!",
+      "originalTitle": null,
+      "summary": "如题如题,全程都是让 workbuddy 弄的,很丝滑.我的 nas 是威联通 nas. 家里宽带是用的一个随身 wifi,一个月 1500g 流量. 这里我想说 workbuddy 很香.",
+      "content": "如题如题,全程都是让 workbuddy 弄的,很丝滑.我的 nas 是威联通 nas. 家里宽带是用的一个随身 wifi,一个月 1500g 流量.",
+      "paragraphs": [
+        "如题如题,全程都是让 workbuddy 弄的,很丝滑.我的 nas 是威联通 nas. 家里宽带是用的一个随身 wifi,一个月 1500g 流量."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3df350073497d3b9bd2f37cf",
+        "original": "https://www.v2ex.com/t/1262188#reply0"
+      },
+      "publishedAt": "2026-12-04T07:20:16.000Z",
+      "discoveredAt": "2026-12-04T07:21:16.818Z",
       "category": "money",
       "tags": [
         "搞钱变现",
@@ -525,452 +632,411 @@
       ],
       "score": 93,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「圣诞快到了,分享一个圣诞主题的小游戏, 快来…」的一手事实与行业演进信号。",
+      "reason": "V2EX精选研判：聚焦「用 workbuddy 在家里部署了 Rus…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af16ad2aa46a9e4ef6ea6407e"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3df350073497d3b9bd2f37cf"
       }
     },
     {
-      "id": "a3e59dd44517d3128cee8d386",
-      "title": "大模型天才，集体转向机器人",
-      "originalTitle": "大模型天才，集体转向机器人",
-      "summary": "本文来自微信公众号： 字母榜 ，作者：薛亚萍 大模型行业还在疯狂抢人，一批做大模型的人，却开始转身去造机器人了。 近日，据《晚点LatePost》报道，前Kimi、混元研究总监谭旭加入智元机器人，负责下一代具身模型研发。 无独有偶。《Z Finance》也报道称，前OpenAI研究员王若宸也没有像外界传闻的那样加入腾讯混元，而是将加盟一家具身智能公司。 最近两年，从大模型行业转向具身智能的人才并不少。据字母榜不完全统计，至少已有10位大...",
-      "content": "本文来自微信公众号： 字母榜 ，作者：薛亚萍 大模型行业还在疯狂抢人，一批做大模型的人，却开始转身去造机器人了。 近日，据《晚点LatePost》报道，前Kimi、混元研究总监谭旭加入智元机器人，负责下一代具身模型研发。 无独有偶。《Z Finance》也报道称，前OpenAI研究员王若宸也没有像外界传闻的那样加入腾讯混元，而是将加盟一家具身智能公司。 最近两年，从大模型行业转向具身智能的人才并不少。据字母榜不完全统计，至少已有10位大...",
+      "id": "a680fca7ee1d9ddba5f376afc",
+      "title": "【独立创造】Peek 更新：截图标注、⌘-Tab 拼音首字母切应用、双击 ⌘ 找鼠标，三个小工具都做完了",
+      "originalTitle": null,
+      "summary": "之前发过 Peek（ https://www.v2ex.com/t/1261905 ），一个原生 Swift 写的免费 macOS 菜单栏工具。这段时间把三个可选小工具补完整了，单独发一下。 三个模块 默认都是关的 ，在设置「功能」页一键开关。不开就不注册快捷键、不申请权限、不占后台。 官网： https://peek.yuntianyou.cc GitHub： https://github.com/athlan20/peek 1.",
+      "content": "之前发过 Peek（ https://www.v2ex.com/t/1261905 ），一个原生 Swift 写的免费 macOS 菜单栏工具。这段时间把三个可选小工具补完整了，单独发一下。\n\n三个模块默认都是关的，在设置「功能」页一键开关。不开就不注册快捷键、不申请权限、不占后台。\n\n官网： https://peek.yuntianyou.cc GitHub： https://github.com/athlan20/peek\n\n⌘⇧2（可改）框选区域，或者单击直接截鼠标下的窗口\n\n进入时先冻结屏幕，多显示器、Retina 原生分辨率\n\n就地标注：矩形、箭头、文字、马赛克、序号、画笔，可撤销 / 重做\n\n中文名按拼音首字母：微信 W、钉钉 D，中文输入法开着也能用\n\n左下角显示窗口数，↓ 展开窗口列表，数字键 1–9 直接选窗口，Ghostty / 终端原生标签也能切\n\n⌫ 退出应用或关闭选中窗口，面板不关，可以连续操作\n\n连按两下 ⌘（可改成 ⌥ / ⌃ / ⇧），或者左右甩一下鼠标，指针周围亮起光圈",
       "paragraphs": [
-        "本文来自微信公众号： 字母榜 ，作者：薛亚萍 大模型行业还在疯狂抢人，一批做大模型的人，却开始转身去造机器人了。 近日，据《晚点LatePost》报道，前Kimi、混元研究总监谭旭加入智元机器人，负责下一代具身模型研发。 无独有偶。《Z Finance》也报道称，前OpenAI研究员王若宸也没有像外界传闻的那样加入腾讯混元，而是将加盟一家具身智能公司。 最近两年，从大模型行业转向具身智能的人才并不少。据字母榜不完全统计，至少已有10位大..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3e59dd44517d3128cee8d386",
-        "original": "https://www.huxiu.com/article/4910635.html?f=rss"
-      },
-      "publishedAt": "2026-12-03T08:55:50.000Z",
-      "discoveredAt": "2026-12-03T08:58:44.500Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "商业模式"
-      ],
-      "score": 9.9,
-      "selected": true,
-      "reason": "深度拆解海内外暴利行业、新消费红利、大厂搞钱逻辑与真实商业内幕。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3e59dd44517d3128cee8d386"
-      }
-    },
-    {
-      "id": "a9d796bb5c639d793b1dde2ec",
-      "title": "你来云南吃菌子，云南人全国找菌子",
-      "originalTitle": "你来云南吃菌子，云南人全国找菌子",
-      "summary": "本文来自微信公众号： 食通社Foodthink ，作者：菌菌，题图来自：视觉中国 人们爱吃云南菌，但越来越多外地菌也在统统变成&ldquo;云南野生菌&rdquo;。我们的作者、&ldquo;慢采网络&rdquo;召集人李睿俊 （菌菌） 发现，气候变化导致的云南菌子减产，正让越来越多商家从外地调货，来昆明售卖，卖出比原产地高五倍的价格。一条野生采集、调货的产业链正在不断向更远的地方延伸。 这对消费者和产地分别意味着什么？ 老昆明买到了外...",
-      "content": "本文来自微信公众号： 食通社Foodthink ，作者：菌菌，题图来自：视觉中国 人们爱吃云南菌，但越来越多外地菌也在统统变成&ldquo;云南野生菌&rdquo;。我们的作者、&ldquo;慢采网络&rdquo;召集人李睿俊 （菌菌） 发现，气候变化导致的云南菌子减产，正让越来越多商家从外地调货，来昆明售卖，卖出比原产地高五倍的价格。一条野生采集、调货的产业链正在不断向更远的地方延伸。 这对消费者和产地分别意味着什么？ 老昆明买到了外...",
-      "paragraphs": [
-        "本文来自微信公众号： 食通社Foodthink ，作者：菌菌，题图来自：视觉中国 人们爱吃云南菌，但越来越多外地菌也在统统变成&ldquo;云南野生菌&rdquo;。我们的作者、&ldquo;慢采网络&rdquo;召集人李睿俊 （菌菌） 发现，气候变化导致的云南菌子减产，正让越来越多商家从外地调货，来昆明售卖，卖出比原产地高五倍的价格。一条野生采集、调货的产业链正在不断向更远的地方延伸。 这对消费者和产地分别意味着什么？ 老昆明买到了外..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9d796bb5c639d793b1dde2ec",
-        "original": "https://www.huxiu.com/article/4910620.html?f=rss"
-      },
-      "publishedAt": "2026-12-03T08:54:53.000Z",
-      "discoveredAt": "2026-12-03T08:58:44.700Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "商业模式"
-      ],
-      "score": 9.5,
-      "selected": true,
-      "reason": "深度拆解海内外暴利行业、新消费红利、大厂搞钱逻辑与真实商业内幕。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9d796bb5c639d793b1dde2ec"
-      }
-    },
-    {
-      "id": "a8e5478d5ecc494378286b6b8",
-      "title": "[问与答] 我想知道现在是只有程序员失业不行，还是其他行业都不行了？",
-      "originalTitle": "[问与答] 我想知道现在是只有程序员失业不行，还是其他行业都不行了？",
-      "summary": "来 V 站的绝大部分是程序员，有点在信息茧房里了 想知道非程序员行业现在是咋样的",
-      "content": "来 V 站的绝大部分是程序员，有点在信息茧房里了 想知道非程序员行业现在是咋样的",
-      "paragraphs": [
-        "来 V 站的绝大部分是程序员，有点在信息茧房里了 想知道非程序员行业现在是咋样的"
+        "之前发过 Peek（ https://www.v2ex.com/t/1261905 ），一个原生 Swift 写的免费 macOS 菜单栏工具。这段时间把三个可选小工具补完整了，单独发一下。",
+        "三个模块默认都是关的，在设置「功能」页一键开关。不开就不注册快捷键、不申请权限、不占后台。",
+        "官网： https://peek.yuntianyou.cc GitHub： https://github.com/athlan20/peek",
+        "⌘⇧2（可改）框选区域，或者单击直接截鼠标下的窗口",
+        "进入时先冻结屏幕，多显示器、Retina 原生分辨率",
+        "就地标注：矩形、箭头、文字、马赛克、序号、画笔，可撤销 / 重做",
+        "中文名按拼音首字母：微信 W、钉钉 D，中文输入法开着也能用",
+        "左下角显示窗口数，↓ 展开窗口列表，数字键 1–9 直接选窗口，Ghostty / 终端原生标签也能切",
+        "⌫ 退出应用或关闭选中窗口，面板不关，可以连续操作",
+        "连按两下 ⌘（可改成 ⌥ / ⌃ / ⇧），或者左右甩一下鼠标，指针周围亮起光圈"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8e5478d5ecc494378286b6b8",
-        "original": "https://www.v2ex.com/t/1261950#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a680fca7ee1d9ddba5f376afc",
+        "original": "https://www.v2ex.com/t/1262186#reply0"
       },
-      "publishedAt": "2026-12-03T08:54:46.000Z",
-      "discoveredAt": "2026-12-03T08:58:48.702Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 8.9,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8e5478d5ecc494378286b6b8"
-      }
-    },
-    {
-      "id": "a1caef89a82bb6b484ac12e6d",
-      "title": "[问与答] 有买过京东的 电脑换修无忧 4 年的保险吗",
-      "originalTitle": "[问与答] 有买过京东的 电脑换修无忧 4 年的保险吗",
-      "summary": "v 友有购买过京东官方的保修服务吗？ 我的电脑双十一的时候刚买，国补优惠了 1500 块钱，Macbook M5, 24+512 的配置。刚刚京东客服打电话过来说有 4 年的保障服务权益，大概 1100 多块钱权益如下： 前 2 年只换不修（如果没有货的话，还可以换其他的电脑，支持补差价） 后 2 年免费修 第 5 年如果没有用的话，可以在购买了跟这一台电脑原始价格相等或超出的情况下，再把原始价格的京东 E 卡发放给我。 听着感觉不错，...",
-      "content": "v 友有购买过京东官方的保修服务吗？ 我的电脑双十一的时候刚买，国补优惠了 1500 块钱，Macbook M5, 24+512 的配置。刚刚京东客服打电话过来说有 4 年的保障服务权益，大概 1100 多块钱权益如下： 前 2 年只换不修（如果没有货的话，还可以换其他的电脑，支持补差价） 后 2 年免费修 第 5 年如果没有用的话，可以在购买了跟这一台电脑原始价格相等或超出的情况下，再把原始价格的京东 E 卡发放给我。 听着感觉不错，...",
-      "paragraphs": [
-        "v 友有购买过京东官方的保修服务吗？ 我的电脑双十一的时候刚买，国补优惠了 1500 块钱，Macbook M5, 24+512 的配置。刚刚京东客服打电话过来说有 4 年的保障服务权益，大概 1100 多块钱权益如下： 前 2 年只换不修（如果没有货的话，还可以换其他的电脑，支持补差价） 后 2 年免费修 第 5 年如果没有用的话，可以在购买了跟这一台电脑原始价格相等或超出的情况下，再把原始价格的京东 E 卡发放给我。 听着感觉不错，..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1caef89a82bb6b484ac12e6d",
-        "original": "https://www.v2ex.com/t/1261949#reply0"
-      },
-      "publishedAt": "2026-12-03T08:53:10.000Z",
-      "discoveredAt": "2026-12-03T08:58:49.000Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.1,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1caef89a82bb6b484ac12e6d"
-      }
-    },
-    {
-      "id": "a311253eebfcc3bbc0dde99a5",
-      "title": "【国内要闻】从街头小吃到八大菜系 吸引他的是中餐背后的中国文化与哲学",
-      "originalTitle": "从街头小吃到八大菜系 吸引他的是中餐背后的中国文化与哲学",
-      "summary": "12月1日下午，在福建厦门举行的联合国教科文组织第21届非遗大会上，我国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”，成功列入联合国教科文组织人类非物质文化遗产代表作名录。",
-      "content": "12月1日下午，在福建厦门举行的联合国教科文组织第21届非遗大会上，我国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”，成功列入联合国教科文组织人类非物质文化遗产代表作名录。",
-      "paragraphs": [
-        "12月1日下午，在福建厦门举行的联合国教科文组织第21届非遗大会上，我国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”，成功列入联合国教科文组织人类非物质文化遗产代表作名录。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "中新网·国内要闻"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a311253eebfcc3bbc0dde99a5",
-        "original": "https://www.chinanews.com.cn/cul/2026/12-03/10742088.shtml"
-      },
-      "publishedAt": "2026-12-03T08:51:35.000Z",
-      "discoveredAt": "2026-12-03T08:58:20.901Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "国内Top20",
-        "央媒"
-      ],
-      "score": 9.7,
-      "selected": true,
-      "reason": "中国新闻网国家通讯社实时滚动要闻，权威直击国内政策与社会热点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a311253eebfcc3bbc0dde99a5"
-      }
-    },
-    {
-      "id": "a847759f9eb94056455af21e2",
-      "title": "这片能把人体汗水瞬间蒸干的死亡荒漠，刚刚被洪水淹了",
-      "originalTitle": "这片能把人体汗水瞬间蒸干的死亡荒漠，刚刚被洪水淹了",
-      "summary": "本文来自微信公众号： 环球科学科研圈 ，作者：环球科学科研圈 在死亡谷，雨往往是落不到地上的。夏天，云底垂下一缕缕灰色的雨丝，还没触到地面，就消失在灼热的空气里。游客身上的汗也是这样，还来不及打湿衣服，就已经蒸发了。 然而，在刚刚过去的12月1日，这片美国最干旱的地方迎来了一场带来洪水的大雨。雨从凌晨一直下到深夜，泥水漫过公路，游客被通知紧急避险，自动雨量计的读数一路攀升，傍晚就超过了这里平常一整年的降水量。美国国家气象局在社交媒体上连...",
-      "content": "本文来自微信公众号： 环球科学科研圈 ，作者：环球科学科研圈 在死亡谷，雨往往是落不到地上的。夏天，云底垂下一缕缕灰色的雨丝，还没触到地面，就消失在灼热的空气里。游客身上的汗也是这样，还来不及打湿衣服，就已经蒸发了。 然而，在刚刚过去的12月1日，这片美国最干旱的地方迎来了一场带来洪水的大雨。雨从凌晨一直下到深夜，泥水漫过公路，游客被通知紧急避险，自动雨量计的读数一路攀升，傍晚就超过了这里平常一整年的降水量。美国国家气象局在社交媒体上连...",
-      "paragraphs": [
-        "本文来自微信公众号： 环球科学科研圈 ，作者：环球科学科研圈 在死亡谷，雨往往是落不到地上的。夏天，云底垂下一缕缕灰色的雨丝，还没触到地面，就消失在灼热的空气里。游客身上的汗也是这样，还来不及打湿衣服，就已经蒸发了。 然而，在刚刚过去的12月1日，这片美国最干旱的地方迎来了一场带来洪水的大雨。雨从凌晨一直下到深夜，泥水漫过公路，游客被通知紧急避险，自动雨量计的读数一路攀升，傍晚就超过了这里平常一整年的降水量。美国国家气象局在社交媒体上连..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a847759f9eb94056455af21e2",
-        "original": "https://www.huxiu.com/article/4910628.html?f=rss"
-      },
-      "publishedAt": "2026-12-03T08:45:51.000Z",
-      "discoveredAt": "2026-12-03T08:58:45.300Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "商业模式"
-      ],
-      "score": 9.5,
-      "selected": true,
-      "reason": "深度拆解海内外暴利行业、新消费红利、大厂搞钱逻辑与真实商业内幕。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a847759f9eb94056455af21e2"
-      }
-    },
-    {
-      "id": "a81887007544f123d86e90fc8",
-      "title": "【钛媒创投】续航越短反而越赚钱？无人物流车正在颠覆造车逻辑",
-      "originalTitle": null,
-      "summary": "当乘用车企业还在围绕辅助驾驶的技术路线和功能收费展开争论时，自动驾驶在商用车领域已经有了一套更直接的评价体系：一辆车每天能跑多少订单，能创造多少收入，多久能够收回成本。 今年广州车展期间，上汽大通正式发布无人智慧物流全链路生态，成为首家实现无人智慧物流全链路闭环车企。发布会现场，上汽大通将第一万台大拿RoboVAN交付给新石器，从而也成为首个实现无人物流车交付破万的中国车企。据上汽大通披露，其无人物流业务累计真实订单运营里程已超过3亿公里。",
-      "content": "当乘用车企业还在围绕辅助驾驶的技术路线和功能收费展开争论时，自动驾驶在商用车领域已经有了一套更直接的评价体系：一辆车每天能跑多少订单，能创造多少收入，多久能够收回成本。\n\n今年广州车展期间，上汽大通正式发布无人智慧物流全链路生态，成为首家实现无人智慧物流全链路闭环车企。发布会现场，上汽大通将第一万台大拿RoboVAN交付给新石器，从而也成为首个实现无人物流车交付破万的中国车企。据上汽大通披露，其无人物流业务累计真实订单运营里程已超过3亿公里。\n\n从去年广州车展首次发布产品，到今年实现万台级交付，传统车企在无人物流赛道的推进速度值得关注。\n\n在过去相当长一段时间里，无人物流车市场的主要参与者是自动驾驶创业公司和互联网物流平台。传统车企的加入，正在改变这个市场原有的产业分工，也让竞争逐渐回归汽车制造业所熟悉的成本、质量和规模化问题。\n\n上汽大通副总经理练朝春在交流时透露，目前公司内部已经专门成立事业部，将无人物流车作为独立业务板块推进。他预计，今年无人物流车市场规模约为8万台，接下来还将迎来快速增长。\n\n那么，市场规模增长速度如此迅速，无人物流这门生意究竟能不能持续赚钱？\n\n消费者可以为一项智能化功能带来的新鲜感和情绪价值付费，但对于物流企业和个体经营者而言，任何新技术的投入，最终都需要在经营账本上体现出价值。\n\n按照练朝春的测算，目前无人物流车每月2000至2500元的租金，基本可以覆盖成本，实现盈亏平衡，其中包含金融、保险及运营等成本。“如果说给这台车白天打一份工、晚上再打一份工，那它就可以盈利了。”\n\n练朝春举了一个江苏南通家纺产业带的例子。当地大量家纺产品由分散的小型工厂生产，需要频繁进行短途取货和转运。雇用一名司机，每个月的成本至少为5000至6000元，而按照他的测算，无人物流车每月的成本约为2500元。\n\n在这类运输路线相对稳定、货源密集的场景中，无人物流车的经济性更容易体现出来。",
-      "paragraphs": [
-        "当乘用车企业还在围绕辅助驾驶的技术路线和功能收费展开争论时，自动驾驶在商用车领域已经有了一套更直接的评价体系：一辆车每天能跑多少订单，能创造多少收入，多久能够收回成本。",
-        "今年广州车展期间，上汽大通正式发布无人智慧物流全链路生态，成为首家实现无人智慧物流全链路闭环车企。发布会现场，上汽大通将第一万台大拿RoboVAN交付给新石器，从而也成为首个实现无人物流车交付破万的中国车企。据上汽大通披露，其无人物流业务累计真实订单运营里程已超过3亿公里。",
-        "从去年广州车展首次发布产品，到今年实现万台级交付，传统车企在无人物流赛道的推进速度值得关注。",
-        "在过去相当长一段时间里，无人物流车市场的主要参与者是自动驾驶创业公司和互联网物流平台。传统车企的加入，正在改变这个市场原有的产业分工，也让竞争逐渐回归汽车制造业所熟悉的成本、质量和规模化问题。",
-        "上汽大通副总经理练朝春在交流时透露，目前公司内部已经专门成立事业部，将无人物流车作为独立业务板块推进。他预计，今年无人物流车市场规模约为8万台，接下来还将迎来快速增长。",
-        "那么，市场规模增长速度如此迅速，无人物流这门生意究竟能不能持续赚钱？",
-        "消费者可以为一项智能化功能带来的新鲜感和情绪价值付费，但对于物流企业和个体经营者而言，任何新技术的投入，最终都需要在经营账本上体现出价值。",
-        "按照练朝春的测算，目前无人物流车每月2000至2500元的租金，基本可以覆盖成本，实现盈亏平衡，其中包含金融、保险及运营等成本。“如果说给这台车白天打一份工、晚上再打一份工，那它就可以盈利了。”",
-        "练朝春举了一个江苏南通家纺产业带的例子。当地大量家纺产品由分散的小型工厂生产，需要频繁进行短途取货和转运。雇用一名司机，每个月的成本至少为5000至6000元，而按照他的测算，无人物流车每月的成本约为2500元。",
-        "在这类运输路线相对稳定、货源密集的场景中，无人物流车的经济性更容易体现出来。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a81887007544f123d86e90fc8",
-        "original": "https://www.tmtpost.com/8226160.html"
-      },
-      "publishedAt": "2026-12-03T08:43:33.000Z",
-      "discoveredAt": "2026-12-03T08:51:01.320Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "具身智能",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "钛媒体精选研判：聚焦「续航越短反而越赚钱？无人物流车正在颠覆造车逻…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a81887007544f123d86e90fc8"
-      }
-    },
-    {
-      "id": "abebb7b696f88c1e2cd59216a",
-      "title": "[问与答] 自从能自己手搓以来，拉磨已经变成接近于连轴转了",
-      "originalTitle": "[问与答] 自从能自己手搓以来，拉磨已经变成接近于连轴转了",
-      "summary": "事情是这样的： 1、上班发现没有好用的效率工具 2、开发了工具帮助工作提效 3、不断发现新场景，改进这个工具 于是就变成了： 上班用自己做的工具给自己提效 下班用新遇到的场景、问题改进自己的工具 闭环了。。。",
-      "content": "事情是这样的： 1、上班发现没有好用的效率工具 2、开发了工具帮助工作提效 3、不断发现新场景，改进这个工具 于是就变成了： 上班用自己做的工具给自己提效 下班用新遇到的场景、问题改进自己的工具 闭环了。。。",
-      "paragraphs": [
-        "事情是这样的： 1、上班发现没有好用的效率工具 2、开发了工具帮助工作提效 3、不断发现新场景，改进这个工具 于是就变成了： 上班用自己做的工具给自己提效 下班用新遇到的场景、问题改进自己的工具 闭环了。。。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abebb7b696f88c1e2cd59216a",
-        "original": "https://www.v2ex.com/t/1261948#reply0"
-      },
-      "publishedAt": "2026-12-03T08:42:42.000Z",
-      "discoveredAt": "2026-12-03T08:58:49.284Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.1,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abebb7b696f88c1e2cd59216a"
-      }
-    },
-    {
-      "id": "a26a87c30355255acc0e45304",
-      "title": "【钛媒创投】价值判断：跌停板的机会与风险（12月1日）｜上市公司观察",
-      "originalTitle": null,
-      "summary": "一、市场概览 12月1日A股收盘，沪指跌0.58%报3653.22点，深证成指跌1.37%，创业板指跌2.88%，科创50跌逾3%。两市成交1.9万亿元、较前一交易日缩量4242亿元，全市场逾3900只个股下跌，涨停72只、跌停18只，高位人气股集体退潮、跌停家数明显抬升。 盘面上白酒、房地产与稀土永磁逆势走强，半导体、AI硬件与机器人等前期活跃方向缩量回调。本期三只标的均为首次跌停且处溢价一端：金新农受猪周期底部与业绩亏损拖累，收盘约为济安定价的3.6倍；",
-      "content": "12月1日A股收盘，沪指跌0.58%报3653.22点，深证成指跌1.37%，创业板指跌2.88%，科创50跌逾3%。两市成交1.9万亿元、较前一交易日缩量4242亿元，全市场逾3900只个股下跌，涨停72只、跌停18只，高位人气股集体退潮、跌停家数明显抬升。\n\n盘面上白酒、房地产与稀土永磁逆势走强，半导体、AI硬件与机器人等前期活跃方向缩量回调。本期三只标的均为首次跌停且处溢价一端：金新农受猪周期底部与业绩亏损拖累，收盘约为济安定价的3.6倍；华升股份跨界智算重组存不确定性，约为3.3倍；真视通被列入深交所重点监控名单，约为2.35倍。本期无连续跌停＋负偏离标的，第三部分不列示。\n\n1.金新农（002548）：高位题材退潮的估值修正\n\n金新农主营猪用饲料与生猪养殖，处于畜禽饲料环节。公司此前受猪周期回暖预期与短线资金炒作推动，近20日累计涨幅可观，11月25日、27日两度登上龙虎榜。12月1日高位股集体退潮，游资集中兑现，今日高开后单边下行、以首板跌停报收，近五日累计涨3.96%。收盘约为济安定价的3.6倍，溢价与业绩的背离明显。\n\n依据济安金信2026年三季度投资评级，与国内5230家上市公司整体对比，金新农在八项能力评级中的表现如下：\n\n从评级与排名可见，金新农现金流量（BB级，第1669名）、运营效率（B级，第3163名）相对靠前，规模实力（CC级，第3859名）、偿债能力（CC级，第4846名）排名靠后；发展能力（C级，第4887名）、资本结构（D级，第4896名）、盈利能力（D级，第4945名）、资产质量（D级，第5006名）处于全市场末尾，盈利质量、资产质量与资本结构是制约其竞争力进阶的主要因素。\n\n风险提示：估值远高于济安定价，收盘约为定价3.6倍，溢价缺乏盈利支撑。前三季营业收入33.81亿元、同比降4.52%，归母净利亏5.42亿元、同比扩大474.81%，对外担保规模超净资产、多家子公司资不抵债。盈利能力、资产质量及资本结构评级均为D档，综合评级仅C档，与当前估值水平不匹配。生猪价格处周期底部，题材退潮与业绩亏损叠加，猪肉概念联动下跌放大调整压力。\n\n2.华升股份（600156）：跨界重组不确定下的估值修正\n\n华升股份主营苎麻、亚麻等纤维的纺纱织布与纺织品贸易，传统纺织主业造血能力有限。公司此前受跨界收购深圳易信科技97.40%股份、切入AI智算中心题材推动，近7个交易日累计涨幅超22%。12月1日重组虽获上交所恢复审核，但标的存未决诉讼与应收账款逾期等风险，跨界转型不确定性引发资金避险，今日高开后震荡下行、以首板跌停报收，近五日累计涨11.10%。收盘约为济安定价的3.3倍。\n\n依据济安金信2026年三季度投资评级，与国内5230家上市公司整体对比，华升股份在八项能力评级中的表现如下：",
-      "paragraphs": [
-        "12月1日A股收盘，沪指跌0.58%报3653.22点，深证成指跌1.37%，创业板指跌2.88%，科创50跌逾3%。两市成交1.9万亿元、较前一交易日缩量4242亿元，全市场逾3900只个股下跌，涨停72只、跌停18只，高位人气股集体退潮、跌停家数明显抬升。",
-        "盘面上白酒、房地产与稀土永磁逆势走强，半导体、AI硬件与机器人等前期活跃方向缩量回调。本期三只标的均为首次跌停且处溢价一端：金新农受猪周期底部与业绩亏损拖累，收盘约为济安定价的3.6倍；华升股份跨界智算重组存不确定性，约为3.3倍；真视通被列入深交所重点监控名单，约为2.35倍。本期无连续跌停＋负偏离标的，第三部分不列示。",
-        "1.金新农（002548）：高位题材退潮的估值修正",
-        "金新农主营猪用饲料与生猪养殖，处于畜禽饲料环节。公司此前受猪周期回暖预期与短线资金炒作推动，近20日累计涨幅可观，11月25日、27日两度登上龙虎榜。12月1日高位股集体退潮，游资集中兑现，今日高开后单边下行、以首板跌停报收，近五日累计涨3.96%。收盘约为济安定价的3.6倍，溢价与业绩的背离明显。",
-        "依据济安金信2026年三季度投资评级，与国内5230家上市公司整体对比，金新农在八项能力评级中的表现如下：",
-        "从评级与排名可见，金新农现金流量（BB级，第1669名）、运营效率（B级，第3163名）相对靠前，规模实力（CC级，第3859名）、偿债能力（CC级，第4846名）排名靠后；发展能力（C级，第4887名）、资本结构（D级，第4896名）、盈利能力（D级，第4945名）、资产质量（D级，第5006名）处于全市场末尾，盈利质量、资产质量与资本结构是制约其竞争力进阶的主要因素。",
-        "风险提示：估值远高于济安定价，收盘约为定价3.6倍，溢价缺乏盈利支撑。前三季营业收入33.81亿元、同比降4.52%，归母净利亏5.42亿元、同比扩大474.81%，对外担保规模超净资产、多家子公司资不抵债。盈利能力、资产质量及资本结构评级均为D档，综合评级仅C档，与当前估值水平不匹配。生猪价格处周期底部，题材退潮与业绩亏损叠加，猪肉概念联动下跌放大调整压力。",
-        "2.华升股份（600156）：跨界重组不确定下的估值修正",
-        "华升股份主营苎麻、亚麻等纤维的纺纱织布与纺织品贸易，传统纺织主业造血能力有限。公司此前受跨界收购深圳易信科技97.40%股份、切入AI智算中心题材推动，近7个交易日累计涨幅超22%。12月1日重组虽获上交所恢复审核，但标的存未决诉讼与应收账款逾期等风险，跨界转型不确定性引发资金避险，今日高开后震荡下行、以首板跌停报收，近五日累计涨11.10%。收盘约为济安定价的3.3倍。",
-        "依据济安金信2026年三季度投资评级，与国内5230家上市公司整体对比，华升股份在八项能力评级中的表现如下："
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a26a87c30355255acc0e45304",
-        "original": "https://www.tmtpost.com/8227455.html"
-      },
-      "publishedAt": "2026-12-03T08:38:00.000Z",
-      "discoveredAt": "2026-12-03T08:51:02.077Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "具身智能",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「价值判断：跌停板的机会与风险（12月1日）｜…」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a26a87c30355255acc0e45304"
-      }
-    },
-    {
-      "id": "a21b7fae36cc6d813115958d9",
-      "title": "【钛媒创投】ESG理念与绿色经济转型的宏观逻辑——基于卡莱斯基商业循环模型的拓展与中国经验",
-      "originalTitle": null,
-      "summary": "摘要： 绿色经济转型不只是技术替代与碳减排问题，更是一个关于投资结构、收入分配与产能重塑的积累过程。既有研究多以环境维度为中心，社会与治理维度常被当作企业层面的非财务信息处理，未能进入宏观循环的机制分析。本文在梳理ESG理念演进的基础上，把ESG理解为由外部性内部化、风险定价与资本再配置三条渠道构成的制度装置，并把ESG三个支柱分别刻画为约束、合法性与执行力。",
-      "content": "摘要：绿色经济转型不只是技术替代与碳减排问题，更是一个关于投资结构、收入分配与产能重塑的积累过程。既有研究多以环境维度为中心，社会与治理维度常被当作企业层面的非财务信息处理，未能进入宏观循环的机制分析。本文在梳理ESG理念演进的基础上，把ESG理解为由外部性内部化、风险定价与资本再配置三条渠道构成的制度装置，并把ESG三个支柱分别刻画为约束、合法性与执行力。\n\n以此为前提，本文在卡莱斯基投资—利润—产能循环框架内引入ESG-V投资、污染排放强度、环境治理成本、生态效益转化系数、转型摩擦成本与治理质量等变量，构建“经济—环境—社会—治理”耦合的非线性动态系统，推导利润方程、投资决策方程、产出均衡方程与环境承载力阈值切换机制。分析表明：ESG-V投资经由长时滞的正反馈改变周期形态；碳定价的分配效应取决于成本转嫁系数与收入循环方式；治理质量是规制强度与补贴效率的乘数，决定约束能否真正落地。政策的关键不在于提高单项指标，而在于使三个维度的信号在时间上相互匹配。\n\n关键词：ESG；绿色经济；卡莱斯基模型；投资时滞；公正转型；可持续披露\n\n中国的“双碳”目标已从愿景进入投资与产能的实际调整阶段。转型的实质，是以清洁技术、节能设备与生态修复等新型资本替代高碳产能。这一过程同时改变三件事：企业的成本结构、部门的利润分布、宏观的需求与周期形态。若仅把转型理解为一项技术替代任务，就容易忽略两类错配：一是时间上的错配，新资本的形成需要研发、许可、配套建设与供应链重建，旧资本的退出却往往在政策公布后立即发生；二是分配上的错配，成本由谁承担、收益由谁分享，直接决定转型能否获得持续的社会支持。\n\n既有理论对这两个问题的处理并不均衡。环境经济学以外部性与庇古税为核心，长于说明“应当给污染定多高的价”，短于说明价格变化如何经由投资与分配传导为周期波动[1]。新古典增长理论把储蓄—投资转化视为平滑过程，绿色资本与传统资本的异质性被压缩为一个总量参数。ESG研究则集中于企业绩效、评级分歧与披露质量，回答了“什么样的企业更可持续”，较少回答“这类企业的行为如何汇总为宏观结果”。\n\n于是出现一种政策上的脱节：披露制度、评级体系与绿色信贷在快速制度化，而转型的宏观节奏——投资何时进入、产能何时退出、规制何时收紧——缺少统一的分析语言。2024年以来，中国可持续披露规则加速成型：财政部等九部门发布《企业可持续披露准则——基本准则（试行）》，沪深北三家交易所发布《上市公司可持续发展报告指引》，设置21个议题；指引自2026年1月1日起施行，适用于四类指数样本公司及境内外同时上市公司，须披露2025年度可持续发展报告[2][3]。信息基础设施已经搭起，但它与宏观稳定之间的关系仍待说明。\n\n本文尝试将ESG从“评价语言”转换为“机制语言”。所谓机制语言，是指把E、S、G分别还原为积累过程中真实起作用的力量：E是约束，决定什么产能可以继续存在；S是合法性，决定谁承担成本、转型能被容忍多久；G是执行力，决定约束与补偿能否真正落地。三者不是企业报告中的装饰性栏目，而是宏观循环的结构参数。\n\n选择卡莱斯基（Michal Kalecki）的商业循环模型作为载体，有三个考虑。第一，该模型以投资决策为中心，产出与利润由投资和分配共同决定，与转型的资本替代性质同构[4][5]。第二，该模型显式处理时滞，投资决策、投资安装与产能形成分属不同时点，恰好容纳绿色资本的长周期特征。第三，该模型的利润份额与工资份额可以在比较静态意义上调整，能够承接碳成本的转嫁与分配冲突。本文在此框架中引入ESG-V投资、污染排放强度、环境治理成本、生态效益转化、转型摩擦成本与治理质量等变量，构建经济、环境、社会、治理耦合的动态系统，并讨论其周期含义与政策含义。\n\n全文余下部分的安排是：第二部分梳理ESG的理论内涵与传导渠道；第三部分说明卡莱斯基模型的适配性及企业层面的初步命题；第四部分完成模型的ESG拓展与推导；第五部分分析三个维度的耦合机制；第六部分讨论周期形态；第七部分给出政策含义；第八部分为结论。\n\nESG不是凭空出现的术语，而是责任投资长期演化的产物。其雏形可追溯至20世纪中期的伦理投资，一些宗教团体把烟酒、博彩、军火等与教义冲突的行业排除在投资范围之外；20世纪60至70年代，民权运动与反种族隔离运动推动社会责任投资成形；70至80年代的环境立法与重大污染事件，使环境因素进入投资判断；1997年全球报告倡议组织（GRI）成立，1999年道琼斯可持续发展指数发布，可持续议题开始获得可比较的语言与工具[6][7]。",
-      "paragraphs": [
-        "摘要：绿色经济转型不只是技术替代与碳减排问题，更是一个关于投资结构、收入分配与产能重塑的积累过程。既有研究多以环境维度为中心，社会与治理维度常被当作企业层面的非财务信息处理，未能进入宏观循环的机制分析。本文在梳理ESG理念演进的基础上，把ESG理解为由外部性内部化、风险定价与资本再配置三条渠道构成的制度装置，并把ESG三个支柱分别刻画为约束、合法性与执行力。",
-        "以此为前提，本文在卡莱斯基投资—利润—产能循环框架内引入ESG-V投资、污染排放强度、环境治理成本、生态效益转化系数、转型摩擦成本与治理质量等变量，构建“经济—环境—社会—治理”耦合的非线性动态系统，推导利润方程、投资决策方程、产出均衡方程与环境承载力阈值切换机制。分析表明：ESG-V投资经由长时滞的正反馈改变周期形态；碳定价的分配效应取决于成本转嫁系数与收入循环方式；治理质量是规制强度与补贴效率的乘数，决定约束能否真正落地。政策的关键不在于提高单项指标，而在于使三个维度的信号在时间上相互匹配。",
-        "关键词：ESG；绿色经济；卡莱斯基模型；投资时滞；公正转型；可持续披露",
-        "中国的“双碳”目标已从愿景进入投资与产能的实际调整阶段。转型的实质，是以清洁技术、节能设备与生态修复等新型资本替代高碳产能。这一过程同时改变三件事：企业的成本结构、部门的利润分布、宏观的需求与周期形态。若仅把转型理解为一项技术替代任务，就容易忽略两类错配：一是时间上的错配，新资本的形成需要研发、许可、配套建设与供应链重建，旧资本的退出却往往在政策公布后立即发生；二是分配上的错配，成本由谁承担、收益由谁分享，直接决定转型能否获得持续的社会支持。",
-        "既有理论对这两个问题的处理并不均衡。环境经济学以外部性与庇古税为核心，长于说明“应当给污染定多高的价”，短于说明价格变化如何经由投资与分配传导为周期波动[1]。新古典增长理论把储蓄—投资转化视为平滑过程，绿色资本与传统资本的异质性被压缩为一个总量参数。ESG研究则集中于企业绩效、评级分歧与披露质量，回答了“什么样的企业更可持续”，较少回答“这类企业的行为如何汇总为宏观结果”。",
-        "于是出现一种政策上的脱节：披露制度、评级体系与绿色信贷在快速制度化，而转型的宏观节奏——投资何时进入、产能何时退出、规制何时收紧——缺少统一的分析语言。2024年以来，中国可持续披露规则加速成型：财政部等九部门发布《企业可持续披露准则——基本准则（试行）》，沪深北三家交易所发布《上市公司可持续发展报告指引》，设置21个议题；指引自2026年1月1日起施行，适用于四类指数样本公司及境内外同时上市公司，须披露2025年度可持续发展报告[2][3]。信息基础设施已经搭起，但它与宏观稳定之间的关系仍待说明。",
-        "本文尝试将ESG从“评价语言”转换为“机制语言”。所谓机制语言，是指把E、S、G分别还原为积累过程中真实起作用的力量：E是约束，决定什么产能可以继续存在；S是合法性，决定谁承担成本、转型能被容忍多久；G是执行力，决定约束与补偿能否真正落地。三者不是企业报告中的装饰性栏目，而是宏观循环的结构参数。",
-        "选择卡莱斯基（Michal Kalecki）的商业循环模型作为载体，有三个考虑。第一，该模型以投资决策为中心，产出与利润由投资和分配共同决定，与转型的资本替代性质同构[4][5]。第二，该模型显式处理时滞，投资决策、投资安装与产能形成分属不同时点，恰好容纳绿色资本的长周期特征。第三，该模型的利润份额与工资份额可以在比较静态意义上调整，能够承接碳成本的转嫁与分配冲突。本文在此框架中引入ESG-V投资、污染排放强度、环境治理成本、生态效益转化、转型摩擦成本与治理质量等变量，构建经济、环境、社会、治理耦合的动态系统，并讨论其周期含义与政策含义。",
-        "全文余下部分的安排是：第二部分梳理ESG的理论内涵与传导渠道；第三部分说明卡莱斯基模型的适配性及企业层面的初步命题；第四部分完成模型的ESG拓展与推导；第五部分分析三个维度的耦合机制；第六部分讨论周期形态；第七部分给出政策含义；第八部分为结论。",
-        "ESG不是凭空出现的术语，而是责任投资长期演化的产物。其雏形可追溯至20世纪中期的伦理投资，一些宗教团体把烟酒、博彩、军火等与教义冲突的行业排除在投资范围之外；20世纪60至70年代，民权运动与反种族隔离运动推动社会责任投资成形；70至80年代的环境立法与重大污染事件，使环境因素进入投资判断；1997年全球报告倡议组织（GRI）成立，1999年道琼斯可持续发展指数发布，可持续议题开始获得可比较的语言与工具[6][7]。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a21b7fae36cc6d813115958d9",
-        "original": "https://www.tmtpost.com/8227435.html"
-      },
-      "publishedAt": "2026-12-03T08:36:43.000Z",
-      "discoveredAt": "2026-12-03T08:51:02.846Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「ESG理念与绿色经济转型的宏观逻辑——基于卡…」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a21b7fae36cc6d813115958d9"
-      }
-    },
-    {
-      "id": "aed252cff2aa63d7dfc893452",
-      "title": "【虎嗅商业】巴菲特走了，他的时代回不去了",
-      "originalTitle": null,
-      "summary": "巴菲特离世，很多人重读他的股东信，想找到可复制的方法。但比方法更重要的，是他所处的时代，以及他把时代机会变成长期复利的纪律。",
-      "content": "巴菲特离世，很多人重读他的股东信，想找到可复制的方法。但比方法更重要的，是他所处的时代，以及他把时代机会变成长期复利的纪律。",
-      "paragraphs": [
-        "巴菲特离世，很多人重读他的股东信，想找到可复制的方法。但比方法更重要的，是他所处的时代，以及他把时代机会变成长期复利的纪律。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aed252cff2aa63d7dfc893452",
-        "original": "https://www.huxiu.com/article/4910297.html?f=rss"
-      },
-      "publishedAt": "2026-12-03T08:30:00.000Z",
-      "discoveredAt": "2026-12-03T08:50:59.450Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "虎嗅网精选研判：聚焦「巴菲特走了，他的时代回不去了」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aed252cff2aa63d7dfc893452"
-      }
-    },
-    {
-      "id": "a3a789e4baed6a89d7324fe71",
-      "title": "【独立创造】蹭了一下 Spotify Wrapped 的热点，做了个寻找音乐双胞胎的网站 AudioTwin",
-      "originalTitle": null,
-      "summary": "昨天 Spotify Wrapped 2026 上线，里面有一个挺有意思的功能叫 Audio Twin（音乐双胞胎）。 简单来说，就是在世界的另一个地方，可能有一个人的音乐品味和你非常相似。 但 Spotify 并没有提供直接联系对方的功能，看到不少人在社交平台上寻找自己的 Audio Twin，于是趁着这个热点，用 Codex 做了一个小网站，今天正式上线了。 网站地址： https://audiotwin.dev/ 目前实现了三个主要功能： 1.",
-      "content": "昨天 Spotify Wrapped 2026 上线，里面有一个挺有意思的功能叫 Audio Twin（音乐双胞胎）。\n\n简单来说，就是在世界的另一个地方，可能有一个人的音乐品味和你非常相似。\n\n但 Spotify 并没有提供直接联系对方的功能，看到不少人在社交平台上寻找自己的 Audio Twin，于是趁着这个热点，用 Codex 做了一个小网站，今天正式上线了。\n\n网站地址： https://audiotwin.dev/\n\n上传自己的音乐报告截图，或者手动输入喜欢的歌手、歌曲和音乐类型，寻找音乐品味相似的人。\n\n截图 OCR 在浏览器本地完成，不需要将原始图片上传服务器。\n\n测试你和朋友的音乐品味有多相似，看看有哪些共同喜欢的歌手和歌曲。\n\n生成自己的音乐品味卡片，支持方形和竖版图片下载，可以分享到社交平台。\n\nTanStack Start + React + Tailwind CSS\n\n从关键词调研、产品规划、页面设计到正式上线，基本上是今天完成的，没有额外采购服务，也没有调用付费 AI API。",
-      "paragraphs": [
-        "昨天 Spotify Wrapped 2026 上线，里面有一个挺有意思的功能叫 Audio Twin（音乐双胞胎）。",
-        "简单来说，就是在世界的另一个地方，可能有一个人的音乐品味和你非常相似。",
-        "但 Spotify 并没有提供直接联系对方的功能，看到不少人在社交平台上寻找自己的 Audio Twin，于是趁着这个热点，用 Codex 做了一个小网站，今天正式上线了。",
-        "网站地址： https://audiotwin.dev/",
-        "上传自己的音乐报告截图，或者手动输入喜欢的歌手、歌曲和音乐类型，寻找音乐品味相似的人。",
-        "截图 OCR 在浏览器本地完成，不需要将原始图片上传服务器。",
-        "测试你和朋友的音乐品味有多相似，看看有哪些共同喜欢的歌手和歌曲。",
-        "生成自己的音乐品味卡片，支持方形和竖版图片下载，可以分享到社交平台。",
-        "TanStack Start + React + Tailwind CSS",
-        "从关键词调研、产品规划、页面设计到正式上线，基本上是今天完成的，没有额外采购服务，也没有调用付费 AI API。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3a789e4baed6a89d7324fe71",
-        "original": "https://www.v2ex.com/t/1261939#reply0"
-      },
-      "publishedAt": "2026-12-03T08:27:23.000Z",
-      "discoveredAt": "2026-12-03T08:51:09.556Z",
+      "publishedAt": "2026-12-04T07:16:25.000Z",
+      "discoveredAt": "2026-12-04T07:21:17.615Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "语音",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "开源工程价值：「Peek 更新：截图标注、⌘-Tab 拼音首…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a680fca7ee1d9ddba5f376afc"
+      }
+    },
+    {
+      "id": "a1eaf23fac7a7158175578653",
+      "title": "【独立创造】一个人借助 AI 开发了一款微信寻宝小游戏，终于上线了，欢迎大家试玩！",
+      "originalTitle": null,
+      "summary": "最近利用业余时间，借助 AI 独立开发了一款地下探索类微信小游戏——《地心寻宝》。 游戏玩法： • 驾驶钻探机深入地下，寻找矿石、遗物和隐藏宝藏。 • 利用雷达规划探索路线。 • 收集金币，升级钻探机和探索装备。 • 两大探索世界，共 18 个关卡。 • 挑战三星通关，解锁无限能源，自由寻宝。 • 无需下载，免费游玩，没有强制广告。 从游戏策划、美术设计到代码开发，整个过程都借助了 AI 工具。 目前游戏还在持续完善，希望大家帮忙试玩，看看玩法、难度和操作体验还有哪些不足。",
+      "content": "最近利用业余时间，借助 AI 独立开发了一款地下探索类微信小游戏——《地心寻宝》。\n\n• 驾驶钻探机深入地下，寻找矿石、遗物和隐藏宝藏。 • 利用雷达规划探索路线。 • 收集金币，升级钻探机和探索装备。 • 两大探索世界，共 18 个关卡。 • 挑战三星通关，解锁无限能源，自由寻宝。 • 无需下载，免费游玩，没有强制广告。\n\n从游戏策划、美术设计到代码开发，整个过程都借助了 AI 工具。\n\n目前游戏还在持续完善，希望大家帮忙试玩，看看玩法、难度和操作体验还有哪些不足。",
+      "paragraphs": [
+        "最近利用业余时间，借助 AI 独立开发了一款地下探索类微信小游戏——《地心寻宝》。",
+        "• 驾驶钻探机深入地下，寻找矿石、遗物和隐藏宝藏。 • 利用雷达规划探索路线。 • 收集金币，升级钻探机和探索装备。 • 两大探索世界，共 18 个关卡。 • 挑战三星通关，解锁无限能源，自由寻宝。 • 无需下载，免费游玩，没有强制广告。",
+        "从游戏策划、美术设计到代码开发，整个过程都借助了 AI 工具。",
+        "目前游戏还在持续完善，希望大家帮忙试玩，看看玩法、难度和操作体验还有哪些不足。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1eaf23fac7a7158175578653",
+        "original": "https://www.v2ex.com/t/1262185#reply0"
+      },
+      "publishedAt": "2026-12-04T07:15:38.000Z",
+      "discoveredAt": "2026-12-04T07:21:18.402Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
         "模型发布",
         "产品更新"
       ],
-      "score": 92,
+      "score": 97,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「蹭了一下 Spotify Wrapped 的…」的一手事实与行业演进信号。",
+      "reason": "搞钱实战参考：拆解「一个人借助 AI 开发了一款微信寻宝小游戏，…」的产品定位、冷启动获客与商业变现闭环。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3a789e4baed6a89d7324fe71"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1eaf23fac7a7158175578653"
+      }
+    },
+    {
+      "id": "abd3884ae9cfce17b166ce378",
+      "title": "【独立创造】有玩 Switch 游戏的吗？花了一天时间用谷歌 Gemini 4 Neon 搞了个比价网站",
+      "originalTitle": null,
+      "summary": "🎮 专注 Nintendo Switch / Switch 2 玩家每日精选动态： 🔥 每日史低折扣：严选高分好价，支持港/日/美跨服 RMB 换算与中文标注 📅 新游发售日历：重点新作发售预告、NSO 试玩同乐会提醒 ⚡ 大作突发快讯：第一方及高分大作史低即时播报 体验地址： 🌐 https://nsprice.com",
+      "content": "🎮 专注 Nintendo Switch / Switch 2 玩家每日精选动态： 🔥 每日史低折扣：严选高分好价，支持港/日/美跨服 RMB 换算与中文标注 📅 新游发售日历：重点新作发售预告、NSO 试玩同乐会提醒 ⚡ 大作突发快讯：第一方及高分大作史低即时播报\n\n体验地址： 🌐 https://nsprice.com",
+      "paragraphs": [
+        "🎮 专注 Nintendo Switch / Switch 2 玩家每日精选动态： 🔥 每日史低折扣：严选高分好价，支持港/日/美跨服 RMB 换算与中文标注 📅 新游发售日历：重点新作发售预告、NSO 试玩同乐会提醒 ⚡ 大作突发快讯：第一方及高分大作史低即时播报",
+        "体验地址： 🌐 https://nsprice.com"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abd3884ae9cfce17b166ce378",
+        "original": "https://www.v2ex.com/t/1262181#reply0"
+      },
+      "publishedAt": "2026-12-04T07:08:05.000Z",
+      "discoveredAt": "2026-12-04T07:21:19.188Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "前沿模型演进：评估「有玩 Switch 游戏的吗？花了一天时间用…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abd3884ae9cfce17b166ce378"
+      }
+    },
+    {
+      "id": "a93f50b17f2f5ad0fbfa7bd6a",
+      "title": "【独立创造】有玩 Switch 游戏的吗？花了一天时间用谷歌 Gemini 4 Neon 搞了个比价网站",
+      "originalTitle": null,
+      "summary": "🎮 专注 Nintendo Switch / Switch 2 玩家每日精选动态： 🔥 每日史低折扣：严选高分好价，支持港/日/美跨服 RMB 换算与中文标注 📅 新游发售日历：重点新作发售预告、NSO 试玩同乐会提醒 ⚡ 大作突发快讯：第一方及高分大作史低即时播报 体验地址： 🌐 https://nsprice.com",
+      "content": "🎮 专注 Nintendo Switch / Switch 2 玩家每日精选动态： 🔥 每日史低折扣：严选高分好价，支持港/日/美跨服 RMB 换算与中文标注 📅 新游发售日历：重点新作发售预告、NSO 试玩同乐会提醒 ⚡ 大作突发快讯：第一方及高分大作史低即时播报\n\n体验地址： 🌐 https://nsprice.com",
+      "paragraphs": [
+        "🎮 专注 Nintendo Switch / Switch 2 玩家每日精选动态： 🔥 每日史低折扣：严选高分好价，支持港/日/美跨服 RMB 换算与中文标注 📅 新游发售日历：重点新作发售预告、NSO 试玩同乐会提醒 ⚡ 大作突发快讯：第一方及高分大作史低即时播报",
+        "体验地址： 🌐 https://nsprice.com"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a93f50b17f2f5ad0fbfa7bd6a",
+        "original": "https://www.v2ex.com/t/1262181#reply1"
+      },
+      "publishedAt": "2026-12-04T07:08:05.000Z",
+      "discoveredAt": "2026-12-04T07:51:20.075Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "前沿模型演进：评估「有玩 Switch 游戏的吗？花了一天时间用…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a93f50b17f2f5ad0fbfa7bd6a"
+      }
+    },
+    {
+      "id": "af0ccef40d57c7e93a9a81d32",
+      "title": "【PH首发】Windows 版涂鸦 1.0",
+      "originalTitle": "Doodle 1.0 for Windows",
+      "summary": "与任何应用程序交谈、获取会议记录、培养新技能（来源：Product Hunt·全球首发搞钱工具）",
+      "content": "与任何应用程序交谈、获取会议记录、培养新技能",
+      "paragraphs": [
+        "与任何应用程序交谈、获取会议记录、培养新技能"
+      ],
+      "originalContent": "Talk into any app, get meeting notes, grow new skills",
+      "source": {
+        "name": "Product Hunt·搞钱神器"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af0ccef40d57c7e93a9a81d32",
+        "original": "https://www.producthunt.com/products/doodle-5"
+      },
+      "publishedAt": "2026-12-04T06:58:20.000Z",
+      "discoveredAt": "2026-12-04T08:21:15.450Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "Agent",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「Windows 版涂鸦 1.0」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af0ccef40d57c7e93a9a81d32"
+      }
+    },
+    {
+      "id": "a8106c4f967b7324ad3454f0c",
+      "title": "【独立创造】做了个本地小代理：敏感词在出本机之前换成占位符，网关看不到原词",
+      "originalTitle": null,
+      "summary": "公司的 AI 网关会设置一些敏感词，我们只知道大敏感词，但是不可能让网关那边做什么修改，因此老容易出触发敏感词报错，然后上下文就不能用了，因为一直 500，只能新开对话，甚至新开对话也会导致问题，因为 Claude Code 每次请求去扫哪些文件夹、文件，这个不确定，保不齐就携带敏感词。因此就开发了一个小工具来解决这个问题： 用 Claude Code 接 new-api 一类网关时，词表如果写进系统提示词，模型反而更容易把那些词说出来。网关一拦，对话就断了。",
+      "content": "公司的 AI 网关会设置一些敏感词，我们只知道大敏感词，但是不可能让网关那边做什么修改，因此老容易出触发敏感词报错，然后上下文就不能用了，因为一直 500，只能新开对话，甚至新开对话也会导致问题，因为 Claude Code 每次请求去扫哪些文件夹、文件，这个不确定，保不齐就携带敏感词。因此就开发了一个小工具来解决这个问题：\n\n用 Claude Code 接 new-api 一类网关时，词表如果写进系统提示词，模型反而更容易把那些词说出来。网关一拦，对话就断了。\n\nclaude-guard 夹在 Claude Code 和网关中间。请求离开本机之前，把敏感词换成 ⟦SG1⟧ 这种占位符；响应回来再还原。词表只在本地文件里，网关和模型都看不到原词。多轮历史再发出去时会重新掩一次。\n\n用法是三个文件：二进制、config、词表。config 里的 UPSTREAM 填原来的网关地址，Claude Code 的 ANTHROPIC_BASE_URL 改成 http://127.0.0.1:8787。密钥不用动，代理只转发。\n\n目前只处理 Anthropic 的 /v1/messages 和 count_tokens 里的文本，不管图片里的字，也不认自签名证书。\n\nhttps://github.com/hubianluanma/claude-guard\n\n最早一版本是用 python 脚本实现，但是为了使用方便，用 AI 使用 Rust 重构，可以直接生成二进制文件，配合简单的配置文件和敏感词文件即可使用",
+      "paragraphs": [
+        "公司的 AI 网关会设置一些敏感词，我们只知道大敏感词，但是不可能让网关那边做什么修改，因此老容易出触发敏感词报错，然后上下文就不能用了，因为一直 500，只能新开对话，甚至新开对话也会导致问题，因为 Claude Code 每次请求去扫哪些文件夹、文件，这个不确定，保不齐就携带敏感词。因此就开发了一个小工具来解决这个问题：",
+        "用 Claude Code 接 new-api 一类网关时，词表如果写进系统提示词，模型反而更容易把那些词说出来。网关一拦，对话就断了。",
+        "claude-guard 夹在 Claude Code 和网关中间。请求离开本机之前，把敏感词换成 ⟦SG1⟧ 这种占位符；响应回来再还原。词表只在本地文件里，网关和模型都看不到原词。多轮历史再发出去时会重新掩一次。",
+        "用法是三个文件：二进制、config、词表。config 里的 UPSTREAM 填原来的网关地址，Claude Code 的 ANTHROPIC_BASE_URL 改成 http://127.0.0.1:8787。密钥不用动，代理只转发。",
+        "目前只处理 Anthropic 的 /v1/messages 和 count_tokens 里的文本，不管图片里的字，也不认自签名证书。",
+        "https://github.com/hubianluanma/claude-guard",
+        "最早一版本是用 python 脚本实现，但是为了使用方便，用 AI 使用 Rust 重构，可以直接生成二进制文件，配合简单的配置文件和敏感词文件即可使用"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8106c4f967b7324ad3454f0c",
+        "original": "https://www.v2ex.com/t/1262150#reply1"
+      },
+      "publishedAt": "2026-12-04T06:02:07.000Z",
+      "discoveredAt": "2026-12-04T06:51:29.130Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "MCP/工具调用",
+        "产品更新",
+        "大佬观点"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「做了个本地小代理：敏感词在出本机之前换成占位…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8106c4f967b7324ad3454f0c"
+      }
+    },
+    {
+      "id": "aad4baaf4e53ec8feff4990e1",
+      "title": "【独立创造】做了个本地小代理：敏感词在出本机之前换成占位符，网关看不到原词",
+      "originalTitle": null,
+      "summary": "公司的 AI 网关会设置一些敏感词，我们只知道大敏感词，但是不可能让网关那边做什么修改，因此老容易出触发敏感词报错，然后上下文就不能用了，因为一直 500，只能新开对话，甚至新开对话也会导致问题，因为 Claude Code 每次请求去扫哪些文件夹、文件，这个不确定，保不齐就携带敏感词。因此就开发了一个小工具来解决这个问题： 用 Claude Code 接 new-api 一类网关时，词表如果写进系统提示词，模型反而更容易把那些词说出来。网关一拦，对话就断了。",
+      "content": "公司的 AI 网关会设置一些敏感词，我们只知道大敏感词，但是不可能让网关那边做什么修改，因此老容易出触发敏感词报错，然后上下文就不能用了，因为一直 500，只能新开对话，甚至新开对话也会导致问题，因为 Claude Code 每次请求去扫哪些文件夹、文件，这个不确定，保不齐就携带敏感词。因此就开发了一个小工具来解决这个问题：\n\n用 Claude Code 接 new-api 一类网关时，词表如果写进系统提示词，模型反而更容易把那些词说出来。网关一拦，对话就断了。\n\nclaude-guard 夹在 Claude Code 和网关中间。请求离开本机之前，把敏感词换成 ⟦SG1⟧ 这种占位符；响应回来再还原。词表只在本地文件里，网关和模型都看不到原词。多轮历史再发出去时会重新掩一次。\n\n用法是三个文件：二进制、config、词表。config 里的 UPSTREAM 填原来的网关地址，Claude Code 的 ANTHROPIC_BASE_URL 改成 http://127.0.0.1:8787。密钥不用动，代理只转发。\n\n目前只处理 Anthropic 的 /v1/messages 和 count_tokens 里的文本，不管图片里的字，也不认自签名证书。\n\nhttps://github.com/hubianluanma/claude-guard\n\n最早一版本是用 python 脚本实现，但是为了使用方便，用 AI 使用 Rust 重构，可以直接生成二进制文件，配合简单的配置文件和敏感词文件即可使用",
+      "paragraphs": [
+        "公司的 AI 网关会设置一些敏感词，我们只知道大敏感词，但是不可能让网关那边做什么修改，因此老容易出触发敏感词报错，然后上下文就不能用了，因为一直 500，只能新开对话，甚至新开对话也会导致问题，因为 Claude Code 每次请求去扫哪些文件夹、文件，这个不确定，保不齐就携带敏感词。因此就开发了一个小工具来解决这个问题：",
+        "用 Claude Code 接 new-api 一类网关时，词表如果写进系统提示词，模型反而更容易把那些词说出来。网关一拦，对话就断了。",
+        "claude-guard 夹在 Claude Code 和网关中间。请求离开本机之前，把敏感词换成 ⟦SG1⟧ 这种占位符；响应回来再还原。词表只在本地文件里，网关和模型都看不到原词。多轮历史再发出去时会重新掩一次。",
+        "用法是三个文件：二进制、config、词表。config 里的 UPSTREAM 填原来的网关地址，Claude Code 的 ANTHROPIC_BASE_URL 改成 http://127.0.0.1:8787。密钥不用动，代理只转发。",
+        "目前只处理 Anthropic 的 /v1/messages 和 count_tokens 里的文本，不管图片里的字，也不认自签名证书。",
+        "https://github.com/hubianluanma/claude-guard",
+        "最早一版本是用 python 脚本实现，但是为了使用方便，用 AI 使用 Rust 重构，可以直接生成二进制文件，配合简单的配置文件和敏感词文件即可使用"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aad4baaf4e53ec8feff4990e1",
+        "original": "https://www.v2ex.com/t/1262150#reply0"
+      },
+      "publishedAt": "2026-12-04T06:02:07.000Z",
+      "discoveredAt": "2026-12-04T06:21:17.910Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "MCP/工具调用",
+        "产品更新",
+        "大佬观点"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「做了个本地小代理：敏感词在出本机之前换成占位…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aad4baaf4e53ec8feff4990e1"
+      }
+    },
+    {
+      "id": "aca366ae35e312bce21870193",
+      "title": "【独立创造】开源了一个 Rust + QuickJS/V8 的 Node.js 单文件打包器 Thinpack.js：Hello World 4 MiB，tsc 6.5–9 MiB（对比 Bun 110 / Node SEA 150 MiB）",
+      "originalTitle": null,
+      "summary": "做 Node.js CLI 分发一直有个痛点： vercel/pkg 归档之后，不管是官方 Node SEA 还是 bun build --compile ，打包一个很小的脚本起步就是 100~150 MiB，因为它们把整套 V8/JSC 运行时和全部内置库原封不动塞进去了。 所以我用 Rust + JavaScript 写了 Thinpack.js （MIT 开源）：思路反过来—— 围绕应用裁剪运行时 。",
+      "content": "做 Node.js CLI 分发一直有个痛点：vercel/pkg 归档之后，不管是官方 Node SEA 还是 bun build --compile，打包一个很小的脚本起步就是 100~150 MiB，因为它们把整套 V8/JSC 运行时和全部内置库原封不动塞进去了。\n\n所以我用 Rust + JavaScript 写了 Thinpack.js（MIT 开源）：思路反过来——围绕应用裁剪运行时。\n\nGitHub 仓库（自带中文 README）：https://github.com/thinpack-js/thinpack.js\n\n交互式跑分与原理拆解页：https://thinpack.dev/zh\n\nHello World：4.03 MiB（Bun 104.1 MiB / Node SEA 143.7 MiB）\n\ntypescript@5.9.3 (tsc)：9.00 MiB（最新 main 基线已压到 6.53 MiB；Bun 109.63 MiB / Node SEA 149.82 MiB）\n\neslint@10.15.0：6.93 MiB（main 6.39 MiB）\n\nprettier@3.10.1：7.41 MiB（main 6.83 MiB）\n\npi-coding-agent（2,377 个模块、16.5 MB 源码）：12.42 MiB\n\n基于 oxc 的静态分析：自动追踪 ESM/CJS 导入、条件 require、静态 path.join(__dirname, ...) 数据文件读取和全局 API（如 fetch/WebSocket），推导出最小能力闭包。",
+      "paragraphs": [
+        "做 Node.js CLI 分发一直有个痛点：vercel/pkg 归档之后，不管是官方 Node SEA 还是 bun build --compile，打包一个很小的脚本起步就是 100~150 MiB，因为它们把整套 V8/JSC 运行时和全部内置库原封不动塞进去了。",
+        "所以我用 Rust + JavaScript 写了 Thinpack.js（MIT 开源）：思路反过来——围绕应用裁剪运行时。",
+        "GitHub 仓库（自带中文 README）：https://github.com/thinpack-js/thinpack.js",
+        "交互式跑分与原理拆解页：https://thinpack.dev/zh",
+        "Hello World：4.03 MiB（Bun 104.1 MiB / Node SEA 143.7 MiB）",
+        "typescript@5.9.3 (tsc)：9.00 MiB（最新 main 基线已压到 6.53 MiB；Bun 109.63 MiB / Node SEA 149.82 MiB）",
+        "eslint@10.15.0：6.93 MiB（main 6.39 MiB）",
+        "prettier@3.10.1：7.41 MiB（main 6.83 MiB）",
+        "pi-coding-agent（2,377 个模块、16.5 MB 源码）：12.42 MiB",
+        "基于 oxc 的静态分析：自动追踪 ESM/CJS 导入、条件 require、静态 path.join(__dirname, ...) 数据文件读取和全局 API（如 fetch/WebSocket），推导出最小能力闭包。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aca366ae35e312bce21870193",
+        "original": "https://www.v2ex.com/t/1262148#reply0"
+      },
+      "publishedAt": "2026-12-04T05:58:11.000Z",
+      "discoveredAt": "2026-12-04T06:21:18.667Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "模型发布",
+        "论文/研究",
+        "评测/基准",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "开源工程价值：「开源了一个 Rust + QuickJS/V…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aca366ae35e312bce21870193"
+      }
+    },
+    {
+      "id": "a877ddfb6ba6e9643d06026b6",
+      "title": "【独立创造】开源了一个 Rust + QuickJS/V8 的 Node.js 单文件打包器 Thinpack.js：Hello World 4 MiB，tsc 6.5–9 MiB（对比 Bun 110 / Node SEA 150 MiB）",
+      "originalTitle": null,
+      "summary": "做 Node.js CLI 分发一直有个痛点： vercel/pkg 归档之后，不管是官方 Node SEA 还是 bun build --compile ，打包一个很小的脚本起步就是 100~150 MiB，因为它们把整套 V8/JSC 运行时和全部内置库原封不动塞进去了。 所以我用 Rust + JavaScript 写了 Thinpack.js （MIT 开源）：思路反过来—— 围绕应用裁剪运行时 。",
+      "content": "做 Node.js CLI 分发一直有个痛点：vercel/pkg 归档之后，不管是官方 Node SEA 还是 bun build --compile，打包一个很小的脚本起步就是 100~150 MiB，因为它们把整套 V8/JSC 运行时和全部内置库原封不动塞进去了。\n\n所以我用 Rust + JavaScript 写了 Thinpack.js（MIT 开源）：思路反过来——围绕应用裁剪运行时。\n\nGitHub 仓库（自带中文 README）：https://github.com/thinpack-js/thinpack.js\n\n交互式跑分与原理拆解页：https://thinpack.dev/zh\n\nHello World：4.03 MiB（Bun 104.1 MiB / Node SEA 143.7 MiB）\n\ntypescript@5.9.3 (tsc)：9.00 MiB（最新 main 基线已压到 6.53 MiB；Bun 109.63 MiB / Node SEA 149.82 MiB）\n\neslint@10.15.0：6.93 MiB（main 6.39 MiB）\n\nprettier@3.10.1：7.41 MiB（main 6.83 MiB）\n\npi-coding-agent（2,377 个模块、16.5 MB 源码）：12.42 MiB\n\n基于 oxc 的静态分析：自动追踪 ESM/CJS 导入、条件 require、静态 path.join(__dirname, ...) 数据文件读取和全局 API（如 fetch/WebSocket），推导出最小能力闭包。",
+      "paragraphs": [
+        "做 Node.js CLI 分发一直有个痛点：vercel/pkg 归档之后，不管是官方 Node SEA 还是 bun build --compile，打包一个很小的脚本起步就是 100~150 MiB，因为它们把整套 V8/JSC 运行时和全部内置库原封不动塞进去了。",
+        "所以我用 Rust + JavaScript 写了 Thinpack.js（MIT 开源）：思路反过来——围绕应用裁剪运行时。",
+        "GitHub 仓库（自带中文 README）：https://github.com/thinpack-js/thinpack.js",
+        "交互式跑分与原理拆解页：https://thinpack.dev/zh",
+        "Hello World：4.03 MiB（Bun 104.1 MiB / Node SEA 143.7 MiB）",
+        "typescript@5.9.3 (tsc)：9.00 MiB（最新 main 基线已压到 6.53 MiB；Bun 109.63 MiB / Node SEA 149.82 MiB）",
+        "eslint@10.15.0：6.93 MiB（main 6.39 MiB）",
+        "prettier@3.10.1：7.41 MiB（main 6.83 MiB）",
+        "pi-coding-agent（2,377 个模块、16.5 MB 源码）：12.42 MiB",
+        "基于 oxc 的静态分析：自动追踪 ESM/CJS 导入、条件 require、静态 path.join(__dirname, ...) 数据文件读取和全局 API（如 fetch/WebSocket），推导出最小能力闭包。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a877ddfb6ba6e9643d06026b6",
+        "original": "https://www.v2ex.com/t/1262148#reply1"
+      },
+      "publishedAt": "2026-12-04T05:58:11.000Z",
+      "discoveredAt": "2026-12-04T07:51:21.028Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "模型发布",
+        "论文/研究",
+        "评测/基准",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "开源工程价值：「开源了一个 Rust + QuickJS/V…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a877ddfb6ba6e9643d06026b6"
+      }
+    },
+    {
+      "id": "a56d44051f2056bb98eae6c81",
+      "title": "【独立创造】已删除",
+      "originalTitle": "deleted",
+      "summary": "V2EX·独立创造与副业变现一手报道：deleted。国内开发者独立产品创造、AI 工具出海收款与副业变现真实案例分享。（来源：V2EX·独立创造与副业变现）",
+      "content": "V2EX·独立创造与副业变现一手报道：deleted。国内开发者独立产品创造、AI 工具出海收款与副业变现真实案例分享。\n\n搞钱实战参考：拆解「deleted」的产品定位、冷启动获客与商业变现闭环。",
+      "paragraphs": [
+        "V2EX·独立创造与副业变现一手报道：deleted。国内开发者独立产品创造、AI 工具出海收款与副业变现真实案例分享。",
+        "搞钱实战参考：拆解「deleted」的产品定位、冷启动获客与商业变现闭环。"
+      ],
+      "originalContent": "V2EX·独立创造与副业变现一手报道：deleted。国内开发者独立产品创造、AI 工具出海收款与副业变现真实案例分享。\n\n搞钱实战参考：拆解「deleted」的产品定位、冷启动获客与商业变现闭环。",
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a56d44051f2056bb98eae6c81",
+        "original": "https://www.v2ex.com/t/1262147#reply0"
+      },
+      "publishedAt": "2026-12-04T05:57:02.000Z",
+      "discoveredAt": "2026-12-04T06:21:19.679Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「已删除」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a56d44051f2056bb98eae6c81"
       }
     }
   ]
