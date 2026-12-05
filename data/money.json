@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:39:03.938Z",
+  "generatedAt": "2026-12-05T10:25:34.499Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -11,95 +11,33 @@
   },
   "items": [
     {
-      "id": "aec688eaa34ebf313c72b448f",
-      "title": "【独立创造】浏览器中跑塞班，基于 v86 的诺基亚 N8+塞班 3 Belle 模拟器",
+      "id": "ada321304ea9370ab54f33c77",
+      "title": "【独立创造】做了一个免拆机、免采集棒把旧 5K iMac 变身 Mac 外接显示器的工具 BoltDisplay（5K 60Hz + 4:4:4 清晰文字）",
       "originalTitle": null,
-      "summary": "上次做了 S60v5/iOS6/iOS9 的模拟，这次顺手把 N8+塞班 3 也一起做了 网址： https://v64-2ys.pages.dev/ 固件包下载： https://archive.org/details/rm-596-firmware ，下载后手动做成压缩包即可 进入网站，点击 New Virtual Machine -&gt; Symbian -&gt; Belle Refresh，选择压缩包即可创建虚拟机 支持网络访问，gles 应用",
-      "content": "上次做了 S60v5/iOS6/iOS9 的模拟，这次顺手把 N8+塞班 3 也一起做了 网址：https://v64-2ys.pages.dev/ 固件包下载：https://archive.org/details/rm-596-firmware ，下载后手动做成压缩包即可\n\n进入网站，点击 New Virtual Machine -&gt; Symbian -&gt; Belle Refresh，选择压缩包即可创建虚拟机 支持网络访问，gles 应用",
+      "summary": "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target Display Mode。 以前要么割胶拆机改驱动板（毁掉整机且摄像头/音箱废了），要么买 $89.99 的 Luna Display 硬件棒，要么交 Duet 年费订阅。",
+      "content": "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target Display Mode。 以前要么割胶拆机改驱动板（毁掉整机且摄像头/音箱废了），要么买 $89.99 的 Luna Display 硬件棒，要么交 Duet 年费订阅。\n\n我做了一款专注 Mac 到 Mac 雷雳直连 的纯软件工具 BoltDisplay（已通过 Apple Developer ID 签名与公证，支持 Intel + Apple Silicon 通用二进制）：\n\n一根雷雳线直连，零硬件棒： 2017–2020 款 5K iMac 用一根雷雳 3/4/5 线直连即可（2014–2015 款用苹果 TB3→TB2 转接头 + 雷雳 2 线，或千兆网线）；内置 1.5 秒线缆测速器，插错苹果 480Mbps 白色充电线会直接提醒。\n\n原生 5K@60Hz + 4:4:4 清晰文字模式： 写代码时普通 4:2:0 HEVC 压缩容易让深色主题里的红蓝小字发虚，BoltDisplay 额外做了基于 LZ4_RAW 脏矩形的 4:4:4 文字通道。\n\n完整盘活 iMac 扬声器、麦克风与摄像头： 内置 CoreAudio HAL v3 虚拟音频驱动，MacBook 键盘按 F10–F12 可直接调 iMac 扬声器音量；内置 CoreMediaIO 系统扩展，开会可直接调用 iMac 摄像头与麦克风。\n\n纯本地加密，零云账号： 首次 6 位 PIN 完成端到端加密配对（SB-SEC-v1），之后插线 1-RTT 自动重连，所有流媒体不经过任何服务器。\n\n方式一：Homebrew 一键安装（同时装好 Sender + Receiver）\n\n官网：https://boltdisplay.com/?utm_source=v2ex&utm_medium=create&utm_campaign=launch_202612\n\n选线避坑指南：https://boltdisplay.com/guide/cable\n\n适用边界： 仅支持 Mac 到 Mac（发送端需 macOS 14+，接收端需 macOS 11+），不支持 Windows / PS5 / iPad。",
       "paragraphs": [
-        "上次做了 S60v5/iOS6/iOS9 的模拟，这次顺手把 N8+塞班 3 也一起做了 网址：https://v64-2ys.pages.dev/ 固件包下载：https://archive.org/details/rm-596-firmware ，下载后手动做成压缩包即可",
-        "进入网站，点击 New Virtual Machine -&gt; Symbian -&gt; Belle Refresh，选择压缩包即可创建虚拟机 支持网络访问，gles 应用"
+        "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target Display Mode。 以前要么割胶拆机改驱动板（毁掉整机且摄像头/音箱废了），要么买 $89.99 的 Luna Display 硬件棒，要么交 Duet 年费订阅。",
+        "我做了一款专注 Mac 到 Mac 雷雳直连 的纯软件工具 BoltDisplay（已通过 Apple Developer ID 签名与公证，支持 Intel + Apple Silicon 通用二进制）：",
+        "一根雷雳线直连，零硬件棒： 2017–2020 款 5K iMac 用一根雷雳 3/4/5 线直连即可（2014–2015 款用苹果 TB3→TB2 转接头 + 雷雳 2 线，或千兆网线）；内置 1.5 秒线缆测速器，插错苹果 480Mbps 白色充电线会直接提醒。",
+        "原生 5K@60Hz + 4:4:4 清晰文字模式： 写代码时普通 4:2:0 HEVC 压缩容易让深色主题里的红蓝小字发虚，BoltDisplay 额外做了基于 LZ4_RAW 脏矩形的 4:4:4 文字通道。",
+        "完整盘活 iMac 扬声器、麦克风与摄像头： 内置 CoreAudio HAL v3 虚拟音频驱动，MacBook 键盘按 F10–F12 可直接调 iMac 扬声器音量；内置 CoreMediaIO 系统扩展，开会可直接调用 iMac 摄像头与麦克风。",
+        "纯本地加密，零云账号： 首次 6 位 PIN 完成端到端加密配对（SB-SEC-v1），之后插线 1-RTT 自动重连，所有流媒体不经过任何服务器。",
+        "方式一：Homebrew 一键安装（同时装好 Sender + Receiver）",
+        "官网：https://boltdisplay.com/?utm_source=v2ex&utm_medium=create&utm_campaign=launch_202612",
+        "选线避坑指南：https://boltdisplay.com/guide/cable",
+        "适用边界： 仅支持 Mac 到 Mac（发送端需 macOS 14+，接收端需 macOS 11+），不支持 Windows / PS5 / iPad。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aec688eaa34ebf313c72b448f",
-        "original": "https://www.v2ex.com/t/1262334#reply2"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ada321304ea9370ab54f33c77",
+        "original": "https://www.v2ex.com/t/1262405#reply3"
       },
-      "publishedAt": "2026-12-05T01:16:24.000Z",
-      "discoveredAt": "2026-12-05T01:38:40.294Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「浏览器中跑塞班，基于 v86 的诺基亚 N8…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aec688eaa34ebf313c72b448f"
-      }
-    },
-    {
-      "id": "ab6db0faf51aabd2ba6d1ce85",
-      "title": "【独立创造】浏览器中跑塞班，基于 v86 的诺基亚 N8+塞班 3 Belle 模拟器",
-      "originalTitle": null,
-      "summary": "上次做了 S60v5/iOS6/iOS9 的模拟，这次顺手把 N8+塞班 3 也一起做了 网址： https://v64-2ys.pages.dev/ 固件包下载： https://archive.org/details/rm-596-firmware ，下载后手动做成压缩包即可 进入网站，点击 New Virtual Machine -&gt; Symbian -&gt; Belle Refresh，选择压缩包即可创建虚拟机 支持网络访问，gles 应用",
-      "content": "上次做了 S60v5/iOS6/iOS9 的模拟，这次顺手把 N8+塞班 3 也一起做了 网址：https://v64-2ys.pages.dev/ 固件包下载：https://archive.org/details/rm-596-firmware ，下载后手动做成压缩包即可\n\n进入网站，点击 New Virtual Machine -&gt; Symbian -&gt; Belle Refresh，选择压缩包即可创建虚拟机 支持网络访问，gles 应用",
-      "paragraphs": [
-        "上次做了 S60v5/iOS6/iOS9 的模拟，这次顺手把 N8+塞班 3 也一起做了 网址：https://v64-2ys.pages.dev/ 固件包下载：https://archive.org/details/rm-596-firmware ，下载后手动做成压缩包即可",
-        "进入网站，点击 New Virtual Machine -&gt; Symbian -&gt; Belle Refresh，选择压缩包即可创建虚拟机 支持网络访问，gles 应用"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab6db0faf51aabd2ba6d1ce85",
-        "original": "https://www.v2ex.com/t/1262334#reply0"
-      },
-      "publishedAt": "2026-12-05T01:16:24.000Z",
-      "discoveredAt": "2026-12-05T01:21:31.190Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「浏览器中跑塞班，基于 v86 的诺基亚 N8…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab6db0faf51aabd2ba6d1ce85"
-      }
-    },
-    {
-      "id": "a1e8908385aca0897c5c3b454",
-      "title": "【独立创造】b 站空降助手没有了 有没有可以替代的产品呢",
-      "originalTitle": null,
-      "summary": "V2EX·独立创造与副业变现一手报道：b 站空降助手没有了 有没有可以替代的产品呢。国内开发者独立产品创造、AI 工具出海收款与副业变现真实案例分享。",
-      "content": "V2EX·独立创造与副业变现一手报道：b 站空降助手没有了 有没有可以替代的产品呢。国内开发者独立产品创造、AI 工具出海收款与副业变现真实案例分享。\n\n搞钱实战参考：拆解「b 站空降助手没有了 有没有可以替代的产品呢」的产品定位、冷启动获客与商业变现闭环。",
-      "paragraphs": [
-        "V2EX·独立创造与副业变现一手报道：b 站空降助手没有了 有没有可以替代的产品呢。国内开发者独立产品创造、AI 工具出海收款与副业变现真实案例分享。",
-        "搞钱实战参考：拆解「b 站空降助手没有了 有没有可以替代的产品呢」的产品定位、冷启动获客与商业变现闭环。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1e8908385aca0897c5c3b454",
-        "original": "https://www.v2ex.com/t/1262333#reply0"
-      },
-      "publishedAt": "2026-12-05T01:13:39.000Z",
-      "discoveredAt": "2026-12-05T01:21:32.189Z",
+      "publishedAt": "2026-12-05T07:58:58.000Z",
+      "discoveredAt": "2026-12-05T09:51:09.378Z",
       "category": "money",
       "tags": [
         "搞钱变现",
@@ -109,325 +47,169 @@
       ],
       "score": 95,
       "selected": true,
-      "reason": "搞钱实战参考：拆解「b 站空降助手没有了 有没有可以替代的产品呢」的产品定位、冷启动获客与商业变现闭环。",
+      "reason": "V2EX精选研判：聚焦「做了一个免拆机、免采集棒把旧 5K iMac…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1e8908385aca0897c5c3b454"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ada321304ea9370ab54f33c77"
       }
     },
     {
-      "id": "ab1300514be890cf981847875",
-      "title": "【独立变现】Show HN：通过 WebGPU 在浏览器中运行的 AI 工具，无需上传",
-      "originalTitle": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "summary": "嗨，HN。我在海上商船上工作，一直面临着船上互联网速度慢的问题，在那一刻，我想到了一个想法，那就是创建一个可以在船上使用的工具，这将帮助我更快地完成工作。对于这个工具，我不需要昂贵的服务器，一切都可以在我的浏览器中运行。有 50 种免费的照片、视频、音频和 PDF 工具。一些示例：背景去除、字幕（来源：Show HN·独立开发者变现榜）",
-      "content": "嗨，HN。我在海上商船上工作，一直面临着船上互联网速度慢的问题，在那一刻，我想到了一个想法，那就是创建一个可以在船上使用的工具，这将帮助我更快地完成工作。对于这个工具，我不需要昂贵的服务器，一切都可以在我的浏览器中运行。有 50 种免费的照片、视频、音频和 PDF 工具。一些示例：背景去除、字幕\n\n文件不会上传，所有内容都保留在您的设备上，模型下载一次，然后即可离线工作。它在 GPU/CPU 上运行，您不需要帐户。\n\n创建这 50 个工具是为了帮助我完成自己的工作并加快工作速度，但最终它成为了一个可以帮助许多其他人的产品。\n\n该网站可以在任何操作系统和手机上运行，​​但有一个缺点，即并非所有工具都可以在手机上运行，​​因为所有工具都在您打开该网站的设备的硬件上运行：手机、笔记本电脑或平板电脑。",
-      "paragraphs": [
-        "嗨，HN。我在海上商船上工作，一直面临着船上互联网速度慢的问题，在那一刻，我想到了一个想法，那就是创建一个可以在船上使用的工具，这将帮助我更快地完成工作。对于这个工具，我不需要昂贵的服务器，一切都可以在我的浏览器中运行。有 50 种免费的照片、视频、音频和 PDF 工具。一些示例：背景去除、字幕",
-        "文件不会上传，所有内容都保留在您的设备上，模型下载一次，然后即可离线工作。它在 GPU/CPU 上运行，您不需要帐户。",
-        "创建这 50 个工具是为了帮助我完成自己的工作并加快工作速度，但最终它成为了一个可以帮助许多其他人的产品。",
-        "该网站可以在任何操作系统和手机上运行，​​但有一个缺点，即并非所有工具都可以在手机上运行，​​因为所有工具都在您打开该网站的设备的硬件上运行：手机、笔记本电脑或平板电脑。"
-      ],
-      "originalContent": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, converter.\n\nFiles are not uploaded, everything stays on your device, the model downloads once and then it works offline. It runs on the GPU/CPU and you dont need account.\n\nThis 50 tools were created to help me with my own work and to make it faster, but in the end it became a product that can help many other people too.\n\nThe site works on any operating system and on phones, but there is one minus that on phones not all tools work, because everything runs on the hardware of the device where you open the site: a phone, a laptop or a tablet.\n\nThe code is not open souce.\n\nI am not an IT guy and not a hacker. I built this site for my own needs with the help of AI and I belive this site will help many other people too.",
-      "source": {
-        "name": "Show HN·独立变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab1300514be890cf981847875",
-        "original": "https://offlaneai.com/"
-      },
-      "publishedAt": "2026-12-04T20:58:12.000Z",
-      "discoveredAt": "2026-12-05T00:51:17.407Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "语音",
-        "部署/工程",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：通过 WebGPU 在浏览器…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab1300514be890cf981847875"
-      }
-    },
-    {
-      "id": "a6b3b83c2f1cb823167292a83",
-      "title": "【独立变现】Show HN：塑料盘力链模拟器",
-      "originalTitle": "Show HN: Plastic disk force chain simulator",
-      "summary": "我观看了 Steve Mold 的一段视频，介绍如何使用偏振滤光片可视化塑料盘中的应力，并决定与 Codex 和 Gemini 合作创建一个展示该过程的 Web 应用程序。（来源：Show HN·独立开发者变现榜）",
-      "content": "我观看了 Steve Mold 的一段视频，介绍如何使用偏振滤光片可视化塑料盘中的应力，并决定与 Codex 和 Gemini 合作创建一个展示该过程的 Web 应用程序。\n\n您可以添加圆盘或增加压力，然后查看力如何通过堆重新分配。",
-      "paragraphs": [
-        "我观看了 Steve Mold 的一段视频，介绍如何使用偏振滤光片可视化塑料盘中的应力，并决定与 Codex 和 Gemini 合作创建一个展示该过程的 Web 应用程序。",
-        "您可以添加圆盘或增加压力，然后查看力如何通过堆重新分配。"
-      ],
-      "originalContent": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.\n\nYou can add disks or increase pressure and see how the force redistibutes itself through the pile.",
-      "source": {
-        "name": "Show HN·独立变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6b3b83c2f1cb823167292a83",
-        "original": "https://forcechains.jkool.dev/"
-      },
-      "publishedAt": "2026-12-04T19:15:57.000Z",
-      "discoveredAt": "2026-12-05T00:51:18.586Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：塑料盘力链模拟器」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6b3b83c2f1cb823167292a83"
-      }
-    },
-    {
-      "id": "af65221c92fa485ed3ae0e4a4",
-      "title": "【商业财报】政府关闭威胁可能会破坏假期旅行",
-      "originalTitle": "Government shutdown threat could derail holiday travel",
-      "summary": "国会只有一周的时间为政府提供资金，否则将面临政府关门的风险，而旅游业则警告称，资金短缺可能会破坏今年的稳定收官。（来源：CNBC·商业巨头与财报）",
-      "content": "国会只有一周的时间为政府提供资金，否则将面临政府关门的风险，而旅游业则警告称，资金短缺可能会破坏今年的稳定收官。\n\n代表旅游业所有组成部分的非营利组织美国旅游协会主席兼首席执行官杰夫·弗里曼表示：“我们甚至再次进行这样的对话，这是令人无法接受的。数以百万计的美国人在这个假期旅行，与最重要的人在一起，他们最不需要的就是华盛顿让这些计划面临风险。”\n\n他补充说：“在过去的停摆中，运输安全管理局官员和空中交通管制员拿不到工资，旅客在安检队伍中等待长达五个小时，全国各地的航班延误和取消——每周给旅游经济造成 10 亿美元的损失。”\n\n根据 Morning Consult 代表美国酒店及住宿协会 (AHLA) 进行的一项新调查，超过一半有假期旅行计划的美国人（52%）表示，如果政府关门，他们将改变或取消这些计划。这项民意调查于 11 月 20 日至 22 日期间对 2,203 名成年人进行，误差幅度为正负 2 个百分点。",
-      "paragraphs": [
-        "国会只有一周的时间为政府提供资金，否则将面临政府关门的风险，而旅游业则警告称，资金短缺可能会破坏今年的稳定收官。",
-        "代表旅游业所有组成部分的非营利组织美国旅游协会主席兼首席执行官杰夫·弗里曼表示：“我们甚至再次进行这样的对话，这是令人无法接受的。数以百万计的美国人在这个假期旅行，与最重要的人在一起，他们最不需要的就是华盛顿让这些计划面临风险。”",
-        "他补充说：“在过去的停摆中，运输安全管理局官员和空中交通管制员拿不到工资，旅客在安检队伍中等待长达五个小时，全国各地的航班延误和取消——每周给旅游经济造成 10 亿美元的损失。”",
-        "根据 Morning Consult 代表美国酒店及住宿协会 (AHLA) 进行的一项新调查，超过一半有假期旅行计划的美国人（52%）表示，如果政府关门，他们将改变或取消这些计划。这项民意调查于 11 月 20 日至 22 日期间对 2,203 名成年人进行，误差幅度为正负 2 个百分点。"
-      ],
-      "originalContent": "Congress has just a week to fund the government or risk a shutdown, and the travel industry is warning a funding lapse could derail what otherwise is shaping up to be a solid end to the year.\n\n\"It is unacceptable that we're even having this conversation again. Millions of Americans are traveling this holiday season to be with the people who matter most, and the last thing they need is Washington putting those plans at risk,\" said Geoff Freeman, president and CEO of the U.S. Travel Association, a nonprofit organization representing all components of the travel industry.\n\n\"In past shutdowns, TSA officers and air traffic controllers went unpaid, travelers waited up to five hours in security lines and flights were delayed and canceled across the country — costing the travel economy $1 billion a week,\" he added.\n\nMore than half of Americans with holiday travel plans, 52%, said they would change or cancel those plans if the government shuts down, according to a new survey by Morning Consult on behalf of the American Hotel & Lodging Association, or AHLA. The poll of 2,203 adults, conducted between Nov. 20 and Nov 22, had a margin of error of plus or minus 2 percentage points.\n\nSixty-four percent of Americans surveyed say they're concerned about long lines, flight delays and cancellations, and 56% report a government shutdown would make them less willing to travel over the holidays.\n\nFederal funding is set to expire on Dec. 11.\n\n\"The threat of another government shutdown creates economic uncertainty and puts critical services at risk for millions of Americans during the height of the holiday travel season,\" Rosanna Maietta, AHLA's president and CEO, told CNBC. \"Congress needs to act and avoid a shutdown. The traveling public and the millions of Americans whose livelihoods depend on a strong travel and hospitality industry cannot afford another disruption.\"\n\nLast year, the government's historic 43-day shutdown caused 9,000 flight delays and cancellations, significantly affecting 6 million travelers and far more deliveries, according to U.S. Travel, which sent a letter in August imploring Senate leaders John Thune, R-S.D., and Chuck Schumer, D-N.Y., to work together to ensure a funding bill passes.\n\nTravel companies also want to avoid a repeat of the first-quarter partial shutdown, when elevated absences of Transportation Security Administration officers pressured travel demand, as well as government travel. TSA workers went without pay for weeks during that partial funding lapse from Feb. 14 through April 30.\n\nMarriott reported its government transient revenue per available room — which measures the average room revenue a hotel gets specifically from individual government travelers — declined 12% to 13% in January and February.",
-      "source": {
-        "name": "CNBC·商业巨头与财报"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af65221c92fa485ed3ae0e4a4",
-        "original": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html"
-      },
-      "publishedAt": "2026-12-04T18:37:32.000Z",
-      "discoveredAt": "2026-12-04T18:51:15.033Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "巨头财报",
-        "行业动态",
-        "政策/监管",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "基本面研判：从「政府关闭威胁可能会破坏假期旅行」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af65221c92fa485ed3ae0e4a4"
-      }
-    },
-    {
-      "id": "a030781f94b3205cdacaca83c",
-      "title": "【虎嗅商业】美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里",
+      "id": "a64966c8863f4347bff014255",
+      "title": "【独立创造】做了一个免拆机、免采集棒把旧 5K iMac 变身 Mac 外接显示器的工具 BoltDisplay（5K 60Hz + 4:4:4 清晰文字）",
       "originalTitle": null,
-      "summary": "本文来自微信公众号： 爱中 谭 ，作者：爱中谭，原文标题：《美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里》 12月3日，Cloudflare首席执行官马修·普林斯在X上说，别忽视这件事，也别低估它。同一天，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文八家联署，呼吁尽快迁到后量子密码标准。此前一天，美国国家安全局的公告已经发出，要求国家安全系统的运营方立即加速。 威胁叙事已经很多。",
-      "content": "本文来自微信公众号： 爱中 谭 ，作者：爱中谭，原文标题：《美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里》\n\n12月3日，Cloudflare首席执行官马修·普林斯在X上说，别忽视这件事，也别低估它。同一天，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文八家联署，呼吁尽快迁到后量子密码标准。此前一天，美国国家安全局的公告已经发出，要求国家安全系统的运营方立即加速。\n\n威胁叙事已经很多。过去一周，中文平台上的报道多在讲同一件事：AI让破译密码的时间表提前了，换锁不能再等。这些稿子讲的是谁在推动迁移，没有讲成本记在谁的账上。\n\n还有一本账没人算：换锁的钱从哪来，记在谁的预算表上，什么时候付。\n\n美国行政管理和预算局2024年7月给过一个数：联邦民事优先系统在2025到2035年完成迁移，大约需要71亿美元，按2024年美元计。这笔钱分五类支出，其中换硬件这一项最容易被低估。而硬件换不换，取决于2026年的采购单怎么写。\n\n国家安全局12月1日的公告，多数报道只引了“立即加速”四个字。\n\n真正的成本埋在另一段：固件签名和硬件信任根里的密码算法，在设备的整个使用周期里可能难以更新，甚至无法更新。采购阶段如果没有把抗量子要求写进合同，最后可能只能整机更换。\n\n固件签名，是设备启动时核验“这段代码是不是官方发的”那一步。硬件信任根，是焊在主板或安全芯片里、用来存放密钥和做校验的那一小块。它们的特点是，算法跟着硬件走，软件升级改不动。\n\n一台路由器、一台工业控制器、一台医疗影像设备，服役十年很常见。今天买的设备里如果写死了只认RSA或某条椭圆曲线，到2030年弃用期限，它不会自己变聪明。\n\n医疗影像和工业控制这两类设备最典型。影像设备连着医院网络，控制设备连着产线，两者的更换都涉及停机审批，不是买来插上就能用。越靠近硬件、越靠近现场，迁移越晚，这是设备迁移的共同规律。",
+      "summary": "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target Display Mode。 以前要么割胶拆机改驱动板（毁掉整机且摄像头/音箱废了），要么买 $89.99 的 Luna Display 硬件棒，要么交 Duet 年费订阅。",
+      "content": "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target Display Mode。 以前要么割胶拆机改驱动板（毁掉整机且摄像头/音箱废了），要么买 $89.99 的 Luna Display 硬件棒，要么交 Duet 年费订阅。\n\n我做了一款专注 Mac 到 Mac 雷雳直连 的纯软件工具 BoltDisplay（已通过 Apple Developer ID 签名与公证，支持 Intel + Apple Silicon 通用二进制）：\n\n一根雷雳线直连，零硬件棒： 2017–2020 款 5K iMac 用一根雷雳 3/4/5 线直连即可（2014–2015 款用苹果 TB3→TB2 转接头 + 雷雳 2 线，或千兆网线）；内置 1.5 秒线缆测速器，插错苹果 480Mbps 白色充电线会直接提醒。\n\n原生 5K@60Hz + 4:4:4 清晰文字模式： 写代码时普通 4:2:0 HEVC 压缩容易让深色主题里的红蓝小字发虚，BoltDisplay 额外做了基于 LZ4_RAW 脏矩形的 4:4:4 文字通道。\n\n完整盘活 iMac 扬声器、麦克风与摄像头： 内置 CoreAudio HAL v3 虚拟音频驱动，MacBook 键盘按 F10–F12 可直接调 iMac 扬声器音量；内置 CoreMediaIO 系统扩展，开会可直接调用 iMac 摄像头与麦克风。\n\n纯本地加密，零云账号： 首次 6 位 PIN 完成端到端加密配对（SB-SEC-v1），之后插线 1-RTT 自动重连，所有流媒体不经过任何服务器。\n\n方式一：Homebrew 一键安装（同时装好 Sender + Receiver）\n\n官网：https://boltdisplay.com/?utm_source=v2ex&utm_medium=create&utm_campaign=launch_202612\n\n选线避坑指南：https://boltdisplay.com/guide/cable\n\n适用边界： 仅支持 Mac 到 Mac（发送端需 macOS 14+，接收端需 macOS 11+），不支持 Windows / PS5 / iPad。",
       "paragraphs": [
-        "本文来自微信公众号： 爱中 谭 ，作者：爱中谭，原文标题：《美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里》",
-        "12月3日，Cloudflare首席执行官马修·普林斯在X上说，别忽视这件事，也别低估它。同一天，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文八家联署，呼吁尽快迁到后量子密码标准。此前一天，美国国家安全局的公告已经发出，要求国家安全系统的运营方立即加速。",
-        "威胁叙事已经很多。过去一周，中文平台上的报道多在讲同一件事：AI让破译密码的时间表提前了，换锁不能再等。这些稿子讲的是谁在推动迁移，没有讲成本记在谁的账上。",
-        "还有一本账没人算：换锁的钱从哪来，记在谁的预算表上，什么时候付。",
-        "美国行政管理和预算局2024年7月给过一个数：联邦民事优先系统在2025到2035年完成迁移，大约需要71亿美元，按2024年美元计。这笔钱分五类支出，其中换硬件这一项最容易被低估。而硬件换不换，取决于2026年的采购单怎么写。",
-        "国家安全局12月1日的公告，多数报道只引了“立即加速”四个字。",
-        "真正的成本埋在另一段：固件签名和硬件信任根里的密码算法，在设备的整个使用周期里可能难以更新，甚至无法更新。采购阶段如果没有把抗量子要求写进合同，最后可能只能整机更换。",
-        "固件签名，是设备启动时核验“这段代码是不是官方发的”那一步。硬件信任根，是焊在主板或安全芯片里、用来存放密钥和做校验的那一小块。它们的特点是，算法跟着硬件走，软件升级改不动。",
-        "一台路由器、一台工业控制器、一台医疗影像设备，服役十年很常见。今天买的设备里如果写死了只认RSA或某条椭圆曲线，到2030年弃用期限，它不会自己变聪明。",
-        "医疗影像和工业控制这两类设备最典型。影像设备连着医院网络，控制设备连着产线，两者的更换都涉及停机审批，不是买来插上就能用。越靠近硬件、越靠近现场，迁移越晚，这是设备迁移的共同规律。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a030781f94b3205cdacaca83c",
-        "original": "https://www.huxiu.com/article/4911093.html?f=rss"
-      },
-      "publishedAt": "2026-12-04T18:32:02.000Z",
-      "discoveredAt": "2026-12-04T18:51:13.816Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势",
-        "安全/对齐"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「美国联邦民事系统换密码：71 亿美元，真正的…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a030781f94b3205cdacaca83c"
-      }
-    },
-    {
-      "id": "a777cea744711272986af92fb",
-      "title": "[macOS] Mac mini、PVE 和 Windows 三台主机，大家是怎么分配日常任务的？",
-      "originalTitle": "[macOS] Mac mini、PVE 和 Windows 三台主机，大家是怎么分配日常任务的？",
-      "summary": "前几天发帖讨论了 Mac mini M4 16G 长期运行 Docker 和 AI Agent 遇到的卡顿问题，不少 V 友建议把主力机和服务器分开。 这两天重新整理了一下家里的三台主机，目前的分工思路是： Mac mini M4 日常办公及 AI Agent Surge 和 macOS 专属自动化 作为远程运维入口 PVE 主机 软路由及网络相关服务 Linux 虚拟机和容器 需要长期运行的基础服务 Windows 主机 WSL2 环...",
-      "content": "前几天发帖讨论了 Mac mini M4 16G 长期运行 Docker 和 AI Agent 遇到的卡顿问题，不少 V 友建议把主力机和服务器分开。 这两天重新整理了一下家里的三台主机，目前的分工思路是： Mac mini M4 日常办公及 AI Agent Surge 和 macOS 专属自动化 作为远程运维入口 PVE 主机 软路由及网络相关服务 Linux 虚拟机和容器 需要长期运行的基础服务 Windows 主机 WSL2 环...",
-      "paragraphs": [
-        "前几天发帖讨论了 Mac mini M4 16G 长期运行 Docker 和 AI Agent 遇到的卡顿问题，不少 V 友建议把主力机和服务器分开。 这两天重新整理了一下家里的三台主机，目前的分工思路是： Mac mini M4 日常办公及 AI Agent Surge 和 macOS 专属自动化 作为远程运维入口 PVE 主机 软路由及网络相关服务 Linux 虚拟机和容器 需要长期运行的基础服务 Windows 主机 WSL2 环..."
+        "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target Display Mode。 以前要么割胶拆机改驱动板（毁掉整机且摄像头/音箱废了），要么买 $89.99 的 Luna Display 硬件棒，要么交 Duet 年费订阅。",
+        "我做了一款专注 Mac 到 Mac 雷雳直连 的纯软件工具 BoltDisplay（已通过 Apple Developer ID 签名与公证，支持 Intel + Apple Silicon 通用二进制）：",
+        "一根雷雳线直连，零硬件棒： 2017–2020 款 5K iMac 用一根雷雳 3/4/5 线直连即可（2014–2015 款用苹果 TB3→TB2 转接头 + 雷雳 2 线，或千兆网线）；内置 1.5 秒线缆测速器，插错苹果 480Mbps 白色充电线会直接提醒。",
+        "原生 5K@60Hz + 4:4:4 清晰文字模式： 写代码时普通 4:2:0 HEVC 压缩容易让深色主题里的红蓝小字发虚，BoltDisplay 额外做了基于 LZ4_RAW 脏矩形的 4:4:4 文字通道。",
+        "完整盘活 iMac 扬声器、麦克风与摄像头： 内置 CoreAudio HAL v3 虚拟音频驱动，MacBook 键盘按 F10–F12 可直接调 iMac 扬声器音量；内置 CoreMediaIO 系统扩展，开会可直接调用 iMac 摄像头与麦克风。",
+        "纯本地加密，零云账号： 首次 6 位 PIN 完成端到端加密配对（SB-SEC-v1），之后插线 1-RTT 自动重连，所有流媒体不经过任何服务器。",
+        "方式一：Homebrew 一键安装（同时装好 Sender + Receiver）",
+        "官网：https://boltdisplay.com/?utm_source=v2ex&utm_medium=create&utm_campaign=launch_202612",
+        "选线避坑指南：https://boltdisplay.com/guide/cable",
+        "适用边界： 仅支持 Mac 到 Mac（发送端需 macOS 14+，接收端需 macOS 11+），不支持 Windows / PS5 / iPad。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a777cea744711272986af92fb",
-        "original": "https://www.v2ex.com/t/1262323#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a64966c8863f4347bff014255",
+        "original": "https://www.v2ex.com/t/1262405#reply4"
       },
-      "publishedAt": "2026-12-04T18:02:53.000Z",
-      "discoveredAt": "2026-12-04T18:53:46.692Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.3,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a777cea744711272986af92fb"
-      }
-    },
-    {
-      "id": "a753a4162ed744dbd850c5868",
-      "title": "[教育] 单张 5090 测本地模型：高考数学样卷满分，40 道奥赛能答对多少？",
-      "originalTitle": "[教育] 单张 5090 测本地模型：高考数学样卷满分，40 道奥赛能答对多少？",
-      "summary": "Qwen4 在我们抽出的高考数学样卷上拿了 100/100。换成 40 道奥赛校准题，同题复测是 Qwen4 33 道、Inkling 2 Mini 28 道、Qwen3.8 + MTP 26 道。 更早的时候我们还拿 200 道求解和 20 道证明测了 14 套配置。Gemma 4 在原始求解卷上 150/200，Inkling 138/200。证明步骤分的顺序变了，Inkling 66/80，Gemma 4 53/80。Qwen4 ...",
-      "content": "Qwen4 在我们抽出的高考数学样卷上拿了 100/100。换成 40 道奥赛校准题，同题复测是 Qwen4 33 道、Inkling 2 Mini 28 道、Qwen3.8 + MTP 26 道。 更早的时候我们还拿 200 道求解和 20 道证明测了 14 套配置。Gemma 4 在原始求解卷上 150/200，Inkling 138/200。证明步骤分的顺序变了，Inkling 66/80，Gemma 4 53/80。Qwen4 ...",
-      "paragraphs": [
-        "Qwen4 在我们抽出的高考数学样卷上拿了 100/100。换成 40 道奥赛校准题，同题复测是 Qwen4 33 道、Inkling 2 Mini 28 道、Qwen3.8 + MTP 26 道。 更早的时候我们还拿 200 道求解和 20 道证明测了 14 套配置。Gemma 4 在原始求解卷上 150/200，Inkling 138/200。证明步骤分的顺序变了，Inkling 66/80，Gemma 4 53/80。Qwen4 ..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a753a4162ed744dbd850c5868",
-        "original": "https://www.v2ex.com/t/1262322#reply0"
-      },
-      "publishedAt": "2026-12-04T17:58:16.000Z",
-      "discoveredAt": "2026-12-04T18:53:46.894Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.1,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a753a4162ed744dbd850c5868"
-      }
-    },
-    {
-      "id": "a337aaf37b283a8bde4b6a570",
-      "title": "【独立变现】Show HN：我的小型 VHS 数字化项目变成了家庭档案",
-      "originalTitle": "Show HN: My little VHS digitization project that turned into a family archive",
-      "summary": "我是菲利普，大多数片段中的那个孩子。我家的 19 盘摄像机录像带涵盖 1997 年至 2007 年：麦迪逊、尤金，以及夏威夷、阿拉斯加、达沃斯和莫斯科之旅。大部分内容都是用俄语讲述的，其中一些是直接讲给我在莫斯科的祖父母听的。在我上学的第一天，我爸爸用俄语问我是否有点害怕。我告诉他不。（来源：Show HN·独立开发者变现榜）",
-      "content": "我是菲利普，大多数片段中的那个孩子。我家的 19 盘摄像机录像带涵盖 1997 年至 2007 年：麦迪逊、尤金，以及夏威夷、阿拉斯加、达沃斯和莫斯科之旅。大部分内容都是用俄语讲述的，其中一些是直接讲给我在莫斯科的祖父母听的。在我上学的第一天，我爸爸用俄语问我是否有点害怕。我告诉他不。\n\n这些磁带在阁楼里放了十年。去年，我启动了一个项目，将所有这些内容数字化，结果是 36 个片段：31 小时的镜头，没有标签，也没有日期。我不想坐下来经历这一切，而且我不知道从哪里开始。\n\n所以我开始编写一个脚本，将每盘磁带分成多个场景。它不断增长。它学会了读取摄像机在照片一角刻下的日期、区分声音、跟踪面孔、找出谁的家人、在地图上放置标志以及保持俄语和英语的正确性。到最后，它不再是一个分裂者，而是一个档案管理员：我可以询问任何磁带上的内容、事件发生的时间、我们在哪里以及谁在说话。\n\n我称之为 TapeSplit。这是它对一盒磁带的作用。",
-      "paragraphs": [
-        "我是菲利普，大多数片段中的那个孩子。我家的 19 盘摄像机录像带涵盖 1997 年至 2007 年：麦迪逊、尤金，以及夏威夷、阿拉斯加、达沃斯和莫斯科之旅。大部分内容都是用俄语讲述的，其中一些是直接讲给我在莫斯科的祖父母听的。在我上学的第一天，我爸爸用俄语问我是否有点害怕。我告诉他不。",
-        "这些磁带在阁楼里放了十年。去年，我启动了一个项目，将所有这些内容数字化，结果是 36 个片段：31 小时的镜头，没有标签，也没有日期。我不想坐下来经历这一切，而且我不知道从哪里开始。",
-        "所以我开始编写一个脚本，将每盘磁带分成多个场景。它不断增长。它学会了读取摄像机在照片一角刻下的日期、区分声音、跟踪面孔、找出谁的家人、在地图上放置标志以及保持俄语和英语的正确性。到最后，它不再是一个分裂者，而是一个档案管理员：我可以询问任何磁带上的内容、事件发生的时间、我们在哪里以及谁在说话。",
-        "我称之为 TapeSplit。这是它对一盒磁带的作用。"
-      ],
-      "originalContent": "I'm Phillip, the kid in most of these clips. My family's nineteen camcorder tapes cover 1997 to 2007: Madison, then Eugene, and trips to Hawaiʻi, Alaska, Davos and Moscow. Much of it is narrated in Russian, some of it straight to my grandparents in Moscow. On my first day of school, my dad asks me, in Russian, if I'm a little scared. I tell him no.\n\nFor a decade those tapes sat in the attic. Last year I started a project to digitize all of them, and what came back was 36 clips: thirty-one hours of footage with no labels and no dates. I didn't want to sit through all of it, and I didn't know where to start.\n\nSo I started writing a script to split each tape into scenes. It kept growing. It learned to read the date a camcorder burns into the corner of the picture, to tell voices apart, to follow faces, to work out who's family, to put signs on a map and to keep Russian and English straight. By the end it was less a splitter than an archivist: something I can ask what's on any tape, when it happened, where we were and who was talking.\n\nI called it tapesplit. Here's what it does with a box of tapes.\n\nHere's Tape 16. It came back from the digitizer as tape-18.mp4: two hours and four minutes, no label. tapesplit found 43 moments on it, from a trip to Hawaiʻi, a weekend on the Oregon coast and a spring at home, and skipped the blank tape in between.\n\nMove across the filmstrip to skim the tape. Click any moment to see everything it found.\n\nMove across the filmstrip to skim the tape. Click any moment for everything tapesplit found.\n\nThe short version: it watches every tape four times. First on my Mac, for scene cuts, transcripts, voices, text in the frame and faces. Then, if I let it, a video model in the cloud watches each tape in chunks. Then it reconciles all of that into claims that keep their evidence. Last, it asks me only about what it isn't sure of.\n\nThe long version is easier to show than tell, so here's one morning from Tape 18, my first day of first grade, taken apart.\n\nTape 18 came back from the digitizer as tape-20.mp4: two hours and no label. An hour in is a Wednesday in September 2005, my first day of first grade. Here's how tapesplit worked out when it was, where, who's talking, what they're saying and who's family. Most of the talking is in Russian, so the English comes first here, with the Russian as it was said in small type.",
-      "source": {
-        "name": "Show HN·独立变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a337aaf37b283a8bde4b6a570",
-        "original": "https://tapesplit.org"
-      },
-      "publishedAt": "2026-12-04T17:01:04.000Z",
-      "discoveredAt": "2026-12-05T00:51:21.751Z",
+      "publishedAt": "2026-12-05T07:58:58.000Z",
+      "discoveredAt": "2026-12-05T10:21:18.916Z",
       "category": "money",
       "tags": [
         "搞钱变现",
-        "产品更新",
+        "教程/实践",
         "编码",
-        "教程/实践"
+        "产品更新"
       ],
-      "score": 98,
+      "score": 95,
       "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：我的小型 VHS 数字化项目…」的产品定位、冷启动获客与商业变现闭环。",
+      "reason": "V2EX精选研判：聚焦「做了一个免拆机、免采集棒把旧 5K iMac…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a337aaf37b283a8bde4b6a570"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a64966c8863f4347bff014255"
       }
     },
     {
-      "id": "a1f308988a953f49bc414da07",
-      "title": "[Claude] 估计新模型要来了.",
-      "originalTitle": "[Claude] 估计新模型要来了.",
-      "summary": "这次是杀的片甲不留.在各种组织的号都覆灭了,杀的中转站都涨价了...还好有本地部署的 ds 撑着.早知道就该参加 google 的活动了...",
-      "content": "这次是杀的片甲不留.在各种组织的号都覆灭了,杀的中转站都涨价了...还好有本地部署的 ds 撑着.早知道就该参加 google 的活动了...",
+      "id": "abd141993f2aa8ccdb3348ac7",
+      "title": "【独立创造】做了一个免拆机、免采集棒把旧 5K iMac 变身 Mac 外接显示器的工具 BoltDisplay（5K 60Hz + 4:4:4 清晰文字）",
+      "originalTitle": null,
+      "summary": "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target Display Mode。 以前要么割胶拆机改驱动板（毁掉整机且摄像头/音箱废了），要么买 $89.99 的 Luna Display 硬件棒，要么交 Duet 年费订阅。",
+      "content": "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target Display Mode。 以前要么割胶拆机改驱动板（毁掉整机且摄像头/音箱废了），要么买 $89.99 的 Luna Display 硬件棒，要么交 Duet 年费订阅。\n\n我做了一款专注 Mac 到 Mac 雷雳直连 的纯软件工具 BoltDisplay（已通过 Apple Developer ID 签名与公证，支持 Intel + Apple Silicon 通用二进制）：\n\n一根雷雳线直连，零硬件棒： 2017–2020 款 5K iMac 用一根雷雳 3/4/5 线直连即可（2014–2015 款用苹果 TB3→TB2 转接头 + 雷雳 2 线，或千兆网线）；内置 1.5 秒线缆测速器，插错苹果 480Mbps 白色充电线会直接提醒。\n\n原生 5K@60Hz + 4:4:4 清晰文字模式： 写代码时普通 4:2:0 HEVC 压缩容易让深色主题里的红蓝小字发虚，BoltDisplay 额外做了基于 LZ4_RAW 脏矩形的 4:4:4 文字通道。\n\n完整盘活 iMac 扬声器、麦克风与摄像头： 内置 CoreAudio HAL v3 虚拟音频驱动，MacBook 键盘按 F10–F12 可直接调 iMac 扬声器音量；内置 CoreMediaIO 系统扩展，开会可直接调用 iMac 摄像头与麦克风。\n\n纯本地加密，零云账号： 首次 6 位 PIN 完成端到端加密配对（SB-SEC-v1），之后插线 1-RTT 自动重连，所有流媒体不经过任何服务器。\n\n方式一：Homebrew 一键安装（同时装好 Sender + Receiver）\n\n官网：https://boltdisplay.com/?utm_source=v2ex&utm_medium=create&utm_campaign=launch_202612\n\n选线避坑指南：https://boltdisplay.com/guide/cable\n\n适用边界： 仅支持 Mac 到 Mac（发送端需 macOS 14+，接收端需 macOS 11+），不支持 Windows / PS5 / iPad。",
       "paragraphs": [
-        "这次是杀的片甲不留.在各种组织的号都覆灭了,杀的中转站都涨价了...还好有本地部署的 ds 撑着.早知道就该参加 google 的活动了..."
+        "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target Display Mode。 以前要么割胶拆机改驱动板（毁掉整机且摄像头/音箱废了），要么买 $89.99 的 Luna Display 硬件棒，要么交 Duet 年费订阅。",
+        "我做了一款专注 Mac 到 Mac 雷雳直连 的纯软件工具 BoltDisplay（已通过 Apple Developer ID 签名与公证，支持 Intel + Apple Silicon 通用二进制）：",
+        "一根雷雳线直连，零硬件棒： 2017–2020 款 5K iMac 用一根雷雳 3/4/5 线直连即可（2014–2015 款用苹果 TB3→TB2 转接头 + 雷雳 2 线，或千兆网线）；内置 1.5 秒线缆测速器，插错苹果 480Mbps 白色充电线会直接提醒。",
+        "原生 5K@60Hz + 4:4:4 清晰文字模式： 写代码时普通 4:2:0 HEVC 压缩容易让深色主题里的红蓝小字发虚，BoltDisplay 额外做了基于 LZ4_RAW 脏矩形的 4:4:4 文字通道。",
+        "完整盘活 iMac 扬声器、麦克风与摄像头： 内置 CoreAudio HAL v3 虚拟音频驱动，MacBook 键盘按 F10–F12 可直接调 iMac 扬声器音量；内置 CoreMediaIO 系统扩展，开会可直接调用 iMac 摄像头与麦克风。",
+        "纯本地加密，零云账号： 首次 6 位 PIN 完成端到端加密配对（SB-SEC-v1），之后插线 1-RTT 自动重连，所有流媒体不经过任何服务器。",
+        "方式一：Homebrew 一键安装（同时装好 Sender + Receiver）",
+        "官网：https://boltdisplay.com/?utm_source=v2ex&utm_medium=create&utm_campaign=launch_202612",
+        "选线避坑指南：https://boltdisplay.com/guide/cable",
+        "适用边界： 仅支持 Mac 到 Mac（发送端需 macOS 14+，接收端需 macOS 11+），不支持 Windows / PS5 / iPad。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1f308988a953f49bc414da07",
-        "original": "https://www.v2ex.com/t/1262320#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abd141993f2aa8ccdb3348ac7",
+        "original": "https://www.v2ex.com/t/1262405#reply0"
       },
-      "publishedAt": "2026-12-04T16:57:18.000Z",
-      "discoveredAt": "2026-12-04T18:53:47.191Z",
+      "publishedAt": "2026-12-05T07:58:58.000Z",
+      "discoveredAt": "2026-12-05T08:21:16.588Z",
       "category": "money",
       "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
       ],
-      "score": 9.1,
+      "score": 95,
       "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "reason": "V2EX精选研判：聚焦「做了一个免拆机、免采集棒把旧 5K iMac…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1f308988a953f49bc414da07"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abd141993f2aa8ccdb3348ac7"
       }
     },
     {
-      "id": "a33a2d7acba0abd6918e97b2a",
-      "title": "【独立创造】做了一个可以和朋友一起填的圣诞倒数日历",
+      "id": "aeed086e0bb8db8bb45c7efa2",
+      "title": "【独立创造】做了一个免拆机、免采集棒把旧 5K iMac 变身 Mac 外接显示器的工具 BoltDisplay（5K 60Hz + 4:4:4 清晰文字）",
       "originalTitle": null,
-      "summary": "最近做了一个小网站： DIY Advent Calendar 。 玩法是先建一张 12 月的倒数日历，再把链接发给朋友。朋友挑一扇空门，选个贴纸，藏一句祝福或者一段回忆。到了对应的日期，你就可以打开那扇门读留言。 如果某一天还空着，也可以单独把那天的链接发给朋友。对方打开就能给那一天写留言，也可以换个日期。写完之后，朋友还可以建一张自己的日历，把邀请发回来。网站也有可打印的版本，想做纸质日历可以试试。",
-      "content": "最近做了一个小网站：DIY Advent Calendar。\n\n玩法是先建一张 12 月的倒数日历，再把链接发给朋友。朋友挑一扇空门，选个贴纸，藏一句祝福或者一段回忆。到了对应的日期，你就可以打开那扇门读留言。\n\n如果某一天还空着，也可以单独把那天的链接发给朋友。对方打开就能给那一天写留言，也可以换个日期。写完之后，朋友还可以建一张自己的日历，把邀请发回来。网站也有可打印的版本，想做纸质日历可以试试。\n\n想听听大家的意见：如果收到朋友发来的链接，你会想先看看整张日历、自己挑一天，还是直接给朋友指定的那天写？如果在手机上试的时候有哪一步卡住了，也欢迎告诉我。",
+      "summary": "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target Display Mode。 以前要么割胶拆机改驱动板（毁掉整机且摄像头/音箱废了），要么买 $89.99 的 Luna Display 硬件棒，要么交 Duet 年费订阅。",
+      "content": "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target Display Mode。 以前要么割胶拆机改驱动板（毁掉整机且摄像头/音箱废了），要么买 $89.99 的 Luna Display 硬件棒，要么交 Duet 年费订阅。\n\n我做了一款专注 Mac 到 Mac 雷雳直连 的纯软件工具 BoltDisplay（已通过 Apple Developer ID 签名与公证，支持 Intel + Apple Silicon 通用二进制）：\n\n一根雷雳线直连，零硬件棒： 2017–2020 款 5K iMac 用一根雷雳 3/4/5 线直连即可（2014–2015 款用苹果 TB3→TB2 转接头 + 雷雳 2 线，或千兆网线）；内置 1.5 秒线缆测速器，插错苹果 480Mbps 白色充电线会直接提醒。\n\n原生 5K@60Hz + 4:4:4 清晰文字模式： 写代码时普通 4:2:0 HEVC 压缩容易让深色主题里的红蓝小字发虚，BoltDisplay 额外做了基于 LZ4_RAW 脏矩形的 4:4:4 文字通道。\n\n完整盘活 iMac 扬声器、麦克风与摄像头： 内置 CoreAudio HAL v3 虚拟音频驱动，MacBook 键盘按 F10–F12 可直接调 iMac 扬声器音量；内置 CoreMediaIO 系统扩展，开会可直接调用 iMac 摄像头与麦克风。\n\n纯本地加密，零云账号： 首次 6 位 PIN 完成端到端加密配对（SB-SEC-v1），之后插线 1-RTT 自动重连，所有流媒体不经过任何服务器。\n\n方式一：Homebrew 一键安装（同时装好 Sender + Receiver）\n\n官网：https://boltdisplay.com/?utm_source=v2ex&utm_medium=create&utm_campaign=launch_202612\n\n选线避坑指南：https://boltdisplay.com/guide/cable\n\n适用边界： 仅支持 Mac 到 Mac（发送端需 macOS 14+，接收端需 macOS 11+），不支持 Windows / PS5 / iPad。",
       "paragraphs": [
-        "最近做了一个小网站：DIY Advent Calendar。",
-        "玩法是先建一张 12 月的倒数日历，再把链接发给朋友。朋友挑一扇空门，选个贴纸，藏一句祝福或者一段回忆。到了对应的日期，你就可以打开那扇门读留言。",
-        "如果某一天还空着，也可以单独把那天的链接发给朋友。对方打开就能给那一天写留言，也可以换个日期。写完之后，朋友还可以建一张自己的日历，把邀请发回来。网站也有可打印的版本，想做纸质日历可以试试。",
-        "想听听大家的意见：如果收到朋友发来的链接，你会想先看看整张日历、自己挑一天，还是直接给朋友指定的那天写？如果在手机上试的时候有哪一步卡住了，也欢迎告诉我。"
+        "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target Display Mode。 以前要么割胶拆机改驱动板（毁掉整机且摄像头/音箱废了），要么买 $89.99 的 Luna Display 硬件棒，要么交 Duet 年费订阅。",
+        "我做了一款专注 Mac 到 Mac 雷雳直连 的纯软件工具 BoltDisplay（已通过 Apple Developer ID 签名与公证，支持 Intel + Apple Silicon 通用二进制）：",
+        "一根雷雳线直连，零硬件棒： 2017–2020 款 5K iMac 用一根雷雳 3/4/5 线直连即可（2014–2015 款用苹果 TB3→TB2 转接头 + 雷雳 2 线，或千兆网线）；内置 1.5 秒线缆测速器，插错苹果 480Mbps 白色充电线会直接提醒。",
+        "原生 5K@60Hz + 4:4:4 清晰文字模式： 写代码时普通 4:2:0 HEVC 压缩容易让深色主题里的红蓝小字发虚，BoltDisplay 额外做了基于 LZ4_RAW 脏矩形的 4:4:4 文字通道。",
+        "完整盘活 iMac 扬声器、麦克风与摄像头： 内置 CoreAudio HAL v3 虚拟音频驱动，MacBook 键盘按 F10–F12 可直接调 iMac 扬声器音量；内置 CoreMediaIO 系统扩展，开会可直接调用 iMac 摄像头与麦克风。",
+        "纯本地加密，零云账号： 首次 6 位 PIN 完成端到端加密配对（SB-SEC-v1），之后插线 1-RTT 自动重连，所有流媒体不经过任何服务器。",
+        "方式一：Homebrew 一键安装（同时装好 Sender + Receiver）",
+        "官网：https://boltdisplay.com/?utm_source=v2ex&utm_medium=create&utm_campaign=launch_202612",
+        "选线避坑指南：https://boltdisplay.com/guide/cable",
+        "适用边界： 仅支持 Mac 到 Mac（发送端需 macOS 14+，接收端需 macOS 11+），不支持 Windows / PS5 / iPad。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a33a2d7acba0abd6918e97b2a",
-        "original": "https://www.v2ex.com/t/1262319#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeed086e0bb8db8bb45c7efa2",
+        "original": "https://www.v2ex.com/t/1262405#reply1"
       },
-      "publishedAt": "2026-12-04T16:51:03.000Z",
-      "discoveredAt": "2026-12-04T17:21:15.101Z",
+      "publishedAt": "2026-12-05T07:58:58.000Z",
+      "discoveredAt": "2026-12-05T09:21:26.527Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了一个免拆机、免采集棒把旧 5K iMac…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeed086e0bb8db8bb45c7efa2"
+      }
+    },
+    {
+      "id": "abc1061da023c85cb288476e4",
+      "title": "【独立创造】用 Rust 和 GPUI 重写了 MQTT Explorer",
+      "originalTitle": null,
+      "summary": "平时开发经常用到经典的 MQTT Explorer，最近折腾 Rust 和 GPUI，从零写了一个原生客户端 MQTT Explorer Rust，目标是在尽量 1:1 还原原版经典交互和布局的前提下，去掉 Electron 的运行时依赖，并顺手补上几个自己日常很想要的功能。",
+      "content": "平时开发经常用到经典的 MQTT Explorer，最近折腾 Rust 和 GPUI，从零写了一个原生客户端 MQTT Explorer Rust，目标是在尽量 1:1 还原原版经典交互和布局的前提下，去掉 Electron 的运行时依赖，并顺手补上几个自己日常很想要的功能。\n\nGitHub 仓库：https://github.com/HanHan666666/MQTT-Explorer-Rust\n\nReleases 下载（Win / macOS / Linux）：https://www.google.com/search?q=https://github.com/HanHan666666/MQTT-Explorer-Rust/releases/latest\n\n既然是用 Rust + GPUI 重写的，性能提升肯定是最关注的一部分。实测下来，最直观的体感提升主要在启动速度（原生二进制冷启动快不少），以及 UI 响应速度有小幅提升（网络、解码和落盘都放到了后台异步线程，高频消息下界面会稍微跟手一点）。\n\n但有一说一，原版 Electron 版本的优化其实已经非常优秀了，所以并没有出现什么“吊打”或“内存暴降 90%”的神效——部分指标和原版差不了太多，比如内存占用只是稍微小了一点，大概降低了 30% 左右。\n\n除了 1:1 还原经典体验，额外加了几个实用功能：\n\n消息历史持久化：用本地 SQLite WAL 存历史记录，重启软件后也能离线翻看之前的消息，连接配置、订阅过滤和固定的图表都会保留。\n\n消息历史持久化：用本地 SQLite WAL 存历史记录，重启软件后也能离线翻看之前的消息，连接配置、订阅过滤和固定的图表都会保留。\n\n压缩 Payload 自动/手动解压：支持 Gzip、Zstd、LZ4（Frame / Block），在正文预览、Diff 对比、实时图表和导出时都能直接看解压后的内容。\n\n压缩 Payload 自动/手动解压：支持 Gzip、Zstd、LZ4（Frame / Block），在正文预览、Diff 对比、实时图表和导出时都能直接看解压后的内容。",
+      "paragraphs": [
+        "平时开发经常用到经典的 MQTT Explorer，最近折腾 Rust 和 GPUI，从零写了一个原生客户端 MQTT Explorer Rust，目标是在尽量 1:1 还原原版经典交互和布局的前提下，去掉 Electron 的运行时依赖，并顺手补上几个自己日常很想要的功能。",
+        "GitHub 仓库：https://github.com/HanHan666666/MQTT-Explorer-Rust",
+        "Releases 下载（Win / macOS / Linux）：https://www.google.com/search?q=https://github.com/HanHan666666/MQTT-Explorer-Rust/releases/latest",
+        "既然是用 Rust + GPUI 重写的，性能提升肯定是最关注的一部分。实测下来，最直观的体感提升主要在启动速度（原生二进制冷启动快不少），以及 UI 响应速度有小幅提升（网络、解码和落盘都放到了后台异步线程，高频消息下界面会稍微跟手一点）。",
+        "但有一说一，原版 Electron 版本的优化其实已经非常优秀了，所以并没有出现什么“吊打”或“内存暴降 90%”的神效——部分指标和原版差不了太多，比如内存占用只是稍微小了一点，大概降低了 30% 左右。",
+        "除了 1:1 还原经典体验，额外加了几个实用功能：",
+        "消息历史持久化：用本地 SQLite WAL 存历史记录，重启软件后也能离线翻看之前的消息，连接配置、订阅过滤和固定的图表都会保留。",
+        "消息历史持久化：用本地 SQLite WAL 存历史记录，重启软件后也能离线翻看之前的消息，连接配置、订阅过滤和固定的图表都会保留。",
+        "压缩 Payload 自动/手动解压：支持 Gzip、Zstd、LZ4（Frame / Block），在正文预览、Diff 对比、实时图表和导出时都能直接看解压后的内容。",
+        "压缩 Payload 自动/手动解压：支持 Gzip、Zstd、LZ4（Frame / Block），在正文预览、Diff 对比、实时图表和导出时都能直接看解压后的内容。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abc1061da023c85cb288476e4",
+        "original": "https://www.v2ex.com/t/1262401#reply0"
+      },
+      "publishedAt": "2026-12-05T07:49:09.000Z",
+      "discoveredAt": "2026-12-05T08:21:17.347Z",
       "category": "money",
       "tags": [
         "搞钱变现",
@@ -437,560 +219,860 @@
       ],
       "score": 92,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「做了一个可以和朋友一起填的圣诞倒数日历」的一手事实与行业演进信号。",
+      "reason": "硬核科技底座：剖析「用 Rust 和 GPUI 重写了 MQTT…」对算力供应链与新一代智能硬件终端的传导效应。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a33a2d7acba0abd6918e97b2a"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abc1061da023c85cb288476e4"
       }
     },
     {
-      "id": "a44e310014c5b2e9284356db3",
-      "title": "【虎嗅商业】2.74万亿参数的M4发了，能破密码的那部分没放出来",
+      "id": "a9fc71dbe15870cef5c101e1e",
+      "title": "【独立创造】写了份 Web3 入门教程，想找几位没用过钱包的开发者试读",
       "originalTitle": null,
-      "summary": "本文来自微信公众号： 爱中 谭 ，作者：爱中谭 12月3日晚9点43分，MiniMax发布M4。总参数2.74万亿，单Token激活660亿，上下文100万Token；国内API标价：输入每百万Token 5元，输出20元，缓存读取0.3元；海外0.8美元、3.1美元、0.05美元。 这些是明面上的数字。 但发布说明里有一行小字，比所有参数都重要：这代模型能破解多个经同行评审、此前没有公开解法的现代密码方案，能发现开源代码里的高危漏洞，还能组合漏洞逃出沙箱、拿到宿主机权限。",
-      "content": "12月3日晚9点43分，MiniMax发布M4。总参数2.74万亿，单Token激活660亿，上下文100万Token；国内API标价：输入每百万Token 5元，输出20元，缓存读取0.3元；海外0.8美元、3.1美元、0.05美元。\n\n但发布说明里有一行小字，比所有参数都重要：这代模型能破解多个经同行评审、此前没有公开解法的现代密码方案，能发现开源代码里的高危漏洞，还能组合漏洞逃出沙箱、拿到宿主机权限。公开版本限制了这些能力。\n\n这里说的是学术前沿方案、历史竞赛候选和公开参数挑战，不是AES、RSA、SHA-256这些现行主流标准。\n\n对媒体和读者，标题里的“能破密码”会长期跑在正文前面。技术限定一旦被省略，讨论就会从“能力边界”滑向“密码已破”。这已经超出修辞，是风险沟通的失真。\n\n模型做到了，发布没给。这一行小字说明的不是模型有多强，是开源的默认值，正在从“放”变成“证”。\n\n对写代码、买模型、做安全评估的人来说，它比1589 Token/秒更值得读。发布规则变了。\n\nM4是MiniMax迄今最大的模型。上一代M3系列总参数4280亿、单Token激活230亿。两代相比，总参数涨了约6.4倍，激活参数涨了约2.9倍，专家切得更细，每次推理只走一小部分。\n\n性能上，官方口径是30项评测里27项拿到参与对比的开源模型第一，代码类11项里10项第一。第三方Arena.ai的Agent Arena Index给了1194分，开放模型榜首，单任务中位成本0.35美元。\n\n按常理，这样的发布会配一句\"权重已开放\"。M4没有。\n\n官方说的是：将在完成内部及第三方安全评测后继续开放模型权重。截至12月4日，权重没有放出，许可证也没有定。华尔街见闻的报道写得更直白，权重后续开放，训练是在包含国产硬件的异构集群上完成，国产芯片上的工作落在推理部署。",
+      "summary": "我在写一套 Web3 业务开发课，后面会用 Go 查交易、核对到账。第一节留了个更基础的问题：如果有人给你一个交易哈希，说「钱已经转了」，你会去哪儿看？怎么确认收款地址是对的，对方也确实收到了？ 这份「第零课」就是从这里开始的。前五分钟不用装钱包，点开一笔真实交易，自己找出收款地址、到账金额和手续费。后半段再建个测试钱包，领测试币，亲手转一笔。全程大概 35–45 分钟，不用花真钱。 想找 5 位有开发经验、还没在链上转过账的朋友试一下。",
+      "content": "我在写一套 Web3 业务开发课，后面会用 Go 查交易、核对到账。第一节留了个更基础的问题：如果有人给你一个交易哈希，说「钱已经转了」，你会去哪儿看？怎么确认收款地址是对的，对方也确实收到了？\n\n这份「第零课」就是从这里开始的。前五分钟不用装钱包，点开一笔真实交易，自己找出收款地址、到账金额和手续费。后半段再建个测试钱包，领测试币，亲手转一笔。全程大概 35–45 分钟，不用花真钱。\n\n想找 5 位有开发经验、还没在链上转过账的朋友试一下。我自己已经跑通过，想知道第一次做的人会卡在哪儿。哪一步没看懂，直接在楼里说就行；只试前五分钟也欢迎。\n\n第零课：在 Pharos Atlantic 完成第一笔转账（中英文）",
       "paragraphs": [
-        "12月3日晚9点43分，MiniMax发布M4。总参数2.74万亿，单Token激活660亿，上下文100万Token；国内API标价：输入每百万Token 5元，输出20元，缓存读取0.3元；海外0.8美元、3.1美元、0.05美元。",
-        "但发布说明里有一行小字，比所有参数都重要：这代模型能破解多个经同行评审、此前没有公开解法的现代密码方案，能发现开源代码里的高危漏洞，还能组合漏洞逃出沙箱、拿到宿主机权限。公开版本限制了这些能力。",
-        "这里说的是学术前沿方案、历史竞赛候选和公开参数挑战，不是AES、RSA、SHA-256这些现行主流标准。",
-        "对媒体和读者，标题里的“能破密码”会长期跑在正文前面。技术限定一旦被省略，讨论就会从“能力边界”滑向“密码已破”。这已经超出修辞，是风险沟通的失真。",
-        "模型做到了，发布没给。这一行小字说明的不是模型有多强，是开源的默认值，正在从“放”变成“证”。",
-        "对写代码、买模型、做安全评估的人来说，它比1589 Token/秒更值得读。发布规则变了。",
-        "M4是MiniMax迄今最大的模型。上一代M3系列总参数4280亿、单Token激活230亿。两代相比，总参数涨了约6.4倍，激活参数涨了约2.9倍，专家切得更细，每次推理只走一小部分。",
-        "性能上，官方口径是30项评测里27项拿到参与对比的开源模型第一，代码类11项里10项第一。第三方Arena.ai的Agent Arena Index给了1194分，开放模型榜首，单任务中位成本0.35美元。",
-        "按常理，这样的发布会配一句\"权重已开放\"。M4没有。",
-        "官方说的是：将在完成内部及第三方安全评测后继续开放模型权重。截至12月4日，权重没有放出，许可证也没有定。华尔街见闻的报道写得更直白，权重后续开放，训练是在包含国产硬件的异构集群上完成，国产芯片上的工作落在推理部署。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a44e310014c5b2e9284356db3",
-        "original": "https://www.huxiu.com/article/4911085.html?f=rss"
-      },
-      "publishedAt": "2026-12-04T16:11:26.000Z",
-      "discoveredAt": "2026-12-04T16:21:15.123Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势",
-        "开源生态",
-        "安全/对齐",
-        "MCP/工具调用",
-        "模型发布"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "开源工程价值：「2.74万亿参数的M4发了，能破密码的那部分…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a44e310014c5b2e9284356db3"
-      }
-    },
-    {
-      "id": "a4f823a8d8580ac0c26cd6cb6",
-      "title": "【虎嗅商业】谁才是“婆罗门”？",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：钱鸣 这两年，中文互联网流行“小镇婆罗门”的梗，指县城里掌握地方资源的优势家庭。不过，真到了印度，你会发现，“谁才是婆罗门”远比想象中复杂。 之前在德里访问期间，我与印度国家博物馆的研究员阿克谢·普拉塔普·辛格（Akshay Pratap Singh）打过一番交道。他专攻博物馆学，正在学波斯语——莫卧儿留下大量波斯语文献，南亚传统纺织术语里也保留着不少波斯语词源。聊起服饰考据，严谨务实。",
-      "content": "这两年，中文互联网流行“小镇婆罗门”的梗，指县城里掌握地方资源的优势家庭。不过，真到了印度，你会发现，“谁才是婆罗门”远比想象中复杂。\n\n之前在德里访问期间，我与印度国家博物馆的研究员阿克谢·普拉塔普·辛格（Akshay Pratap Singh）打过一番交道。他专攻博物馆学，正在学波斯语——莫卧儿留下大量波斯语文献，南亚传统纺织术语里也保留着不少波斯语词源。聊起服饰考据，严谨务实。\n\n可无论当面闲聊还是线上沟通，只要触及家族背景，他总会笃定地反复强调：\n\n“I’m aPratihara Rajput.”（我是普拉蒂哈拉·拉杰普特人。）\n\n那神态很像上海人云淡风轻地提起“我出生在老静安”，或北京人不经意一句“我在南池子大街附近胡同长大”。地域身份当然不是种姓，但那种暗戳戳的优越感和小傲娇如出一辙。\n\n第一次听到这句自报家门时，我心里直犯嘀咕：我们熟悉的印度种姓，不是婆罗门、刹帝利、吠舍、首陀罗吗？怎么这四个词他一个都没提，反而报出这样一串对不上号的名号？而顺着这串名号摸下去，掀开的不仅是印度社会的真实座次，还有其政商网络运转至今的底层密码。\n\n中文世界谈印度种姓，最常见的是四层金字塔式的说法：从上到下依次是婆罗门、刹帝利、吠舍、首陀罗。\n\n问题恰恰出在这里：这套四分法只是瓦尔纳（Varna），理解印度日常社会生活的真正入口，却是常被忽略的贾蒂（Jati）。中文用一个“种姓”统称两者，拿着古籍框架给今天的印度人逐一对号入座，难免越分越糊涂。\n\n种姓既非种族、姓氏，也不是单纯的经济阶级。英文Caste源自葡萄牙语Casta（意为血统、族类），是15至16世纪葡萄牙人进入印度后，对当地社会群体的笼统称呼。\n\n瓦尔纳是古印度经典的等级框架：婆罗门掌祭祀与知识，刹帝利掌统治与军事，吠舍务农经商，首陀罗从事服务与劳作。它早见于《梨俱吠陀·原人歌》，后经《摩奴法典》系统化。",
-      "paragraphs": [
-        "这两年，中文互联网流行“小镇婆罗门”的梗，指县城里掌握地方资源的优势家庭。不过，真到了印度，你会发现，“谁才是婆罗门”远比想象中复杂。",
-        "之前在德里访问期间，我与印度国家博物馆的研究员阿克谢·普拉塔普·辛格（Akshay Pratap Singh）打过一番交道。他专攻博物馆学，正在学波斯语——莫卧儿留下大量波斯语文献，南亚传统纺织术语里也保留着不少波斯语词源。聊起服饰考据，严谨务实。",
-        "可无论当面闲聊还是线上沟通，只要触及家族背景，他总会笃定地反复强调：",
-        "“I’m aPratihara Rajput.”（我是普拉蒂哈拉·拉杰普特人。）",
-        "那神态很像上海人云淡风轻地提起“我出生在老静安”，或北京人不经意一句“我在南池子大街附近胡同长大”。地域身份当然不是种姓，但那种暗戳戳的优越感和小傲娇如出一辙。",
-        "第一次听到这句自报家门时，我心里直犯嘀咕：我们熟悉的印度种姓，不是婆罗门、刹帝利、吠舍、首陀罗吗？怎么这四个词他一个都没提，反而报出这样一串对不上号的名号？而顺着这串名号摸下去，掀开的不仅是印度社会的真实座次，还有其政商网络运转至今的底层密码。",
-        "中文世界谈印度种姓，最常见的是四层金字塔式的说法：从上到下依次是婆罗门、刹帝利、吠舍、首陀罗。",
-        "问题恰恰出在这里：这套四分法只是瓦尔纳（Varna），理解印度日常社会生活的真正入口，却是常被忽略的贾蒂（Jati）。中文用一个“种姓”统称两者，拿着古籍框架给今天的印度人逐一对号入座，难免越分越糊涂。",
-        "种姓既非种族、姓氏，也不是单纯的经济阶级。英文Caste源自葡萄牙语Casta（意为血统、族类），是15至16世纪葡萄牙人进入印度后，对当地社会群体的笼统称呼。",
-        "瓦尔纳是古印度经典的等级框架：婆罗门掌祭祀与知识，刹帝利掌统治与军事，吠舍务农经商，首陀罗从事服务与劳作。它早见于《梨俱吠陀·原人歌》，后经《摩奴法典》系统化。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4f823a8d8580ac0c26cd6cb6",
-        "original": "https://www.huxiu.com/article/4911086.html?f=rss"
-      },
-      "publishedAt": "2026-12-04T16:09:59.000Z",
-      "discoveredAt": "2026-12-04T16:21:15.884Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势",
-        "论文/研究"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "虎嗅网精选研判：聚焦「谁才是“婆罗门”？」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4f823a8d8580ac0c26cd6cb6"
-      }
-    },
-    {
-      "id": "af5ffa8f8b68018d30b194aae",
-      "title": "【独立创造】大佬你是怎么管理多个 AI 的？我撸了个开源 Chrome/Edge 插件“过目”",
-      "originalTitle": null,
-      "summary": "大佬，遇到过这些问题吗？大模型越用越杂之后，让 AI 写过的方案、代码和解释，过几天就封箱了。 大模型虽然能记住上下文。但换个 agent 平台、换个会话，过了一段时间之后，之前那段代码、方案和解释就很难继续使用。重问一遍很容易，或者需要刻意整理？ 但很多时候我想找回的是： 原来对话里的完整背景； 当时已经验证过的那版答案； 某天那次代码具体的解释； 和 AI 交锋多次对比后的结论； 不同模型给出的不同思路。 每个平台都有自己的历史记录，但这些内容老死不相往来。",
-      "content": "大佬，遇到过这些问题吗？大模型越用越杂之后，让 AI 写过的方案、代码和解释，过几天就封箱了。\n\n大模型虽然能记住上下文。但换个 agent 平台、换个会话，过了一段时间之后，之前那段代码、方案和解释就很难继续使用。重问一遍很容易，或者需要刻意整理？\n\n每个平台都有自己的历史记录，但这些内容老死不相往来。 AI 用得越多，历史对话反而越分散。\n\n所以我做了一个 Chrome / Edge 插件，叫 「过目」。\n\n安装后，可以自动读取当前 AI 对话，或你授权同步本地客户端会话。 目前已经适配或正在适配：\n\n注：不同平台的适配程度可能不完全一样，网页改版后也可能需要更新。\n\n「过目」希望把这些前期工作做得简单一点，更云一些。 你可以：\n\n追问信息等。 注：视频字幕解析只适配了 b 站/油管/TED/可汗学院部分自带字幕的视频。\n\n「过目」不打算替代大模型，只想把你过目的重要时刻保存好。 按你的要求，把不同平台里的对话、视频末尾的升华或爆发的灵感，自动归类打包，有空回来看看。\n\n选中文字解析、截图识别等功能，调用公共 AI 模型；",
-      "paragraphs": [
-        "大佬，遇到过这些问题吗？大模型越用越杂之后，让 AI 写过的方案、代码和解释，过几天就封箱了。",
-        "大模型虽然能记住上下文。但换个 agent 平台、换个会话，过了一段时间之后，之前那段代码、方案和解释就很难继续使用。重问一遍很容易，或者需要刻意整理？",
-        "每个平台都有自己的历史记录，但这些内容老死不相往来。 AI 用得越多，历史对话反而越分散。",
-        "所以我做了一个 Chrome / Edge 插件，叫 「过目」。",
-        "安装后，可以自动读取当前 AI 对话，或你授权同步本地客户端会话。 目前已经适配或正在适配：",
-        "注：不同平台的适配程度可能不完全一样，网页改版后也可能需要更新。",
-        "「过目」希望把这些前期工作做得简单一点，更云一些。 你可以：",
-        "追问信息等。 注：视频字幕解析只适配了 b 站/油管/TED/可汗学院部分自带字幕的视频。",
-        "「过目」不打算替代大模型，只想把你过目的重要时刻保存好。 按你的要求，把不同平台里的对话、视频末尾的升华或爆发的灵感，自动归类打包，有空回来看看。",
-        "选中文字解析、截图识别等功能，调用公共 AI 模型；"
+        "我在写一套 Web3 业务开发课，后面会用 Go 查交易、核对到账。第一节留了个更基础的问题：如果有人给你一个交易哈希，说「钱已经转了」，你会去哪儿看？怎么确认收款地址是对的，对方也确实收到了？",
+        "这份「第零课」就是从这里开始的。前五分钟不用装钱包，点开一笔真实交易，自己找出收款地址、到账金额和手续费。后半段再建个测试钱包，领测试币，亲手转一笔。全程大概 35–45 分钟，不用花真钱。",
+        "想找 5 位有开发经验、还没在链上转过账的朋友试一下。我自己已经跑通过，想知道第一次做的人会卡在哪儿。哪一步没看懂，直接在楼里说就行；只试前五分钟也欢迎。",
+        "第零课：在 Pharos Atlantic 完成第一笔转账（中英文）"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af5ffa8f8b68018d30b194aae",
-        "original": "https://www.v2ex.com/t/1262315#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9fc71dbe15870cef5c101e1e",
+        "original": "https://www.v2ex.com/t/1262399#reply0"
       },
-      "publishedAt": "2026-12-04T15:47:21.000Z",
-      "discoveredAt": "2026-12-04T15:51:32.031Z",
+      "publishedAt": "2026-12-05T07:45:46.000Z",
+      "discoveredAt": "2026-12-05T07:51:36.279Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "Agent",
-        "开源生态",
-        "MCP/工具调用",
-        "评测/基准",
-        "大佬观点",
         "产品更新"
       ],
-      "score": 97,
+      "score": 92,
       "selected": true,
-      "reason": "开源工程价值：「大佬你是怎么管理多个 AI 的？我撸了个开源…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "V2EX精选研判：聚焦「写了份 Web3 入门教程，想找几位没用过钱…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af5ffa8f8b68018d30b194aae"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9fc71dbe15870cef5c101e1e"
       }
     },
     {
-      "id": "a438711e960fa1e0798d9ff98",
-      "title": "【独立创造】用豆包工作给 magpie 写了个 V2EX AI 插件",
+      "id": "a65f6a410464b83d4dcfa87e7",
+      "title": "【独立创造】写了份 Web3 入门教程，想找几位没用过钱包的开发者试读",
       "originalTitle": null,
-      "summary": "众所周知，部分 V2er 有 V2EX 的模型权限，有 1M 的额度，如果付费支持可以有 8M 的模型额度。 蚊子肉也是肉，所以我把它做成了 magpie 插件，因为我想很便捷地看到用量。 豆包工作签到的积分不用白不用，最后用自带的 Deepseek 实现整个项目，包括帮我推送到 GitHub。 欢迎大家试用！magpie 插件里搜索 V2EX 即可搜到，记得使用时 设置代理 。 https://github.com/Zoltan-code/magpie-v2ex-auth",
-      "content": "众所周知，部分 V2er 有 V2EX 的模型权限，有 1M 的额度，如果付费支持可以有 8M 的模型额度。\n\n蚊子肉也是肉，所以我把它做成了 magpie 插件，因为我想很便捷地看到用量。\n\n豆包工作签到的积分不用白不用，最后用自带的 Deepseek 实现整个项目，包括帮我推送到 GitHub。\n\n欢迎大家试用！magpie 插件里搜索 V2EX 即可搜到，记得使用时设置代理。\n\nhttps://github.com/Zoltan-code/magpie-v2ex-auth",
+      "summary": "我在写一套 Web3 业务开发课，后面会用 Go 查交易、核对到账。第一节留了个更基础的问题：如果有人给你一个交易哈希，说「钱已经转了」，你会去哪儿看？怎么确认收款地址是对的，对方也确实收到了？ 这份「第零课」就是从这里开始的。前五分钟不用装钱包，点开一笔真实交易，自己找出收款地址、到账金额和手续费。后半段再建个测试钱包，领测试币，亲手转一笔。全程大概 35–45 分钟，不用花真钱。 想找 5 位有开发经验、还没在链上转过账的朋友试一下。",
+      "content": "我在写一套 Web3 业务开发课，后面会用 Go 查交易、核对到账。第一节留了个更基础的问题：如果有人给你一个交易哈希，说「钱已经转了」，你会去哪儿看？怎么确认收款地址是对的，对方也确实收到了？\n\n这份「第零课」就是从这里开始的。前五分钟不用装钱包，点开一笔真实交易，自己找出收款地址、到账金额和手续费。后半段再建个测试钱包，领测试币，亲手转一笔。全程大概 35–45 分钟，不用花真钱。\n\n想找 5 位有开发经验、还没在链上转过账的朋友试一下。我自己已经跑通过，想知道第一次做的人会卡在哪儿。哪一步没看懂，直接在楼里说就行；只试前五分钟也欢迎。\n\n第零课：在 Pharos Atlantic 完成第一笔转账（中英文）",
       "paragraphs": [
-        "众所周知，部分 V2er 有 V2EX 的模型权限，有 1M 的额度，如果付费支持可以有 8M 的模型额度。",
-        "蚊子肉也是肉，所以我把它做成了 magpie 插件，因为我想很便捷地看到用量。",
-        "豆包工作签到的积分不用白不用，最后用自带的 Deepseek 实现整个项目，包括帮我推送到 GitHub。",
-        "欢迎大家试用！magpie 插件里搜索 V2EX 即可搜到，记得使用时设置代理。",
-        "https://github.com/Zoltan-code/magpie-v2ex-auth"
+        "我在写一套 Web3 业务开发课，后面会用 Go 查交易、核对到账。第一节留了个更基础的问题：如果有人给你一个交易哈希，说「钱已经转了」，你会去哪儿看？怎么确认收款地址是对的，对方也确实收到了？",
+        "这份「第零课」就是从这里开始的。前五分钟不用装钱包，点开一笔真实交易，自己找出收款地址、到账金额和手续费。后半段再建个测试钱包，领测试币，亲手转一笔。全程大概 35–45 分钟，不用花真钱。",
+        "想找 5 位有开发经验、还没在链上转过账的朋友试一下。我自己已经跑通过，想知道第一次做的人会卡在哪儿。哪一步没看懂，直接在楼里说就行；只试前五分钟也欢迎。",
+        "第零课：在 Pharos Atlantic 完成第一笔转账（中英文）"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a438711e960fa1e0798d9ff98",
-        "original": "https://www.v2ex.com/t/1262313#reply1"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a65f6a410464b83d4dcfa87e7",
+        "original": "https://www.v2ex.com/t/1262399#reply1"
       },
-      "publishedAt": "2026-12-04T15:32:44.000Z",
-      "discoveredAt": "2026-12-04T18:21:07.985Z",
+      "publishedAt": "2026-12-05T07:45:46.000Z",
+      "discoveredAt": "2026-12-05T10:25:19.215Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "Agent",
-        "开源生态",
-        "MCP/工具调用",
         "产品更新"
       ],
-      "score": 94,
+      "score": 92,
       "selected": true,
-      "reason": "开源工程价值：「用豆包工作给 magpie 写了个 V2EX…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "V2EX精选研判：聚焦「写了份 Web3 入门教程，想找几位没用过钱…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a438711e960fa1e0798d9ff98"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a65f6a410464b83d4dcfa87e7"
       }
     },
     {
-      "id": "ad9881f18459ad5ef41e87aa9",
-      "title": "【独立创造】用豆包工作给 magpie 写了个 V2EX AI 插件",
+      "id": "ab42347093682640ba2830983",
+      "title": "【独立创造】由于红果末世剧看多了,做了款末世文游戏",
       "originalTitle": null,
-      "summary": "众所周知，部分 V2er 有 V2EX 的模型权限，有 1M 的额度，如果付费支持可以有 8M 的模型额度。 蚊子肉也是肉，所以我把它做成了 magpie 插件，因为我想很便捷地看到用量。 豆包工作签到的积分不用白不用，最后用自带的 Deepseek 实现整个项目，包括帮我推送到 GitHub。 欢迎大家试用！magpie 插件里搜索 V2EX 即可搜到，记得使用时 设置代理 。 https://github.com/Zoltan-code/magpie-v2ex-auth",
-      "content": "众所周知，部分 V2er 有 V2EX 的模型权限，有 1M 的额度，如果付费支持可以有 8M 的模型额度。\n\n蚊子肉也是肉，所以我把它做成了 magpie 插件，因为我想很便捷地看到用量。\n\n豆包工作签到的积分不用白不用，最后用自带的 Deepseek 实现整个项目，包括帮我推送到 GitHub。\n\n欢迎大家试用！magpie 插件里搜索 V2EX 即可搜到，记得使用时设置代理。\n\nhttps://github.com/Zoltan-code/magpie-v2ex-auth",
+      "summary": "之前看红果末世剧有点上瘾,所以做了款末世游戏,前前后后花了快一个月,上线前几天日活挺高的,最高的时候差不多有 4000 多人,但是这几天锐减,才一百多人,这是为啥?有佬有经验吗? https://imgur.com/924ucn2",
+      "content": "之前看红果末世剧有点上瘾,所以做了款末世游戏,前前后后花了快一个月,上线前几天日活挺高的,最高的时候差不多有 4000 多人,但是这几天锐减,才一百多人,这是为啥?有佬有经验吗? https://imgur.com/924ucn2",
       "paragraphs": [
-        "众所周知，部分 V2er 有 V2EX 的模型权限，有 1M 的额度，如果付费支持可以有 8M 的模型额度。",
-        "蚊子肉也是肉，所以我把它做成了 magpie 插件，因为我想很便捷地看到用量。",
-        "豆包工作签到的积分不用白不用，最后用自带的 Deepseek 实现整个项目，包括帮我推送到 GitHub。",
-        "欢迎大家试用！magpie 插件里搜索 V2EX 即可搜到，记得使用时设置代理。",
-        "https://github.com/Zoltan-code/magpie-v2ex-auth"
+        "之前看红果末世剧有点上瘾,所以做了款末世游戏,前前后后花了快一个月,上线前几天日活挺高的,最高的时候差不多有 4000 多人,但是这几天锐减,才一百多人,这是为啥?有佬有经验吗? https://imgur.com/924ucn2"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad9881f18459ad5ef41e87aa9",
-        "original": "https://www.v2ex.com/t/1262313#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab42347093682640ba2830983",
+        "original": "https://www.v2ex.com/t/1262396#reply1"
       },
-      "publishedAt": "2026-12-04T15:32:44.000Z",
-      "discoveredAt": "2026-12-04T15:51:32.787Z",
+      "publishedAt": "2026-12-05T07:40:20.000Z",
+      "discoveredAt": "2026-12-05T07:51:37.228Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "Agent",
-        "开源生态",
-        "MCP/工具调用",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "开源工程价值：「用豆包工作给 magpie 写了个 V2EX…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad9881f18459ad5ef41e87aa9"
-      }
-    },
-    {
-      "id": "a6160c7d1744d613e03db1541",
-      "title": "【虎嗅商业】理想不再追求快",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 奇点湃 ，作者：王雪然 11月25日晚，理想汽车2026年第三季度财报电话会上，李想宣布了一个颇有意味的决定：理想汽车整体车型更新节奏，将从过去的一年一次调整为两年左右一次。2027年，理想只会补充一至两款独立车型，不再进行大面积改款。 在一个恨不得半年就推出一款新车的行业里，理想主动放慢了速度。 当天披露的财报显示，理想汽车第三季度营收288.34亿元，同比增长5.4%；交付新车99964辆，同比增长7.2%；",
-      "content": "11月25日晚，理想汽车2026年第三季度财报电话会上，李想宣布了一个颇有意味的决定：理想汽车整体车型更新节奏，将从过去的一年一次调整为两年左右一次。2027年，理想只会补充一至两款独立车型，不再进行大面积改款。\n\n在一个恨不得半年就推出一款新车的行业里，理想主动放慢了速度。\n\n当天披露的财报显示，理想汽车第三季度营收288.34亿元，同比增长5.4%；交付新车99964辆，同比增长7.2%；整体毛利率从上一季度的11%回升至16.7%，净亏损收窄至3.10亿元，自由现金流转正。\n\n过去几年，理想是中国新能源汽车行业效率最高的公司之一。精准的产品定义、快速的市场响应、成熟的供应链整合能力，让这家公司在相当长一段时间里保持着令人羡慕的经营效率。\n\n如今，曾经享受速度红利的理想，开始重新计算速度的代价。\n\n2022年6月，理想L9上市。随后，L8、L7陆续进入市场。依靠相似的产品理念和技术架构，理想迅速覆盖了多个价格区间。\n\n彼时，外界戏称理想是汽车行业的“套娃大师”。但从商业角度看，这恰恰是理想经营效率的体现：成熟的技术平台、清晰的用户定位，以及可以在不同车型之间复用的研发成果。\n\n2023年，理想交付37.60万辆汽车，营收达到1238.51亿元，首次跨过千亿元营收门槛。2024年，交付量进一步增长至50.05万辆，营收达到1445亿元。\n\n在中国汽车工业史上，一家成立不到十年的公司，能够如此迅速地进入千亿元营收俱乐部，并不多见。\n\n这一年，理想汽车交付40.63万辆，营收1123亿元，同比下降22.3%。随着市场竞争加剧、产品结构变化以及纯电业务投入增加，曾经令同行羡慕的盈利能力开始承压。",
-      "paragraphs": [
-        "11月25日晚，理想汽车2026年第三季度财报电话会上，李想宣布了一个颇有意味的决定：理想汽车整体车型更新节奏，将从过去的一年一次调整为两年左右一次。2027年，理想只会补充一至两款独立车型，不再进行大面积改款。",
-        "在一个恨不得半年就推出一款新车的行业里，理想主动放慢了速度。",
-        "当天披露的财报显示，理想汽车第三季度营收288.34亿元，同比增长5.4%；交付新车99964辆，同比增长7.2%；整体毛利率从上一季度的11%回升至16.7%，净亏损收窄至3.10亿元，自由现金流转正。",
-        "过去几年，理想是中国新能源汽车行业效率最高的公司之一。精准的产品定义、快速的市场响应、成熟的供应链整合能力，让这家公司在相当长一段时间里保持着令人羡慕的经营效率。",
-        "如今，曾经享受速度红利的理想，开始重新计算速度的代价。",
-        "2022年6月，理想L9上市。随后，L8、L7陆续进入市场。依靠相似的产品理念和技术架构，理想迅速覆盖了多个价格区间。",
-        "彼时，外界戏称理想是汽车行业的“套娃大师”。但从商业角度看，这恰恰是理想经营效率的体现：成熟的技术平台、清晰的用户定位，以及可以在不同车型之间复用的研发成果。",
-        "2023年，理想交付37.60万辆汽车，营收达到1238.51亿元，首次跨过千亿元营收门槛。2024年，交付量进一步增长至50.05万辆，营收达到1445亿元。",
-        "在中国汽车工业史上，一家成立不到十年的公司，能够如此迅速地进入千亿元营收俱乐部，并不多见。",
-        "这一年，理想汽车交付40.63万辆，营收1123亿元，同比下降22.3%。随着市场竞争加剧、产品结构变化以及纯电业务投入增加，曾经令同行羡慕的盈利能力开始承压。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6160c7d1744d613e03db1541",
-        "original": "https://www.huxiu.com/article/4911081.html?f=rss"
-      },
-      "publishedAt": "2026-12-04T15:31:42.000Z",
-      "discoveredAt": "2026-12-04T15:51:16.756Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "基本面研判：从「理想不再追求快」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6160c7d1744d613e03db1541"
-      }
-    },
-    {
-      "id": "ad3ebe916b836d0d65dccb9d6",
-      "title": "【虎嗅商业】蔚来史上最好看的季报，为什么换来一场暴跌",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 奇点湃 ，作者：王雪然 12月1日晚间，蔚来交出了一份放在公司历史上任何一年都拿得出手的季报。三季度营收339.55亿元，同比增长55.8%；交付109178辆，增长25.4%；经调整净利润8.38亿元，历史新高，连续第四个季度经营利润为正。账上还躺着630亿元现金。 资本市场的回应是两连跌。财报发布当天，美股收跌7.27%，第二天再跌5.97%；港股12月2日盘中一度跌超10%，年内已经跌去一半多。",
-      "content": "12月1日晚间，蔚来交出了一份放在公司历史上任何一年都拿得出手的季报。三季度营收339.55亿元，同比增长55.8%；交付109178辆，增长25.4%；经调整净利润8.38亿元，历史新高，连续第四个季度经营利润为正。账上还躺着630亿元现金。\n\n资本市场的回应是两连跌。财报发布当天，美股收跌7.27%，第二天再跌5.97%；港股12月2日盘中一度跌超10%，年内已经跌去一半多。12月3日，汇丰把评级从「买入」降到「持有」，港股目标价从50.1港元直接削到23.2港元，美银把美股目标价从5.2美元降到3.5美元。\n\n12月2日下午的沟通会上，李斌把四季度到明年一季度定义为「两次增长之间的一个蓄力间歇期」。他还说了一句以前很少从他嘴里听到的话：资本市场是合理的，投资者用自己的钱投资，应尊重其选择。\n\n三季度蔚来录得利息及投资收益10.48亿元，其中约8.4亿元来自对长鑫科技的股权投资，主要是公允价值变动收益。把这10.48亿拿掉，主业实际还亏着约2个亿。\n\n长鑫这笔投资本身没什么可指摘的。蔚来通过子公司参与了长鑫科技科创板IPO的战略配售，1.58亿元认购1824万股，长鑫上市首日登顶A股市值榜，到三季度末股价较发行价翻了五倍不止。一亿多的产业投资，一个季度浮盈八个多亿，这种财技案例放哪家公司都漂亮。\n\n问题在于它出现在什么位置。公允价值变动，限售18个月，账面收益落不了袋。而且进入四季度，长鑫股价已经从三季度末回落近三成，照这个趋势，这8.4亿在下一份季报里大概率要往回吐。用一笔还没解禁的股票浮盈，把一个亏2亿的季度调成盈利8亿，「历史新高」的含金量，得打个问号。\n\n公认会计准则下的数字更直白：经营亏损7.5亿元，环比翻倍；净亏损0.33亿元。同比收窄99%当然是巨大进步，2025年同期还是35亿量级的窟窿。但环比看，二季度经营亏损约3.7亿元，方向是往坏走的。\n\n毛利率也一样。三季度整车毛利率17.2%，同比提升2.5个百分点，环比掉了1.3个百分点，低于机构预期。管理层归因于内存和大宗材料涨价，单车成本环比上升从二季度的1.4万元左右扩大到1.6万元。\n\n所以这份财报的真实画像是这样的：同比看，蔚来比一年前的自己强太多；然而环比看，引擎在降温；拆开利润看，主业还亏着，报表是靠股票浮盈垫高的。这就不难理解机构连夜下调目标价了。\n\n蔚来预计四季度交付10.1万到10.4万辆，同比下降16.7%到19.1%；营收指引294亿到306亿元，同比下降11.7%到15.1%。按这个指引倒推，12月交付约3.2万到3.5万辆，较2025年12月的48135辆下降26%到33%。三季报发布前市场对需求的担心，被指引坐实了。",
-      "paragraphs": [
-        "12月1日晚间，蔚来交出了一份放在公司历史上任何一年都拿得出手的季报。三季度营收339.55亿元，同比增长55.8%；交付109178辆，增长25.4%；经调整净利润8.38亿元，历史新高，连续第四个季度经营利润为正。账上还躺着630亿元现金。",
-        "资本市场的回应是两连跌。财报发布当天，美股收跌7.27%，第二天再跌5.97%；港股12月2日盘中一度跌超10%，年内已经跌去一半多。12月3日，汇丰把评级从「买入」降到「持有」，港股目标价从50.1港元直接削到23.2港元，美银把美股目标价从5.2美元降到3.5美元。",
-        "12月2日下午的沟通会上，李斌把四季度到明年一季度定义为「两次增长之间的一个蓄力间歇期」。他还说了一句以前很少从他嘴里听到的话：资本市场是合理的，投资者用自己的钱投资，应尊重其选择。",
-        "三季度蔚来录得利息及投资收益10.48亿元，其中约8.4亿元来自对长鑫科技的股权投资，主要是公允价值变动收益。把这10.48亿拿掉，主业实际还亏着约2个亿。",
-        "长鑫这笔投资本身没什么可指摘的。蔚来通过子公司参与了长鑫科技科创板IPO的战略配售，1.58亿元认购1824万股，长鑫上市首日登顶A股市值榜，到三季度末股价较发行价翻了五倍不止。一亿多的产业投资，一个季度浮盈八个多亿，这种财技案例放哪家公司都漂亮。",
-        "问题在于它出现在什么位置。公允价值变动，限售18个月，账面收益落不了袋。而且进入四季度，长鑫股价已经从三季度末回落近三成，照这个趋势，这8.4亿在下一份季报里大概率要往回吐。用一笔还没解禁的股票浮盈，把一个亏2亿的季度调成盈利8亿，「历史新高」的含金量，得打个问号。",
-        "公认会计准则下的数字更直白：经营亏损7.5亿元，环比翻倍；净亏损0.33亿元。同比收窄99%当然是巨大进步，2025年同期还是35亿量级的窟窿。但环比看，二季度经营亏损约3.7亿元，方向是往坏走的。",
-        "毛利率也一样。三季度整车毛利率17.2%，同比提升2.5个百分点，环比掉了1.3个百分点，低于机构预期。管理层归因于内存和大宗材料涨价，单车成本环比上升从二季度的1.4万元左右扩大到1.6万元。",
-        "所以这份财报的真实画像是这样的：同比看，蔚来比一年前的自己强太多；然而环比看，引擎在降温；拆开利润看，主业还亏着，报表是靠股票浮盈垫高的。这就不难理解机构连夜下调目标价了。",
-        "蔚来预计四季度交付10.1万到10.4万辆，同比下降16.7%到19.1%；营收指引294亿到306亿元，同比下降11.7%到15.1%。按这个指引倒推，12月交付约3.2万到3.5万辆，较2025年12月的48135辆下降26%到33%。三季报发布前市场对需求的担心，被指引坐实了。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad3ebe916b836d0d65dccb9d6",
-        "original": "https://www.huxiu.com/article/4911079.html?f=rss"
-      },
-      "publishedAt": "2026-12-04T15:28:36.000Z",
-      "discoveredAt": "2026-12-04T15:51:17.513Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势",
-        "模型发布"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "基本面研判：从「蔚来史上最好看的季报，为什么换来一场暴跌」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad3ebe916b836d0d65dccb9d6"
-      }
-    },
-    {
-      "id": "a59303f1a331f807b615a1282",
-      "title": "【虎嗅商业】短剧新政后我聊了8个从业者：加速“净”化，“剩”者为王",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 娱乐资本论 ，作者：娱子酱团队 在这个12月初，一位入行四年的资深宣发在朋友圈敲下了四个字：“进京面剩，剩者为王。”而在谈及这个朋友圈的时候，他还特意强调了一句“剩下的剩。” 他原本感慨的是真人短剧开机量的断崖式萎缩。毕竟，在2026年的产能狂飙里，一线从业者估算AI参与制作的剧集占比已飙升至95%以上，真人剧的产能则一度被挤压到不足5%。",
-      "content": "本文来自微信公众号： 娱乐资本论 ，作者：娱子酱团队\n\n在这个12月初，一位入行四年的资深宣发在朋友圈敲下了四个字：“进京面剩，剩者为王。”而在谈及这个朋友圈的时候，他还特意强调了一句“剩下的剩。”\n\n他原本感慨的是真人短剧开机量的断崖式萎缩。毕竟，在2026年的产能狂飙里，一线从业者估算AI参与制作的剧集占比已飙升至95%以上，真人剧的产能则一度被挤压到不足5%。\n\n出人意料的是，12月1日国家广电总局微短剧专项治理推进会的消息传开后，这句原本属于真人剧组的叹息，却意外成了整个微短剧旧时代的注脚。随后，市面上几乎异口同声地响起了同一句判词：“野蛮生长结束，行业走向精品化，这是微短剧迟来的成人礼。”\n\n新规发布后不到48小时，河豚君和多位从业者交流，并在新腕儿短剧大会上，听了一场聚集了平台、工具、宣发、出海与AI全案的圆桌，并和许多制片方聊了聊之后，看到了更多不一样的视角。\n\n制作方干脆地表示“新政才刚刚出来，我哪里知道该怎么办。”干了多年宣发的从业者直白地直言30万到130万预算的中间层“完全是韭菜”。聚合平台也表示，在场绝大部分做漫剧的，其实都在搬砖。除此之外，不少制作方更是只留下两个字：解散。\n\n基于这些，河豚君突然觉得：所谓成人礼，更像是一种挑不出任何错处，却过于温情且脱离现实的表述，12月1日的新政之所以让全行业如此紧绷，并非因为它凭空制造了一场危机。\n\n相反，新规落地本质是一种加速，高峰期日上新四千至六千部，庞大的生产力带来的通胀其实已经让行业走到了必须整合的前夕，12月1日的监管重锤，不过是把原本需要三到五年才能走完的自然出清，暴力压缩成了以周计的急行军。\n\n坦白说，在这48小时里，几乎没有人能给出标准答案，河豚君也指导不了明天该拍什么题材。只能尝试着把这段时间里所有人的焦虑、挣扎和尝试展开，希望至少能梳理行业变化的冰山一角。\n\n＃本文已采访八位相关人士，他们也是「娱乐资本论」2026年采访的第372-379位采访对象",
-      "paragraphs": [
-        "本文来自微信公众号： 娱乐资本论 ，作者：娱子酱团队",
-        "在这个12月初，一位入行四年的资深宣发在朋友圈敲下了四个字：“进京面剩，剩者为王。”而在谈及这个朋友圈的时候，他还特意强调了一句“剩下的剩。”",
-        "他原本感慨的是真人短剧开机量的断崖式萎缩。毕竟，在2026年的产能狂飙里，一线从业者估算AI参与制作的剧集占比已飙升至95%以上，真人剧的产能则一度被挤压到不足5%。",
-        "出人意料的是，12月1日国家广电总局微短剧专项治理推进会的消息传开后，这句原本属于真人剧组的叹息，却意外成了整个微短剧旧时代的注脚。随后，市面上几乎异口同声地响起了同一句判词：“野蛮生长结束，行业走向精品化，这是微短剧迟来的成人礼。”",
-        "新规发布后不到48小时，河豚君和多位从业者交流，并在新腕儿短剧大会上，听了一场聚集了平台、工具、宣发、出海与AI全案的圆桌，并和许多制片方聊了聊之后，看到了更多不一样的视角。",
-        "制作方干脆地表示“新政才刚刚出来，我哪里知道该怎么办。”干了多年宣发的从业者直白地直言30万到130万预算的中间层“完全是韭菜”。聚合平台也表示，在场绝大部分做漫剧的，其实都在搬砖。除此之外，不少制作方更是只留下两个字：解散。",
-        "基于这些，河豚君突然觉得：所谓成人礼，更像是一种挑不出任何错处，却过于温情且脱离现实的表述，12月1日的新政之所以让全行业如此紧绷，并非因为它凭空制造了一场危机。",
-        "相反，新规落地本质是一种加速，高峰期日上新四千至六千部，庞大的生产力带来的通胀其实已经让行业走到了必须整合的前夕，12月1日的监管重锤，不过是把原本需要三到五年才能走完的自然出清，暴力压缩成了以周计的急行军。",
-        "坦白说，在这48小时里，几乎没有人能给出标准答案，河豚君也指导不了明天该拍什么题材。只能尝试着把这段时间里所有人的焦虑、挣扎和尝试展开，希望至少能梳理行业变化的冰山一角。",
-        "＃本文已采访八位相关人士，他们也是「娱乐资本论」2026年采访的第372-379位采访对象"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a59303f1a331f807b615a1282",
-        "original": "https://www.huxiu.com/article/4911078.html?f=rss"
-      },
-      "publishedAt": "2026-12-04T15:27:08.000Z",
-      "discoveredAt": "2026-12-04T15:51:18.272Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势",
-        "视频"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "虎嗅网精选研判：聚焦「短剧新政后我聊了8个从业者：加速“净”化，“…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a59303f1a331f807b615a1282"
-      }
-    },
-    {
-      "id": "a7e910831ad3db460606f110b",
-      "title": "【独立创造】做了个在线人声分离工具，一首歌大概一分钟出人声和伴奏，求拍砖",
-      "originalTitle": null,
-      "summary": "做了个在线人声分离工具 https://duostem.app ，传歌一分钟左右拿回人声和伴奏两条轨， MP3/WAV/M4A/FLAC 和 MP4/MOV 都行，不注册每天能试 5 分钟。 音频分离要上传到服务器（不在本地跑）；另外混响重、和声厚的歌人声轨有残影（还没解决）。 想听具体反馈，有翻车的歌名直接发我",
-      "content": "做了个在线人声分离工具 https://duostem.app ，传歌一分钟左右拿回人声和伴奏两条轨， MP3/WAV/M4A/FLAC 和 MP4/MOV 都行，不注册每天能试 5 分钟。\n\n音频分离要上传到服务器（不在本地跑）；另外混响重、和声厚的歌人声轨有残影（还没解决）。",
-      "paragraphs": [
-        "做了个在线人声分离工具 https://duostem.app ，传歌一分钟左右拿回人声和伴奏两条轨， MP3/WAV/M4A/FLAC 和 MP4/MOV 都行，不注册每天能试 5 分钟。",
-        "音频分离要上传到服务器（不在本地跑）；另外混响重、和声厚的歌人声轨有残影（还没解决）。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7e910831ad3db460606f110b",
-        "original": "https://www.v2ex.com/t/1262311#reply1"
-      },
-      "publishedAt": "2026-12-04T15:26:58.000Z",
-      "discoveredAt": "2026-12-04T22:21:14.951Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "语音",
-        "部署/工程",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「做了个在线人声分离工具，一首歌大概一分钟出人…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7e910831ad3db460606f110b"
-      }
-    },
-    {
-      "id": "a7b2e685f12919bcf1842fcc0",
-      "title": "【独立创造】做了个在线人声分离工具，一首歌大概一分钟出人声和伴奏，求拍砖",
-      "originalTitle": null,
-      "summary": "做了个在线人声分离工具 https://duostem.app ，传歌一分钟左右拿回人声和伴奏两条轨， MP3/WAV/M4A/FLAC 和 MP4/MOV 都行，不注册每天能试 5 分钟。 音频分离要上传到服务器（不在本地跑）；另外混响重、和声厚的歌人声轨有残影（还没解决）。 想听具体反馈，有翻车的歌名直接发我",
-      "content": "做了个在线人声分离工具 https://duostem.app ，传歌一分钟左右拿回人声和伴奏两条轨， MP3/WAV/M4A/FLAC 和 MP4/MOV 都行，不注册每天能试 5 分钟。\n\n音频分离要上传到服务器（不在本地跑）；另外混响重、和声厚的歌人声轨有残影（还没解决）。",
-      "paragraphs": [
-        "做了个在线人声分离工具 https://duostem.app ，传歌一分钟左右拿回人声和伴奏两条轨， MP3/WAV/M4A/FLAC 和 MP4/MOV 都行，不注册每天能试 5 分钟。",
-        "音频分离要上传到服务器（不在本地跑）；另外混响重、和声厚的歌人声轨有残影（还没解决）。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7b2e685f12919bcf1842fcc0",
-        "original": "https://www.v2ex.com/t/1262311#reply0"
-      },
-      "publishedAt": "2026-12-04T15:26:58.000Z",
-      "discoveredAt": "2026-12-04T15:51:33.543Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "语音",
-        "部署/工程",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「做了个在线人声分离工具，一首歌大概一分钟出人…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7b2e685f12919bcf1842fcc0"
-      }
-    },
-    {
-      "id": "a35a83aec5d49f930528316cd",
-      "title": "【虎嗅商业】印学者：别听美媒乱指点，印电子制造要发展必须走中国老路",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 南亚研究通讯 ，编译：余佳轩，作者：拉加万·S·拉奥，原文标题：《编译 | 印学者：别听美媒乱指点，印电子制造要发展必须走中国老路》 编者按 昨日，南亚研究通讯发布彭博社专栏作家安迪·穆克吉的文章编译|美媒：生产全球1/4苹果手机的印度，能成下一个中国吗？。穆克吉通过拆解iPhone指出，印度仍停留在低附加值的组装阶段，核心零部件高度依赖进口，且高额补贴加重了纳税人负担，据此建议印度放弃效仿中国。",
-      "content": "本文来自微信公众号： 南亚研究通讯 ，编译：余佳轩，作者：拉加万·S·拉奥，原文标题：《编译 | 印学者：别听美媒乱指点，印电子制造要发展必须走中国老路》\n\n昨日，南亚研究通讯发布彭博社专栏作家安迪·穆克吉的文章编译|美媒：生产全球1/4苹果手机的印度，能成下一个中国吗？。穆克吉通过拆解iPhone指出，印度仍停留在低附加值的组装阶段，核心零部件高度依赖进口，且高额补贴加重了纳税人负担，据此建议印度放弃效仿中国。对此，印度公共政策专家拉加万·S·拉奥从三个方面进行了驳斥：一是产业发展必须遵循“先有组装、后引零部件”的客观规律，组装环节是印度吸引上下游产业链投资的入场券。穆克吉只看到了现状，却忽略了动态演进。中国起步时本土价值占比仅3.6%，而印度目前已达18%至20%，正沿着从外壳、主板向屏幕、电池等深层供应链延伸的路径稳步推进，印度更具优势。二是印度的补贴政策并非盲目撒钱。其“生产挂钩激励计划”及后续计划借鉴了韩国模式，资金发放与投产验收、雇佣目标严格绑定，且设有明确的退出期限，注重资金的实际转化效率。三是中国当年也被劝过“别做制造、去做设计和鞋子”，中国没听，才有了今天38%–40%的附加值；所以印度也不该听。因此在作者看来，印度的手机制造业目前走在正确的道路上，应该坚定不移的走下去。南亚研究通讯特编译此文，供各位读者批判参考。\n\n安迪·穆克吉（Andy Mukherjee）是彭博社观点专栏作家。本周（10月26日-11月1日），他在中国香港的深水埗电子产品市场，对着镜头拆解了一部iPhone。他逐一举起拆下的零件，询问它们产自哪里。\n\n他首先肯定了印度的贡献。过去，印度工厂进口的是已经贴好所有芯片的主板。现在，他们购买裸板并自行贴装芯片。他表示，仅这一转变就使印度手机贸易收支在一年内改善了21亿美元。目前，全球四分之一的iPhone产自印度。\n\n接着，他展示了手机的其余部分：内存、处理器、显示屏、摄像头镜头和电池。这些零部件全部依赖进口。据他计算，印度进口这些零部件的支出超过了成品手机的出口收入。\n\n印度政府向手机组装商提供补贴，以弥补在印度生产所面临的较高成本。他表示，工厂工人每多赚1美元，纳税人就要为其承担超过1美元的补贴。他的结论是，印度应停止盲目效仿中国，转而专注于发展设计和工程技术，并将资金投入到服装和制鞋业。\n\n各方很快作出回应。印度电子和信息技术部部长阿什维尼·瓦什纳夫（Ashwini Vaishnaw）发帖，对比了政府发放的补贴与该行业缴纳的税收。批评者则贴出了塔塔电子2026财年的数据——9912.8亿卢比的出口额，对应1.29641万亿卢比的外汇流出，并称这完全是笔亏本买卖。一天之内，双方都将这段两分钟的视频视为评判政府政策成败的依据。\n\n制造显示面板或电池电芯的公司需要靠近客户。如果一国无人组装手机，他们就不会去那里建厂。必须先有组装环节，零部件制造商才会随之而来。\n\n中国就是明证。2010年，经济学家邢予青和尼尔·德特（Neal Detert）曾以iPhone 3G为对象，做过与穆克吉相同的成本分析。该手机制造成本为178.96美元，其中中国份额仅为6.50美元，占3.6%。其余大部分来自日本、韩国、德国和美国。\n\n当时的中国只是个组装基地。如果在2009年的深圳拆开一部手机，你会发现其中来自中国的价值份额，甚至低于如今一部iPhone里来自印度的价值份额。",
-      "paragraphs": [
-        "本文来自微信公众号： 南亚研究通讯 ，编译：余佳轩，作者：拉加万·S·拉奥，原文标题：《编译 | 印学者：别听美媒乱指点，印电子制造要发展必须走中国老路》",
-        "昨日，南亚研究通讯发布彭博社专栏作家安迪·穆克吉的文章编译|美媒：生产全球1/4苹果手机的印度，能成下一个中国吗？。穆克吉通过拆解iPhone指出，印度仍停留在低附加值的组装阶段，核心零部件高度依赖进口，且高额补贴加重了纳税人负担，据此建议印度放弃效仿中国。对此，印度公共政策专家拉加万·S·拉奥从三个方面进行了驳斥：一是产业发展必须遵循“先有组装、后引零部件”的客观规律，组装环节是印度吸引上下游产业链投资的入场券。穆克吉只看到了现状，却忽略了动态演进。中国起步时本土价值占比仅3.6%，而印度目前已达18%至20%，正沿着从外壳、主板向屏幕、电池等深层供应链延伸的路径稳步推进，印度更具优势。二是印度的补贴政策并非盲目撒钱。其“生产挂钩激励计划”及后续计划借鉴了韩国模式，资金发放与投产验收、雇佣目标严格绑定，且设有明确的退出期限，注重资金的实际转化效率。三是中国当年也被劝过“别做制造、去做设计和鞋子”，中国没听，才有了今天38%–40%的附加值；所以印度也不该听。因此在作者看来，印度的手机制造业目前走在正确的道路上，应该坚定不移的走下去。南亚研究通讯特编译此文，供各位读者批判参考。",
-        "安迪·穆克吉（Andy Mukherjee）是彭博社观点专栏作家。本周（10月26日-11月1日），他在中国香港的深水埗电子产品市场，对着镜头拆解了一部iPhone。他逐一举起拆下的零件，询问它们产自哪里。",
-        "他首先肯定了印度的贡献。过去，印度工厂进口的是已经贴好所有芯片的主板。现在，他们购买裸板并自行贴装芯片。他表示，仅这一转变就使印度手机贸易收支在一年内改善了21亿美元。目前，全球四分之一的iPhone产自印度。",
-        "接着，他展示了手机的其余部分：内存、处理器、显示屏、摄像头镜头和电池。这些零部件全部依赖进口。据他计算，印度进口这些零部件的支出超过了成品手机的出口收入。",
-        "印度政府向手机组装商提供补贴，以弥补在印度生产所面临的较高成本。他表示，工厂工人每多赚1美元，纳税人就要为其承担超过1美元的补贴。他的结论是，印度应停止盲目效仿中国，转而专注于发展设计和工程技术，并将资金投入到服装和制鞋业。",
-        "各方很快作出回应。印度电子和信息技术部部长阿什维尼·瓦什纳夫（Ashwini Vaishnaw）发帖，对比了政府发放的补贴与该行业缴纳的税收。批评者则贴出了塔塔电子2026财年的数据——9912.8亿卢比的出口额，对应1.29641万亿卢比的外汇流出，并称这完全是笔亏本买卖。一天之内，双方都将这段两分钟的视频视为评判政府政策成败的依据。",
-        "制造显示面板或电池电芯的公司需要靠近客户。如果一国无人组装手机，他们就不会去那里建厂。必须先有组装环节，零部件制造商才会随之而来。",
-        "中国就是明证。2010年，经济学家邢予青和尼尔·德特（Neal Detert）曾以iPhone 3G为对象，做过与穆克吉相同的成本分析。该手机制造成本为178.96美元，其中中国份额仅为6.50美元，占3.6%。其余大部分来自日本、韩国、德国和美国。",
-        "当时的中国只是个组装基地。如果在2009年的深圳拆开一部手机，你会发现其中来自中国的价值份额，甚至低于如今一部iPhone里来自印度的价值份额。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a35a83aec5d49f930528316cd",
-        "original": "https://www.huxiu.com/article/4911077.html?f=rss"
-      },
-      "publishedAt": "2026-12-04T15:20:30.000Z",
-      "discoveredAt": "2026-12-04T15:51:19.031Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势",
-        "模型发布",
-        "论文/研究"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "虎嗅网精选研判：聚焦「印学者：别听美媒乱指点，印电子制造要发展必须…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a35a83aec5d49f930528316cd"
-      }
-    },
-    {
-      "id": "a5106c529309c7da5f7eb37be",
-      "title": "【虎嗅商业】AI超创们，靠“牛鬼蛇神”功成名就",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 壹娱观察 ，作者：壹叔团队，原文标题：《AI超创们，靠「牛鬼蛇神」功成名就》 AI超创们，正一次次被捧上神坛。 先是一些作品接连出圈，紧接着平台方、工具方等抢着为AI超创们开起“发布会”，围绕创作者竞争不断升温。平台想把新鲜内容留在自己的流量池里，视频Agent则希望借助创作者证明，工具能够转化为真正的作品。 壹娱观察（ID：yiyuguancha）在《谁捧的AI超创，最能赚钱？》中梳理了多组AI超创与Agent的合作关系。",
-      "content": "本文来自微信公众号： 壹娱观察 ，作者：壹叔团队，原文标题：《AI超创们，靠「牛鬼蛇神」功成名就》\n\n先是一些作品接连出圈，紧接着平台方、工具方等抢着为AI超创们开起“发布会”，围绕创作者竞争不断升温。平台想把新鲜内容留在自己的流量池里，视频Agent则希望借助创作者证明，工具能够转化为真正的作品。\n\n壹娱观察（ID：yiyuguancha）在《谁捧的AI超创，最能赚钱？》中梳理了多组AI超创与Agent的合作关系。有的创作者同时与多家工具厂商合作，也有人在后续作品中更换了技术伙伴。\n\n竞争加剧之下，AI超创捷报频传。《丑狐》上线三天全网播放量破1亿，《呱呱历险记》累积播放已达5.6亿，目前更新三集的《非妖哉》前两集点赞数均破百万。而目前抖音#ai创作浪潮计划#话题已经吸引205.9万人参与、播放次数超过2000亿。\n\n被放到聚光灯下的，也不只是某一部已经走红的作品。平台看重的是创作者能否持续带来讨论，工具方在意的是下一次出圈能否使用自家产品完成。\n\n扶持、合作与流量由此不断移向新面孔，也迫使AI超创调整题材与表达，避免复制同一种成功。\n\n有的创作者用完整叙事和镜头完成度建立口碑，有的借AI搞笑内容、AI综艺提高更新频率与互动效率，而近期的热门内容则更多借道志怪、惊悚和非人角色。\n\n创作者们已经不满足于给人类安上各种设定、能力，越来越多以神、妖为主角或捉妖、抓鬼的故事正在上演，甚至不少主角是“神奇动物”的AI短片也风靡一时，AI超创们正通过神、妖、非人角色搭建起属于自己的故事宇宙。\n\n技术扩张了个人创作者的想象边界，也让精良画面越来越容易获得。过去足以让观众惊叹的发丝、光影和大场面，正在迅速变成常规配置；当“做得真”不再稀奇，创作便要回答另一个问题：还有什么值得点开？\n\n于是，更反常的设定、更强烈的奇观和更大胆的想象，被推到争夺注意力的最前排。更重要的是这些凭借AI短剧的载体优势，能躲到严格的内容审核之外。",
-      "paragraphs": [
-        "本文来自微信公众号： 壹娱观察 ，作者：壹叔团队，原文标题：《AI超创们，靠「牛鬼蛇神」功成名就》",
-        "先是一些作品接连出圈，紧接着平台方、工具方等抢着为AI超创们开起“发布会”，围绕创作者竞争不断升温。平台想把新鲜内容留在自己的流量池里，视频Agent则希望借助创作者证明，工具能够转化为真正的作品。",
-        "壹娱观察（ID：yiyuguancha）在《谁捧的AI超创，最能赚钱？》中梳理了多组AI超创与Agent的合作关系。有的创作者同时与多家工具厂商合作，也有人在后续作品中更换了技术伙伴。",
-        "竞争加剧之下，AI超创捷报频传。《丑狐》上线三天全网播放量破1亿，《呱呱历险记》累积播放已达5.6亿，目前更新三集的《非妖哉》前两集点赞数均破百万。而目前抖音#ai创作浪潮计划#话题已经吸引205.9万人参与、播放次数超过2000亿。",
-        "被放到聚光灯下的，也不只是某一部已经走红的作品。平台看重的是创作者能否持续带来讨论，工具方在意的是下一次出圈能否使用自家产品完成。",
-        "扶持、合作与流量由此不断移向新面孔，也迫使AI超创调整题材与表达，避免复制同一种成功。",
-        "有的创作者用完整叙事和镜头完成度建立口碑，有的借AI搞笑内容、AI综艺提高更新频率与互动效率，而近期的热门内容则更多借道志怪、惊悚和非人角色。",
-        "创作者们已经不满足于给人类安上各种设定、能力，越来越多以神、妖为主角或捉妖、抓鬼的故事正在上演，甚至不少主角是“神奇动物”的AI短片也风靡一时，AI超创们正通过神、妖、非人角色搭建起属于自己的故事宇宙。",
-        "技术扩张了个人创作者的想象边界，也让精良画面越来越容易获得。过去足以让观众惊叹的发丝、光影和大场面，正在迅速变成常规配置；当“做得真”不再稀奇，创作便要回答另一个问题：还有什么值得点开？",
-        "于是，更反常的设定、更强烈的奇观和更大胆的想象，被推到争夺注意力的最前排。更重要的是这些凭借AI短剧的载体优势，能躲到严格的内容审核之外。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5106c529309c7da5f7eb37be",
-        "original": "https://www.huxiu.com/article/4911074.html?f=rss"
-      },
-      "publishedAt": "2026-12-04T15:10:24.000Z",
-      "discoveredAt": "2026-12-04T15:21:09.254Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势",
-        "Agent",
         "模型发布",
         "产品更新"
       ],
-      "score": 98,
+      "score": 92,
       "selected": true,
-      "reason": "生产力范式转移：聚焦「AI超创们，靠“牛鬼蛇神”功成名就」在智能体自主规划与工具链协同上的演进。",
+      "reason": "V2EX精选研判：聚焦「由于红果末世剧看多了,做了款末世文游戏」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5106c529309c7da5f7eb37be"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab42347093682640ba2830983"
       }
     },
     {
-      "id": "a5c5be26551e36875b6fce7b4",
-      "title": "【独立创造】失业后做了个 AI 网站，里面有我挺喜欢的「人生指南」",
+      "id": "a3209688f56ff0c845e68b071",
+      "title": "【独立创造】写了三个多月，DeepSeek Harness / DSH 跨机协同插件 dsh-zen-remote 3.0 发布",
       "originalTitle": null,
-      "summary": "中年失业，投了 10 多家，连个面试电话都无。超过 40 的大龄码农，心情像西伯利亚的寒潮一样冷。极冷。。 于是，多年前的梦想，也是老本行，也决心不在为老板打工，转而为自己打拼，请大家帮测测我的站，给我建议。哪怕是打开看一眼，不胜感激。。 需要使用魔法。栏目有：个人助手、个人知识库、记事、翻译与外语学习、人生指南、人生复盘，还有免费的画室，调用的 openai 和 google 的 api 哦。",
-      "content": "中年失业，投了 10 多家，连个面试电话都无。超过 40 的大龄码农，心情像西伯利亚的寒潮一样冷。极冷。。\n\n于是，多年前的梦想，也是老本行，也决心不在为老板打工，转而为自己打拼，请大家帮测测我的站，给我建议。哪怕是打开看一眼，不胜感激。。\n\n需要使用魔法。栏目有：个人助手、个人知识库、记事、翻译与外语学习、人生指南、人生复盘，还有免费的画室，调用的 openai 和 google 的 api 哦。\n\nhttps://buildfuture.net/zh/\n\n我自己挺喜欢里面的「人生指南」，可以免费读。像哪些钱可以省下来、遇到诈骗先做什么，都是日常碰到了就能翻来看看的一些事。\n\n这次做站，这些功能都是我自己高频使用的。点进去哪里觉得不好找、哪里用着不顺，都可以跟我说。哪怕打开看一眼，也不胜感激。。",
+      "summary": "如果你用 DeepSeek/DSH ，又有多设备远程办公的需求，我建议你试试我的这款插件 dsh-zen-remote 。 简单来说，这个插件可以把任意电脑上的 DSH 会话无缝挂载到你面前电脑的 DSH APP 里，会话内的模型选择器、AGENT 预设、快捷指令（ /*指令 、 @* 指令以及远端安装插件的自定义指令）、侧边栏工具（文件浏览器、网页浏览器、Git 历史、终端等待）都是你远程电脑上的，可以做到无感本地化体验。",
+      "content": "如果你用DeepSeek/DSH，又有多设备远程办公的需求，我建议你试试我的这款插件dsh-zen-remote。\n\n简单来说，这个插件可以把任意电脑上的 DSH 会话无缝挂载到你面前电脑的 DSH APP 里，会话内的模型选择器、AGENT 预设、快捷指令（/*指令、@*指令以及远端安装插件的自定义指令）、侧边栏工具（文件浏览器、网页浏览器、Git 历史、终端等待）都是你远程电脑上的，可以做到无感本地化体验。\n\n除此之外，还专门做了一个针对手机使用的 UI 界面，并做成了 PWA 应用，可以快捷添加为手机 APP，享受原生 APP 级的交互体验。\n\n有人可能会说，市面上那么多的远程插件，烂大街了，或者说手搓一个反代就行。但是，不管从安全性还是便捷性上来说，还是专业化的插件能用的更加省心。\n\n这个项目从三个月前单一的手机端 PWA 应用+配对网关，到现在支持直接挂在到 DSH 的侧栏，同步所有会话功能及侧边栏工具（针对 better-sidebar 插件也做了适配），甚至可以自建网关，做到类似于 zerotier 那种入网体验。\n\n其他细节的优化还有很多，不过也还有很多待打磨的地方，欢迎提建议、指正。\n\n项目官网及文档：https://zen-remote.com/ 仓库：https://github.com/KyoMio/dsh-zen-remote",
       "paragraphs": [
-        "中年失业，投了 10 多家，连个面试电话都无。超过 40 的大龄码农，心情像西伯利亚的寒潮一样冷。极冷。。",
-        "于是，多年前的梦想，也是老本行，也决心不在为老板打工，转而为自己打拼，请大家帮测测我的站，给我建议。哪怕是打开看一眼，不胜感激。。",
-        "需要使用魔法。栏目有：个人助手、个人知识库、记事、翻译与外语学习、人生指南、人生复盘，还有免费的画室，调用的 openai 和 google 的 api 哦。",
-        "https://buildfuture.net/zh/",
-        "我自己挺喜欢里面的「人生指南」，可以免费读。像哪些钱可以省下来、遇到诈骗先做什么，都是日常碰到了就能翻来看看的一些事。",
-        "这次做站，这些功能都是我自己高频使用的。点进去哪里觉得不好找、哪里用着不顺，都可以跟我说。哪怕打开看一眼，也不胜感激。。"
+        "如果你用DeepSeek/DSH，又有多设备远程办公的需求，我建议你试试我的这款插件dsh-zen-remote。",
+        "简单来说，这个插件可以把任意电脑上的 DSH 会话无缝挂载到你面前电脑的 DSH APP 里，会话内的模型选择器、AGENT 预设、快捷指令（/*指令、@*指令以及远端安装插件的自定义指令）、侧边栏工具（文件浏览器、网页浏览器、Git 历史、终端等待）都是你远程电脑上的，可以做到无感本地化体验。",
+        "除此之外，还专门做了一个针对手机使用的 UI 界面，并做成了 PWA 应用，可以快捷添加为手机 APP，享受原生 APP 级的交互体验。",
+        "有人可能会说，市面上那么多的远程插件，烂大街了，或者说手搓一个反代就行。但是，不管从安全性还是便捷性上来说，还是专业化的插件能用的更加省心。",
+        "这个项目从三个月前单一的手机端 PWA 应用+配对网关，到现在支持直接挂在到 DSH 的侧栏，同步所有会话功能及侧边栏工具（针对 better-sidebar 插件也做了适配），甚至可以自建网关，做到类似于 zerotier 那种入网体验。",
+        "其他细节的优化还有很多，不过也还有很多待打磨的地方，欢迎提建议、指正。",
+        "项目官网及文档：https://zen-remote.com/ 仓库：https://github.com/KyoMio/dsh-zen-remote"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c5be26551e36875b6fce7b4",
-        "original": "https://www.v2ex.com/t/1262307#reply4"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3209688f56ff0c845e68b071",
+        "original": "https://www.v2ex.com/t/1262394#reply0"
       },
-      "publishedAt": "2026-12-04T15:06:37.000Z",
-      "discoveredAt": "2026-12-04T19:51:18.798Z",
+      "publishedAt": "2026-12-05T07:37:04.000Z",
+      "discoveredAt": "2026-12-05T07:51:37.986Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
+        "Agent",
         "MCP/工具调用",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「写了三个多月，DeepSeek Harnes…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3209688f56ff0c845e68b071"
+      }
+    },
+    {
+      "id": "a1547a5e38ee4cbfed6768b9e",
+      "title": "【独立创造】做了一个自建 TeslaMate 的原生安卓客户端 iTesly（附 50 个 30 天体验码）",
+      "originalTitle": null,
+      "summary": "平时一直挂着开源的 TeslaMate 跑在自己的 MacMini 上，想随手翻一下特斯拉的行程回放、胎压或者这月花了多少电费都很别扭。干脆自己业余时间撸了一个原生 Android 客户端 iTesly ，最近刚过 Google Play 审核。（因为 Mytess 只有 ios 端） 主要做了些什么 纯直连自己服务器 ：没有第三方云端中转，不收集手机号、不做后台定位，服务器地址和 Token 用 Android Keystore (AES-GCM) 加密存在本地。",
+      "content": "平时一直挂着开源的 TeslaMate 跑在自己的 MacMini 上，想随手翻一下特斯拉的行程回放、胎压或者这月花了多少电费都很别扭。干脆自己业余时间撸了一个原生 Android 客户端 iTesly，最近刚过 Google Play 审核。（因为 Mytess 只有 ios 端）\n\n纯直连自己服务器：没有第三方云端中转，不收集手机号、不做后台定位，服务器地址和 Token 用 Android Keystore (AES-GCM) 加密存在本地。\n\n日常高频数据原生化：实时车辆状态（在线/休眠/充电/哨兵/空调温度）、365 天热力图、点亮城市足迹、带速度/海拔/功率曲线的行程复盘（支持导出长图海报）。\n\n充电与车辆健康：支持自定义峰谷分时电价算账、单次充电曲线、待机损耗、胎压（TPMS）和电池温控分析，以及 OTA 固件更新提醒。\n\n地图与单位：支持全球 OSM / Carto 地图与坐标系纠偏，公制/英制、摄氏/华氏、PSI/bar 都可以直接切。\n\n写了个配套的一键 Docker 部署仓库：https://github.com/Houtx/Project-iTesly-docker\n\n如果你原本就已经在跑 TeslaMate 了，选“接入现有服务”模式，会只读/独立接入你原来的 Postgres 和 MQTT，不用重启或改动原来的 TeslaMate 容器；\n\n如果是空白 VPS 从头搭，也可以一条命令交互式装好，支持自动签发 HTTPS 证书。\n\nGoogle Play 下载：https://play.google.com/store/apps/details?id=io.itesly.app\n\n收费方式是 7 天免费试用（之后 $0.99/月），或者 $9.99 一次性买断。",
+      "paragraphs": [
+        "平时一直挂着开源的 TeslaMate 跑在自己的 MacMini 上，想随手翻一下特斯拉的行程回放、胎压或者这月花了多少电费都很别扭。干脆自己业余时间撸了一个原生 Android 客户端 iTesly，最近刚过 Google Play 审核。（因为 Mytess 只有 ios 端）",
+        "纯直连自己服务器：没有第三方云端中转，不收集手机号、不做后台定位，服务器地址和 Token 用 Android Keystore (AES-GCM) 加密存在本地。",
+        "日常高频数据原生化：实时车辆状态（在线/休眠/充电/哨兵/空调温度）、365 天热力图、点亮城市足迹、带速度/海拔/功率曲线的行程复盘（支持导出长图海报）。",
+        "充电与车辆健康：支持自定义峰谷分时电价算账、单次充电曲线、待机损耗、胎压（TPMS）和电池温控分析，以及 OTA 固件更新提醒。",
+        "地图与单位：支持全球 OSM / Carto 地图与坐标系纠偏，公制/英制、摄氏/华氏、PSI/bar 都可以直接切。",
+        "写了个配套的一键 Docker 部署仓库：https://github.com/Houtx/Project-iTesly-docker",
+        "如果你原本就已经在跑 TeslaMate 了，选“接入现有服务”模式，会只读/独立接入你原来的 Postgres 和 MQTT，不用重启或改动原来的 TeslaMate 容器；",
+        "如果是空白 VPS 从头搭，也可以一条命令交互式装好，支持自动签发 HTTPS 证书。",
+        "Google Play 下载：https://play.google.com/store/apps/details?id=io.itesly.app",
+        "收费方式是 7 天免费试用（之后 $0.99/月），或者 $9.99 一次性买断。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1547a5e38ee4cbfed6768b9e",
+        "original": "https://www.v2ex.com/t/1262390#reply0"
+      },
+      "publishedAt": "2026-12-05T07:01:56.000Z",
+      "discoveredAt": "2026-12-05T07:21:15.560Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "部署/工程",
         "产品更新"
       ],
       "score": 95,
       "selected": true,
-      "reason": "前沿模型演进：评估「失业后做了个 AI 网站，里面有我挺喜欢的「…」在模型能力边界、推理成本与应用生态上的突破。",
+      "reason": "开源工程价值：「做了一个自建 TeslaMate 的原生安卓…」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c5be26551e36875b6fce7b4"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1547a5e38ee4cbfed6768b9e"
+      }
+    },
+    {
+      "id": "aeca31aebfaed0201acf6ef0c",
+      "title": "【独立创造】做了一个自建 TeslaMate 的原生安卓客户端 iTesly（附 50 个 30 天体验码）",
+      "originalTitle": null,
+      "summary": "平时一直挂着开源的 TeslaMate 跑在自己的 MacMini 上，想随手翻一下特斯拉的行程回放、胎压或者这月花了多少电费都很别扭。干脆自己业余时间撸了一个原生 Android 客户端 iTesly ，最近刚过 Google Play 审核。（因为 Mytess 只有 ios 端） 主要做了些什么 纯直连自己服务器 ：没有第三方云端中转，不收集手机号、不做后台定位，服务器地址和 Token 用 Android Keystore (AES-GCM) 加密存在本地。",
+      "content": "平时一直挂着开源的 TeslaMate 跑在自己的 MacMini 上，想随手翻一下特斯拉的行程回放、胎压或者这月花了多少电费都很别扭。干脆自己业余时间撸了一个原生 Android 客户端 iTesly，最近刚过 Google Play 审核。（因为 Mytess 只有 ios 端）\n\n纯直连自己服务器：没有第三方云端中转，不收集手机号、不做后台定位，服务器地址和 Token 用 Android Keystore (AES-GCM) 加密存在本地。\n\n日常高频数据原生化：实时车辆状态（在线/休眠/充电/哨兵/空调温度）、365 天热力图、点亮城市足迹、带速度/海拔/功率曲线的行程复盘（支持导出长图海报）。\n\n充电与车辆健康：支持自定义峰谷分时电价算账、单次充电曲线、待机损耗、胎压（TPMS）和电池温控分析，以及 OTA 固件更新提醒。\n\n地图与单位：支持全球 OSM / Carto 地图与坐标系纠偏，公制/英制、摄氏/华氏、PSI/bar 都可以直接切。\n\n写了个配套的一键 Docker 部署仓库：https://github.com/Houtx/Project-iTesly-docker\n\n如果你原本就已经在跑 TeslaMate 了，选“接入现有服务”模式，会只读/独立接入你原来的 Postgres 和 MQTT，不用重启或改动原来的 TeslaMate 容器；\n\n如果是空白 VPS 从头搭，也可以一条命令交互式装好，支持自动签发 HTTPS 证书。\n\nGoogle Play 下载：https://play.google.com/store/apps/details?id=io.itesly.app\n\n收费方式是 7 天免费试用（之后 $0.99/月），或者 $9.99 一次性买断。",
+      "paragraphs": [
+        "平时一直挂着开源的 TeslaMate 跑在自己的 MacMini 上，想随手翻一下特斯拉的行程回放、胎压或者这月花了多少电费都很别扭。干脆自己业余时间撸了一个原生 Android 客户端 iTesly，最近刚过 Google Play 审核。（因为 Mytess 只有 ios 端）",
+        "纯直连自己服务器：没有第三方云端中转，不收集手机号、不做后台定位，服务器地址和 Token 用 Android Keystore (AES-GCM) 加密存在本地。",
+        "日常高频数据原生化：实时车辆状态（在线/休眠/充电/哨兵/空调温度）、365 天热力图、点亮城市足迹、带速度/海拔/功率曲线的行程复盘（支持导出长图海报）。",
+        "充电与车辆健康：支持自定义峰谷分时电价算账、单次充电曲线、待机损耗、胎压（TPMS）和电池温控分析，以及 OTA 固件更新提醒。",
+        "地图与单位：支持全球 OSM / Carto 地图与坐标系纠偏，公制/英制、摄氏/华氏、PSI/bar 都可以直接切。",
+        "写了个配套的一键 Docker 部署仓库：https://github.com/Houtx/Project-iTesly-docker",
+        "如果你原本就已经在跑 TeslaMate 了，选“接入现有服务”模式，会只读/独立接入你原来的 Postgres 和 MQTT，不用重启或改动原来的 TeslaMate 容器；",
+        "如果是空白 VPS 从头搭，也可以一条命令交互式装好，支持自动签发 HTTPS 证书。",
+        "Google Play 下载：https://play.google.com/store/apps/details?id=io.itesly.app",
+        "收费方式是 7 天免费试用（之后 $0.99/月），或者 $9.99 一次性买断。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeca31aebfaed0201acf6ef0c",
+        "original": "https://www.v2ex.com/t/1262390#reply4"
+      },
+      "publishedAt": "2026-12-05T07:01:56.000Z",
+      "discoveredAt": "2026-12-05T09:51:10.899Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "开源工程价值：「做了一个自建 TeslaMate 的原生安卓…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeca31aebfaed0201acf6ef0c"
+      }
+    },
+    {
+      "id": "a93fb27ebad9dc1f238903619",
+      "title": "【独立创造】做了一个自建 TeslaMate 的原生安卓客户端 iTesly（附 50 个 30 天体验码）",
+      "originalTitle": null,
+      "summary": "平时一直挂着开源的 TeslaMate 跑在自己的 MacMini 上，想随手翻一下特斯拉的行程回放、胎压或者这月花了多少电费都很别扭。干脆自己业余时间撸了一个原生 Android 客户端 iTesly ，最近刚过 Google Play 审核。（因为 Mytess 只有 ios 端） 主要做了些什么 纯直连自己服务器 ：没有第三方云端中转，不收集手机号、不做后台定位，服务器地址和 Token 用 Android Keystore (AES-GCM) 加密存在本地。",
+      "content": "平时一直挂着开源的 TeslaMate 跑在自己的 MacMini 上，想随手翻一下特斯拉的行程回放、胎压或者这月花了多少电费都很别扭。干脆自己业余时间撸了一个原生 Android 客户端 iTesly，最近刚过 Google Play 审核。（因为 Mytess 只有 ios 端）\n\n纯直连自己服务器：没有第三方云端中转，不收集手机号、不做后台定位，服务器地址和 Token 用 Android Keystore (AES-GCM) 加密存在本地。\n\n日常高频数据原生化：实时车辆状态（在线/休眠/充电/哨兵/空调温度）、365 天热力图、点亮城市足迹、带速度/海拔/功率曲线的行程复盘（支持导出长图海报）。\n\n充电与车辆健康：支持自定义峰谷分时电价算账、单次充电曲线、待机损耗、胎压（TPMS）和电池温控分析，以及 OTA 固件更新提醒。\n\n地图与单位：支持全球 OSM / Carto 地图与坐标系纠偏，公制/英制、摄氏/华氏、PSI/bar 都可以直接切。\n\n写了个配套的一键 Docker 部署仓库：https://github.com/Houtx/Project-iTesly-docker\n\n如果你原本就已经在跑 TeslaMate 了，选“接入现有服务”模式，会只读/独立接入你原来的 Postgres 和 MQTT，不用重启或改动原来的 TeslaMate 容器；\n\n如果是空白 VPS 从头搭，也可以一条命令交互式装好，支持自动签发 HTTPS 证书。\n\nGoogle Play 下载：https://play.google.com/store/apps/details?id=io.itesly.app\n\n收费方式是 7 天免费试用（之后 $0.99/月），或者 $9.99 一次性买断。",
+      "paragraphs": [
+        "平时一直挂着开源的 TeslaMate 跑在自己的 MacMini 上，想随手翻一下特斯拉的行程回放、胎压或者这月花了多少电费都很别扭。干脆自己业余时间撸了一个原生 Android 客户端 iTesly，最近刚过 Google Play 审核。（因为 Mytess 只有 ios 端）",
+        "纯直连自己服务器：没有第三方云端中转，不收集手机号、不做后台定位，服务器地址和 Token 用 Android Keystore (AES-GCM) 加密存在本地。",
+        "日常高频数据原生化：实时车辆状态（在线/休眠/充电/哨兵/空调温度）、365 天热力图、点亮城市足迹、带速度/海拔/功率曲线的行程复盘（支持导出长图海报）。",
+        "充电与车辆健康：支持自定义峰谷分时电价算账、单次充电曲线、待机损耗、胎压（TPMS）和电池温控分析，以及 OTA 固件更新提醒。",
+        "地图与单位：支持全球 OSM / Carto 地图与坐标系纠偏，公制/英制、摄氏/华氏、PSI/bar 都可以直接切。",
+        "写了个配套的一键 Docker 部署仓库：https://github.com/Houtx/Project-iTesly-docker",
+        "如果你原本就已经在跑 TeslaMate 了，选“接入现有服务”模式，会只读/独立接入你原来的 Postgres 和 MQTT，不用重启或改动原来的 TeslaMate 容器；",
+        "如果是空白 VPS 从头搭，也可以一条命令交互式装好，支持自动签发 HTTPS 证书。",
+        "Google Play 下载：https://play.google.com/store/apps/details?id=io.itesly.app",
+        "收费方式是 7 天免费试用（之后 $0.99/月），或者 $9.99 一次性买断。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a93fb27ebad9dc1f238903619",
+        "original": "https://www.v2ex.com/t/1262390#reply2"
+      },
+      "publishedAt": "2026-12-05T07:01:56.000Z",
+      "discoveredAt": "2026-12-05T07:51:38.752Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "开源工程价值：「做了一个自建 TeslaMate 的原生安卓…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a93fb27ebad9dc1f238903619"
+      }
+    },
+    {
+      "id": "ab3136747bd5239913b05a3a8",
+      "title": "【独立创造】用纯 SwiftUI Canvas 给家里画了一本离线 2.5D 收纳手帐「纸上小屋 / TinyNook」（无账号、端侧 Vision 抠图、首周 $2.99 买断，评论抽送 15 个永久解锁码）",
+      "originalTitle": null,
+      "summary": "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— 纸上小屋（TinyNook） 。 为什么要做这个 App？ 平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。",
+      "content": "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— 纸上小屋（TinyNook）。\n\n平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。\n\n我更习惯靠空间记忆找东西（记住「书房斗柜上层」，而不是 分类 &gt; 杂物 &gt; 子文件夹 4），于是干脆自己写了一本 2.5D 绘本手帐：\n\n纯 SwiftUI Canvas 手写 2.5D 渲染（未引入 SceneKit / RealityKit）：纯 Swift 几何投影 + 拓扑画家排序 + 昼夜天光系统，白天有柔和日光影子，入夜亮起室内暖灯，搜东西时命中的房间会单独亮灯；同一套轻量渲染管线也直接复用于原生 WidgetKit 桌面小组件（仅 13.2 MB，零第三方运行时依赖）。\n\n100% 端侧 Apple Vision 离线处理：单拍或「一次拍一排」自动透明抠图成贴纸，端侧 OCR 识别包装字样与中英文保质期，条码本地复用，照片绝不离开你的设备。\n\n抽屉拖放 & 手帐二维码箱贴：把抠好的贴纸直接拖进自动拉开的抽屉/柜格/桌面；为任意收纳箱导出手帐风二维码箱贴 PDF，贴在外箱上用 iPhone 相机一扫直达该格清单。\n\n多空间手帐：除家里外，可单独建「我的工位」「汽车后备箱」「旅行行李箱」多本手帐。\n\n极简隐私与 Core Data 双库隔离：零账号、零广告、零统计 SDK（App Store 隐私标签为 Data Not Collected）。可选开启 Apple iCloud 同步与家庭手帐共享，在共享家手帐里标记「只有我能看到」的私人物品，底层会物理迁移到个人 Private Store，彻底不向家庭成员同步。\n\n免费额度：50 件物品内永久免费（内置的 3 件起步示例不占额度），且查看、整理与导出完整离线备份包永久免费。\n\n一次性买断（零订阅）：首周早鸟 $2.99（原价 $6.99），支持 Apple 家人共享。",
+      "paragraphs": [
+        "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— 纸上小屋（TinyNook）。",
+        "平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。",
+        "我更习惯靠空间记忆找东西（记住「书房斗柜上层」，而不是 分类 &gt; 杂物 &gt; 子文件夹 4），于是干脆自己写了一本 2.5D 绘本手帐：",
+        "纯 SwiftUI Canvas 手写 2.5D 渲染（未引入 SceneKit / RealityKit）：纯 Swift 几何投影 + 拓扑画家排序 + 昼夜天光系统，白天有柔和日光影子，入夜亮起室内暖灯，搜东西时命中的房间会单独亮灯；同一套轻量渲染管线也直接复用于原生 WidgetKit 桌面小组件（仅 13.2 MB，零第三方运行时依赖）。",
+        "100% 端侧 Apple Vision 离线处理：单拍或「一次拍一排」自动透明抠图成贴纸，端侧 OCR 识别包装字样与中英文保质期，条码本地复用，照片绝不离开你的设备。",
+        "抽屉拖放 & 手帐二维码箱贴：把抠好的贴纸直接拖进自动拉开的抽屉/柜格/桌面；为任意收纳箱导出手帐风二维码箱贴 PDF，贴在外箱上用 iPhone 相机一扫直达该格清单。",
+        "多空间手帐：除家里外，可单独建「我的工位」「汽车后备箱」「旅行行李箱」多本手帐。",
+        "极简隐私与 Core Data 双库隔离：零账号、零广告、零统计 SDK（App Store 隐私标签为 Data Not Collected）。可选开启 Apple iCloud 同步与家庭手帐共享，在共享家手帐里标记「只有我能看到」的私人物品，底层会物理迁移到个人 Private Store，彻底不向家庭成员同步。",
+        "免费额度：50 件物品内永久免费（内置的 3 件起步示例不占额度），且查看、整理与导出完整离线备份包永久免费。",
+        "一次性买断（零订阅）：首周早鸟 $2.99（原价 $6.99），支持 Apple 家人共享。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab3136747bd5239913b05a3a8",
+        "original": "https://www.v2ex.com/t/1262387#reply13"
+      },
+      "publishedAt": "2026-12-05T06:54:55.000Z",
+      "discoveredAt": "2026-12-05T08:21:18.864Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "多模态",
+        "端侧",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「用纯 SwiftUI Canvas 给家里画…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab3136747bd5239913b05a3a8"
+      }
+    },
+    {
+      "id": "afcfcdd064a47e4e3e1bedaa6",
+      "title": "【独立创造】用纯 SwiftUI Canvas 给家里画了一本离线 2.5D 收纳手帐「纸上小屋 / TinyNook」（无账号、端侧 Vision 抠图、首周 $2.99 买断，评论抽送 15 个永久解锁码）",
+      "originalTitle": null,
+      "summary": "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— 纸上小屋（TinyNook） 。 为什么要做这个 App？ 平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。",
+      "content": "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— 纸上小屋（TinyNook）。\n\n平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。\n\n我更习惯靠空间记忆找东西（记住「书房斗柜上层」，而不是 分类 &gt; 杂物 &gt; 子文件夹 4），于是干脆自己写了一本 2.5D 绘本手帐：\n\n纯 SwiftUI Canvas 手写 2.5D 渲染（未引入 SceneKit / RealityKit）：纯 Swift 几何投影 + 拓扑画家排序 + 昼夜天光系统，白天有柔和日光影子，入夜亮起室内暖灯，搜东西时命中的房间会单独亮灯；同一套轻量渲染管线也直接复用于原生 WidgetKit 桌面小组件（仅 13.2 MB，零第三方运行时依赖）。\n\n100% 端侧 Apple Vision 离线处理：单拍或「一次拍一排」自动透明抠图成贴纸，端侧 OCR 识别包装字样与中英文保质期，条码本地复用，照片绝不离开你的设备。\n\n抽屉拖放 & 手帐二维码箱贴：把抠好的贴纸直接拖进自动拉开的抽屉/柜格/桌面；为任意收纳箱导出手帐风二维码箱贴 PDF，贴在外箱上用 iPhone 相机一扫直达该格清单。\n\n多空间手帐：除家里外，可单独建「我的工位」「汽车后备箱」「旅行行李箱」多本手帐。\n\n极简隐私与 Core Data 双库隔离：零账号、零广告、零统计 SDK（App Store 隐私标签为 Data Not Collected）。可选开启 Apple iCloud 同步与家庭手帐共享，在共享家手帐里标记「只有我能看到」的私人物品，底层会物理迁移到个人 Private Store，彻底不向家庭成员同步。\n\n免费额度：50 件物品内永久免费（内置的 3 件起步示例不占额度），且查看、整理与导出完整离线备份包永久免费。\n\n一次性买断（零订阅）：首周早鸟 $2.99（原价 $6.99），支持 Apple 家人共享。",
+      "paragraphs": [
+        "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— 纸上小屋（TinyNook）。",
+        "平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。",
+        "我更习惯靠空间记忆找东西（记住「书房斗柜上层」，而不是 分类 &gt; 杂物 &gt; 子文件夹 4），于是干脆自己写了一本 2.5D 绘本手帐：",
+        "纯 SwiftUI Canvas 手写 2.5D 渲染（未引入 SceneKit / RealityKit）：纯 Swift 几何投影 + 拓扑画家排序 + 昼夜天光系统，白天有柔和日光影子，入夜亮起室内暖灯，搜东西时命中的房间会单独亮灯；同一套轻量渲染管线也直接复用于原生 WidgetKit 桌面小组件（仅 13.2 MB，零第三方运行时依赖）。",
+        "100% 端侧 Apple Vision 离线处理：单拍或「一次拍一排」自动透明抠图成贴纸，端侧 OCR 识别包装字样与中英文保质期，条码本地复用，照片绝不离开你的设备。",
+        "抽屉拖放 & 手帐二维码箱贴：把抠好的贴纸直接拖进自动拉开的抽屉/柜格/桌面；为任意收纳箱导出手帐风二维码箱贴 PDF，贴在外箱上用 iPhone 相机一扫直达该格清单。",
+        "多空间手帐：除家里外，可单独建「我的工位」「汽车后备箱」「旅行行李箱」多本手帐。",
+        "极简隐私与 Core Data 双库隔离：零账号、零广告、零统计 SDK（App Store 隐私标签为 Data Not Collected）。可选开启 Apple iCloud 同步与家庭手帐共享，在共享家手帐里标记「只有我能看到」的私人物品，底层会物理迁移到个人 Private Store，彻底不向家庭成员同步。",
+        "免费额度：50 件物品内永久免费（内置的 3 件起步示例不占额度），且查看、整理与导出完整离线备份包永久免费。",
+        "一次性买断（零订阅）：首周早鸟 $2.99（原价 $6.99），支持 Apple 家人共享。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afcfcdd064a47e4e3e1bedaa6",
+        "original": "https://www.v2ex.com/t/1262387#reply15"
+      },
+      "publishedAt": "2026-12-05T06:54:55.000Z",
+      "discoveredAt": "2026-12-05T08:51:20.757Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "多模态",
+        "端侧",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「用纯 SwiftUI Canvas 给家里画…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afcfcdd064a47e4e3e1bedaa6"
+      }
+    },
+    {
+      "id": "ab71f2cc5fc6300122686b9b3",
+      "title": "【独立创造】用纯 SwiftUI Canvas 给家里画了一本离线 2.5D 收纳手帐「纸上小屋 / TinyNook」（无账号、端侧 Vision 抠图、首周 $2.99 买断，评论抽送 15 个永久解锁码）",
+      "originalTitle": null,
+      "summary": "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— 纸上小屋（TinyNook） 。 为什么要做这个 App？ 平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。",
+      "content": "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— 纸上小屋（TinyNook）。\n\n平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。\n\n我更习惯靠空间记忆找东西（记住「书房斗柜上层」，而不是 分类 &gt; 杂物 &gt; 子文件夹 4），于是干脆自己写了一本 2.5D 绘本手帐：\n\n纯 SwiftUI Canvas 手写 2.5D 渲染（未引入 SceneKit / RealityKit）：纯 Swift 几何投影 + 拓扑画家排序 + 昼夜天光系统，白天有柔和日光影子，入夜亮起室内暖灯，搜东西时命中的房间会单独亮灯；同一套轻量渲染管线也直接复用于原生 WidgetKit 桌面小组件（仅 13.2 MB，零第三方运行时依赖）。\n\n100% 端侧 Apple Vision 离线处理：单拍或「一次拍一排」自动透明抠图成贴纸，端侧 OCR 识别包装字样与中英文保质期，条码本地复用，照片绝不离开你的设备。\n\n抽屉拖放 & 手帐二维码箱贴：把抠好的贴纸直接拖进自动拉开的抽屉/柜格/桌面；为任意收纳箱导出手帐风二维码箱贴 PDF，贴在外箱上用 iPhone 相机一扫直达该格清单。\n\n多空间手帐：除家里外，可单独建「我的工位」「汽车后备箱」「旅行行李箱」多本手帐。\n\n极简隐私与 Core Data 双库隔离：零账号、零广告、零统计 SDK（App Store 隐私标签为 Data Not Collected）。可选开启 Apple iCloud 同步与家庭手帐共享，在共享家手帐里标记「只有我能看到」的私人物品，底层会物理迁移到个人 Private Store，彻底不向家庭成员同步。\n\n免费额度：50 件物品内永久免费（内置的 3 件起步示例不占额度），且查看、整理与导出完整离线备份包永久免费。\n\n一次性买断（零订阅）：首周早鸟 $2.99（原价 $6.99），支持 Apple 家人共享。",
+      "paragraphs": [
+        "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— 纸上小屋（TinyNook）。",
+        "平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。",
+        "我更习惯靠空间记忆找东西（记住「书房斗柜上层」，而不是 分类 &gt; 杂物 &gt; 子文件夹 4），于是干脆自己写了一本 2.5D 绘本手帐：",
+        "纯 SwiftUI Canvas 手写 2.5D 渲染（未引入 SceneKit / RealityKit）：纯 Swift 几何投影 + 拓扑画家排序 + 昼夜天光系统，白天有柔和日光影子，入夜亮起室内暖灯，搜东西时命中的房间会单独亮灯；同一套轻量渲染管线也直接复用于原生 WidgetKit 桌面小组件（仅 13.2 MB，零第三方运行时依赖）。",
+        "100% 端侧 Apple Vision 离线处理：单拍或「一次拍一排」自动透明抠图成贴纸，端侧 OCR 识别包装字样与中英文保质期，条码本地复用，照片绝不离开你的设备。",
+        "抽屉拖放 & 手帐二维码箱贴：把抠好的贴纸直接拖进自动拉开的抽屉/柜格/桌面；为任意收纳箱导出手帐风二维码箱贴 PDF，贴在外箱上用 iPhone 相机一扫直达该格清单。",
+        "多空间手帐：除家里外，可单独建「我的工位」「汽车后备箱」「旅行行李箱」多本手帐。",
+        "极简隐私与 Core Data 双库隔离：零账号、零广告、零统计 SDK（App Store 隐私标签为 Data Not Collected）。可选开启 Apple iCloud 同步与家庭手帐共享，在共享家手帐里标记「只有我能看到」的私人物品，底层会物理迁移到个人 Private Store，彻底不向家庭成员同步。",
+        "免费额度：50 件物品内永久免费（内置的 3 件起步示例不占额度），且查看、整理与导出完整离线备份包永久免费。",
+        "一次性买断（零订阅）：首周早鸟 $2.99（原价 $6.99），支持 Apple 家人共享。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab71f2cc5fc6300122686b9b3",
+        "original": "https://www.v2ex.com/t/1262387#reply16"
+      },
+      "publishedAt": "2026-12-05T06:54:55.000Z",
+      "discoveredAt": "2026-12-05T09:21:28.244Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "多模态",
+        "端侧",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「用纯 SwiftUI Canvas 给家里画…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab71f2cc5fc6300122686b9b3"
+      }
+    },
+    {
+      "id": "a886d8eb28a3f3103d46885cb",
+      "title": "【独立创造】用纯 SwiftUI Canvas 给家里画了一本离线 2.5D 收纳手帐「纸上小屋 / TinyNook」（无账号、端侧 Vision 抠图、首周 $2.99 买断，评论抽送 15 个永久解锁码）",
+      "originalTitle": null,
+      "summary": "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— 纸上小屋（TinyNook） 。 为什么要做这个 App？ 平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。",
+      "content": "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— 纸上小屋（TinyNook）。\n\n平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。\n\n我更习惯靠空间记忆找东西（记住「书房斗柜上层」，而不是 分类 &gt; 杂物 &gt; 子文件夹 4），于是干脆自己写了一本 2.5D 绘本手帐：\n\n纯 SwiftUI Canvas 手写 2.5D 渲染（未引入 SceneKit / RealityKit）：纯 Swift 几何投影 + 拓扑画家排序 + 昼夜天光系统，白天有柔和日光影子，入夜亮起室内暖灯，搜东西时命中的房间会单独亮灯；同一套轻量渲染管线也直接复用于原生 WidgetKit 桌面小组件（仅 13.2 MB，零第三方运行时依赖）。\n\n100% 端侧 Apple Vision 离线处理：单拍或「一次拍一排」自动透明抠图成贴纸，端侧 OCR 识别包装字样与中英文保质期，条码本地复用，照片绝不离开你的设备。\n\n抽屉拖放 & 手帐二维码箱贴：把抠好的贴纸直接拖进自动拉开的抽屉/柜格/桌面；为任意收纳箱导出手帐风二维码箱贴 PDF，贴在外箱上用 iPhone 相机一扫直达该格清单。\n\n多空间手帐：除家里外，可单独建「我的工位」「汽车后备箱」「旅行行李箱」多本手帐。\n\n极简隐私与 Core Data 双库隔离：零账号、零广告、零统计 SDK（App Store 隐私标签为 Data Not Collected）。可选开启 Apple iCloud 同步与家庭手帐共享，在共享家手帐里标记「只有我能看到」的私人物品，底层会物理迁移到个人 Private Store，彻底不向家庭成员同步。\n\n免费额度：50 件物品内永久免费（内置的 3 件起步示例不占额度），且查看、整理与导出完整离线备份包永久免费。\n\n一次性买断（零订阅）：首周早鸟 $2.99（原价 $6.99），支持 Apple 家人共享。",
+      "paragraphs": [
+        "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— 纸上小屋（TinyNook）。",
+        "平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。",
+        "我更习惯靠空间记忆找东西（记住「书房斗柜上层」，而不是 分类 &gt; 杂物 &gt; 子文件夹 4），于是干脆自己写了一本 2.5D 绘本手帐：",
+        "纯 SwiftUI Canvas 手写 2.5D 渲染（未引入 SceneKit / RealityKit）：纯 Swift 几何投影 + 拓扑画家排序 + 昼夜天光系统，白天有柔和日光影子，入夜亮起室内暖灯，搜东西时命中的房间会单独亮灯；同一套轻量渲染管线也直接复用于原生 WidgetKit 桌面小组件（仅 13.2 MB，零第三方运行时依赖）。",
+        "100% 端侧 Apple Vision 离线处理：单拍或「一次拍一排」自动透明抠图成贴纸，端侧 OCR 识别包装字样与中英文保质期，条码本地复用，照片绝不离开你的设备。",
+        "抽屉拖放 & 手帐二维码箱贴：把抠好的贴纸直接拖进自动拉开的抽屉/柜格/桌面；为任意收纳箱导出手帐风二维码箱贴 PDF，贴在外箱上用 iPhone 相机一扫直达该格清单。",
+        "多空间手帐：除家里外，可单独建「我的工位」「汽车后备箱」「旅行行李箱」多本手帐。",
+        "极简隐私与 Core Data 双库隔离：零账号、零广告、零统计 SDK（App Store 隐私标签为 Data Not Collected）。可选开启 Apple iCloud 同步与家庭手帐共享，在共享家手帐里标记「只有我能看到」的私人物品，底层会物理迁移到个人 Private Store，彻底不向家庭成员同步。",
+        "免费额度：50 件物品内永久免费（内置的 3 件起步示例不占额度），且查看、整理与导出完整离线备份包永久免费。",
+        "一次性买断（零订阅）：首周早鸟 $2.99（原价 $6.99），支持 Apple 家人共享。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a886d8eb28a3f3103d46885cb",
+        "original": "https://www.v2ex.com/t/1262387#reply4"
+      },
+      "publishedAt": "2026-12-05T06:54:55.000Z",
+      "discoveredAt": "2026-12-05T07:21:16.315Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "多模态",
+        "端侧",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「用纯 SwiftUI Canvas 给家里画…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a886d8eb28a3f3103d46885cb"
+      }
+    },
+    {
+      "id": "abc3f9de045e3be9a59ebd025",
+      "title": "【独立创造】开源自托管图床 Picloom v1.0.0 正式发布",
+      "originalTitle": null,
+      "summary": "开源自托管图床 Picloom v1.0.0 正式发布 —— 以插件编织你的自托管图床 。 之前发过一次内测预告，这段时间把插件/主题协议、文档和官方扩展都收口稳定了，现在正式发 1.0.0（之前说一周之后，实则鸽了太久）。 市面上的图床项目已经非常多了，但实际用起来经常会遇到“差那么一点”的情况：想要某个小众存储、想加一套自己的审核/通知流程、或者想改改首页风格，往往只能 fork 源码魔改，后面每次上游更新都很难跟进。",
+      "content": "开源自托管图床 Picloom v1.0.0 正式发布——以插件编织你的自托管图床。\n\n之前发过一次内测预告，这段时间把插件/主题协议、文档和官方扩展都收口稳定了，现在正式发 1.0.0（之前说一周之后，实则鸽了太久）。\n\n市面上的图床项目已经非常多了，但实际用起来经常会遇到“差那么一点”的情况：想要某个小众存储、想加一套自己的审核/通知流程、或者想改改首页风格，往往只能 fork 源码魔改，后面每次上游更新都很难跟进。在 AI 大大降低编码门槛的今天，与其为了一个需求反复从零造轮子，不如把图床本身做成一个稳定的核心框架，把存储、路径、图片处理、审核通知、界面主题全部交给插件和主题去组合。\n\n存储、路径规则、上传处理、保存后处理、访问变体以及前台界面均已插件化/主题化，主程序保持克制，按需安装即可：\n\n本地离线 NSFW 审核（官方插件）：针对开放游客/多用户图床的鉴黄痛点，内置 NSFWJS MobileNetV2 模型，纯 CPU 本地离线推理——零费用、无需 GPU、不依赖外部 API、图片不出本机；支持静态图及 GIF / 动态 WebP 抽帧检测，可按阈值自动屏蔽或删除，并串接内置的 Telegram 通知及时告警。需要云端审核时，官方也提供了 腾讯云图片审核 插件。\n\n丰富的存储扩展：内置本地、S3 兼容、WebDAV；官方扩展库提供 OpenList、NodeImage、Telegram 存储插件，可直接把网盘或第三方图床接成后端。\n\n独立主题机制：无需改动主程序前端，安装主题即可替换首页与登录页（官方提供 Horizon 主题，也支持自行开发）。\n\n对 AI 写扩展极其友好：提供 @picloom/create-plugin / @picloom/create-theme 脚手架、离线校验与打包工具。想加 AI 自动打标签、对接自有存储或迁移旧图床，直接让 AI 对照文档写一个插件，打成 ZIP 在后台上传就能用。（顺带一提，需要什么样的处理链也可以让 Agent 帮你配置）\n\n很多图床一张图只能存在单一后端，存储故障或超额时链接就会失效。Picloom 支持把多个存储源编成存储组：\n\n多副本高可用：一次上传并发写入多个存储源，多个副本共用同一个公开链接，自动容灾或负载均衡读取。",
+      "paragraphs": [
+        "开源自托管图床 Picloom v1.0.0 正式发布——以插件编织你的自托管图床。",
+        "之前发过一次内测预告，这段时间把插件/主题协议、文档和官方扩展都收口稳定了，现在正式发 1.0.0（之前说一周之后，实则鸽了太久）。",
+        "市面上的图床项目已经非常多了，但实际用起来经常会遇到“差那么一点”的情况：想要某个小众存储、想加一套自己的审核/通知流程、或者想改改首页风格，往往只能 fork 源码魔改，后面每次上游更新都很难跟进。在 AI 大大降低编码门槛的今天，与其为了一个需求反复从零造轮子，不如把图床本身做成一个稳定的核心框架，把存储、路径、图片处理、审核通知、界面主题全部交给插件和主题去组合。",
+        "存储、路径规则、上传处理、保存后处理、访问变体以及前台界面均已插件化/主题化，主程序保持克制，按需安装即可：",
+        "本地离线 NSFW 审核（官方插件）：针对开放游客/多用户图床的鉴黄痛点，内置 NSFWJS MobileNetV2 模型，纯 CPU 本地离线推理——零费用、无需 GPU、不依赖外部 API、图片不出本机；支持静态图及 GIF / 动态 WebP 抽帧检测，可按阈值自动屏蔽或删除，并串接内置的 Telegram 通知及时告警。需要云端审核时，官方也提供了 腾讯云图片审核 插件。",
+        "丰富的存储扩展：内置本地、S3 兼容、WebDAV；官方扩展库提供 OpenList、NodeImage、Telegram 存储插件，可直接把网盘或第三方图床接成后端。",
+        "独立主题机制：无需改动主程序前端，安装主题即可替换首页与登录页（官方提供 Horizon 主题，也支持自行开发）。",
+        "对 AI 写扩展极其友好：提供 @picloom/create-plugin / @picloom/create-theme 脚手架、离线校验与打包工具。想加 AI 自动打标签、对接自有存储或迁移旧图床，直接让 AI 对照文档写一个插件，打成 ZIP 在后台上传就能用。（顺带一提，需要什么样的处理链也可以让 Agent 帮你配置）",
+        "很多图床一张图只能存在单一后端，存储故障或超额时链接就会失效。Picloom 支持把多个存储源编成存储组：",
+        "多副本高可用：一次上传并发写入多个存储源，多个副本共用同一个公开链接，自动容灾或负载均衡读取。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abc3f9de045e3be9a59ebd025",
+        "original": "https://www.v2ex.com/t/1262370#reply0"
+      },
+      "publishedAt": "2026-12-05T04:55:21.000Z",
+      "discoveredAt": "2026-12-05T05:21:18.500Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "MCP/工具调用",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "开源工程价值：「开源自托管图床 Picloom v1.0.0…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abc3f9de045e3be9a59ebd025"
+      }
+    },
+    {
+      "id": "acd0afef8255f7d99d49f7133",
+      "title": "【独立创造】做了个「万象棱镜」：用近一周 480+ 条安全/商业/暗流/极客信号给产品想法做压力测试（附零成本防刷接 Gemini 踩坑实录）",
+      "originalTitle": null,
+      "summary": "先放地址和终端直连，不卖关子（免登录、无广告、零追踪）： 网页版： https://www.wished.cn/prism/ 终端直连（带 ANSI 配色，不爱开浏览器可以直接 curl ）： # 随机跨界信号碰撞 curl -s https://www.wished.cn/prism # 用你的想法直接跑四视角证据对照 curl -s \"https://www.wished.cn/prism?idea=AI+Agent\" 为什么要做这个东西？ 平时自己一直在维护一个静态信息…",
+      "content": "先放地址和终端直连，不卖关子（免登录、无广告、零追踪）：\n\n网页版：https://www.wished.cn/prism/\n\n终端直连（带 ANSI 配色，不爱开浏览器可以直接 curl）：\n\n平时自己一直在维护一个静态信息聚合站 lzhi's Lens（ https://www.wished.cn/ ），持续盯 1540+ 个活跃 RSS 和一线信源，把每天刷出来的内容拆成四条线：数据安全、商业观点、暗流观察（HN / Lobste.rs 一线吐槽）、万象极客，每条都标了 [实证] / [研究] / [待核实] 和原始出处。\n\n后来发现一个问题：每天攒了几百条真实情报，看完就沉在归档里，利用率很低。而大家平时聊一个新想法、技术架构或开源项目时，找通用 AI 评估往往只能得到“既有优势也有挑战、值得期待”这种正确废话。\n\n于是就顺手搓了个 「万象棱镜（Prism）」，把站内 480+ 条真实视角接成两个小工具：\n\n想法检验（四维压力测试）：输入一句话想法（比如「本地优先零信任密码管理器」），先在本地实时抽出安全、商业、一线质疑、极客四个维度的真实证据和温度雷达，再点 「AI 现场点评」（或者打开 「枪毙模式」，让红队老炮 / 冷血 CFO / 毒舌极客 / 车库造物主四方互怼）。\n\n跨界信号碰撞：随机抽 2–3 张不同赛道的真实信号（还可以勾上 + 每日十图 混入视觉隐喻），强行找反直觉交汇点，支持生成 PNG 分享卡片，也支持每天固定种子的「今日同题盲盒」。\n\n本地清单体检：把 package.json / requirements.txt / Dockerfile / mcp_config.json 拖进去，纯浏览器本地解析（绝不上传文件），直接对照近期安全漏洞与社区雷区。\n\n一键导出 RSS（.opml）：支持按当前命中赛道或全部 483 个活跃信源打包导出，直接丢进自己的 RSS 阅读器。",
+      "paragraphs": [
+        "先放地址和终端直连，不卖关子（免登录、无广告、零追踪）：",
+        "网页版：https://www.wished.cn/prism/",
+        "终端直连（带 ANSI 配色，不爱开浏览器可以直接 curl）：",
+        "平时自己一直在维护一个静态信息聚合站 lzhi's Lens（ https://www.wished.cn/ ），持续盯 1540+ 个活跃 RSS 和一线信源，把每天刷出来的内容拆成四条线：数据安全、商业观点、暗流观察（HN / Lobste.rs 一线吐槽）、万象极客，每条都标了 [实证] / [研究] / [待核实] 和原始出处。",
+        "后来发现一个问题：每天攒了几百条真实情报，看完就沉在归档里，利用率很低。而大家平时聊一个新想法、技术架构或开源项目时，找通用 AI 评估往往只能得到“既有优势也有挑战、值得期待”这种正确废话。",
+        "于是就顺手搓了个 「万象棱镜（Prism）」，把站内 480+ 条真实视角接成两个小工具：",
+        "想法检验（四维压力测试）：输入一句话想法（比如「本地优先零信任密码管理器」），先在本地实时抽出安全、商业、一线质疑、极客四个维度的真实证据和温度雷达，再点 「AI 现场点评」（或者打开 「枪毙模式」，让红队老炮 / 冷血 CFO / 毒舌极客 / 车库造物主四方互怼）。",
+        "跨界信号碰撞：随机抽 2–3 张不同赛道的真实信号（还可以勾上 + 每日十图 混入视觉隐喻），强行找反直觉交汇点，支持生成 PNG 分享卡片，也支持每天固定种子的「今日同题盲盒」。",
+        "本地清单体检：把 package.json / requirements.txt / Dockerfile / mcp_config.json 拖进去，纯浏览器本地解析（绝不上传文件），直接对照近期安全漏洞与社区雷区。",
+        "一键导出 RSS（.opml）：支持按当前命中赛道或全部 483 个活跃信源打包导出，直接丢进自己的 RSS 阅读器。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acd0afef8255f7d99d49f7133",
+        "original": "https://www.v2ex.com/t/1262368#reply0"
+      },
+      "publishedAt": "2026-12-05T04:38:15.000Z",
+      "discoveredAt": "2026-12-05T04:51:13.479Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "安全/对齐",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「做了个「万象棱镜」：用近一周 480+ 条安…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acd0afef8255f7d99d49f7133"
+      }
+    },
+    {
+      "id": "a946c6f6ff09d350fad099f4d",
+      "title": "【独立创造】流沙物理 + 挖文物收集，第一个微信小游戏《流沙考古》上线，求首批反馈！",
+      "originalTitle": null,
+      "summary": "大家好，业余时间撸了款微信小游戏《流沙考古》，刚上线，来社区厚脸皮求一波真实体验和拍砖！ （先说明下：这个不是用 Cocos 做的，是用 PixiJS 写的，平时经常在论坛看各位大佬分享小游戏经验和踩坑，所以来这边请教下玩法和手感～） 一、核心玩法 结合了流沙下落和考古挖文物的休闲玩法： 清理流沙、触发连锁反应，把埋在沙子里的文物完整挖出来 挖出的文物可以收进自己的博物馆展柜，满足收集癖 单局节奏轻，主打一个解压 二、界面预览 （这里直接贴 2～3 张图：1 张主界面流沙图 …",
+      "content": "大家好，业余时间撸了款微信小游戏《流沙考古》，刚上线，来社区厚脸皮求一波真实体验和拍砖！\n\n（先说明下：这个不是用 Cocos 做的，是用 PixiJS 写的，平时经常在论坛看各位大佬分享小游戏经验和踩坑，所以来这边请教下玩法和手感～）\n\n一、核心玩法 结合了流沙下落和考古挖文物的休闲玩法：\n\n清理流沙、触发连锁反应，把埋在沙子里的文物完整挖出来 挖出的文物可以收进自己的博物馆展柜，满足收集癖 单局节奏轻，主打一个解压\n\n二、界面预览 （这里直接贴 2～3 张图：1 张主界面流沙图 + 1 张文物出土弹窗 + 1 张博物馆展柜；如果能录一个 5 秒的 GIF 动图放最前面，转化率翻倍）\n\n手机端（尤其是 iOS / 低端安卓）流沙掉落卡不卡？ 新手第一局进游戏，不用看文字能直接上手吗？ 难度曲线和爽感怎么样，哪一关会觉得无聊或太难？\n\n四、体验方式 & 互测 微信扫码或搜索 《流沙考古》 即可体验：\n\n欢迎大家在评论区使劲吐槽 Bug 和体验问题！如果大家也有自己的微信小游戏在冷启动，直接把二维码或名字贴评论区，我看到都会一一扫码体验并反馈！",
+      "paragraphs": [
+        "大家好，业余时间撸了款微信小游戏《流沙考古》，刚上线，来社区厚脸皮求一波真实体验和拍砖！",
+        "（先说明下：这个不是用 Cocos 做的，是用 PixiJS 写的，平时经常在论坛看各位大佬分享小游戏经验和踩坑，所以来这边请教下玩法和手感～）",
+        "一、核心玩法 结合了流沙下落和考古挖文物的休闲玩法：",
+        "清理流沙、触发连锁反应，把埋在沙子里的文物完整挖出来 挖出的文物可以收进自己的博物馆展柜，满足收集癖 单局节奏轻，主打一个解压",
+        "二、界面预览 （这里直接贴 2～3 张图：1 张主界面流沙图 + 1 张文物出土弹窗 + 1 张博物馆展柜；如果能录一个 5 秒的 GIF 动图放最前面，转化率翻倍）",
+        "手机端（尤其是 iOS / 低端安卓）流沙掉落卡不卡？ 新手第一局进游戏，不用看文字能直接上手吗？ 难度曲线和爽感怎么样，哪一关会觉得无聊或太难？",
+        "四、体验方式 & 互测 微信扫码或搜索 《流沙考古》 即可体验：",
+        "欢迎大家在评论区使劲吐槽 Bug 和体验问题！如果大家也有自己的微信小游戏在冷启动，直接把二维码或名字贴评论区，我看到都会一一扫码体验并反馈！"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a946c6f6ff09d350fad099f4d",
+        "original": "https://www.v2ex.com/t/1262364#reply0"
+      },
+      "publishedAt": "2026-12-05T04:15:04.000Z",
+      "discoveredAt": "2026-12-05T04:21:12.916Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「流沙物理 + 挖文物收集，第一个微信小游戏《…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a946c6f6ff09d350fad099f4d"
+      }
+    },
+    {
+      "id": "a47499f6f92f34a5061283118",
+      "title": "【独立创造】做了一个纯免费的图片变形工具",
+      "originalTitle": null,
+      "summary": "如果你想快速的让一张图 进行 鱼眼，球面，局部膨胀，收缩，旋涡扭曲，波浪变形 液化等，然后你也不是专业的 PS.你不需要开一个复杂的编辑器，自己调半天。用这个工具，上传图片（其实是客户端处理，不经过服务器中转）。然后导出就行了，参数都默认帮你设置好了。（当然还可以调整）.关键是完全免费的 ，都是客户端处理， https://diztoa.com/",
+      "content": "如果你想快速的让一张图 进行 鱼眼，球面，局部膨胀，收缩，旋涡扭曲，波浪变形 液化等，然后你也不是专业的 PS.你不需要开一个复杂的编辑器，自己调半天。用这个工具，上传图片（其实是客户端处理，不经过服务器中转）。然后导出就行了，参数都默认帮你设置好了。（当然还可以调整）.关键是完全免费的 ，都是客户端处理， https://diztoa.com/",
+      "paragraphs": [
+        "如果你想快速的让一张图 进行 鱼眼，球面，局部膨胀，收缩，旋涡扭曲，波浪变形 液化等，然后你也不是专业的 PS.你不需要开一个复杂的编辑器，自己调半天。用这个工具，上传图片（其实是客户端处理，不经过服务器中转）。然后导出就行了，参数都默认帮你设置好了。（当然还可以调整）.关键是完全免费的 ，都是客户端处理， https://diztoa.com/"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a47499f6f92f34a5061283118",
+        "original": "https://www.v2ex.com/t/1262357#reply0"
+      },
+      "publishedAt": "2026-12-05T03:35:16.000Z",
+      "discoveredAt": "2026-12-05T03:51:23.558Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了一个纯免费的图片变形工具」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a47499f6f92f34a5061283118"
+      }
+    },
+    {
+      "id": "ab5eebe86fd8bc31f4e5fe903",
+      "title": "【独立创造】我做了一个 Go+浏览器远程串流的项目，现已支持 MCP，支持 Android 和 Sunshine 协议。",
+      "originalTitle": null,
+      "summary": "大家好！ 我是 Scrmux 的开发者。我想快速分享一下这个目前我正在积极维护的开源项目。 简单来说，Scrmux 相当于一个串流中枢，其本身并不提供串流编码功能，而是需要通过 scrcpy，或者 sunshine 这样的协议来连接到被控端。随后 Scrmux 会把从这些协议中读取的音视频流，以及各种事件通过 WebRTC 或者 WebSocket 发送给前端。前端会通过 WebCodecs 进行硬件解码，并实时监听控制事件，反馈给 Scrmux。",
+      "content": "大家好！ 我是 Scrmux 的开发者。我想快速分享一下这个目前我正在积极维护的开源项目。\n\n简单来说，Scrmux 相当于一个串流中枢，其本身并不提供串流编码功能，而是需要通过 scrcpy，或者 sunshine 这样的协议来连接到被控端。随后 Scrmux 会把从这些协议中读取的音视频流，以及各种事件通过 WebRTC 或者 WebSocket 发送给前端。前端会通过 WebCodecs 进行硬件解码，并实时监听控制事件，反馈给 Scrmux。\n\nB 站 MCP 能力演示： https://b23.tv/FPIXF0L\n\n目前，除了 mcp，其他特性还包括端侧超分，LLM 翻译等。 如果感兴趣，可以前往仓库了解更多： https://github.com/huonwe/scrmux",
+      "paragraphs": [
+        "大家好！ 我是 Scrmux 的开发者。我想快速分享一下这个目前我正在积极维护的开源项目。",
+        "简单来说，Scrmux 相当于一个串流中枢，其本身并不提供串流编码功能，而是需要通过 scrcpy，或者 sunshine 这样的协议来连接到被控端。随后 Scrmux 会把从这些协议中读取的音视频流，以及各种事件通过 WebRTC 或者 WebSocket 发送给前端。前端会通过 WebCodecs 进行硬件解码，并实时监听控制事件，反馈给 Scrmux。",
+        "B 站 MCP 能力演示： https://b23.tv/FPIXF0L",
+        "目前，除了 mcp，其他特性还包括端侧超分，LLM 翻译等。 如果感兴趣，可以前往仓库了解更多： https://github.com/huonwe/scrmux"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab5eebe86fd8bc31f4e5fe903",
+        "original": "https://www.v2ex.com/t/1262355#reply0"
+      },
+      "publishedAt": "2026-12-05T03:31:21.000Z",
+      "discoveredAt": "2026-12-05T03:51:24.323Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "开源工程价值：「我做了一个 Go+浏览器远程串流的项目，现已…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab5eebe86fd8bc31f4e5fe903"
+      }
+    },
+    {
+      "id": "aeef4fbbdb65afa172847f064",
+      "title": "【独立创造】Gloaming Reader 英文原著阅读器：支持查词、问 AI、双语、朗读",
+      "originalTitle": null,
+      "summary": "这两年我一直在断断续续读英文原著，经常遇到查词要切到词典 App，问 AI 要复制粘贴， 不支持朗读。最后受不了就自己 vibecoding 了一个英文阅读器 它现在能做什么 上传自己的 EPUB，只读自己的书；",
+      "content": "这两年我一直在断断续续读英文原著，经常遇到查词要切到词典 App，问 AI 要复制粘贴， 不支持朗读。最后受不了就自己 vibecoding 了一个英文阅读器\n\n上传自己的 EPUB，只读自己的书；没有书城，也没有推荐流\n\n选中单词：旁边弹出释义和音标，还会说明这个词在这本书里的用法\n\n选中句子：直接问 AI，答案就地展开，带原句引用，解释尽量用日常英语\n\nNext.js（前后端同一个仓库）+ PostgreSQL + Redis + BullMQ + S3 兼容对象存储。词典和 AI 服务都可配置，也支持自己部署。\n\n线上：https://gloaming.zhaoguiyang.com/\n\nGitHub：https://github.com/zguiyang/gloaming-reader\n\n目前还是 Beta, 感兴趣的小伙伴可以注册试用一下，有任何问题，欢迎随时反馈，如果能帮到你，帮我点个 star，感谢！",
+      "paragraphs": [
+        "这两年我一直在断断续续读英文原著，经常遇到查词要切到词典 App，问 AI 要复制粘贴， 不支持朗读。最后受不了就自己 vibecoding 了一个英文阅读器",
+        "上传自己的 EPUB，只读自己的书；没有书城，也没有推荐流",
+        "选中单词：旁边弹出释义和音标，还会说明这个词在这本书里的用法",
+        "选中句子：直接问 AI，答案就地展开，带原句引用，解释尽量用日常英语",
+        "Next.js（前后端同一个仓库）+ PostgreSQL + Redis + BullMQ + S3 兼容对象存储。词典和 AI 服务都可配置，也支持自己部署。",
+        "线上：https://gloaming.zhaoguiyang.com/",
+        "GitHub：https://github.com/zguiyang/gloaming-reader",
+        "目前还是 Beta, 感兴趣的小伙伴可以注册试用一下，有任何问题，欢迎随时反馈，如果能帮到你，帮我点个 star，感谢！"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeef4fbbdb65afa172847f064",
+        "original": "https://www.v2ex.com/t/1262350#reply0"
+      },
+      "publishedAt": "2026-12-05T02:48:51.000Z",
+      "discoveredAt": "2026-12-05T03:21:17.583Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「Gloaming Reader 英文原著阅读…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeef4fbbdb65afa172847f064"
+      }
+    },
+    {
+      "id": "a2afc917f78d14a71d6ab5cc4",
+      "title": "【独立创造】从设计系统到 42 个编辑命令：让工具、设计师与设计流程共同构建 QuireKit 的原生 AI PPT",
+      "originalTitle": null,
+      "summary": "从设计系统到 42 个编辑命令：让工具、设计师与设计流程共同构建 QuireKit 的原生 AI PPT（精简版） 最初规划 QuireKit 的时候，PPT 并不在早期计划里。但做到后面发现，只提供一个 DOCX 编辑器覆盖不了很多人的日常场景，于是决定先把 PPT 补齐。 市面上做在线 PPT 和 AI PPT 的产品已经很多了，既然决定做，就不想再做一个换皮套壳工具。",
+      "content": "最初规划 QuireKit 的时候，PPT 并不在早期计划里。但做到后面发现，只提供一个 DOCX 编辑器覆盖不了很多人的日常场景，于是决定先把 PPT 补齐。\n\n市面上做在线 PPT 和 AI PPT 的产品已经很多了，既然决定做，就不想再做一个换皮套壳工具。从我平时每天和 AI 协作的感受出发，我追求的一直是AI 占大头的人机协同：人拿主意、定方向，AI 扛起繁重的设计和执行。既然 AI 占大头，它就必须有审美、有设计思路、有大脑、有自己的风格，而不是把文案塞进几套固定模板里。\n\n在 QuireKit 0.3.0 的原生 PPTX 编辑器（@quirekit/pptx-editor）里，删掉最初的 26 套内置模板后，我不是靠抽卡调提示词，而是用几条明确的设计思路重写了一套体系（在线体验：https://quirekit.com/demo/pptx-editor/ · 文档：https://docs.quirekit.com/pptx ）：\n\n1. 从 26 套模板翻车，到删光模板重装“设计大脑” 最早也试过给模型指定一套好看的内置模板（做到 26 套），可实际用下来发现不管什么主题，最后套出来的都是那一套壳子，不管和内容匹不匹配，非常死板。于是直接删光 26 套模板与黑盒套版命令，先补上“设计大脑”：把设计总纲（一页一结论、按内容选构图、3–5 页一强拍、禁默认商务蓝）写进核心指令，拆出 5 个按需加载的设计技能，并建了一套 10 任务真实模型评测集（window.pptxEval）。\n\n2. 拆解近 1,000 张商业 PPT 封面，像前端建组件库一样沉淀 L0–L8 设计资产 让模型在白画布上凭空设计本质上还是抽卡赌胜率。为了在模型还不够强时也能保住效果下限，我延续了之前做 QuireKit Design（先定设计语言、再做组件库）的思路，按固定词表拆解了约 1,000 张商业 PPT 首页封面（拿不到完整文件，但封面已足够提炼设计元素），反推出底层元素与绘图工具：16 张有真实样本支撑的风格卡（从 22 张砍掉 6 张生造流派）、直接复用 @quirekit/ui 自研 OKLCH 色彩与对比度算法（正文 7:1 / 辅助字 4.5:1 兜底）的色板、12 列语义网格、16 个自动换皮组件（含 bento/matrix/拟态钓鱼邮件）和 19 种参数化矢量装饰；配图支持 Qwen-Image 并行文生图，关生图时模型直接自绘高清 SVG 矢量；数据页直接出原生 OOXML 账簿式表格与高亮柱状图。\n\n3. 不止从零生成：42 个原生 OOXML 操作 + 六阶段共创 + 工程边界 设计思路谁都能借鉴，区别在于 AI 能不能真正在编辑器里细改原生 .pptx。QuireKit 延续了从 Classic（DOCX 编辑器）就开始设计的命令自描述机制（defineCommand 已成为跨产品线通用的产品语言），把与工具栏共享撤销栈的 42 个原生命令直接开放给 AI：支持成组移动缩放、对齐旋转、保留格式原位改表格单元格（setTableCellText）、直接改原生图表系列数据（setChartData）、配演讲/自动播放动画与翻页切换（applyMotion / setSlideTransition）。同时对学校、企业等固定版式场景，已支持导入 .pptx 模板套用并预留 PptxTemplateSource 模板库接口：绑定后自动屏蔽重设计命令，切到 addTemplatePage 按原模板槽位、字数上限和安全自由区合规填页。\n\n交互上不做“输一句话盲抽”黑盒：最多追问 3 个问题 → 可编辑大纲 → 用真实标题渲染 2–3 套样稿（17ms 静态排版测量前置滤掉坏版）→ 流式生成原生 .pptx 并把简报、大纲与主题写进 .pptx 自定义属性，改单页大纲只局部重绘。\n\n工程上我定了四条清晰的边界：@quirekit/ai-runtime 统一收口模型可见面（pnpm ai:boundary:check 自动检查，功能包不私塞工具）；人/脚本/AI 共用一套 defineCommand 且宽容模型自然写法（182 条真实拒单回放通过率提至 152/182）；格式塔语义分组（parseSlideStructure）+ slide_look 看图 + 拒改时 OOXML 三方合并保留并发手改；实测发现并行子助手因上游排队更慢（9 分钟 vs 8.3 分钟）果断关掉，关深度思考反而更差（98 秒撞 48 轮上限只出 5 页重叠稿 vs 41 轮出 16 页），同时只追加消息保住 ~196k token 前缀缓存。\n\n底层 OOXML 读写渲染包（@quirekit/office-kit-pptx*）和 AI 运行时（@quirekit/ai-*）均以 MIT 协议开源，上层开箱即用的完整编辑器 @quirekit/pptx-editor 为商业组件（npm 直接安装，开发评估免费）。我们的商业目标目前主要面向企业，也不靠收大家 AI 费用：QuireKit 所有产品线都集成了 AI 智能体面板，填自己的模型 Key 就能直接用；官网的在线工具全部授权无水印、免费开放给普通用户，后续也会面向个人封装更好用的工具，帮大家省下办公软件会员费。后续会有文章拆解我们在开发 PPTX 编辑器与 AI 能力时解决的底层技术问题。\n\nQuireKit 官网：https://quirekit.com",
+      "paragraphs": [
+        "最初规划 QuireKit 的时候，PPT 并不在早期计划里。但做到后面发现，只提供一个 DOCX 编辑器覆盖不了很多人的日常场景，于是决定先把 PPT 补齐。",
+        "市面上做在线 PPT 和 AI PPT 的产品已经很多了，既然决定做，就不想再做一个换皮套壳工具。从我平时每天和 AI 协作的感受出发，我追求的一直是AI 占大头的人机协同：人拿主意、定方向，AI 扛起繁重的设计和执行。既然 AI 占大头，它就必须有审美、有设计思路、有大脑、有自己的风格，而不是把文案塞进几套固定模板里。",
+        "在 QuireKit 0.3.0 的原生 PPTX 编辑器（@quirekit/pptx-editor）里，删掉最初的 26 套内置模板后，我不是靠抽卡调提示词，而是用几条明确的设计思路重写了一套体系（在线体验：https://quirekit.com/demo/pptx-editor/ · 文档：https://docs.quirekit.com/pptx ）：",
+        "1. 从 26 套模板翻车，到删光模板重装“设计大脑” 最早也试过给模型指定一套好看的内置模板（做到 26 套），可实际用下来发现不管什么主题，最后套出来的都是那一套壳子，不管和内容匹不匹配，非常死板。于是直接删光 26 套模板与黑盒套版命令，先补上“设计大脑”：把设计总纲（一页一结论、按内容选构图、3–5 页一强拍、禁默认商务蓝）写进核心指令，拆出 5 个按需加载的设计技能，并建了一套 10 任务真实模型评测集（window.pptxEval）。",
+        "2. 拆解近 1,000 张商业 PPT 封面，像前端建组件库一样沉淀 L0–L8 设计资产 让模型在白画布上凭空设计本质上还是抽卡赌胜率。为了在模型还不够强时也能保住效果下限，我延续了之前做 QuireKit Design（先定设计语言、再做组件库）的思路，按固定词表拆解了约 1,000 张商业 PPT 首页封面（拿不到完整文件，但封面已足够提炼设计元素），反推出底层元素与绘图工具：16 张有真实样本支撑的风格卡（从 22 张砍掉 6 张生造流派）、直接复用 @quirekit/ui 自研 OKLCH 色彩与对比度算法（正文 7:1 / 辅助字 4.5:1 兜底）的色板、12 列语义网格、16 个自动换皮组件（含 bento/matrix/拟态钓鱼邮件）和 19 种参数化矢量装饰；配图支持 Qwen-Image 并行文生图，关生图时模型直接自绘高清 SVG 矢量；数据页直接出原生 OOXML 账簿式表格与高亮柱状图。",
+        "3. 不止从零生成：42 个原生 OOXML 操作 + 六阶段共创 + 工程边界 设计思路谁都能借鉴，区别在于 AI 能不能真正在编辑器里细改原生 .pptx。QuireKit 延续了从 Classic（DOCX 编辑器）就开始设计的命令自描述机制（defineCommand 已成为跨产品线通用的产品语言），把与工具栏共享撤销栈的 42 个原生命令直接开放给 AI：支持成组移动缩放、对齐旋转、保留格式原位改表格单元格（setTableCellText）、直接改原生图表系列数据（setChartData）、配演讲/自动播放动画与翻页切换（applyMotion / setSlideTransition）。同时对学校、企业等固定版式场景，已支持导入 .pptx 模板套用并预留 PptxTemplateSource 模板库接口：绑定后自动屏蔽重设计命令，切到 addTemplatePage 按原模板槽位、字数上限和安全自由区合规填页。",
+        "交互上不做“输一句话盲抽”黑盒：最多追问 3 个问题 → 可编辑大纲 → 用真实标题渲染 2–3 套样稿（17ms 静态排版测量前置滤掉坏版）→ 流式生成原生 .pptx 并把简报、大纲与主题写进 .pptx 自定义属性，改单页大纲只局部重绘。",
+        "工程上我定了四条清晰的边界：@quirekit/ai-runtime 统一收口模型可见面（pnpm ai:boundary:check 自动检查，功能包不私塞工具）；人/脚本/AI 共用一套 defineCommand 且宽容模型自然写法（182 条真实拒单回放通过率提至 152/182）；格式塔语义分组（parseSlideStructure）+ slide_look 看图 + 拒改时 OOXML 三方合并保留并发手改；实测发现并行子助手因上游排队更慢（9 分钟 vs 8.3 分钟）果断关掉，关深度思考反而更差（98 秒撞 48 轮上限只出 5 页重叠稿 vs 41 轮出 16 页），同时只追加消息保住 ~196k token 前缀缓存。",
+        "底层 OOXML 读写渲染包（@quirekit/office-kit-pptx*）和 AI 运行时（@quirekit/ai-*）均以 MIT 协议开源，上层开箱即用的完整编辑器 @quirekit/pptx-editor 为商业组件（npm 直接安装，开发评估免费）。我们的商业目标目前主要面向企业，也不靠收大家 AI 费用：QuireKit 所有产品线都集成了 AI 智能体面板，填自己的模型 Key 就能直接用；官网的在线工具全部授权无水印、免费开放给普通用户，后续也会面向个人封装更好用的工具，帮大家省下办公软件会员费。后续会有文章拆解我们在开发 PPTX 编辑器与 AI 能力时解决的底层技术问题。",
+        "QuireKit 官网：https://quirekit.com"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2afc917f78d14a71d6ab5cc4",
+        "original": "https://www.v2ex.com/t/1262347#reply0"
+      },
+      "publishedAt": "2026-12-05T02:40:15.000Z",
+      "discoveredAt": "2026-12-05T02:51:06.496Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「从设计系统到 42 个编辑命令：让工具、设计…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2afc917f78d14a71d6ab5cc4"
+      }
+    },
+    {
+      "id": "acc0e0d1a9a6f9bf67d9500e6",
+      "title": "【独立创造】从设计系统到 42 个编辑命令：让工具、设计师与设计流程共同构建 QuireKit 的原生 AI PPT",
+      "originalTitle": null,
+      "summary": "从设计系统到 42 个编辑命令：让工具、设计师与设计流程共同构建 QuireKit 的原生 AI PPT（精简版） 最初规划 QuireKit 的时候，PPT 并不在早期计划里。但做到后面发现，只提供一个 DOCX 编辑器覆盖不了很多人的日常场景，于是决定先把 PPT 补齐。 市面上做在线 PPT 和 AI PPT 的产品已经很多了，既然决定做，就不想再做一个换皮套壳工具。",
+      "content": "最初规划 QuireKit 的时候，PPT 并不在早期计划里。但做到后面发现，只提供一个 DOCX 编辑器覆盖不了很多人的日常场景，于是决定先把 PPT 补齐。\n\n市面上做在线 PPT 和 AI PPT 的产品已经很多了，既然决定做，就不想再做一个换皮套壳工具。从我平时每天和 AI 协作的感受出发，我追求的一直是AI 占大头的人机协同：人拿主意、定方向，AI 扛起繁重的设计和执行。既然 AI 占大头，它就必须有审美、有设计思路、有大脑、有自己的风格，而不是把文案塞进几套固定模板里。\n\n在 QuireKit 0.3.0 的原生 PPTX 编辑器（@quirekit/pptx-editor）里，删掉最初的 26 套内置模板后，我不是靠抽卡调提示词，而是用几条明确的设计思路重写了一套体系（在线体验：https://quirekit.com/demo/pptx-editor/ · 文档：https://docs.quirekit.com/pptx ）：\n\n1. 从 26 套模板翻车，到删光模板重装“设计大脑” 最早也试过给模型指定一套好看的内置模板（做到 26 套），可实际用下来发现不管什么主题，最后套出来的都是那一套壳子，不管和内容匹不匹配，非常死板。于是直接删光 26 套模板与黑盒套版命令，先补上“设计大脑”：把设计总纲（一页一结论、按内容选构图、3–5 页一强拍、禁默认商务蓝）写进核心指令，拆出 5 个按需加载的设计技能，并建了一套 10 任务真实模型评测集（window.pptxEval）。\n\n2. 拆解近 1,000 张商业 PPT 封面，像前端建组件库一样沉淀 L0–L8 设计资产 让模型在白画布上凭空设计本质上还是抽卡赌胜率。为了在模型还不够强时也能保住效果下限，我延续了之前做 QuireKit Design（先定设计语言、再做组件库）的思路，按固定词表拆解了约 1,000 张商业 PPT 首页封面（拿不到完整文件，但封面已足够提炼设计元素），反推出底层元素与绘图工具：16 张有真实样本支撑的风格卡（从 22 张砍掉 6 张生造流派）、直接复用 @quirekit/ui 自研 OKLCH 色彩与对比度算法（正文 7:1 / 辅助字 4.5:1 兜底）的色板、12 列语义网格、16 个自动换皮组件（含 bento/matrix/拟态钓鱼邮件）和 19 种参数化矢量装饰；配图支持 Qwen-Image 并行文生图，关生图时模型直接自绘高清 SVG 矢量；数据页直接出原生 OOXML 账簿式表格与高亮柱状图。\n\n3. 不止从零生成：42 个原生 OOXML 操作 + 六阶段共创 + 工程边界 设计思路谁都能借鉴，区别在于 AI 能不能真正在编辑器里细改原生 .pptx。QuireKit 延续了从 Classic（DOCX 编辑器）就开始设计的命令自描述机制（defineCommand 已成为跨产品线通用的产品语言），把与工具栏共享撤销栈的 42 个原生命令直接开放给 AI：支持成组移动缩放、对齐旋转、保留格式原位改表格单元格（setTableCellText）、直接改原生图表系列数据（setChartData）、配演讲/自动播放动画与翻页切换（applyMotion / setSlideTransition）。同时对学校、企业等固定版式场景，已支持导入 .pptx 模板套用并预留 PptxTemplateSource 模板库接口：绑定后自动屏蔽重设计命令，切到 addTemplatePage 按原模板槽位、字数上限和安全自由区合规填页。\n\n交互上不做“输一句话盲抽”黑盒：最多追问 3 个问题 → 可编辑大纲 → 用真实标题渲染 2–3 套样稿（17ms 静态排版测量前置滤掉坏版）→ 流式生成原生 .pptx 并把简报、大纲与主题写进 .pptx 自定义属性，改单页大纲只局部重绘。\n\n工程上我定了四条清晰的边界：@quirekit/ai-runtime 统一收口模型可见面（pnpm ai:boundary:check 自动检查，功能包不私塞工具）；人/脚本/AI 共用一套 defineCommand 且宽容模型自然写法（182 条真实拒单回放通过率提至 152/182）；格式塔语义分组（parseSlideStructure）+ slide_look 看图 + 拒改时 OOXML 三方合并保留并发手改；实测发现并行子助手因上游排队更慢（9 分钟 vs 8.3 分钟）果断关掉，关深度思考反而更差（98 秒撞 48 轮上限只出 5 页重叠稿 vs 41 轮出 16 页），同时只追加消息保住 ~196k token 前缀缓存。\n\n底层 OOXML 读写渲染包（@quirekit/office-kit-pptx*）和 AI 运行时（@quirekit/ai-*）均以 MIT 协议开源，上层开箱即用的完整编辑器 @quirekit/pptx-editor 为商业组件（npm 直接安装，开发评估免费）。我们的商业目标目前主要面向企业，也不靠收大家 AI 费用：QuireKit 所有产品线都集成了 AI 智能体面板，填自己的模型 Key 就能直接用；官网的在线工具全部授权无水印、免费开放给普通用户，后续也会面向个人封装更好用的工具，帮大家省下办公软件会员费。后续会有文章拆解我们在开发 PPTX 编辑器与 AI 能力时解决的底层技术问题。\n\nQuireKit 官网：https://quirekit.com",
+      "paragraphs": [
+        "最初规划 QuireKit 的时候，PPT 并不在早期计划里。但做到后面发现，只提供一个 DOCX 编辑器覆盖不了很多人的日常场景，于是决定先把 PPT 补齐。",
+        "市面上做在线 PPT 和 AI PPT 的产品已经很多了，既然决定做，就不想再做一个换皮套壳工具。从我平时每天和 AI 协作的感受出发，我追求的一直是AI 占大头的人机协同：人拿主意、定方向，AI 扛起繁重的设计和执行。既然 AI 占大头，它就必须有审美、有设计思路、有大脑、有自己的风格，而不是把文案塞进几套固定模板里。",
+        "在 QuireKit 0.3.0 的原生 PPTX 编辑器（@quirekit/pptx-editor）里，删掉最初的 26 套内置模板后，我不是靠抽卡调提示词，而是用几条明确的设计思路重写了一套体系（在线体验：https://quirekit.com/demo/pptx-editor/ · 文档：https://docs.quirekit.com/pptx ）：",
+        "1. 从 26 套模板翻车，到删光模板重装“设计大脑” 最早也试过给模型指定一套好看的内置模板（做到 26 套），可实际用下来发现不管什么主题，最后套出来的都是那一套壳子，不管和内容匹不匹配，非常死板。于是直接删光 26 套模板与黑盒套版命令，先补上“设计大脑”：把设计总纲（一页一结论、按内容选构图、3–5 页一强拍、禁默认商务蓝）写进核心指令，拆出 5 个按需加载的设计技能，并建了一套 10 任务真实模型评测集（window.pptxEval）。",
+        "2. 拆解近 1,000 张商业 PPT 封面，像前端建组件库一样沉淀 L0–L8 设计资产 让模型在白画布上凭空设计本质上还是抽卡赌胜率。为了在模型还不够强时也能保住效果下限，我延续了之前做 QuireKit Design（先定设计语言、再做组件库）的思路，按固定词表拆解了约 1,000 张商业 PPT 首页封面（拿不到完整文件，但封面已足够提炼设计元素），反推出底层元素与绘图工具：16 张有真实样本支撑的风格卡（从 22 张砍掉 6 张生造流派）、直接复用 @quirekit/ui 自研 OKLCH 色彩与对比度算法（正文 7:1 / 辅助字 4.5:1 兜底）的色板、12 列语义网格、16 个自动换皮组件（含 bento/matrix/拟态钓鱼邮件）和 19 种参数化矢量装饰；配图支持 Qwen-Image 并行文生图，关生图时模型直接自绘高清 SVG 矢量；数据页直接出原生 OOXML 账簿式表格与高亮柱状图。",
+        "3. 不止从零生成：42 个原生 OOXML 操作 + 六阶段共创 + 工程边界 设计思路谁都能借鉴，区别在于 AI 能不能真正在编辑器里细改原生 .pptx。QuireKit 延续了从 Classic（DOCX 编辑器）就开始设计的命令自描述机制（defineCommand 已成为跨产品线通用的产品语言），把与工具栏共享撤销栈的 42 个原生命令直接开放给 AI：支持成组移动缩放、对齐旋转、保留格式原位改表格单元格（setTableCellText）、直接改原生图表系列数据（setChartData）、配演讲/自动播放动画与翻页切换（applyMotion / setSlideTransition）。同时对学校、企业等固定版式场景，已支持导入 .pptx 模板套用并预留 PptxTemplateSource 模板库接口：绑定后自动屏蔽重设计命令，切到 addTemplatePage 按原模板槽位、字数上限和安全自由区合规填页。",
+        "交互上不做“输一句话盲抽”黑盒：最多追问 3 个问题 → 可编辑大纲 → 用真实标题渲染 2–3 套样稿（17ms 静态排版测量前置滤掉坏版）→ 流式生成原生 .pptx 并把简报、大纲与主题写进 .pptx 自定义属性，改单页大纲只局部重绘。",
+        "工程上我定了四条清晰的边界：@quirekit/ai-runtime 统一收口模型可见面（pnpm ai:boundary:check 自动检查，功能包不私塞工具）；人/脚本/AI 共用一套 defineCommand 且宽容模型自然写法（182 条真实拒单回放通过率提至 152/182）；格式塔语义分组（parseSlideStructure）+ slide_look 看图 + 拒改时 OOXML 三方合并保留并发手改；实测发现并行子助手因上游排队更慢（9 分钟 vs 8.3 分钟）果断关掉，关深度思考反而更差（98 秒撞 48 轮上限只出 5 页重叠稿 vs 41 轮出 16 页），同时只追加消息保住 ~196k token 前缀缓存。",
+        "底层 OOXML 读写渲染包（@quirekit/office-kit-pptx*）和 AI 运行时（@quirekit/ai-*）均以 MIT 协议开源，上层开箱即用的完整编辑器 @quirekit/pptx-editor 为商业组件（npm 直接安装，开发评估免费）。我们的商业目标目前主要面向企业，也不靠收大家 AI 费用：QuireKit 所有产品线都集成了 AI 智能体面板，填自己的模型 Key 就能直接用；官网的在线工具全部授权无水印、免费开放给普通用户，后续也会面向个人封装更好用的工具，帮大家省下办公软件会员费。后续会有文章拆解我们在开发 PPTX 编辑器与 AI 能力时解决的底层技术问题。",
+        "QuireKit 官网：https://quirekit.com"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acc0e0d1a9a6f9bf67d9500e6",
+        "original": "https://www.v2ex.com/t/1262347#reply1"
+      },
+      "publishedAt": "2026-12-05T02:40:15.000Z",
+      "discoveredAt": "2026-12-05T03:21:18.345Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「从设计系统到 42 个编辑命令：让工具、设计…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acc0e0d1a9a6f9bf67d9500e6"
+      }
+    },
+    {
+      "id": "affd106b09c6e275fe679c510",
+      "title": "【独立创造】做了一个开源的 Mac 菜单栏工具，把 PopClip、Paste、Bartender 常用的那部分放进了一个 App",
+      "originalTitle": null,
+      "summary": "自己之前同时开着 PopClip、Paste、Bartender、Raycast 和一个休息提醒，买了好几份，切来切去还是麻烦。于是把每天真正在用的部分做进了一个菜单栏 App，叫 Zapthen，现在整个主程序都开源了（MIT）。 它能做的： 任何地方按住右键 0.3 秒（或 ⌥空格）出面板：拼音首字母开 App、算数、直接进系统设置的某一页。短按右键还是原来的菜单。",
+      "content": "自己之前同时开着 PopClip、Paste、Bartender、Raycast 和一个休息提醒，买了好几份，切来切去还是麻烦。于是把每天真正在用的部分做进了一个菜单栏 App，叫 Zapthen，现在整个主程序都开源了（MIT）。\n\n任何地方按住右键 0.3 秒（或 ⌥空格）出面板：拼音首字母开 App、算数、直接进系统设置的某一页。短按右键还是原来的菜单。\n\n选中一段字，旁边出一条小条，按内容把最可能的那一步排第一：外文先翻译，句子里有时间就先「记成待办」并填好时间。\n\n复制过的文字、链接、图片都能搜，每条带着来源 App 和网页，只存在本机。\n\n菜单栏只留一个 «，点一下放出其余图标（需要 macOS 27）。\n\n限制：需要 macOS 26；官方安装包默认发匿名统计，可以关；自己从源码构建的版本不发任何统计、AI 动作用你自己填的接口。\n\nGitHub：https://github.com/depthsky2016/zapthen\n\n安装：brew install --cask gatheon-apps/tap/zapthen，或者到 Releases 下载 DMG。\n\n欢迎提问题和需求，哪里不如你现在用的那款，直接说。",
+      "paragraphs": [
+        "自己之前同时开着 PopClip、Paste、Bartender、Raycast 和一个休息提醒，买了好几份，切来切去还是麻烦。于是把每天真正在用的部分做进了一个菜单栏 App，叫 Zapthen，现在整个主程序都开源了（MIT）。",
+        "任何地方按住右键 0.3 秒（或 ⌥空格）出面板：拼音首字母开 App、算数、直接进系统设置的某一页。短按右键还是原来的菜单。",
+        "选中一段字，旁边出一条小条，按内容把最可能的那一步排第一：外文先翻译，句子里有时间就先「记成待办」并填好时间。",
+        "复制过的文字、链接、图片都能搜，每条带着来源 App 和网页，只存在本机。",
+        "菜单栏只留一个 «，点一下放出其余图标（需要 macOS 27）。",
+        "限制：需要 macOS 26；官方安装包默认发匿名统计，可以关；自己从源码构建的版本不发任何统计、AI 动作用你自己填的接口。",
+        "GitHub：https://github.com/depthsky2016/zapthen",
+        "安装：brew install --cask gatheon-apps/tap/zapthen，或者到 Releases 下载 DMG。",
+        "欢迎提问题和需求，哪里不如你现在用的那款，直接说。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/affd106b09c6e275fe679c510",
+        "original": "https://www.v2ex.com/t/1262339#reply0"
+      },
+      "publishedAt": "2026-12-05T01:49:55.000Z",
+      "discoveredAt": "2026-12-05T01:51:08.259Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "模型发布",
+        "产品更新",
+        "论文/研究"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "开源工程价值：「做了一个开源的 Mac 菜单栏工具，把 Po…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/affd106b09c6e275fe679c510"
       }
     }
   ]
