@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:10:22.435Z",
+  "generatedAt": "2026-12-06T01:34:30.952Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -10,6 +10,206 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "a018d5cf3d96c3daaaa45a2aa",
+      "title": "【独立变现】显示 HN：D20 Bench – 法学硕士作为 5E 游戏大师的代码分级基准",
+      "originalTitle": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "summary": "干净利落地完成冒险跑的比例，裁决正确 · 越高越好（来源：Show HN·独立开发者变现榜）",
+      "content": "干净利落地完成冒险跑的比例，裁决正确 · 越高越好\n\n从玩家行动到 GM 给出答案的中位秒数 · 越低越好\n\n每个玩家操作的美分，按每个型号的公开价格 · 越低越好\n\n每条生产线都连接一个制造商的型号。向上和向左更聪明，成本更低。",
+      "paragraphs": [
+        "干净利落地完成冒险跑的比例，裁决正确 · 越高越好",
+        "从玩家行动到 GM 给出答案的中位秒数 · 越低越好",
+        "每个玩家操作的美分，按每个型号的公开价格 · 越低越好",
+        "每条生产线都连接一个制造商的型号。向上和向左更聪明，成本更低。"
+      ],
+      "originalContent": "Share of adventure runs finished cleanly and rulings right · Higher is better\n\nMedian seconds from a player’s action to the GM’s answer · Lower is better\n\nCents per player action, at each model’s public price · Lower is better\n\nEach line joins one maker’s models. Up and to the left is smarter for less.\n\nSee Every Test and RunHow It WorksGitHub\n\n5 scripted playthroughs and 48 single-turn ruling probes from the D20 Adventures eval suite, each run 3 times on each model. Scores use per-run pass rate, and every cell shows all 3 runs. Open any cell for the proof behind it.\n\nRight every run Right on some Wrong every run· Not run yet\n\nReal game, code-only grading. These are the same evals D20Adventures.com runs against its 5E engine before shipping changes. No second AI scores the transcripts. Code checks every ruling, DC, and game-state change directly.\n\nGM Intelligence weighs playthroughs and rulings half each by per-run pass rate across 3 runs. Consistency shows in the pips and tallies.\n\nA task is one player action from send to finished answer, priced at public list rates. Every model runs at medium reasoning effort on the same frozen game version. How It Works →",
+      "source": {
+        "name": "Show HN·独立变现榜"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a018d5cf3d96c3daaaa45a2aa",
+        "original": "https://d20bench.com"
+      },
+      "publishedAt": "2026-12-05T21:38:56.000Z",
+      "discoveredAt": "2026-12-06T01:34:07.464Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "编码",
+        "评测/基准",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「显示 HN：D20 Bench – 法学硕士…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a018d5cf3d96c3daaaa45a2aa"
+      }
+    },
+    {
+      "id": "a18d48dc376f6ca1d0c57ad84",
+      "title": "【独立创造】对标 Augment 核心上下文引擎（ACE）公益站",
+      "originalTitle": null,
+      "summary": "自建了一套面向 AI 编程助手的代码上下文检索 MCP 服务（godsagent-ace）， 对标 Augment ACE 语义检索（ace_codebase_search）：一句话定位核心业务链路、跨文件调用与真实实现 代码结构工具齐全：内置符号大纲（ace_symbol_outline）、引用追踪（ace_find_references）、关联文件（ace_related_files） 开箱即用：自动识别仓库根目录、只增量同步变更文件，全平台预编译客户端（macOS / …",
+      "content": "自建了一套面向 AI 编程助手的代码上下文检索 MCP 服务（godsagent-ace），\n\n对标 Augment ACE 语义检索（ace_codebase_search）：一句话定位核心业务链路、跨文件调用与真实实现\n\n代码结构工具齐全：内置符号大纲（ace_symbol_outline）、引用追踪（ace_find_references）、关联文件（ace_related_files）\n\n开箱即用：自动识别仓库根目录、只增量同步变更文件，全平台预编译客户端（macOS / Linux / Windows）\n\n支持 Linux.do 快捷登录（或邮箱注册），凭一次性邀请码激活\n\n每人 3 个代码库 · 单库最高 200,000 LOC\n\n每日 50 次检索 · 6 并发 / 60 RPM\n\nhttps://ace.godsagent.com\n\n首批 10 个一次性邀请码（一码一用） GA-5BZ6G-9MC8K-KMV38-7R29B GA-42S9Q-WT7F7-EM5HF-KZVCD GA-CKQS5-WAZ6V-95TDY-RLVD2 GA-MXQU8-VDJ8Y-FYZPU-NL9PH GA-SUZEF-GWSGZ-7Y2F9-9BJCW GA-FQJJK-JYYN4-EUKV3-39VT3 GA-K6NW7-YU9CU-Q6F8X-N7R5X GA-5FP5W-GM5Y2-HGQPN-W3T98 GA-9UXZV-A7VDA-KBNX2-K7TPQ GA-FDR9T-3UAXQ-KNDD3-QYGU7\n\n欢迎大家实测对比 Augment ACE 的召回效果，有体验问题或 Bug 欢迎直接回复反馈！",
+      "paragraphs": [
+        "自建了一套面向 AI 编程助手的代码上下文检索 MCP 服务（godsagent-ace），",
+        "对标 Augment ACE 语义检索（ace_codebase_search）：一句话定位核心业务链路、跨文件调用与真实实现",
+        "代码结构工具齐全：内置符号大纲（ace_symbol_outline）、引用追踪（ace_find_references）、关联文件（ace_related_files）",
+        "开箱即用：自动识别仓库根目录、只增量同步变更文件，全平台预编译客户端（macOS / Linux / Windows）",
+        "支持 Linux.do 快捷登录（或邮箱注册），凭一次性邀请码激活",
+        "每人 3 个代码库 · 单库最高 200,000 LOC",
+        "每日 50 次检索 · 6 并发 / 60 RPM",
+        "https://ace.godsagent.com",
+        "首批 10 个一次性邀请码（一码一用） GA-5BZ6G-9MC8K-KMV38-7R29B GA-42S9Q-WT7F7-EM5HF-KZVCD GA-CKQS5-WAZ6V-95TDY-RLVD2 GA-MXQU8-VDJ8Y-FYZPU-NL9PH GA-SUZEF-GWSGZ-7Y2F9-9BJCW GA-FQJJK-JYYN4-EUKV3-39VT3 GA-K6NW7-YU9CU-Q6F8X-N7R5X GA-5FP5W-GM5Y2-HGQPN-W3T98 GA-9UXZV-A7VDA-KBNX2-K7TPQ GA-FDR9T-3UAXQ-KNDD3-QYGU7",
+        "欢迎大家实测对比 Augment ACE 的召回效果，有体验问题或 Bug 欢迎直接回复反馈！"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a18d48dc376f6ca1d0c57ad84",
+        "original": "https://www.v2ex.com/t/1262470#reply0"
+      },
+      "publishedAt": "2026-12-05T20:48:20.000Z",
+      "discoveredAt": "2026-12-05T20:51:13.445Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「对标 Augment 核心上下文引擎（ACE…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a18d48dc376f6ca1d0c57ad84"
+      }
+    },
+    {
+      "id": "ade7a4af7be419f4ed3482540",
+      "title": "【独立创造】让小米 AI 眼镜接上任意大模型",
+      "originalTitle": null,
+      "summary": "项目与演示 GitHub： xiaomi-ai-glasses2grok-and-so-on B 站实机演示： 点击观看 背景 今年年初觉得小米 AI 眼镜挺有意思就入了一副。刚到手那阵确实新鲜，出门走哪戴哪，拍了不少照片和视频；新鲜劲一过就基本只剩出门听歌了，自带小爱还是差点意思，日常打开率不高。 前段时间刷视频看到有人成功开了 ADB，跟着折腾了一通，折腾出一地鸡毛的中间产物，最后还是没成。",
+      "content": "GitHub：xiaomi-ai-glasses2grok-and-so-on\n\n今年年初觉得小米 AI 眼镜挺有意思就入了一副。刚到手那阵确实新鲜，出门走哪戴哪，拍了不少照片和视频；新鲜劲一过就基本只剩出门听歌了，自带小爱还是差点意思，日常打开率不高。\n\n前段时间刷视频看到有人成功开了 ADB，跟着折腾了一通，折腾出一地鸡毛的中间产物，最后还是没成。干脆换了个思路：不硬来，用 SDK 接管音频和拍照链路，把语音和画面路由给自己挑的 Agent，再把回复语音推回眼镜。\n\n整体拆成三段，眼镜和手机端尽量轻量，重活全部放到云端：\n\n穿戴场景和手机点按聊天完全不同：没屏幕、想查东西时还得边走边聊。后面大部分精力都花在云端语音栈上：\n\n眼镜正在播报时只要你开口，云端检测到新语音立刻下发 audio.stop 掐断端侧播放并清空未播缓冲。\n\n服务端按真实媒体播放时长估算你实际听到了哪里，没说完的半截内容会记下来交给下一轮上下文，方便你追问完接着聊。\n\n内部做了统一的话筒仲裁（优先级：用户开口 &gt; 当前回复 &gt; 后台主动汇报），避免多路语音叠在一起吵架。\n\n语音大模型反应很快，但如果让它一边陪你聊天，一边自己去上网查资料、调一堆工具或者翻记忆，对话很容易卡壳，聊起来很别扭。\n\n聊天归聊天，干活丢后台：这里没有自己造轮子，使用了 deepseek harness 。碰到要上网深查、仔细看照片或者记长期备忘这种费时的活，前台大半秒内先轻轻应一声接着陪你聊，慢活直接扔给后台 job 或子代理慢慢跑；中途反悔说一句“算了别查了”，也能直接把正在跑的后台任务叫停。",
+      "paragraphs": [
+        "GitHub：xiaomi-ai-glasses2grok-and-so-on",
+        "今年年初觉得小米 AI 眼镜挺有意思就入了一副。刚到手那阵确实新鲜，出门走哪戴哪，拍了不少照片和视频；新鲜劲一过就基本只剩出门听歌了，自带小爱还是差点意思，日常打开率不高。",
+        "前段时间刷视频看到有人成功开了 ADB，跟着折腾了一通，折腾出一地鸡毛的中间产物，最后还是没成。干脆换了个思路：不硬来，用 SDK 接管音频和拍照链路，把语音和画面路由给自己挑的 Agent，再把回复语音推回眼镜。",
+        "整体拆成三段，眼镜和手机端尽量轻量，重活全部放到云端：",
+        "穿戴场景和手机点按聊天完全不同：没屏幕、想查东西时还得边走边聊。后面大部分精力都花在云端语音栈上：",
+        "眼镜正在播报时只要你开口，云端检测到新语音立刻下发 audio.stop 掐断端侧播放并清空未播缓冲。",
+        "服务端按真实媒体播放时长估算你实际听到了哪里，没说完的半截内容会记下来交给下一轮上下文，方便你追问完接着聊。",
+        "内部做了统一的话筒仲裁（优先级：用户开口 &gt; 当前回复 &gt; 后台主动汇报），避免多路语音叠在一起吵架。",
+        "语音大模型反应很快，但如果让它一边陪你聊天，一边自己去上网查资料、调一堆工具或者翻记忆，对话很容易卡壳，聊起来很别扭。",
+        "聊天归聊天，干活丢后台：这里没有自己造轮子，使用了 deepseek harness 。碰到要上网深查、仔细看照片或者记长期备忘这种费时的活，前台大半秒内先轻轻应一声接着陪你聊，慢活直接扔给后台 job 或子代理慢慢跑；中途反悔说一句“算了别查了”，也能直接把正在跑的后台任务叫停。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ade7a4af7be419f4ed3482540",
+        "original": "https://www.v2ex.com/t/1262469#reply0"
+      },
+      "publishedAt": "2026-12-05T20:14:32.000Z",
+      "discoveredAt": "2026-12-05T20:21:17.541Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "开源工程价值：「让小米 AI 眼镜接上任意大模型」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ade7a4af7be419f4ed3482540"
+      }
+    },
+    {
+      "id": "a58ea456212bfdedc12c767ff",
+      "title": "【独立变现】显示 HN：Ibex 用于 Polars 和独立 DSL 的 C++ 引擎",
+      "originalTitle": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "summary": "IbexEngine 是 Polars 的替代执行引擎，使用类似于 cuDF 的方法。编写一个惰性 Polars 管道，使用 IbexEngine() 收集它们并获取 Polars DataFrame：（来源：Show HN·独立开发者变现榜）",
+      "content": "IbexEngine 是 Polars 的替代执行引擎，使用类似于 cuDF 的方法。编写一个惰性 Polars 管道，使用 IbexEngine() 收集它们并获取 Polars DataFrame：\n\n- h2o groupby：1 核上快 2.2 倍，8 核上快 1.6 倍\n\n- PDS-H SF-10：速度提高 5–8%（总计 6.53 秒 vs 8 核上的 6.83 秒）\n\n- h2o 连接：1 个核心上快 27%，8 个核心上慢 13%",
+      "paragraphs": [
+        "IbexEngine 是 Polars 的替代执行引擎，使用类似于 cuDF 的方法。编写一个惰性 Polars 管道，使用 IbexEngine() 收集它们并获取 Polars DataFrame：",
+        "- h2o groupby：1 核上快 2.2 倍，8 核上快 1.6 倍",
+        "- PDS-H SF-10：速度提高 5–8%（总计 6.53 秒 vs 8 核上的 6.83 秒）",
+        "- h2o 连接：1 个核心上快 27%，8 个核心上慢 13%"
+      ],
+      "originalContent": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:\n\n- h2o groupby: 2.2x faster on 1 core, 1.6x on 8\n\n- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)\n\n- h2o joins: 27% faster on 1 core, 13% slower on 8\n\nOf 3,519 queries from Polars' test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected. Ibex doesn't support columns containing lists and supports a smaller number of int types, forcing most of the refusals. In practice, this shouldn't matter too much. Unsupported plans raise NotImplementedError before query execution so you don't waste time with late runtime errors. For a quick start:",
+      "source": {
+        "name": "Show HN·独立变现榜"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a58ea456212bfdedc12c767ff",
+        "original": "https://ibexlang.org/polars.html"
+      },
+      "publishedAt": "2026-12-05T18:37:56.000Z",
+      "discoveredAt": "2026-12-06T01:34:09.651Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "编码",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「显示 HN：Ibex 用于 Polars 和…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a58ea456212bfdedc12c767ff"
+      }
+    },
+    {
+      "id": "a93b9fa73372cb53c2a16f2d5",
+      "title": "【独立创造】Tapslate：免费安卓全屏 AI 翻译，点一下悬浮球整屏原位翻译，支持 35 种语言",
+      "originalTitle": null,
+      "summary": "自己做了个安卓屏幕翻译工具 Tapslate，免费下载使用。 怎么用 屏幕边上有个小悬浮球，任何 App 里点一下 整屏文字直接翻译在原位置，布局不乱 长按看原文，点 × 关闭 亮点 整屏一起交给 AI，按上下文翻，不是逐词硬翻 翻译成 35 种语言，能识别 30 多种文字（中日韩、泰文、阿拉伯文、俄文等） 社交、购物、游戏、地图、聊天都能用 文字识别在手机本地完成，截图不上传，只发送文字 可接任意 OpenAI 兼容接口，模型自己选 要求：Android 8.0 及以上，需…",
+      "content": "自己做了个安卓屏幕翻译工具 Tapslate，免费下载使用。\n\n翻译成 35 种语言，能识别 30 多种文字（中日韩、泰文、阿拉伯文、俄文等）\n\n要求：Android 8.0 及以上，需要悬浮窗和录屏两个权限。\n\n官网与下载：https://tapslate.geekicool.com",
+      "paragraphs": [
+        "自己做了个安卓屏幕翻译工具 Tapslate，免费下载使用。",
+        "翻译成 35 种语言，能识别 30 多种文字（中日韩、泰文、阿拉伯文、俄文等）",
+        "要求：Android 8.0 及以上，需要悬浮窗和录屏两个权限。",
+        "官网与下载：https://tapslate.geekicool.com"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a93b9fa73372cb53c2a16f2d5",
+        "original": "https://www.v2ex.com/t/1262465#reply2"
+      },
+      "publishedAt": "2026-12-05T17:27:14.000Z",
+      "discoveredAt": "2026-12-05T23:21:08.678Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "前沿模型演进：评估「Tapslate：免费安卓全屏 AI 翻译，…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a93b9fa73372cb53c2a16f2d5"
+      }
+    },
     {
       "id": "a04f41a1a92e42cf7e8e71665",
       "title": "【独立创造】Tapslate：免费安卓全屏 AI 翻译，点一下悬浮球整屏原位翻译，支持 35 种语言",
@@ -45,6 +245,126 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a04f41a1a92e42cf7e8e71665"
+      }
+    },
+    {
+      "id": "ad364624905aaf2cf1bf67b82",
+      "title": "[分享创造] Tapslate：免费安卓全屏 AI 翻译，点一下悬浮球整屏原位翻译，支持 35 种语言",
+      "originalTitle": "[分享创造] Tapslate：免费安卓全屏 AI 翻译，点一下悬浮球整屏原位翻译，支持 35 种语言",
+      "summary": "自己做了个安卓屏幕翻译工具 Tapslate，免费下载使用。 怎么用 屏幕边上有个小悬浮球，任何 App 里点一下 整屏文字直接翻译在原位置，布局不乱 长按看原文，点 × 关闭 亮点 整屏一起交给 AI，按上下文翻，不是逐词硬翻 翻译成 35 种语言，能识别 30 多种文字（中日韩、泰文、阿拉伯文、俄文等） 社交、购物、游戏、地图、聊天都能用 文字识别在手机本地完成，截图不上传，只发送文字 可接任意 OpenAI 兼容接口，模型自己选 ...",
+      "content": "自己做了个安卓屏幕翻译工具 Tapslate，免费下载使用。 怎么用 屏幕边上有个小悬浮球，任何 App 里点一下 整屏文字直接翻译在原位置，布局不乱 长按看原文，点 × 关闭 亮点 整屏一起交给 AI，按上下文翻，不是逐词硬翻 翻译成 35 种语言，能识别 30 多种文字（中日韩、泰文、阿拉伯文、俄文等） 社交、购物、游戏、地图、聊天都能用 文字识别在手机本地完成，截图不上传，只发送文字 可接任意 OpenAI 兼容接口，模型自己选 ...",
+      "paragraphs": [
+        "自己做了个安卓屏幕翻译工具 Tapslate，免费下载使用。 怎么用 屏幕边上有个小悬浮球，任何 App 里点一下 整屏文字直接翻译在原位置，布局不乱 长按看原文，点 × 关闭 亮点 整屏一起交给 AI，按上下文翻，不是逐词硬翻 翻译成 35 种语言，能识别 30 多种文字（中日韩、泰文、阿拉伯文、俄文等） 社交、购物、游戏、地图、聊天都能用 文字识别在手机本地完成，截图不上传，只发送文字 可接任意 OpenAI 兼容接口，模型自己选 ..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad364624905aaf2cf1bf67b82",
+        "original": "https://www.v2ex.com/t/1262465#reply1"
+      },
+      "publishedAt": "2026-12-05T17:27:14.000Z",
+      "discoveredAt": "2026-12-05T19:12:30.171Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "副业"
+      ],
+      "score": 9.4,
+      "selected": true,
+      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad364624905aaf2cf1bf67b82"
+      }
+    },
+    {
+      "id": "a23576101a53fa13cdeaf0ca1",
+      "title": "【虎嗅商业】汽车出口专列破万，铁路运车的生意变天了",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 11月19日，一列装载203辆国产新能源汽车的专列从郑州国际陆港驶出。这批车将在上海港换装滚装船，预计14天后抵达澳大利亚。 这是中国铁路开行的第1万列商品汽车出口专列。第一个5000列走了约四年，第二个5000列用了不到两年。 中国汽车工业协会数据显示，2026年前10个月，中国汽车出口927.1万辆，同比增长65.1%，连续5个月单月突破100万辆。同一时期，国内汽车销量同比下降22.9%。",
+      "content": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室\n\n11月19日，一列装载203辆国产新能源汽车的专列从郑州国际陆港驶出。这批车将在上海港换装滚装船，预计14天后抵达澳大利亚。\n\n这是中国铁路开行的第1万列商品汽车出口专列。第一个5000列走了约四年，第二个5000列用了不到两年。\n\n中国汽车工业协会数据显示，2026年前10个月，中国汽车出口927.1万辆，同比增长65.1%，连续5个月单月突破100万辆。同一时期，国内汽车销量同比下降22.9%。\n\n内需放缓叠加外需扩张，大量整车涌向沿海港口与边境口岸。交通运输部11月24日披露，今年以来铁路承运出口商品汽车已超过203.5万辆，同比增长79%。铁路已与上海港、广州港等14个沿海港口建立协作，经霍尔果斯、满洲里、阿拉山口发往欧亚市场的班列也在加密。\n\n单看运量曲线，这是一门高速扩张的好生意。但翻开中铁特货的财务报表，呈现出的是另一番景象。\n\n作为国铁集团旗下唯一主营商品汽车铁路运输的上市公司，中铁特货握有全国铁路绝大多数专用运车资产。出口业务狂飙，它的利润却在持续承压。\n\n2024年，中铁特货商品汽车物流板块实现收入97.79亿元，营业成本88.18亿元，毛利9.60亿元，毛利率约9.82%。\n\n到了2025年，这块业务的收入攀升至103.3亿元，多收了5.5亿元，营业成本却涨至96.91亿元，毛利缩水至6.43亿元，毛利率跌至6.22%。\n\n一年之间，商品汽车业务增收5.5亿元，毛利反而少了3.18亿元。",
+      "paragraphs": [
+        "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室",
+        "11月19日，一列装载203辆国产新能源汽车的专列从郑州国际陆港驶出。这批车将在上海港换装滚装船，预计14天后抵达澳大利亚。",
+        "这是中国铁路开行的第1万列商品汽车出口专列。第一个5000列走了约四年，第二个5000列用了不到两年。",
+        "中国汽车工业协会数据显示，2026年前10个月，中国汽车出口927.1万辆，同比增长65.1%，连续5个月单月突破100万辆。同一时期，国内汽车销量同比下降22.9%。",
+        "内需放缓叠加外需扩张，大量整车涌向沿海港口与边境口岸。交通运输部11月24日披露，今年以来铁路承运出口商品汽车已超过203.5万辆，同比增长79%。铁路已与上海港、广州港等14个沿海港口建立协作，经霍尔果斯、满洲里、阿拉山口发往欧亚市场的班列也在加密。",
+        "单看运量曲线，这是一门高速扩张的好生意。但翻开中铁特货的财务报表，呈现出的是另一番景象。",
+        "作为国铁集团旗下唯一主营商品汽车铁路运输的上市公司，中铁特货握有全国铁路绝大多数专用运车资产。出口业务狂飙，它的利润却在持续承压。",
+        "2024年，中铁特货商品汽车物流板块实现收入97.79亿元，营业成本88.18亿元，毛利9.60亿元，毛利率约9.82%。",
+        "到了2025年，这块业务的收入攀升至103.3亿元，多收了5.5亿元，营业成本却涨至96.91亿元，毛利缩水至6.43亿元，毛利率跌至6.22%。",
+        "一年之间，商品汽车业务增收5.5亿元，毛利反而少了3.18亿元。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a23576101a53fa13cdeaf0ca1",
+        "original": "https://www.huxiu.com/article/4911233.html?f=rss"
+      },
+      "publishedAt": "2026-12-05T16:57:37.000Z",
+      "discoveredAt": "2026-12-05T17:20:57.601Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势",
+        "模型发布"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "基本面研判：从「汽车出口专列破万，铁路运车的生意变天了」关键财务指标洞察行业龙头商业化变现能力。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a23576101a53fa13cdeaf0ca1"
+      }
+    },
+    {
+      "id": "ab364e2a27f463204771961fc",
+      "title": "【独立创造】做了个推送 + 监控的 App：curl 一下手机就响，iOS 公测开了",
+      "originalTitle": null,
+      "summary": "自己做的东西，iOS 公测刚过审，来求大家试用和挑毛病。 是什么 注册后拿到一个专属推送地址，脚本、cron、CI、面板的 webhook 打一下，几秒内推到手机： curl https://opu.sh/你的KEY/备份完成 支持常见的推送 URL 格式，原来接过类似工具的脚本基本不用改。 为什么做 我自己的服务器、定时备份、CI 散在好几个地方，通知也散在邮件、Telegram 和各家 App 里。真挂了的时候，常常是第二天才在一堆邮件里看到。",
+      "content": "自己做的东西，iOS 公测刚过审，来求大家试用和挑毛病。\n\n注册后拿到一个专属推送地址，脚本、cron、CI、面板的 webhook 打一下，几秒内推到手机：\n\n支持常见的推送 URL 格式，原来接过类似工具的脚本基本不用改。\n\n我自己的服务器、定时备份、CI 散在好几个地方，通知也散在邮件、Telegram 和各家 App 里。真挂了的时候，常常是第二天才在一堆邮件里看到。所以想把「推送」「监控」「叫醒我」放在同一个地方。\n\n推送：标题、内容、分组、图片和附件、按钮、端到端加密（AES 或 HPKE 公钥，服务端只看到密文）、定时推送、撤回\n\n网站 / TCP / DNS / 多步 API 监控：连续失败才报，报之前换一个地区再确认一次，减少误报\n\n心跳监控：cron 跑完打一下 /hb/ID，到点没打就推，支持 cron 表达式\n\n真挂了可以升级成来电式告警（iPhone 用 CallKit，安卓走通话通知），也能升级成短信、电话\n\nGitHub Release、App Store、npm 等新版本追踪，GitHub Actions、Vercel、Stripe 等 webhook 整合\n\n不装 App 也能收：Telegram（官方 Bot，不用自己建）、Discord、Slack、Webhook",
+      "paragraphs": [
+        "自己做的东西，iOS 公测刚过审，来求大家试用和挑毛病。",
+        "注册后拿到一个专属推送地址，脚本、cron、CI、面板的 webhook 打一下，几秒内推到手机：",
+        "支持常见的推送 URL 格式，原来接过类似工具的脚本基本不用改。",
+        "我自己的服务器、定时备份、CI 散在好几个地方，通知也散在邮件、Telegram 和各家 App 里。真挂了的时候，常常是第二天才在一堆邮件里看到。所以想把「推送」「监控」「叫醒我」放在同一个地方。",
+        "推送：标题、内容、分组、图片和附件、按钮、端到端加密（AES 或 HPKE 公钥，服务端只看到密文）、定时推送、撤回",
+        "网站 / TCP / DNS / 多步 API 监控：连续失败才报，报之前换一个地区再确认一次，减少误报",
+        "心跳监控：cron 跑完打一下 /hb/ID，到点没打就推，支持 cron 表达式",
+        "真挂了可以升级成来电式告警（iPhone 用 CallKit，安卓走通话通知），也能升级成短信、电话",
+        "GitHub Release、App Store、npm 等新版本追踪，GitHub Actions、Vercel、Stripe 等 webhook 整合",
+        "不装 App 也能收：Telegram（官方 Bot，不用自己建）、Discord、Slack、Webhook"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab364e2a27f463204771961fc",
+        "original": "https://www.v2ex.com/t/1262464#reply1"
+      },
+      "publishedAt": "2026-12-05T16:30:30.000Z",
+      "discoveredAt": "2026-12-06T00:51:08.908Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了个推送 + 监控的 App：curl 一…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab364e2a27f463204771961fc"
       }
     },
     {
@@ -92,6 +412,211 @@
       }
     },
     {
+      "id": "a0a1c651e85895423388154d6",
+      "title": "【虎嗅商业】缝隙与中心：从《两京十五日》的骂声，到于谦的那行字",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：知止斋主 这几天《两京十五日》开播，舆论场里吵成一片。有朋友问我怎么看，我点开看了几集，没能看下去。 镜头里，大明皇太孙穿着剪裁合体的衣裳，在运河船头飞身搏杀，一边躲避神出鬼没的刺客，一边对着市井小民流露悲天悯人的少年热忱。那种说不出的别扭感，让人很难在屏幕前坐住。 网上的争吵大抵分作两派：骂的人嫌它糟蹋历史，护的人觉得看剧图个消遣，拿《明史》当尺子量未免太学究气。 其实，较真与宽容都没踩到痛处。",
+      "content": "本文来自微信公众号： 秦朔朋友圈 ，作者：知止斋主\n\n这几天《两京十五日》开播，舆论场里吵成一片。有朋友问我怎么看，我点开看了几集，没能看下去。\n\n镜头里，大明皇太孙穿着剪裁合体的衣裳，在运河船头飞身搏杀，一边躲避神出鬼没的刺客，一边对着市井小民流露悲天悯人的少年热忱。那种说不出的别扭感，让人很难在屏幕前坐住。\n\n网上的争吵大抵分作两派：骂的人嫌它糟蹋历史，护的人觉得看剧图个消遣，拿《明史》当尺子量未免太学究气。\n\n其实，较真与宽容都没踩到痛处。真正悬在半空的问题是：一部通俗作品向历史借火的时候，究竟能借走多少传奇，又必须替古人留下多少分寸？\n\n谈历史改编，总得先分清“与史不合”和“与理不合”。\n\n与史不合，几乎是一切历史小说赖以容身的先决条件。《明史·宣宗本纪》记朱瞻基这段奔丧继位的始末，满打满算不过四十来字：“夏四月，以南京地屡震，命往居守。五月庚辰，仁宗不豫，玺书召还。六月辛丑，还至良乡，受遗诏，入宫发丧。”\n\n几十个字，就把一个庞大帝国的权力交接交代完了。字缝里漏下来的全是空白，空白处自然归小说家跑马。真要逼着创作者句句有出处，写出来的只能是长编年表。\n\n但“与理不合”是另一码事，它动摇的是古人活在世上的根基。\n\n比方说剧里的诚孝张皇后。历史上的张氏从燕世子妃一路熬成太皇太后，历经宣德、正统两朝，是真正压舱定盘的人物。",
+      "paragraphs": [
+        "本文来自微信公众号： 秦朔朋友圈 ，作者：知止斋主",
+        "这几天《两京十五日》开播，舆论场里吵成一片。有朋友问我怎么看，我点开看了几集，没能看下去。",
+        "镜头里，大明皇太孙穿着剪裁合体的衣裳，在运河船头飞身搏杀，一边躲避神出鬼没的刺客，一边对着市井小民流露悲天悯人的少年热忱。那种说不出的别扭感，让人很难在屏幕前坐住。",
+        "网上的争吵大抵分作两派：骂的人嫌它糟蹋历史，护的人觉得看剧图个消遣，拿《明史》当尺子量未免太学究气。",
+        "其实，较真与宽容都没踩到痛处。真正悬在半空的问题是：一部通俗作品向历史借火的时候，究竟能借走多少传奇，又必须替古人留下多少分寸？",
+        "谈历史改编，总得先分清“与史不合”和“与理不合”。",
+        "与史不合，几乎是一切历史小说赖以容身的先决条件。《明史·宣宗本纪》记朱瞻基这段奔丧继位的始末，满打满算不过四十来字：“夏四月，以南京地屡震，命往居守。五月庚辰，仁宗不豫，玺书召还。六月辛丑，还至良乡，受遗诏，入宫发丧。”",
+        "几十个字，就把一个庞大帝国的权力交接交代完了。字缝里漏下来的全是空白，空白处自然归小说家跑马。真要逼着创作者句句有出处，写出来的只能是长编年表。",
+        "但“与理不合”是另一码事，它动摇的是古人活在世上的根基。",
+        "比方说剧里的诚孝张皇后。历史上的张氏从燕世子妃一路熬成太皇太后，历经宣德、正统两朝，是真正压舱定盘的人物。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0a1c651e85895423388154d6",
+        "original": "https://www.huxiu.com/article/4911230.html?f=rss"
+      },
+      "publishedAt": "2026-12-05T16:14:01.000Z",
+      "discoveredAt": "2026-12-05T16:20:56.413Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「缝隙与中心：从《两京十五日》的骂声，到于谦的…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0a1c651e85895423388154d6"
+      }
+    },
+    {
+      "id": "a6e0eb585d84a914bbe06c073",
+      "title": "[分享发现] 我靠，终于在新手机上登录上 talkatone 了",
+      "originalTitle": "[分享发现] 我靠，终于在新手机上登录上 talkatone 了",
+      "summary": "之前 iPhone15pro 直接用 dmit 的 ip 注册的 talkatone，上个月换 duo 之后，同样的 ip 一直登录不上，无论是改手机地区、shadowrocket 全局都不行，一直是 registration erroe 这会用动态住宅 ip（无法直连，需要设置“代理通过”选择 dmit 节点），然后开 shadowrocket 全局，一次就通过邮箱验证码登录上去了，也不出 registration error",
+      "content": "之前 iPhone15pro 直接用 dmit 的 ip 注册的 talkatone，上个月换 duo 之后，同样的 ip 一直登录不上，无论是改手机地区、shadowrocket 全局都不行，一直是 registration erroe 这会用动态住宅 ip（无法直连，需要设置“代理通过”选择 dmit 节点），然后开 shadowrocket 全局，一次就通过邮箱验证码登录上去了，也不出 registration error",
+      "paragraphs": [
+        "之前 iPhone15pro 直接用 dmit 的 ip 注册的 talkatone，上个月换 duo 之后，同样的 ip 一直登录不上，无论是改手机地区、shadowrocket 全局都不行，一直是 registration erroe 这会用动态住宅 ip（无法直连，需要设置“代理通过”选择 dmit 节点），然后开 shadowrocket 全局，一次就通过邮箱验证码登录上去了，也不出 registration error"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6e0eb585d84a914bbe06c073",
+        "original": "https://www.v2ex.com/t/1262463#reply0"
+      },
+      "publishedAt": "2026-12-05T15:42:26.000Z",
+      "discoveredAt": "2026-12-05T19:12:30.440Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "副业"
+      ],
+      "score": 9.1,
+      "selected": true,
+      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6e0eb585d84a914bbe06c073"
+      }
+    },
+    {
+      "id": "ab79730b1dd9e15623eb4fd2e",
+      "title": "【虎嗅商业】长城、格力共同难题：品质凭什么变成利润？",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 十年等风 ，作者：十年等风 “坚守品质”常被说成长期答案：市场日后真会为这份坚守补发溢价吗？ 魏建军把长城比作胖东来，话说得很直白：“不追求走量，追求单车价值。”长城平均单车售价18万元，很多同行只有10万、11万元。几组数字并排，谁更“值钱”似乎一目了然。 可另一张排名表不太配合：长城SUV销量曾多年位居自主品牌第一，如今已滑到第九。",
+      "content": "“坚守品质”常被说成长期答案：市场日后真会为这份坚守补发溢价吗？\n\n魏建军把长城比作胖东来，话说得很直白：“不追求走量，追求单车价值。”长城平均单车售价18万元，很多同行只有10万、11万元。几组数字并排，谁更“值钱”似乎一目了然。\n\n可另一张排名表不太配合：长城SUV销量曾多年位居自主品牌第一，如今已滑到第九。这份从容究竟是不屑走量，还是走量已不那么顺手？\n\n是在护住利润，还是利润已经需要被护住？不走量并不天然等于高价值，也可能是份额后退后的体面说法。均价只是报价，还不是盈利的收据。\n\n账本比表态更难修饰。利润顶点停在2024年：长城归母净利润126.92亿元，2025年降到98.65亿元，一年少了28.27亿元，降幅约22.3%；2026年上半年为24.65亿元，同比又少61.11亿元。18万元的均价，没有挡住利润回撤。\n\n零跑的季度账单恰好撞上另一头：2026年三季度，它全球交付31万台，收入317亿元、同比增长63%，并实现连续季度盈利。这并不意味着零跑已经赢得十年，更不能反推低价天然正确；它只是把“走量必亏、卖贵才稳”这道选择题拆掉了：31万台与连续盈利并存，高均价与利润回撤也并存。\n\n价格带只是产品站在哪里，商业模式要看规模进来以后，能否把采购、制造和投入摊成更低成本，再把效率留成利润。可一个零跑仍可能被当成特例，要判断这是不是共同问题，得把空调盘面也摊开。\n\n格力股东问答里，问题已经很具体：是否兼顾2000元左右的低价市场？背后是2026年前三季度国内家用空调总销量1.5亿台、同比下降8.4%，而线上2000元以下机型的销量占比已接近50%。总盘在缩，低价需求却没有消失。\n\n董明珠回应，低价并不等于用户受益，一些低价空调耗电高、维修率高，格力仍坚持品质、坚持真材实料。低价可能藏着后续成本，这个提醒并非没道理；但它回答的是“低价产品可能不好”，股东问的是“线上近半销量所在的市场，格力怎样接住”。中间缺的，不是更重的品质宣言，而是让品质在主流价格带也能兑现的效率。两个行业出现同一种说辞，问题就不再是谁更会表达坚守，而是什么机制让更贵、更足料，仍换不来可以长期预支的溢价。\n\n巴菲特1990年的判断，段永平后来用“卖土豆”说得更白话：可以童叟无欺，却很难改变自家土豆和别人差不多；",
+      "paragraphs": [
+        "“坚守品质”常被说成长期答案：市场日后真会为这份坚守补发溢价吗？",
+        "魏建军把长城比作胖东来，话说得很直白：“不追求走量，追求单车价值。”长城平均单车售价18万元，很多同行只有10万、11万元。几组数字并排，谁更“值钱”似乎一目了然。",
+        "可另一张排名表不太配合：长城SUV销量曾多年位居自主品牌第一，如今已滑到第九。这份从容究竟是不屑走量，还是走量已不那么顺手？",
+        "是在护住利润，还是利润已经需要被护住？不走量并不天然等于高价值，也可能是份额后退后的体面说法。均价只是报价，还不是盈利的收据。",
+        "账本比表态更难修饰。利润顶点停在2024年：长城归母净利润126.92亿元，2025年降到98.65亿元，一年少了28.27亿元，降幅约22.3%；2026年上半年为24.65亿元，同比又少61.11亿元。18万元的均价，没有挡住利润回撤。",
+        "零跑的季度账单恰好撞上另一头：2026年三季度，它全球交付31万台，收入317亿元、同比增长63%，并实现连续季度盈利。这并不意味着零跑已经赢得十年，更不能反推低价天然正确；它只是把“走量必亏、卖贵才稳”这道选择题拆掉了：31万台与连续盈利并存，高均价与利润回撤也并存。",
+        "价格带只是产品站在哪里，商业模式要看规模进来以后，能否把采购、制造和投入摊成更低成本，再把效率留成利润。可一个零跑仍可能被当成特例，要判断这是不是共同问题，得把空调盘面也摊开。",
+        "格力股东问答里，问题已经很具体：是否兼顾2000元左右的低价市场？背后是2026年前三季度国内家用空调总销量1.5亿台、同比下降8.4%，而线上2000元以下机型的销量占比已接近50%。总盘在缩，低价需求却没有消失。",
+        "董明珠回应，低价并不等于用户受益，一些低价空调耗电高、维修率高，格力仍坚持品质、坚持真材实料。低价可能藏着后续成本，这个提醒并非没道理；但它回答的是“低价产品可能不好”，股东问的是“线上近半销量所在的市场，格力怎样接住”。中间缺的，不是更重的品质宣言，而是让品质在主流价格带也能兑现的效率。两个行业出现同一种说辞，问题就不再是谁更会表达坚守，而是什么机制让更贵、更足料，仍换不来可以长期预支的溢价。",
+        "巴菲特1990年的判断，段永平后来用“卖土豆”说得更白话：可以童叟无欺，却很难改变自家土豆和别人差不多；"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab79730b1dd9e15623eb4fd2e",
+        "original": "https://www.huxiu.com/article/4911220.html?f=rss"
+      },
+      "publishedAt": "2026-12-05T15:18:17.000Z",
+      "discoveredAt": "2026-12-05T15:51:02.320Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "基本面研判：从「长城、格力共同难题：品质凭什么变成利润？」关键财务指标洞察行业龙头商业化变现能力。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab79730b1dd9e15623eb4fd2e"
+      }
+    },
+    {
+      "id": "a58e82cb68edb044691e6964f",
+      "title": "【虎嗅商业】老美生物医药大跃进，竟被猴子卡脖子？",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室 01：猴子狂响曲 AI能一夜之间设计出成千上万种候选新药，但药要进入人体试验，往往得先在猴子身上过一遍。 是的，芯片被光刻机卡脖子、AI算力被储存卡脖子，没想如今美国许多新药研发的进度居然被“猴子”卡了脖子。 这里的“猴子”可不是啥神秘代号或者学科黑话，真就是花果山上跑来跑去的那种......",
+      "content": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室\n\nAI能一夜之间设计出成千上万种候选新药，但药要进入人体试验，往往得先在猴子身上过一遍。\n\n是的，芯片被光刻机卡脖子、AI算力被储存卡脖子，没想如今美国许多新药研发的进度居然被“猴子”卡了脖子。\n\n这里的“猴子”可不是啥神秘代号或者学科黑话，真就是花果山上跑来跑去的那种......\n\n我们先来浅看一组数据，根据美国投资银行Evercore的分析师估算，Charles River Laboratories（查尔斯河实验室）供应的研究用猴价格，已从2019年的约2,500美元上涨至2022年的约25,000美元，短短三年上涨近十倍！\n\n首先，咱们得先明确一点。实验用猴的价格通常是一对一议价，没有公开定价，所以大部分预估报价都是通过部分公开价格的交易估算而来，而此前供应商普遍报价在约2.7万美元以上（折合人民币18.06万）每只。\n\n对于大多人而言，这确实反常识，一只猴子居然能卖这么贵？\n\n但这价格是真能被验证的，并非空穴来风，因为不光前面老美卖得贵，咱们国内照样也涨价。\n\n2026年7月中国政府采购网的招标结果显示，在今年6月16日，国家食品药品检定研究院的实验用猕猴的招标成交价是17.8万人民币/只，共采购40只。\n\n然而，这个价格在2025年5月1日的采购中，仅还为9.2万/人民币每只，一年左右近乎翻倍。",
+      "paragraphs": [
+        "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室",
+        "AI能一夜之间设计出成千上万种候选新药，但药要进入人体试验，往往得先在猴子身上过一遍。",
+        "是的，芯片被光刻机卡脖子、AI算力被储存卡脖子，没想如今美国许多新药研发的进度居然被“猴子”卡了脖子。",
+        "这里的“猴子”可不是啥神秘代号或者学科黑话，真就是花果山上跑来跑去的那种......",
+        "我们先来浅看一组数据，根据美国投资银行Evercore的分析师估算，Charles River Laboratories（查尔斯河实验室）供应的研究用猴价格，已从2019年的约2,500美元上涨至2022年的约25,000美元，短短三年上涨近十倍！",
+        "首先，咱们得先明确一点。实验用猴的价格通常是一对一议价，没有公开定价，所以大部分预估报价都是通过部分公开价格的交易估算而来，而此前供应商普遍报价在约2.7万美元以上（折合人民币18.06万）每只。",
+        "对于大多人而言，这确实反常识，一只猴子居然能卖这么贵？",
+        "但这价格是真能被验证的，并非空穴来风，因为不光前面老美卖得贵，咱们国内照样也涨价。",
+        "2026年7月中国政府采购网的招标结果显示，在今年6月16日，国家食品药品检定研究院的实验用猕猴的招标成交价是17.8万人民币/只，共采购40只。",
+        "然而，这个价格在2025年5月1日的采购中，仅还为9.2万/人民币每只，一年左右近乎翻倍。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a58e82cb68edb044691e6964f",
+        "original": "https://www.huxiu.com/article/4911214.html?f=rss"
+      },
+      "publishedAt": "2026-12-05T14:11:58.000Z",
+      "discoveredAt": "2026-12-05T14:21:04.871Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势",
+        "部署/工程",
+        "论文/研究"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「老美生物医药大跃进，竟被猴子卡脖子？」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a58e82cb68edb044691e6964f"
+      }
+    },
+    {
+      "id": "a710f28a8efe9d518ec0f7618",
+      "title": "【独立创造】天天看黑灰极简的 AI 编程工具看麻了，我给 T3 Code 做了 9 套 QQ 怀旧主题",
+      "originalTitle": null,
+      "summary": "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。 先看效果，直接上图 👇 QQ2006 经典 （梦回包夜 5 块）： QQ 空间葬爱 （深色模式， 伱の上丅文裏，從來沒囿莪 ）： QQ 农场 （写代码写着写着会话就从「生长中」养到「已收获」了）： QQ 宠物 （侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）： 一共做了 9 套（浅色深色都配齐了），顺手还…",
+      "content": "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。\n\nQQ 空间葬爱（深色模式，伱の上丅文裏，從來沒囿莪）：\n\nQQ 农场（写代码写着写着会话就从「生长中」养到「已收获」了）：\n\nQQ 宠物（侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）：\n\n一共做了 9 套（浅色深色都配齐了），顺手还用 Suno 写了首 2008 年土味歌，剪了条 1 分钟的洗脑小片。V2EX 贴不了内嵌视频，直接点这看带声音的完整版（官网也能整站实时切 9 套皮肤、听经典「嘀嘀」声、生成 2008 QQ 资料卡图）：\n\n官网试玩 & 60 秒洗脑片：https://y2k-agent-themes.hellokaton.me\n\nGitHub（MIT 开源）：https://github.com/hellokaton/y2k-agent-themes\n\n不是随便糊张背景图完事，AI 干活时头像红灯会亮起来切 [忙碌中]，中英文界面都能对上，对比度也调过了，日常真能拿来写代码不瞎眼。\n\n安装也没搞复杂，直接把仓库丢给你的 AI 助手（T3 Code / Claude Code / Codex 都行）说一句就行：\n\n它会问你想用哪套、想叫什么非主流昵称（内置了个 2008 火星文转换器），然后在你本机按 lockfile 拉图拼装好——为了不把腾讯原版素材塞进公开仓库惹版权麻烦，整个 GitHub 仓库其实只有 74 KB，装好后运行时也不走外网。",
+      "paragraphs": [
+        "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。",
+        "QQ 空间葬爱（深色模式，伱の上丅文裏，從來沒囿莪）：",
+        "QQ 农场（写代码写着写着会话就从「生长中」养到「已收获」了）：",
+        "QQ 宠物（侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）：",
+        "一共做了 9 套（浅色深色都配齐了），顺手还用 Suno 写了首 2008 年土味歌，剪了条 1 分钟的洗脑小片。V2EX 贴不了内嵌视频，直接点这看带声音的完整版（官网也能整站实时切 9 套皮肤、听经典「嘀嘀」声、生成 2008 QQ 资料卡图）：",
+        "官网试玩 & 60 秒洗脑片：https://y2k-agent-themes.hellokaton.me",
+        "GitHub（MIT 开源）：https://github.com/hellokaton/y2k-agent-themes",
+        "不是随便糊张背景图完事，AI 干活时头像红灯会亮起来切 [忙碌中]，中英文界面都能对上，对比度也调过了，日常真能拿来写代码不瞎眼。",
+        "安装也没搞复杂，直接把仓库丢给你的 AI 助手（T3 Code / Claude Code / Codex 都行）说一句就行：",
+        "它会问你想用哪套、想叫什么非主流昵称（内置了个 2008 火星文转换器），然后在你本机按 lockfile 拉图拼装好——为了不把腾讯原版素材塞进公开仓库惹版权麻烦，整个 GitHub 仓库其实只有 74 KB，装好后运行时也不走外网。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a710f28a8efe9d518ec0f7618",
+        "original": "https://www.v2ex.com/t/1262451#reply4"
+      },
+      "publishedAt": "2026-12-05T14:02:43.000Z",
+      "discoveredAt": "2026-12-05T19:51:14.468Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「天天看黑灰极简的 AI 编程工具看麻了，我给…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a710f28a8efe9d518ec0f7618"
+      }
+    },
+    {
       "id": "aeadb413e6f10b9da07be8e70",
       "title": "【独立创造】天天看黑灰极简的 AI 编程工具看麻了，我给 T3 Code 做了 9 套 QQ 怀旧主题",
       "originalTitle": null,
@@ -133,94 +658,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeadb413e6f10b9da07be8e70"
-      }
-    },
-    {
-      "id": "ab5092f332e635cf2d044eed2",
-      "title": "【独立创造】天天看黑灰极简的 AI 编程工具看麻了，我给 T3 Code 做了 9 套 QQ 怀旧主题",
-      "originalTitle": null,
-      "summary": "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。 先看效果，直接上图 👇 QQ2006 经典 （梦回包夜 5 块）： QQ 空间葬爱 （深色模式， 伱の上丅文裏，從來沒囿莪 ）： QQ 农场 （写代码写着写着会话就从「生长中」养到「已收获」了）： QQ 宠物 （侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）： 一共做了 9 套（浅色深色都配齐了），顺手还…",
-      "content": "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。\n\nQQ 空间葬爱（深色模式，伱の上丅文裏，從來沒囿莪）：\n\nQQ 农场（写代码写着写着会话就从「生长中」养到「已收获」了）：\n\nQQ 宠物（侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）：\n\n一共做了 9 套（浅色深色都配齐了），顺手还用 Suno 写了首 2008 年土味歌，剪了条 1 分钟的洗脑小片。V2EX 贴不了内嵌视频，直接点这看带声音的完整版（官网也能整站实时切 9 套皮肤、听经典「嘀嘀」声、生成 2008 QQ 资料卡图）：\n\n官网试玩 & 60 秒洗脑片：https://y2k-agent-themes.hellokaton.me\n\nGitHub（MIT 开源）：https://github.com/hellokaton/y2k-agent-themes\n\n不是随便糊张背景图完事，AI 干活时头像红灯会亮起来切 [忙碌中]，中英文界面都能对上，对比度也调过了，日常真能拿来写代码不瞎眼。\n\n安装也没搞复杂，直接把仓库丢给你的 AI 助手（T3 Code / Claude Code / Codex 都行）说一句就行：\n\n它会问你想用哪套、想叫什么非主流昵称（内置了个 2008 火星文转换器），然后在你本机按 lockfile 拉图拼装好——为了不把腾讯原版素材塞进公开仓库惹版权麻烦，整个 GitHub 仓库其实只有 74 KB，装好后运行时也不走外网。",
-      "paragraphs": [
-        "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。",
-        "QQ 空间葬爱（深色模式，伱の上丅文裏，從來沒囿莪）：",
-        "QQ 农场（写代码写着写着会话就从「生长中」养到「已收获」了）：",
-        "QQ 宠物（侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）：",
-        "一共做了 9 套（浅色深色都配齐了），顺手还用 Suno 写了首 2008 年土味歌，剪了条 1 分钟的洗脑小片。V2EX 贴不了内嵌视频，直接点这看带声音的完整版（官网也能整站实时切 9 套皮肤、听经典「嘀嘀」声、生成 2008 QQ 资料卡图）：",
-        "官网试玩 & 60 秒洗脑片：https://y2k-agent-themes.hellokaton.me",
-        "GitHub（MIT 开源）：https://github.com/hellokaton/y2k-agent-themes",
-        "不是随便糊张背景图完事，AI 干活时头像红灯会亮起来切 [忙碌中]，中英文界面都能对上，对比度也调过了，日常真能拿来写代码不瞎眼。",
-        "安装也没搞复杂，直接把仓库丢给你的 AI 助手（T3 Code / Claude Code / Codex 都行）说一句就行：",
-        "它会问你想用哪套、想叫什么非主流昵称（内置了个 2008 火星文转换器），然后在你本机按 lockfile 拉图拼装好——为了不把腾讯原版素材塞进公开仓库惹版权麻烦，整个 GitHub 仓库其实只有 74 KB，装好后运行时也不走外网。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab5092f332e635cf2d044eed2",
-        "original": "https://www.v2ex.com/t/1262451#reply0"
-      },
-      "publishedAt": "2026-12-05T14:02:43.000Z",
-      "discoveredAt": "2026-12-05T14:21:22.128Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "开源工程价值：「天天看黑灰极简的 AI 编程工具看麻了，我给…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab5092f332e635cf2d044eed2"
-      }
-    },
-    {
-      "id": "a29edc2547ee8604d30eeb4b4",
-      "title": "【独立创造】天天看黑灰极简的 AI 编程工具看麻了，我给 T3 Code 做了 9 套 QQ 怀旧主题",
-      "originalTitle": null,
-      "summary": "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。 先看效果，直接上图 👇 QQ2006 经典 （梦回包夜 5 块）： QQ 空间葬爱 （深色模式， 伱の上丅文裏，從來沒囿莪 ）： QQ 农场 （写代码写着写着会话就从「生长中」养到「已收获」了）： QQ 宠物 （侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）： 一共做了 9 套（浅色深色都配齐了），顺手还…",
-      "content": "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。\n\nQQ 空间葬爱（深色模式，伱の上丅文裏，從來沒囿莪）：\n\nQQ 农场（写代码写着写着会话就从「生长中」养到「已收获」了）：\n\nQQ 宠物（侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）：\n\n一共做了 9 套（浅色深色都配齐了），顺手还用 Suno 写了首 2008 年土味歌，剪了条 1 分钟的洗脑小片。V2EX 贴不了内嵌视频，直接点这看带声音的完整版（官网也能整站实时切 9 套皮肤、听经典「嘀嘀」声、生成 2008 QQ 资料卡图）：\n\n官网试玩 & 60 秒洗脑片：https://y2k-agent-themes.hellokaton.me\n\nGitHub（MIT 开源）：https://github.com/hellokaton/y2k-agent-themes\n\n不是随便糊张背景图完事，AI 干活时头像红灯会亮起来切 [忙碌中]，中英文界面都能对上，对比度也调过了，日常真能拿来写代码不瞎眼。\n\n安装也没搞复杂，直接把仓库丢给你的 AI 助手（T3 Code / Claude Code / Codex 都行）说一句就行：\n\n它会问你想用哪套、想叫什么非主流昵称（内置了个 2008 火星文转换器），然后在你本机按 lockfile 拉图拼装好——为了不把腾讯原版素材塞进公开仓库惹版权麻烦，整个 GitHub 仓库其实只有 74 KB，装好后运行时也不走外网。",
-      "paragraphs": [
-        "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。",
-        "QQ 空间葬爱（深色模式，伱の上丅文裏，從來沒囿莪）：",
-        "QQ 农场（写代码写着写着会话就从「生长中」养到「已收获」了）：",
-        "QQ 宠物（侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）：",
-        "一共做了 9 套（浅色深色都配齐了），顺手还用 Suno 写了首 2008 年土味歌，剪了条 1 分钟的洗脑小片。V2EX 贴不了内嵌视频，直接点这看带声音的完整版（官网也能整站实时切 9 套皮肤、听经典「嘀嘀」声、生成 2008 QQ 资料卡图）：",
-        "官网试玩 & 60 秒洗脑片：https://y2k-agent-themes.hellokaton.me",
-        "GitHub（MIT 开源）：https://github.com/hellokaton/y2k-agent-themes",
-        "不是随便糊张背景图完事，AI 干活时头像红灯会亮起来切 [忙碌中]，中英文界面都能对上，对比度也调过了，日常真能拿来写代码不瞎眼。",
-        "安装也没搞复杂，直接把仓库丢给你的 AI 助手（T3 Code / Claude Code / Codex 都行）说一句就行：",
-        "它会问你想用哪套、想叫什么非主流昵称（内置了个 2008 火星文转换器），然后在你本机按 lockfile 拉图拼装好——为了不把腾讯原版素材塞进公开仓库惹版权麻烦，整个 GitHub 仓库其实只有 74 KB，装好后运行时也不走外网。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a29edc2547ee8604d30eeb4b4",
-        "original": "https://www.v2ex.com/t/1262451#reply1"
-      },
-      "publishedAt": "2026-12-05T14:02:43.000Z",
-      "discoveredAt": "2026-12-05T15:21:11.773Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "开源工程价值：「天天看黑灰极简的 AI 编程工具看麻了，我给…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a29edc2547ee8604d30eeb4b4"
       }
     },
     {
@@ -268,6 +705,137 @@
       }
     },
     {
+      "id": "a29edc2547ee8604d30eeb4b4",
+      "title": "【独立创造】天天看黑灰极简的 AI 编程工具看麻了，我给 T3 Code 做了 9 套 QQ 怀旧主题",
+      "originalTitle": null,
+      "summary": "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。 先看效果，直接上图 👇 QQ2006 经典 （梦回包夜 5 块）： QQ 空间葬爱 （深色模式， 伱の上丅文裏，從來沒囿莪 ）： QQ 农场 （写代码写着写着会话就从「生长中」养到「已收获」了）： QQ 宠物 （侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）： 一共做了 9 套（浅色深色都配齐了），顺手还…",
+      "content": "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。\n\nQQ 空间葬爱（深色模式，伱の上丅文裏，從來沒囿莪）：\n\nQQ 农场（写代码写着写着会话就从「生长中」养到「已收获」了）：\n\nQQ 宠物（侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）：\n\n一共做了 9 套（浅色深色都配齐了），顺手还用 Suno 写了首 2008 年土味歌，剪了条 1 分钟的洗脑小片。V2EX 贴不了内嵌视频，直接点这看带声音的完整版（官网也能整站实时切 9 套皮肤、听经典「嘀嘀」声、生成 2008 QQ 资料卡图）：\n\n官网试玩 & 60 秒洗脑片：https://y2k-agent-themes.hellokaton.me\n\nGitHub（MIT 开源）：https://github.com/hellokaton/y2k-agent-themes\n\n不是随便糊张背景图完事，AI 干活时头像红灯会亮起来切 [忙碌中]，中英文界面都能对上，对比度也调过了，日常真能拿来写代码不瞎眼。\n\n安装也没搞复杂，直接把仓库丢给你的 AI 助手（T3 Code / Claude Code / Codex 都行）说一句就行：\n\n它会问你想用哪套、想叫什么非主流昵称（内置了个 2008 火星文转换器），然后在你本机按 lockfile 拉图拼装好——为了不把腾讯原版素材塞进公开仓库惹版权麻烦，整个 GitHub 仓库其实只有 74 KB，装好后运行时也不走外网。",
+      "paragraphs": [
+        "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。",
+        "QQ 空间葬爱（深色模式，伱の上丅文裏，從來沒囿莪）：",
+        "QQ 农场（写代码写着写着会话就从「生长中」养到「已收获」了）：",
+        "QQ 宠物（侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）：",
+        "一共做了 9 套（浅色深色都配齐了），顺手还用 Suno 写了首 2008 年土味歌，剪了条 1 分钟的洗脑小片。V2EX 贴不了内嵌视频，直接点这看带声音的完整版（官网也能整站实时切 9 套皮肤、听经典「嘀嘀」声、生成 2008 QQ 资料卡图）：",
+        "官网试玩 & 60 秒洗脑片：https://y2k-agent-themes.hellokaton.me",
+        "GitHub（MIT 开源）：https://github.com/hellokaton/y2k-agent-themes",
+        "不是随便糊张背景图完事，AI 干活时头像红灯会亮起来切 [忙碌中]，中英文界面都能对上，对比度也调过了，日常真能拿来写代码不瞎眼。",
+        "安装也没搞复杂，直接把仓库丢给你的 AI 助手（T3 Code / Claude Code / Codex 都行）说一句就行：",
+        "它会问你想用哪套、想叫什么非主流昵称（内置了个 2008 火星文转换器），然后在你本机按 lockfile 拉图拼装好——为了不把腾讯原版素材塞进公开仓库惹版权麻烦，整个 GitHub 仓库其实只有 74 KB，装好后运行时也不走外网。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a29edc2547ee8604d30eeb4b4",
+        "original": "https://www.v2ex.com/t/1262451#reply1"
+      },
+      "publishedAt": "2026-12-05T14:02:43.000Z",
+      "discoveredAt": "2026-12-05T15:21:11.773Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「天天看黑灰极简的 AI 编程工具看麻了，我给…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a29edc2547ee8604d30eeb4b4"
+      }
+    },
+    {
+      "id": "ab5092f332e635cf2d044eed2",
+      "title": "【独立创造】天天看黑灰极简的 AI 编程工具看麻了，我给 T3 Code 做了 9 套 QQ 怀旧主题",
+      "originalTitle": null,
+      "summary": "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。 先看效果，直接上图 👇 QQ2006 经典 （梦回包夜 5 块）： QQ 空间葬爱 （深色模式， 伱の上丅文裏，從來沒囿莪 ）： QQ 农场 （写代码写着写着会话就从「生长中」养到「已收获」了）： QQ 宠物 （侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）： 一共做了 9 套（浅色深色都配齐了），顺手还…",
+      "content": "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。\n\nQQ 空间葬爱（深色模式，伱の上丅文裏，從來沒囿莪）：\n\nQQ 农场（写代码写着写着会话就从「生长中」养到「已收获」了）：\n\nQQ 宠物（侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）：\n\n一共做了 9 套（浅色深色都配齐了），顺手还用 Suno 写了首 2008 年土味歌，剪了条 1 分钟的洗脑小片。V2EX 贴不了内嵌视频，直接点这看带声音的完整版（官网也能整站实时切 9 套皮肤、听经典「嘀嘀」声、生成 2008 QQ 资料卡图）：\n\n官网试玩 & 60 秒洗脑片：https://y2k-agent-themes.hellokaton.me\n\nGitHub（MIT 开源）：https://github.com/hellokaton/y2k-agent-themes\n\n不是随便糊张背景图完事，AI 干活时头像红灯会亮起来切 [忙碌中]，中英文界面都能对上，对比度也调过了，日常真能拿来写代码不瞎眼。\n\n安装也没搞复杂，直接把仓库丢给你的 AI 助手（T3 Code / Claude Code / Codex 都行）说一句就行：\n\n它会问你想用哪套、想叫什么非主流昵称（内置了个 2008 火星文转换器），然后在你本机按 lockfile 拉图拼装好——为了不把腾讯原版素材塞进公开仓库惹版权麻烦，整个 GitHub 仓库其实只有 74 KB，装好后运行时也不走外网。",
+      "paragraphs": [
+        "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。",
+        "QQ 空间葬爱（深色模式，伱の上丅文裏，從來沒囿莪）：",
+        "QQ 农场（写代码写着写着会话就从「生长中」养到「已收获」了）：",
+        "QQ 宠物（侧边栏有只企鹅一直帮你打工，下面还挂着饥饿/清洁/心情条）：",
+        "一共做了 9 套（浅色深色都配齐了），顺手还用 Suno 写了首 2008 年土味歌，剪了条 1 分钟的洗脑小片。V2EX 贴不了内嵌视频，直接点这看带声音的完整版（官网也能整站实时切 9 套皮肤、听经典「嘀嘀」声、生成 2008 QQ 资料卡图）：",
+        "官网试玩 & 60 秒洗脑片：https://y2k-agent-themes.hellokaton.me",
+        "GitHub（MIT 开源）：https://github.com/hellokaton/y2k-agent-themes",
+        "不是随便糊张背景图完事，AI 干活时头像红灯会亮起来切 [忙碌中]，中英文界面都能对上，对比度也调过了，日常真能拿来写代码不瞎眼。",
+        "安装也没搞复杂，直接把仓库丢给你的 AI 助手（T3 Code / Claude Code / Codex 都行）说一句就行：",
+        "它会问你想用哪套、想叫什么非主流昵称（内置了个 2008 火星文转换器），然后在你本机按 lockfile 拉图拼装好——为了不把腾讯原版素材塞进公开仓库惹版权麻烦，整个 GitHub 仓库其实只有 74 KB，装好后运行时也不走外网。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab5092f332e635cf2d044eed2",
+        "original": "https://www.v2ex.com/t/1262451#reply0"
+      },
+      "publishedAt": "2026-12-05T14:02:43.000Z",
+      "discoveredAt": "2026-12-05T14:21:22.128Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「天天看黑灰极简的 AI 编程工具看麻了，我给…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab5092f332e635cf2d044eed2"
+      }
+    },
+    {
+      "id": "a1f0ac33dd9975db7355597ea",
+      "title": "【虎嗅商业】销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 懒熊体育 ，作者：农诗祺，原文标题：《销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密｜CASE》 2024-25赛季，仍在征战英甲联赛的雷克瑟姆卖出了近10万件球迷版球衣，其中约一半由北威尔士的俱乐部商店发往海外。而在好莱坞明星入主之前，这家位于威尔士东北部、当时身处英格兰第五级别联赛的俱乐部，每赛季只能卖出约2000件球衣。 作为对比，英国老牌俱乐部诺维奇城在2022-23英冠赛季售出3.3万件球衣，创下其自身征战EFL期间的赛季销量纪录。",
+      "content": "本文来自微信公众号： 懒熊体育 ，作者：农诗祺，原文标题：《销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密｜CASE》\n\n2024-25赛季，仍在征战英甲联赛的雷克瑟姆卖出了近10万件球迷版球衣，其中约一半由北威尔士的俱乐部商店发往海外。而在好莱坞明星入主之前，这家位于威尔士东北部、当时身处英格兰第五级别联赛的俱乐部，每赛季只能卖出约2000件球衣。\n\n作为对比，英国老牌俱乐部诺维奇城在2022-23英冠赛季售出3.3万件球衣，创下其自身征战EFL期间的赛季销量纪录。另一只老牌俱乐部伊普斯维奇，则在同一赛季征战英甲时售出5万件球衣——当然有一部分功劳在于英国歌手Ed Sheeran参与了球队第三球衣的设计。\n\n今年，雷克瑟姆又出现在一份特别的榜单上。2026年6月，英国机场集团MAG公布旗下三座机场的JD Sports门店的球衣销售数据，雷克瑟姆在俱乐部球衣销量中排名第三，仅次于利物浦和曼联。\n\n这三座机场每年旅客吞吐量合计超过6600万人次，也侧面反映出雷克瑟姆球衣已经具备了在俱乐部自营渠道之外与英超豪门竞争的能力。\n\n新球衣发布的地点也在发生变化。2025年，雷克瑟姆在本地、纽约和墨尔本同步发布新赛季球衣；2026年7月，球队又在赴美巡回赛期间将新赛季主场球衣的发布放在纽约。\n\n一支尚未踢上英超的球队，如何已做到能将球衣卖到世界各地？\n\n2021年，演员瑞安·雷诺兹（Ryan Reynolds）与罗布·麦克埃尔亨尼（Rob McElhenney）入主雷克瑟姆，两人随后参与制作纪录片《Welcome to Wrexham》，把球队和小镇生活持续带给海外观众。\n\n纪录片带来关注的同时，也带来了真实的商品需求。雷克瑟姆周边商品在纪录片播出后迎来抢购热潮。2022年9月，俱乐部称“纪录片系列使零售额增长了600%”，新款主场球衣一度在官网售罄；部分此前赛季的球衣也在二手平台被炒至数倍于原价。\n\n“毫无疑问，这部纪录片将会增加人们对俱乐部商品的兴趣，但即使是最乐观的预测也没有达到上述水平。”俱乐部在声明中表示。",
+      "paragraphs": [
+        "本文来自微信公众号： 懒熊体育 ，作者：农诗祺，原文标题：《销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密｜CASE》",
+        "2024-25赛季，仍在征战英甲联赛的雷克瑟姆卖出了近10万件球迷版球衣，其中约一半由北威尔士的俱乐部商店发往海外。而在好莱坞明星入主之前，这家位于威尔士东北部、当时身处英格兰第五级别联赛的俱乐部，每赛季只能卖出约2000件球衣。",
+        "作为对比，英国老牌俱乐部诺维奇城在2022-23英冠赛季售出3.3万件球衣，创下其自身征战EFL期间的赛季销量纪录。另一只老牌俱乐部伊普斯维奇，则在同一赛季征战英甲时售出5万件球衣——当然有一部分功劳在于英国歌手Ed Sheeran参与了球队第三球衣的设计。",
+        "今年，雷克瑟姆又出现在一份特别的榜单上。2026年6月，英国机场集团MAG公布旗下三座机场的JD Sports门店的球衣销售数据，雷克瑟姆在俱乐部球衣销量中排名第三，仅次于利物浦和曼联。",
+        "这三座机场每年旅客吞吐量合计超过6600万人次，也侧面反映出雷克瑟姆球衣已经具备了在俱乐部自营渠道之外与英超豪门竞争的能力。",
+        "新球衣发布的地点也在发生变化。2025年，雷克瑟姆在本地、纽约和墨尔本同步发布新赛季球衣；2026年7月，球队又在赴美巡回赛期间将新赛季主场球衣的发布放在纽约。",
+        "一支尚未踢上英超的球队，如何已做到能将球衣卖到世界各地？",
+        "2021年，演员瑞安·雷诺兹（Ryan Reynolds）与罗布·麦克埃尔亨尼（Rob McElhenney）入主雷克瑟姆，两人随后参与制作纪录片《Welcome to Wrexham》，把球队和小镇生活持续带给海外观众。",
+        "纪录片带来关注的同时，也带来了真实的商品需求。雷克瑟姆周边商品在纪录片播出后迎来抢购热潮。2022年9月，俱乐部称“纪录片系列使零售额增长了600%”，新款主场球衣一度在官网售罄；部分此前赛季的球衣也在二手平台被炒至数倍于原价。",
+        "“毫无疑问，这部纪录片将会增加人们对俱乐部商品的兴趣，但即使是最乐观的预测也没有达到上述水平。”俱乐部在声明中表示。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1f0ac33dd9975db7355597ea",
+        "original": "https://www.huxiu.com/article/4911212.html?f=rss"
+      },
+      "publishedAt": "2026-12-05T13:09:18.000Z",
+      "discoveredAt": "2026-12-05T13:21:00.472Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势",
+        "评测/基准"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「销量4年涨了50倍，一支低级别俱乐部球衣卖遍…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1f0ac33dd9975db7355597ea"
+      }
+    },
+    {
       "id": "afd5ad9662f5f7f6030d5e673",
       "title": "【独立变现】显示 HN：ESP32 和 Pico 2 的后量子安全启动",
       "originalTitle": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
@@ -306,708 +874,172 @@
       }
     },
     {
-      "id": "a297e3341856eba0348c4e40b",
-      "title": "【独立创造】难说会发现灵感💡「B 计划」上线，ai 会自动寻找各种有意思的 B 计划 副业/轻创业！大家定期关注下！",
+      "id": "a81f7bc78355bd86b9f08d1c4",
+      "title": "【虎嗅商业】美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易，亚洲资金成争夺焦点，港交所、日交所坐不住了",
       "originalTitle": null,
-      "summary": "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb",
-      "content": "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb",
+      "summary": "本文来自微信公众号： 每经头条 ，编辑：金冥羽高涵易启江，作者：每经记者，原文标题：《美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易！亚洲资金成争夺焦点，港交所、日交所坐不住了》 对于亚洲投资者来说，交易美股很快就不用熬夜盯盘了。 北京时间12月7日上午10点，纳斯达克等五家美国证券交易所计划正式启动“23/5”交易制度：每日交易时间延长至23小时，每周交易5天，全天仅保留1小时休市窗口。港交所、日本交易所等亚洲交易所也在加速布局。",
+      "content": "本文来自微信公众号： 每经头条 ，编辑：金冥羽高涵易启江，作者：每经记者，原文标题：《美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易！亚洲资金成争夺焦点，港交所、日交所坐不住了》\n\n对于亚洲投资者来说，交易美股很快就不用熬夜盯盘了。\n\n北京时间12月7日上午10点，纳斯达克等五家美国证券交易所计划正式启动“23/5”交易制度：每日交易时间延长至23小时，每周交易5天，全天仅保留1小时休市窗口。港交所、日本交易所等亚洲交易所也在加速布局。\n\n这场改革瞄准的是快速增长的隔夜市场，以及日益旺盛的亚洲投资需求。美国证券交易委员会（SEC）的数据显示，今年8月，隔夜交易约占美股总成交额的0.8%。美国存管信托与清算公司（DTCC）与安永联合发布的研究报告显示，到2028年，美股隔夜成交量占全天成交量的比例最高可能达到10%。\n\n《每日经济新闻》记者（以下简称每经记者）据此测算：若夜盘占比提升至10%，美股夜盘的年化成交额将达到23.47万亿美元，较根据8月数据计算的年化成交额（1.85万亿美元）增加21.62万亿美元，其中外国账户的隔夜年化成交额将增加约5.19万亿美元。\n\n“除纳斯达克外，纽交所Arca、Cboe旗下EDGX、MEMX及24X四家交易所也获准自当地时间12月6日起开展23小时交易。”纳斯达克原高级副总裁、美国股票隔夜交易平台Blue Ocean Technologies首席执行官布莱恩·海德曼（Brian Hyndman）告诉每经记者。\n\n亚洲主要证券交易所也在行动。12月3日，港交所发布延长证券市场交易时间的讨论文件，研究增设香港时间6时至9时的早市交易，以及18时至次日1时的晚市交易。若两个新增时段均获实施，港股每日交易时间将增至15.5小时。日本交易所集团也在研究进一步延长股票交易时间的可能性。韩国交易所已于今年9月14日推出当地时间16时至20时的盘后实时交易。\n\n为何传统交易所开始布局隔夜市场？美国卡内基梅隆大学泰珀商学院金融学助理教授帕特里克·布洛尼恩（Patrick Blonien）与美国西北大学凯洛格商学院金融学助理教授亚历山大·奥伯（Alexander Ober）在接受每经记者采访时表示，“延长交易时间有助于争取更多交易量。一旦有一家交易所延长交易时间，其他交易所就会面临跟进的压力，否则就可能失去这部分交易量。”两位学者曾两度就延长美股交易时间向SEC提交联合书面意见。\n\n需求端的增长已经显现。SEC数据显示，2026年8月，美股隔夜交易日均成交股数达1.446亿股，同比增长359%；日均成交额达74亿美元，同比增长249%。今年前三季度，老虎证券平台美股交易量同比增长近50%。富途创始人李华在11月19日的业绩会上透露，过去几个季度，隔夜交易量占富途平台美股交易量的比例在接近一成至百分之十几之间，若计入盘前及盘后交易，非正常交易时段的交易量占比已超过20%。\n\n海德曼认为，这一市场仍有较大的增长空间。他告诉每经记者，“从成交量看，隔夜交易此前约占美股市场综合成交量的1%，近期已超过2%，未来几年这一比例有望达到10%。”",
       "paragraphs": [
-        "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a297e3341856eba0348c4e40b",
-        "original": "https://www.v2ex.com/t/1262433#reply5"
-      },
-      "publishedAt": "2026-12-05T11:18:04.000Z",
-      "discoveredAt": "2026-12-05T17:21:06.630Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「难说会发现灵感💡「B 计划」上线，ai 会…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a297e3341856eba0348c4e40b"
-      }
-    },
-    {
-      "id": "aaa76e92a656abb0acb3e4a47",
-      "title": "【独立创造】难说会发现灵感💡「B 计划」上线，ai 会自动寻找各种有意思的 B 计划 副业/轻创业！大家定期关注下！",
-      "originalTitle": null,
-      "summary": "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb",
-      "content": "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb",
-      "paragraphs": [
-        "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aaa76e92a656abb0acb3e4a47",
-        "original": "https://www.v2ex.com/t/1262433#reply4"
-      },
-      "publishedAt": "2026-12-05T11:18:04.000Z",
-      "discoveredAt": "2026-12-05T14:21:23.062Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「难说会发现灵感💡「B 计划」上线，ai 会…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aaa76e92a656abb0acb3e4a47"
-      }
-    },
-    {
-      "id": "ac7c75c05b5cec765d8f5ae3d",
-      "title": "【独立创造】难说会发现灵感💡「B 计划」上线，ai 会自动寻找各种有意思的 B 计划 副业/轻创业！大家定期关注下！",
-      "originalTitle": null,
-      "summary": "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb",
-      "content": "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb",
-      "paragraphs": [
-        "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac7c75c05b5cec765d8f5ae3d",
-        "original": "https://www.v2ex.com/t/1262433#reply2"
-      },
-      "publishedAt": "2026-12-05T11:18:04.000Z",
-      "discoveredAt": "2026-12-05T12:51:11.990Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「难说会发现灵感💡「B 计划」上线，ai 会…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac7c75c05b5cec765d8f5ae3d"
-      }
-    },
-    {
-      "id": "a96c1e26d24289a743ecfd049",
-      "title": "【独立创造】难说会发现灵感💡「B 计划」上线，ai 会自动寻找各种有意思的 B 计划 副业/轻创业！大家定期关注下！",
-      "originalTitle": null,
-      "summary": "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb",
-      "content": "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb",
-      "paragraphs": [
-        "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a96c1e26d24289a743ecfd049",
-        "original": "https://www.v2ex.com/t/1262433#reply0"
-      },
-      "publishedAt": "2026-12-05T11:18:04.000Z",
-      "discoveredAt": "2026-12-05T11:21:22.048Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「难说会发现灵感💡「B 计划」上线，ai 会…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a96c1e26d24289a743ecfd049"
-      }
-    },
-    {
-      "id": "a87cdc42ff30327715f335f16",
-      "title": "【独立创造】难说会发现灵感💡「B 计划」上线，ai 会自动寻找各种有意思的 B 计划 副业/轻创业！大家定期关注下！",
-      "originalTitle": null,
-      "summary": "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb",
-      "content": "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb",
-      "paragraphs": [
-        "「B 计划」上线，ai 会自动寻找各种有意思的 B 计划！大家定期关注下！ 副业/轻创业 难说会发现灵感💡 https://bbs1.org/planb"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a87cdc42ff30327715f335f16",
-        "original": "https://www.v2ex.com/t/1262433#reply1"
-      },
-      "publishedAt": "2026-12-05T11:18:04.000Z",
-      "discoveredAt": "2026-12-05T12:21:20.329Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「难说会发现灵感💡「B 计划」上线，ai 会…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a87cdc42ff30327715f335f16"
-      }
-    },
-    {
-      "id": "ae999d5e3196ded60ecbb028c",
-      "title": "【独立创造】不擅长前后端，用 Claude Code 两个月做了三个站：找好书、找好片、学思维模型",
-      "originalTitle": null,
-      "summary": "有三件事我惦记了很多年。 找书的时候，想同时看评分和评价人数。10 个人打的 9.5 分和 50 万人打的 9.0 分，在豆瓣上不好比。外国书还想知道哪个译本更好。找电影也是一样，追剧前还想先知道它从第几季开始烂尾。另外，读了一堆讲思维模型的书，想整理成能查、能练的东西，别看完就忘。 资料断断续续攒了不少。前后端也自学过，自己写过一版，但做出来的效果自己都不满意，就一直放在电脑上自己用。今年 10 月有了 Claude Code，又捡了起来。到今天正好两个月，三个站都上线了。",
-      "content": "找书的时候，想同时看评分和评价人数。10 个人打的 9.5 分和 50 万人打的 9.0 分，在豆瓣上不好比。外国书还想知道哪个译本更好。找电影也是一样，追剧前还想先知道它从第几季开始烂尾。另外，读了一堆讲思维模型的书，想整理成能查、能练的东西，别看完就忘。\n\n资料断断续续攒了不少。前后端也自学过，自己写过一版，但做出来的效果自己都不满意，就一直放在电脑上自己用。今年 10 月有了 Claude Code，又捡了起来。到今天正好两个月，三个站都上线了。\n\n两个代码仓库加起来 2,578 次提交，64 天里一天都没停，代码大约 32 万行，四千多个自动测试。代码基本是它写的。我做的是想清楚要什么、核对数据，每个页面自己在手机和电脑上点一遍挑毛病。\n\n1. 万书挑一 https://wanshutiaoyi.com\n\n收了豆瓣读书公开页面上的 524 万本书，50 万本有评分。排序时评分和评价人数一起算：评价人数少的书，分数往全站平均分拉一拉。评分分布明显不正常的（五星极多、几乎没有差评），书页上会提示可能有刷分。\n\n外国书的几个译本放在一起比。读的人最多的译本，不一定是口碑最好的：\n\n名人书单 16 位，芒格、巴菲特、乔布斯、Paul Graham 这些，每本书都标了他在哪儿提到的。按年份回放，能看到一个人这些年在读什么：\n\n61 万本书画成了一片星空，相近的书挨在一起，能在里面飞：\n\nAI 按内容给 39 万本书重新分了类。豆瓣标签是读者自己打的，2020 年以后的新书上几乎没有。\n\n高级筛选能按口碑形态挑：口碑一致、两极分化、分高但虚；也能按出版社、丛书、译者一路往下挖。",
-      "paragraphs": [
-        "找书的时候，想同时看评分和评价人数。10 个人打的 9.5 分和 50 万人打的 9.0 分，在豆瓣上不好比。外国书还想知道哪个译本更好。找电影也是一样，追剧前还想先知道它从第几季开始烂尾。另外，读了一堆讲思维模型的书，想整理成能查、能练的东西，别看完就忘。",
-        "资料断断续续攒了不少。前后端也自学过，自己写过一版，但做出来的效果自己都不满意，就一直放在电脑上自己用。今年 10 月有了 Claude Code，又捡了起来。到今天正好两个月，三个站都上线了。",
-        "两个代码仓库加起来 2,578 次提交，64 天里一天都没停，代码大约 32 万行，四千多个自动测试。代码基本是它写的。我做的是想清楚要什么、核对数据，每个页面自己在手机和电脑上点一遍挑毛病。",
-        "1. 万书挑一 https://wanshutiaoyi.com",
-        "收了豆瓣读书公开页面上的 524 万本书，50 万本有评分。排序时评分和评价人数一起算：评价人数少的书，分数往全站平均分拉一拉。评分分布明显不正常的（五星极多、几乎没有差评），书页上会提示可能有刷分。",
-        "外国书的几个译本放在一起比。读的人最多的译本，不一定是口碑最好的：",
-        "名人书单 16 位，芒格、巴菲特、乔布斯、Paul Graham 这些，每本书都标了他在哪儿提到的。按年份回放，能看到一个人这些年在读什么：",
-        "61 万本书画成了一片星空，相近的书挨在一起，能在里面飞：",
-        "AI 按内容给 39 万本书重新分了类。豆瓣标签是读者自己打的，2020 年以后的新书上几乎没有。",
-        "高级筛选能按口碑形态挑：口碑一致、两极分化、分高但虚；也能按出版社、丛书、译者一路往下挖。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae999d5e3196ded60ecbb028c",
-        "original": "https://www.v2ex.com/t/1262430#reply2"
-      },
-      "publishedAt": "2026-12-05T10:58:56.000Z",
-      "discoveredAt": "2026-12-05T15:21:12.735Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "视频",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「不擅长前后端，用 Claude Code 两…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae999d5e3196ded60ecbb028c"
-      }
-    },
-    {
-      "id": "ad9f2c49a8e2bd2bbf036e4f5",
-      "title": "【独立创造】不擅长前后端，用 Claude Code 两个月做了三个站：找好书、找好片、学思维模型",
-      "originalTitle": null,
-      "summary": "有三件事我惦记了很多年。 找书的时候，想同时看评分和评价人数。10 个人打的 9.5 分和 50 万人打的 9.0 分，在豆瓣上不好比。外国书还想知道哪个译本更好。找电影也是一样，追剧前还想先知道它从第几季开始烂尾。另外，读了一堆讲思维模型的书，想整理成能查、能练的东西，别看完就忘。 资料断断续续攒了不少。前后端也自学过，自己写过一版，但做出来的效果自己都不满意，就一直放在电脑上自己用。今年 10 月有了 Claude Code，又捡了起来。到今天正好两个月，三个站都上线了。",
-      "content": "找书的时候，想同时看评分和评价人数。10 个人打的 9.5 分和 50 万人打的 9.0 分，在豆瓣上不好比。外国书还想知道哪个译本更好。找电影也是一样，追剧前还想先知道它从第几季开始烂尾。另外，读了一堆讲思维模型的书，想整理成能查、能练的东西，别看完就忘。\n\n资料断断续续攒了不少。前后端也自学过，自己写过一版，但做出来的效果自己都不满意，就一直放在电脑上自己用。今年 10 月有了 Claude Code，又捡了起来。到今天正好两个月，三个站都上线了。\n\n两个代码仓库加起来 2,578 次提交，64 天里一天都没停，代码大约 32 万行，四千多个自动测试。代码基本是它写的。我做的是想清楚要什么、核对数据，每个页面自己在手机和电脑上点一遍挑毛病。\n\n1. 万书挑一 https://wanshutiaoyi.com\n\n收了豆瓣读书公开页面上的 524 万本书，50 万本有评分。排序时评分和评价人数一起算：评价人数少的书，分数往全站平均分拉一拉。评分分布明显不正常的（五星极多、几乎没有差评），书页上会提示可能有刷分。\n\n外国书的几个译本放在一起比。读的人最多的译本，不一定是口碑最好的：\n\n名人书单 16 位，芒格、巴菲特、乔布斯、Paul Graham 这些，每本书都标了他在哪儿提到的。按年份回放，能看到一个人这些年在读什么：\n\n61 万本书画成了一片星空，相近的书挨在一起，能在里面飞：\n\nAI 按内容给 39 万本书重新分了类。豆瓣标签是读者自己打的，2020 年以后的新书上几乎没有。\n\n高级筛选能按口碑形态挑：口碑一致、两极分化、分高但虚；也能按出版社、丛书、译者一路往下挖。",
-      "paragraphs": [
-        "找书的时候，想同时看评分和评价人数。10 个人打的 9.5 分和 50 万人打的 9.0 分，在豆瓣上不好比。外国书还想知道哪个译本更好。找电影也是一样，追剧前还想先知道它从第几季开始烂尾。另外，读了一堆讲思维模型的书，想整理成能查、能练的东西，别看完就忘。",
-        "资料断断续续攒了不少。前后端也自学过，自己写过一版，但做出来的效果自己都不满意，就一直放在电脑上自己用。今年 10 月有了 Claude Code，又捡了起来。到今天正好两个月，三个站都上线了。",
-        "两个代码仓库加起来 2,578 次提交，64 天里一天都没停，代码大约 32 万行，四千多个自动测试。代码基本是它写的。我做的是想清楚要什么、核对数据，每个页面自己在手机和电脑上点一遍挑毛病。",
-        "1. 万书挑一 https://wanshutiaoyi.com",
-        "收了豆瓣读书公开页面上的 524 万本书，50 万本有评分。排序时评分和评价人数一起算：评价人数少的书，分数往全站平均分拉一拉。评分分布明显不正常的（五星极多、几乎没有差评），书页上会提示可能有刷分。",
-        "外国书的几个译本放在一起比。读的人最多的译本，不一定是口碑最好的：",
-        "名人书单 16 位，芒格、巴菲特、乔布斯、Paul Graham 这些，每本书都标了他在哪儿提到的。按年份回放，能看到一个人这些年在读什么：",
-        "61 万本书画成了一片星空，相近的书挨在一起，能在里面飞：",
-        "AI 按内容给 39 万本书重新分了类。豆瓣标签是读者自己打的，2020 年以后的新书上几乎没有。",
-        "高级筛选能按口碑形态挑：口碑一致、两极分化、分高但虚；也能按出版社、丛书、译者一路往下挖。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad9f2c49a8e2bd2bbf036e4f5",
-        "original": "https://www.v2ex.com/t/1262430#reply0"
-      },
-      "publishedAt": "2026-12-05T10:58:56.000Z",
-      "discoveredAt": "2026-12-05T11:21:22.804Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "视频",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「不擅长前后端，用 Claude Code 两…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad9f2c49a8e2bd2bbf036e4f5"
-      }
-    },
-    {
-      "id": "a357001aa889b345e52f92767",
-      "title": "【独立创造】开源了一款 3D 打印耗材库存管理工具：内置 6 品牌 2728 色卡，支持桌面端 / H5 /Docker",
-      "originalTitle": null,
-      "summary": "日常 3D 打印一多，耗材买着买着就很容易忘掉家里到底还剩什么颜色、哪个牌子还有没有未拆封的、当时多少钱一卷入的。 所以我写了一个偏实用主义的开源耗材管理工具 FilamentVault（耗材库） ，目前先集中把日常高频的事做好： 整卷状态 + 真实色卡 + 采购台账 ：快速管理「未拆封 / 已拆封 / 已耗尽」流转，记录购买渠道与单价；色卡保持 100% 不透明纯色（区分常规、哑光、丝绸光泽与透明棋盘格）。",
-      "content": "日常 3D 打印一多，耗材买着买着就很容易忘掉家里到底还剩什么颜色、哪个牌子还有没有未拆封的、当时多少钱一卷入的。\n\n所以我写了一个偏实用主义的开源耗材管理工具 FilamentVault（耗材库），目前先集中把日常高频的事做好：\n\n整卷状态 + 真实色卡 + 采购台账：快速管理「未拆封 / 已拆封 / 已耗尽」流转，记录购买渠道与单价；色卡保持 100% 不透明纯色（区分常规、哑光、丝绸光泽与透明棋盘格）。\n\n不局限单个品牌：内置 Bambu Lab、Polymaker、eSUN、SUNLU、R3D、TINMORRY 共 2,728+ 色官方色库，支持自定义补充与软件内一键同步；缺的常用品牌可以提 Issue，我会持续补进去。\n\n一套代码覆盖三种用法：考虑到不是每个人都 24 小时开着 NAS，没有只做 Docker 版： 桌面端：Electron 薄壳内嵌 Go + SQLite WAL 单二进制，macOS (DMG) / Windows (便携 ZIP) 下载即用，包内自带中英文首次打开说明。 手机端 H5：桌面端设置里一键开「局域网访问」生成二维码，打印机旁手机扫码就能看库存、点拆封，不用装 App。 Docker / NAS：前后端分离（Nginx + 静态 Go 二进制），已在极空间 Z4 NAS 上实机测试通过。\n\n桌面端：Electron 薄壳内嵌 Go + SQLite WAL 单二进制，macOS (DMG) / Windows (便携 ZIP) 下载即用，包内自带中英文首次打开说明。\n\n手机端 H5：桌面端设置里一键开「局域网访问」生成二维码，打印机旁手机扫码就能看库存、点拆封，不用装 App。\n\nDocker / NAS：前后端分离（Nginx + 静态 Go 二进制），已在极空间 Z4 NAS 上实机测试通过。\n\n近期已补齐：中/英文界面按系统语言自动切换（设置可手动改）以及常见币种符号（¥ / $ / € / £）显示切换。\n\n克重消耗追踪：探索更低负担、尽可能准确的余量消耗记录方式；",
-      "paragraphs": [
-        "日常 3D 打印一多，耗材买着买着就很容易忘掉家里到底还剩什么颜色、哪个牌子还有没有未拆封的、当时多少钱一卷入的。",
-        "所以我写了一个偏实用主义的开源耗材管理工具 FilamentVault（耗材库），目前先集中把日常高频的事做好：",
-        "整卷状态 + 真实色卡 + 采购台账：快速管理「未拆封 / 已拆封 / 已耗尽」流转，记录购买渠道与单价；色卡保持 100% 不透明纯色（区分常规、哑光、丝绸光泽与透明棋盘格）。",
-        "不局限单个品牌：内置 Bambu Lab、Polymaker、eSUN、SUNLU、R3D、TINMORRY 共 2,728+ 色官方色库，支持自定义补充与软件内一键同步；缺的常用品牌可以提 Issue，我会持续补进去。",
-        "一套代码覆盖三种用法：考虑到不是每个人都 24 小时开着 NAS，没有只做 Docker 版： 桌面端：Electron 薄壳内嵌 Go + SQLite WAL 单二进制，macOS (DMG) / Windows (便携 ZIP) 下载即用，包内自带中英文首次打开说明。 手机端 H5：桌面端设置里一键开「局域网访问」生成二维码，打印机旁手机扫码就能看库存、点拆封，不用装 App。 Docker / NAS：前后端分离（Nginx + 静态 Go 二进制），已在极空间 Z4 NAS 上实机测试通过。",
-        "桌面端：Electron 薄壳内嵌 Go + SQLite WAL 单二进制，macOS (DMG) / Windows (便携 ZIP) 下载即用，包内自带中英文首次打开说明。",
-        "手机端 H5：桌面端设置里一键开「局域网访问」生成二维码，打印机旁手机扫码就能看库存、点拆封，不用装 App。",
-        "Docker / NAS：前后端分离（Nginx + 静态 Go 二进制），已在极空间 Z4 NAS 上实机测试通过。",
-        "近期已补齐：中/英文界面按系统语言自动切换（设置可手动改）以及常见币种符号（¥ / $ / € / £）显示切换。",
-        "克重消耗追踪：探索更低负担、尽可能准确的余量消耗记录方式；"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a357001aa889b345e52f92767",
-        "original": "https://www.v2ex.com/t/1262429#reply0"
-      },
-      "publishedAt": "2026-12-05T10:49:56.000Z",
-      "discoveredAt": "2026-12-05T11:21:23.560Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "部署/工程",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "开源工程价值：「开源了一款 3D 打印耗材库存管理工具：内置…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a357001aa889b345e52f92767"
-      }
-    },
-    {
-      "id": "aa81686f9ee9821abaf814a3a",
-      "title": "【独立创造】做了个追踪海外小产品真实收款的免费中文站",
-      "originalTitle": null,
-      "summary": "最近一直在看海外独立开发产品，TrustMRR 上能看到不少绑了 Stripe 、RevenueCat 后台的真实收款数据，不过全是英文翻着有点累，而且里头混着不少大团队和拿过融资的项目。 前阵子自己写了个脚本每天拉下来做过滤，干脆顺手做了个中文站放出来： https://mszmj.com/ 目前收录了 1500 多个近 30 天有收款的海外产品，里面快 400 个是一人公司。榜单默认把大公司、融资项目、实物电商和异常大单排掉了，可以按赛道、人数、近三个月涨幅筛；",
-      "content": "最近一直在看海外独立开发产品，TrustMRR 上能看到不少绑了 Stripe 、RevenueCat 后台的真实收款数据，不过全是英文翻着有点累，而且里头混着不少大团队和拿过融资的项目。\n\n前阵子自己写了个脚本每天拉下来做过滤，干脆顺手做了个中文站放出来：\n\n目前收录了 1500 多个近 30 天有收款的海外产品，里面快 400 个是一人公司。榜单默认把大公司、融资项目、实物电商和异常大单排掉了，可以按赛道、人数、近三个月涨幅筛；另外把 TrustMRR 和 Flippa 上挂牌出售的 500 多个 SaaS 也汇总到了一起。\n\n拆解文章目前只写了 5 篇，都是我自己翻 App Store 评论、流量和存档扒出来的（像土耳其一个开发者靠 TikTok 自然流量把复古自拍 App 做到月收 5 万多刀，还有在职前端下班写的匿名看 IG 快拍小工具月收 5000 刀），查不到的地方就直接留空了。\n\n全站免费，不用登录也没广告，全量 CSV / JSON 数据表和 RSS 都直接放开了。一个人业余维护，有部分刚抓进来的新产品中文简介还没补完，页面也比较素。\n\n对出海小产品感兴趣的 V 友可以随便翻翻，哪里用着不顺手或者发现数据有问题直接回帖跟我说就行。",
-      "paragraphs": [
-        "最近一直在看海外独立开发产品，TrustMRR 上能看到不少绑了 Stripe 、RevenueCat 后台的真实收款数据，不过全是英文翻着有点累，而且里头混着不少大团队和拿过融资的项目。",
-        "前阵子自己写了个脚本每天拉下来做过滤，干脆顺手做了个中文站放出来：",
-        "目前收录了 1500 多个近 30 天有收款的海外产品，里面快 400 个是一人公司。榜单默认把大公司、融资项目、实物电商和异常大单排掉了，可以按赛道、人数、近三个月涨幅筛；另外把 TrustMRR 和 Flippa 上挂牌出售的 500 多个 SaaS 也汇总到了一起。",
-        "拆解文章目前只写了 5 篇，都是我自己翻 App Store 评论、流量和存档扒出来的（像土耳其一个开发者靠 TikTok 自然流量把复古自拍 App 做到月收 5 万多刀，还有在职前端下班写的匿名看 IG 快拍小工具月收 5000 刀），查不到的地方就直接留空了。",
-        "全站免费，不用登录也没广告，全量 CSV / JSON 数据表和 RSS 都直接放开了。一个人业余维护，有部分刚抓进来的新产品中文简介还没补完，页面也比较素。",
-        "对出海小产品感兴趣的 V 友可以随便翻翻，哪里用着不顺手或者发现数据有问题直接回帖跟我说就行。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa81686f9ee9821abaf814a3a",
-        "original": "https://www.v2ex.com/t/1262428#reply2"
-      },
-      "publishedAt": "2026-12-05T10:35:13.000Z",
-      "discoveredAt": "2026-12-05T11:51:07.824Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新",
-        "行业动态"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「做了个追踪海外小产品真实收款的免费中文站」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa81686f9ee9821abaf814a3a"
-      }
-    },
-    {
-      "id": "a197dde6ffb62764e0e610f88",
-      "title": "【独立创造】做了个追踪海外小产品真实收款的免费中文站",
-      "originalTitle": null,
-      "summary": "最近一直在看海外独立开发产品，TrustMRR 上能看到不少绑了 Stripe 、RevenueCat 后台的真实收款数据，不过全是英文翻着有点累，而且里头混着不少大团队和拿过融资的项目。 前阵子自己写了个脚本每天拉下来做过滤，干脆顺手做了个中文站放出来： https://mszmj.com/ 目前收录了 1500 多个近 30 天有收款的海外产品，里面快 400 个是一人公司。榜单默认把大公司、融资项目、实物电商和异常大单排掉了，可以按赛道、人数、近三个月涨幅筛；",
-      "content": "最近一直在看海外独立开发产品，TrustMRR 上能看到不少绑了 Stripe 、RevenueCat 后台的真实收款数据，不过全是英文翻着有点累，而且里头混着不少大团队和拿过融资的项目。\n\n前阵子自己写了个脚本每天拉下来做过滤，干脆顺手做了个中文站放出来：\n\n目前收录了 1500 多个近 30 天有收款的海外产品，里面快 400 个是一人公司。榜单默认把大公司、融资项目、实物电商和异常大单排掉了，可以按赛道、人数、近三个月涨幅筛；另外把 TrustMRR 和 Flippa 上挂牌出售的 500 多个 SaaS 也汇总到了一起。\n\n拆解文章目前只写了 5 篇，都是我自己翻 App Store 评论、流量和存档扒出来的（像土耳其一个开发者靠 TikTok 自然流量把复古自拍 App 做到月收 5 万多刀，还有在职前端下班写的匿名看 IG 快拍小工具月收 5000 刀），查不到的地方就直接留空了。\n\n全站免费，不用登录也没广告，全量 CSV / JSON 数据表和 RSS 都直接放开了。一个人业余维护，有部分刚抓进来的新产品中文简介还没补完，页面也比较素。\n\n对出海小产品感兴趣的 V 友可以随便翻翻，哪里用着不顺手或者发现数据有问题直接回帖跟我说就行。",
-      "paragraphs": [
-        "最近一直在看海外独立开发产品，TrustMRR 上能看到不少绑了 Stripe 、RevenueCat 后台的真实收款数据，不过全是英文翻着有点累，而且里头混着不少大团队和拿过融资的项目。",
-        "前阵子自己写了个脚本每天拉下来做过滤，干脆顺手做了个中文站放出来：",
-        "目前收录了 1500 多个近 30 天有收款的海外产品，里面快 400 个是一人公司。榜单默认把大公司、融资项目、实物电商和异常大单排掉了，可以按赛道、人数、近三个月涨幅筛；另外把 TrustMRR 和 Flippa 上挂牌出售的 500 多个 SaaS 也汇总到了一起。",
-        "拆解文章目前只写了 5 篇，都是我自己翻 App Store 评论、流量和存档扒出来的（像土耳其一个开发者靠 TikTok 自然流量把复古自拍 App 做到月收 5 万多刀，还有在职前端下班写的匿名看 IG 快拍小工具月收 5000 刀），查不到的地方就直接留空了。",
-        "全站免费，不用登录也没广告，全量 CSV / JSON 数据表和 RSS 都直接放开了。一个人业余维护，有部分刚抓进来的新产品中文简介还没补完，页面也比较素。",
-        "对出海小产品感兴趣的 V 友可以随便翻翻，哪里用着不顺手或者发现数据有问题直接回帖跟我说就行。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a197dde6ffb62764e0e610f88",
-        "original": "https://www.v2ex.com/t/1262428#reply3"
-      },
-      "publishedAt": "2026-12-05T10:35:13.000Z",
-      "discoveredAt": "2026-12-05T12:21:21.458Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新",
-        "行业动态"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「做了个追踪海外小产品真实收款的免费中文站」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a197dde6ffb62764e0e610f88"
-      }
-    },
-    {
-      "id": "a212a14863cde1fb56ff9561f",
-      "title": "【独立创造】做了个追踪海外小产品真实收款的免费中文站",
-      "originalTitle": null,
-      "summary": "最近一直在看海外独立开发产品，TrustMRR 上能看到不少绑了 Stripe 、RevenueCat 后台的真实收款数据，不过全是英文翻着有点累，而且里头混着不少大团队和拿过融资的项目。 前阵子自己写了个脚本每天拉下来做过滤，干脆顺手做了个中文站放出来： https://mszmj.com/ 目前收录了 1500 多个近 30 天有收款的海外产品，里面快 400 个是一人公司。榜单默认把大公司、融资项目、实物电商和异常大单排掉了，可以按赛道、人数、近三个月涨幅筛；",
-      "content": "最近一直在看海外独立开发产品，TrustMRR 上能看到不少绑了 Stripe 、RevenueCat 后台的真实收款数据，不过全是英文翻着有点累，而且里头混着不少大团队和拿过融资的项目。\n\n前阵子自己写了个脚本每天拉下来做过滤，干脆顺手做了个中文站放出来：\n\n目前收录了 1500 多个近 30 天有收款的海外产品，里面快 400 个是一人公司。榜单默认把大公司、融资项目、实物电商和异常大单排掉了，可以按赛道、人数、近三个月涨幅筛；另外把 TrustMRR 和 Flippa 上挂牌出售的 500 多个 SaaS 也汇总到了一起。\n\n拆解文章目前只写了 5 篇，都是我自己翻 App Store 评论、流量和存档扒出来的（像土耳其一个开发者靠 TikTok 自然流量把复古自拍 App 做到月收 5 万多刀，还有在职前端下班写的匿名看 IG 快拍小工具月收 5000 刀），查不到的地方就直接留空了。\n\n全站免费，不用登录也没广告，全量 CSV / JSON 数据表和 RSS 都直接放开了。一个人业余维护，有部分刚抓进来的新产品中文简介还没补完，页面也比较素。\n\n对出海小产品感兴趣的 V 友可以随便翻翻，哪里用着不顺手或者发现数据有问题直接回帖跟我说就行。",
-      "paragraphs": [
-        "最近一直在看海外独立开发产品，TrustMRR 上能看到不少绑了 Stripe 、RevenueCat 后台的真实收款数据，不过全是英文翻着有点累，而且里头混着不少大团队和拿过融资的项目。",
-        "前阵子自己写了个脚本每天拉下来做过滤，干脆顺手做了个中文站放出来：",
-        "目前收录了 1500 多个近 30 天有收款的海外产品，里面快 400 个是一人公司。榜单默认把大公司、融资项目、实物电商和异常大单排掉了，可以按赛道、人数、近三个月涨幅筛；另外把 TrustMRR 和 Flippa 上挂牌出售的 500 多个 SaaS 也汇总到了一起。",
-        "拆解文章目前只写了 5 篇，都是我自己翻 App Store 评论、流量和存档扒出来的（像土耳其一个开发者靠 TikTok 自然流量把复古自拍 App 做到月收 5 万多刀，还有在职前端下班写的匿名看 IG 快拍小工具月收 5000 刀），查不到的地方就直接留空了。",
-        "全站免费，不用登录也没广告，全量 CSV / JSON 数据表和 RSS 都直接放开了。一个人业余维护，有部分刚抓进来的新产品中文简介还没补完，页面也比较素。",
-        "对出海小产品感兴趣的 V 友可以随便翻翻，哪里用着不顺手或者发现数据有问题直接回帖跟我说就行。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a212a14863cde1fb56ff9561f",
-        "original": "https://www.v2ex.com/t/1262428#reply0"
-      },
-      "publishedAt": "2026-12-05T10:35:13.000Z",
-      "discoveredAt": "2026-12-05T10:51:06.124Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新",
-        "行业动态"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「做了个追踪海外小产品真实收款的免费中文站」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a212a14863cde1fb56ff9561f"
-      }
-    },
-    {
-      "id": "adffdba25ab811d63f4878b62",
-      "title": "【独立创造】想要通过 AI 提高英语，搓了个 dsh 的插件",
-      "originalTitle": null,
-      "summary": "之前在外企工作的时候觉得英语够用就行了，平常交流的也都是工作英语，结果过了几年了发现自己还是一到日常英语就卡壳。想到现在都是 AI 时代了，给自己定制一套有上下文的单词本应该不难,就动手弄了一个插件： (github)dsh-gloss 通过 deepseek v4.1 flash 验证了一下能用，但是感觉还是略粗糙，而且速度很慢，未来优化方向大概就是多平台+自建服务器+更快的速度，等给自己攒了足够多的语料了之后就能让 AI 给我量身制定英语学习计划了吧，毕竟现在 AI 又能…",
-      "content": "之前在外企工作的时候觉得英语够用就行了，平常交流的也都是工作英语，结果过了几年了发现自己还是一到日常英语就卡壳。想到现在都是 AI 时代了，给自己定制一套有上下文的单词本应该不难,就动手弄了一个插件：\n\n通过 deepseek v4.1 flash 验证了一下能用，但是感觉还是略粗糙，而且速度很慢，未来优化方向大概就是多平台+自建服务器+更快的速度，等给自己攒了足够多的语料了之后就能让 AI 给我量身制定英语学习计划了吧，毕竟现在 AI 又能说又能写还能深度分析，目的就是给自己开个贴记录一下，看看一段时间后是不是自己更熟练了",
-      "paragraphs": [
-        "之前在外企工作的时候觉得英语够用就行了，平常交流的也都是工作英语，结果过了几年了发现自己还是一到日常英语就卡壳。想到现在都是 AI 时代了，给自己定制一套有上下文的单词本应该不难,就动手弄了一个插件：",
-        "通过 deepseek v4.1 flash 验证了一下能用，但是感觉还是略粗糙，而且速度很慢，未来优化方向大概就是多平台+自建服务器+更快的速度，等给自己攒了足够多的语料了之后就能让 AI 给我量身制定英语学习计划了吧，毕竟现在 AI 又能说又能写还能深度分析，目的就是给自己开个贴记录一下，看看一段时间后是不是自己更熟练了"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adffdba25ab811d63f4878b62",
-        "original": "https://www.v2ex.com/t/1262426#reply1"
-      },
-      "publishedAt": "2026-12-05T10:25:48.000Z",
-      "discoveredAt": "2026-12-05T13:51:24.840Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "部署/工程",
-        "MCP/工具调用",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "开源工程价值：「想要通过 AI 提高英语，搓了个 dsh 的…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adffdba25ab811d63f4878b62"
-      }
-    },
-    {
-      "id": "acaa56979f469ab5a8507a9bb",
-      "title": "【独立创造】想要通过 AI 提高英语，搓了个 dsh 的插件",
-      "originalTitle": null,
-      "summary": "之前在外企工作的时候觉得英语够用就行了，平常交流的也都是工作英语，结果过了几年了发现自己还是一到日常英语就卡壳。想到现在都是 AI 时代了，给自己定制一套有上下文的单词本应该不难,就动手弄了一个插件： (github)dsh-gloss 通过 deepseek v4.1 flash 验证了一下能用，但是感觉还是略粗糙，而且速度很慢，未来优化方向大概就是多平台+自建服务器+更快的速度，等给自己攒了足够多的语料了之后就能让 AI 给我量身制定英语学习计划了吧，毕竟现在 AI 又能…",
-      "content": "之前在外企工作的时候觉得英语够用就行了，平常交流的也都是工作英语，结果过了几年了发现自己还是一到日常英语就卡壳。想到现在都是 AI 时代了，给自己定制一套有上下文的单词本应该不难,就动手弄了一个插件：\n\n通过 deepseek v4.1 flash 验证了一下能用，但是感觉还是略粗糙，而且速度很慢，未来优化方向大概就是多平台+自建服务器+更快的速度，等给自己攒了足够多的语料了之后就能让 AI 给我量身制定英语学习计划了吧，毕竟现在 AI 又能说又能写还能深度分析，目的就是给自己开个贴记录一下，看看一段时间后是不是自己更熟练了",
-      "paragraphs": [
-        "之前在外企工作的时候觉得英语够用就行了，平常交流的也都是工作英语，结果过了几年了发现自己还是一到日常英语就卡壳。想到现在都是 AI 时代了，给自己定制一套有上下文的单词本应该不难,就动手弄了一个插件：",
-        "通过 deepseek v4.1 flash 验证了一下能用，但是感觉还是略粗糙，而且速度很慢，未来优化方向大概就是多平台+自建服务器+更快的速度，等给自己攒了足够多的语料了之后就能让 AI 给我量身制定英语学习计划了吧，毕竟现在 AI 又能说又能写还能深度分析，目的就是给自己开个贴记录一下，看看一段时间后是不是自己更熟练了"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acaa56979f469ab5a8507a9bb",
-        "original": "https://www.v2ex.com/t/1262426#reply2"
-      },
-      "publishedAt": "2026-12-05T10:25:48.000Z",
-      "discoveredAt": "2026-12-05T14:21:24.392Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "部署/工程",
-        "MCP/工具调用",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "开源工程价值：「想要通过 AI 提高英语，搓了个 dsh 的…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acaa56979f469ab5a8507a9bb"
-      }
-    },
-    {
-      "id": "a8f67bd041a73eff769a912c1",
-      "title": "[分享创造] 想要通过 AI 提高英语，搓了个 dsh 的插件",
-      "originalTitle": "[分享创造] 想要通过 AI 提高英语，搓了个 dsh 的插件",
-      "summary": "之前在外企工作的时候觉得英语够用就行了，平常交流的也都是工作英语，结果过了几年了发现自己还是一到日常英语就卡壳。想到现在都是 AI 时代了，给自己定制一套有上下文的单词本应该不难,就动手弄了一个插件： (github)dsh-gloss 通过 deepseek v4.1 flash 验证了一下能用，但是感觉还是略粗糙，而且速度很慢，未来优化方向大概就是多平台+自建服务器+更快的速度，等给自己攒了足够多的语料了之后就能让 AI 给我量身制...",
-      "content": "之前在外企工作的时候觉得英语够用就行了，平常交流的也都是工作英语，结果过了几年了发现自己还是一到日常英语就卡壳。想到现在都是 AI 时代了，给自己定制一套有上下文的单词本应该不难,就动手弄了一个插件： (github)dsh-gloss 通过 deepseek v4.1 flash 验证了一下能用，但是感觉还是略粗糙，而且速度很慢，未来优化方向大概就是多平台+自建服务器+更快的速度，等给自己攒了足够多的语料了之后就能让 AI 给我量身制...",
-      "paragraphs": [
-        "之前在外企工作的时候觉得英语够用就行了，平常交流的也都是工作英语，结果过了几年了发现自己还是一到日常英语就卡壳。想到现在都是 AI 时代了，给自己定制一套有上下文的单词本应该不难,就动手弄了一个插件： (github)dsh-gloss 通过 deepseek v4.1 flash 验证了一下能用，但是感觉还是略粗糙，而且速度很慢，未来优化方向大概就是多平台+自建服务器+更快的速度，等给自己攒了足够多的语料了之后就能让 AI 给我量身制..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8f67bd041a73eff769a912c1",
-        "original": "https://www.v2ex.com/t/1262426#reply0"
-      },
-      "publishedAt": "2026-12-05T10:25:48.000Z",
-      "discoveredAt": "2026-12-05T10:27:21.322Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.5,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8f67bd041a73eff769a912c1"
-      }
-    },
-    {
-      "id": "a106368d6e4bd893fa5beac23",
-      "title": "【虎嗅商业】松下能源在美诉亿纬锂能专利侵权，宝马、博世等被卷入",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 界面新闻 ，作者：高菁 “松下能源已分别向美国国际贸易委员会(ITC)和得克萨斯州东区联邦地区法院提起诉讼，指控亿纬锂能(300014.SZ)生产的锂离子电池产品侵犯了Tulip专利组合中属于松下能源的若干专利。” 当地时间12月1日，由LG新能源与松下能源联合成立的Tulip Innovation(下称郁金香创新)在官网披露了上述消息。郁金香创新成立于2024年5月，是一家专门管理两家企业的锂电池核心专利的专利池运营机构。",
-      "content": "“松下能源已分别向美国国际贸易委员会(ITC)和得克萨斯州东区联邦地区法院提起诉讼，指控亿纬锂能(300014.SZ)生产的锂离子电池产品侵犯了Tulip专利组合中属于松下能源的若干专利。”\n\n当地时间12月1日，由LG新能源与松下能源联合成立的Tulip Innovation(下称郁金香创新)在官网披露了上述消息。郁金香创新成立于2024年5月，是一家专门管理两家企业的锂电池核心专利的专利池运营机构。\n\nLG新能源和松下能源分别为韩国、日本在电池领域最具代表性的头部企业，都曾是全球电池行业的霸主。近些年，随着以宁德时代(300750.SZ)、比亚迪(002594.SZ)为代表的中国电池企业强势崛起，两家企业的市场份额被不断挤压。\n\n上海瀛东律师事务所律师、中国化学与物理电源行业协会“新能源电池行业发展保护工作组”法律专家苗琦向界面新闻称，郁金香创新以NPE(非专利实施主体)形式运营，其本身不研发、不生产、不销售任何产品，基本核心业务就是持有和管理专利池，一般通过对外许可专利获利。\n\n美国非营利组织Free Law Project旗下免费法律检索平台CourtListener披露的起诉状显示，松下能源声称，亿纬锂能在美国设计、制造、进口、提供销售和/或销售侵犯主张专利的二次(可充电)电池电芯。\n\n此次诉讼共涉及六项专利，分成电芯结构和电池材料两组。被告包括电池制造商亿纬锂能及其下游客户：博世、宝马、泉峰(中国及南京两家公司)、格力博、创科实业(TTI)。\n\n与今年7月LG新能源针对亿纬锂能发起的专利侵权诉讼类似，松下能源此次同样采取了“ITC申诉+联邦法院起诉”双轨推进。\n\n根据美国《1930年关税法》第337条款，若ITC认定亿纬锂能存在违反条款的行为，美方可下达排除令、禁止令，前者将禁止涉案产品进入美国市场，后者将禁止已在美国境内的涉案产品继续销售、分销。\n\n有所不同的是，LG新能源此前提交的申诉只针对美国电动工具市场，松下能源这一轮则把战线延伸到电动汽车。\n\n12月3日晚间，亿纬锂能公告回应称，暂未收到上述案件正式法律文书。公司认为，自身不存在任何侵犯对方有效专利权的情形。",
-      "paragraphs": [
-        "“松下能源已分别向美国国际贸易委员会(ITC)和得克萨斯州东区联邦地区法院提起诉讼，指控亿纬锂能(300014.SZ)生产的锂离子电池产品侵犯了Tulip专利组合中属于松下能源的若干专利。”",
-        "当地时间12月1日，由LG新能源与松下能源联合成立的Tulip Innovation(下称郁金香创新)在官网披露了上述消息。郁金香创新成立于2024年5月，是一家专门管理两家企业的锂电池核心专利的专利池运营机构。",
-        "LG新能源和松下能源分别为韩国、日本在电池领域最具代表性的头部企业，都曾是全球电池行业的霸主。近些年，随着以宁德时代(300750.SZ)、比亚迪(002594.SZ)为代表的中国电池企业强势崛起，两家企业的市场份额被不断挤压。",
-        "上海瀛东律师事务所律师、中国化学与物理电源行业协会“新能源电池行业发展保护工作组”法律专家苗琦向界面新闻称，郁金香创新以NPE(非专利实施主体)形式运营，其本身不研发、不生产、不销售任何产品，基本核心业务就是持有和管理专利池，一般通过对外许可专利获利。",
-        "美国非营利组织Free Law Project旗下免费法律检索平台CourtListener披露的起诉状显示，松下能源声称，亿纬锂能在美国设计、制造、进口、提供销售和/或销售侵犯主张专利的二次(可充电)电池电芯。",
-        "此次诉讼共涉及六项专利，分成电芯结构和电池材料两组。被告包括电池制造商亿纬锂能及其下游客户：博世、宝马、泉峰(中国及南京两家公司)、格力博、创科实业(TTI)。",
-        "与今年7月LG新能源针对亿纬锂能发起的专利侵权诉讼类似，松下能源此次同样采取了“ITC申诉+联邦法院起诉”双轨推进。",
-        "根据美国《1930年关税法》第337条款，若ITC认定亿纬锂能存在违反条款的行为，美方可下达排除令、禁止令，前者将禁止涉案产品进入美国市场，后者将禁止已在美国境内的涉案产品继续销售、分销。",
-        "有所不同的是，LG新能源此前提交的申诉只针对美国电动工具市场，松下能源这一轮则把战线延伸到电动汽车。",
-        "12月3日晚间，亿纬锂能公告回应称，暂未收到上述案件正式法律文书。公司认为，自身不存在任何侵犯对方有效专利权的情形。"
+        "本文来自微信公众号： 每经头条 ，编辑：金冥羽高涵易启江，作者：每经记者，原文标题：《美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易！亚洲资金成争夺焦点，港交所、日交所坐不住了》",
+        "对于亚洲投资者来说，交易美股很快就不用熬夜盯盘了。",
+        "北京时间12月7日上午10点，纳斯达克等五家美国证券交易所计划正式启动“23/5”交易制度：每日交易时间延长至23小时，每周交易5天，全天仅保留1小时休市窗口。港交所、日本交易所等亚洲交易所也在加速布局。",
+        "这场改革瞄准的是快速增长的隔夜市场，以及日益旺盛的亚洲投资需求。美国证券交易委员会（SEC）的数据显示，今年8月，隔夜交易约占美股总成交额的0.8%。美国存管信托与清算公司（DTCC）与安永联合发布的研究报告显示，到2028年，美股隔夜成交量占全天成交量的比例最高可能达到10%。",
+        "《每日经济新闻》记者（以下简称每经记者）据此测算：若夜盘占比提升至10%，美股夜盘的年化成交额将达到23.47万亿美元，较根据8月数据计算的年化成交额（1.85万亿美元）增加21.62万亿美元，其中外国账户的隔夜年化成交额将增加约5.19万亿美元。",
+        "“除纳斯达克外，纽交所Arca、Cboe旗下EDGX、MEMX及24X四家交易所也获准自当地时间12月6日起开展23小时交易。”纳斯达克原高级副总裁、美国股票隔夜交易平台Blue Ocean Technologies首席执行官布莱恩·海德曼（Brian Hyndman）告诉每经记者。",
+        "亚洲主要证券交易所也在行动。12月3日，港交所发布延长证券市场交易时间的讨论文件，研究增设香港时间6时至9时的早市交易，以及18时至次日1时的晚市交易。若两个新增时段均获实施，港股每日交易时间将增至15.5小时。日本交易所集团也在研究进一步延长股票交易时间的可能性。韩国交易所已于今年9月14日推出当地时间16时至20时的盘后实时交易。",
+        "为何传统交易所开始布局隔夜市场？美国卡内基梅隆大学泰珀商学院金融学助理教授帕特里克·布洛尼恩（Patrick Blonien）与美国西北大学凯洛格商学院金融学助理教授亚历山大·奥伯（Alexander Ober）在接受每经记者采访时表示，“延长交易时间有助于争取更多交易量。一旦有一家交易所延长交易时间，其他交易所就会面临跟进的压力，否则就可能失去这部分交易量。”两位学者曾两度就延长美股交易时间向SEC提交联合书面意见。",
+        "需求端的增长已经显现。SEC数据显示，2026年8月，美股隔夜交易日均成交股数达1.446亿股，同比增长359%；日均成交额达74亿美元，同比增长249%。今年前三季度，老虎证券平台美股交易量同比增长近50%。富途创始人李华在11月19日的业绩会上透露，过去几个季度，隔夜交易量占富途平台美股交易量的比例在接近一成至百分之十几之间，若计入盘前及盘后交易，非正常交易时段的交易量占比已超过20%。",
+        "海德曼认为，这一市场仍有较大的增长空间。他告诉每经记者，“从成交量看，隔夜交易此前约占美股市场综合成交量的1%，近期已超过2%，未来几年这一比例有望达到10%。”"
       ],
       "originalContent": null,
       "source": {
         "name": "虎嗅网·商业搞钱深度"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a106368d6e4bd893fa5beac23",
-        "original": "https://www.huxiu.com/article/4911192.html?f=rss"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a81f7bc78355bd86b9f08d1c4",
+        "original": "https://www.huxiu.com/article/4911211.html?f=rss"
       },
-      "publishedAt": "2026-12-05T10:20:44.000Z",
-      "discoveredAt": "2026-12-05T10:25:15.799Z",
+      "publishedAt": "2026-12-05T12:42:52.000Z",
+      "discoveredAt": "2026-12-05T12:51:02.209Z",
       "category": "money",
       "tags": [
         "商业创投",
         "行业动态",
-        "现象/趋势",
-        "产品更新"
+        "现象/趋势"
       ],
       "score": 97,
       "selected": true,
-      "reason": "虎嗅网精选研判：聚焦「松下能源在美诉亿纬锂能专利侵权，宝马、博世等…」的一手事实与行业演进信号。",
+      "reason": "资本风向标：深度追踪「美股要“通宵”了：下周一起，纳斯达克等5家交…」背后的投融资逻辑与赛道估值重构。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a106368d6e4bd893fa5beac23"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a81f7bc78355bd86b9f08d1c4"
       }
     },
     {
-      "id": "adbdeba42c74d3e8239ec6a41",
-      "title": "[程序员] ios 赠送兑换码的用户的评价不算，那怎么能刺激用户留下评价呢",
-      "originalTitle": "[程序员] ios 赠送兑换码的用户的评价不算，那怎么能刺激用户留下评价呢",
-      "summary": "大多数用户都是不愿意评价的，用用就完了 除了送 offer code（ios 现在送 code 的用户评价会被剔除），还有邀请评价，还有什么有效的办法吗？",
-      "content": "大多数用户都是不愿意评价的，用用就完了 除了送 offer code（ios 现在送 code 的用户评价会被剔除），还有邀请评价，还有什么有效的办法吗？",
-      "paragraphs": [
-        "大多数用户都是不愿意评价的，用用就完了 除了送 offer code（ios 现在送 code 的用户评价会被剔除），还有邀请评价，还有什么有效的办法吗？"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adbdeba42c74d3e8239ec6a41",
-        "original": "https://www.v2ex.com/t/1262424#reply0"
-      },
-      "publishedAt": "2026-12-05T10:17:22.000Z",
-      "discoveredAt": "2026-12-05T10:27:21.611Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 8.9,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adbdeba42c74d3e8239ec6a41"
-      }
-    },
-    {
-      "id": "a41767adb2a25098beccb513d",
-      "title": "【虎嗅商业】iPhone 输入法的“恐怖谷”，其实一点都不恐怖",
+      "id": "a99675444cea0f498999c07a5",
+      "title": "【虎嗅商业】OpenAI被困在增长里",
       "originalTitle": null,
-      "summary": "本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏，原文标题：《iPhone 输入法的「恐怖谷」，其实一点都不恐怖》 是怎样的文字，才能在短短一段话里集齐疯狂、崩坏、怪谈、病娇和中式恐怖，让斯蒂芬·金战栗，让《三伏》《烟火》都自愧不如？ 想知道的话，就拿起一台iPhone吧—— 在备忘录里敲下「学校」两个字，不断点击候选栏里的第一个联想词，很快就能得到一段极尽诡异的文字： 「学校贵阳市实验小学学校新华小学学校金阳小学……」 为什么偏偏联想到贵阳市的学校？没有人…",
-      "content": "本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏，原文标题：《iPhone 输入法的「恐怖谷」，其实一点都不恐怖》\n\n是怎样的文字，才能在短短一段话里集齐疯狂、崩坏、怪谈、病娇和中式恐怖，让斯蒂芬·金战栗，让《三伏》《烟火》都自愧不如？\n\n在备忘录里敲下「学校」两个字，不断点击候选栏里的第一个联想词，很快就能得到一段极尽诡异的文字：\n\n「学校贵阳市实验小学学校新华小学学校金阳小学……」\n\n为什么偏偏联想到贵阳市的学校？没有人说得清。不少参与这项实验的网友，甚至从未踏足贵州。\n\n「学校……附近的一家超市发生一起交通意外事件一名男子在路边被一个小女孩拉住了手……」\n\n新闻的画面逐渐模糊，叙事突然切换到第一人称，化作反复的哀求呢喃：\n\n「拉住了手说我是个小女孩我是个男孩……我不是一条狗我不是狗我不是小狗……我就是狗我是狗我是狗我不是狗……」\n\n「学校贵阳市第四十中学高级教师职称制度改革工作会议……我也想要一份报告……你的电话号码是多少……我是真的很喜欢你了……我的小女孩们福气来了，我的小女孩们福气来了，我的小女孩们福气来了……」\n\n更重要的是，这几乎是完全属于苹果输入法的特供小故事。虽说很明显是词语联想所产生的「幻觉」，但换用其他手机、其他输入法如法炮制，句子很快就会戛然而止，或是拼凑出一长串毫无意义的句子。",
+      "summary": "本文来自微信公众号： 字母AI ，作者：袁心玥，编辑：王靖，题图来自：视觉中国 短短三天，OpenAI接连传出三个坏消息。 据多家外媒报道，OpenAI今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，融资仍然受阻；截至11月底，OpenAI的年化营收仍然停留在500亿美元左右，已经连续两个月基本持平，较第四季度的内部预期低近20%。 就在12月2日，OpenAI刚刚宣布，ChatGPT的付费用户数量突破了1亿。",
+      "content": "本文来自微信公众号：字母AI，作者：袁心玥，编辑：王靖，题图来自：视觉中国\n\n据多家外媒报道，OpenAI今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，融资仍然受阻；截至11月底，OpenAI的年化营收仍然停留在500亿美元左右，已经连续两个月基本持平，较第四季度的内部预期低近20%。\n\n就在12月2日，OpenAI刚刚宣布，ChatGPT的付费用户数量突破了1亿。\n\n放眼整个互联网行业，能将付费用户做到上亿规模的公司也屈指可数，但对OpenAI而言，这似乎远远不够。按照OpenAI最新的财务预测，明年它还将消耗400亿美元的现金。\n\n眼下，OpenAI正处于新一轮私募融资和筹备2027年上半年首次公开募股（IPO）的关键阶段，投资人却已经开始对它的增长能力产生疑虑。\n\n过去的高速增长给了OpenAI大举扩张的底气，但现在，支撑其高速扩张的条件却在恶化，激烈的市场竞争也不允许OpenAI轻易放慢扩张的脚步。\n\n对于OpenAI而言，增长不足已经成了一个相当严重的问题。\n\n11月17日，OpenAI发布了GPT-6.2 Astra和GPT-6.2 Sol。\n\n新模型发布当天，最先在社区里传开的，是来自提前测试用户的负面评价。\n\nAI创业者、投资人Matt Shumer甚至不想给这两款模型写完整的评测报告，他表示自己此前从未给一款模型写过差评，但这一次，新模型在处理真正复杂的任务时，几乎无法使用；知名开发者Theo Browne则公开了一封自己在测试期间写给OpenAI的长信，标题就叫《我为什么讨厌GPT-6.2 Astra》。",
       "paragraphs": [
-        "本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏，原文标题：《iPhone 输入法的「恐怖谷」，其实一点都不恐怖》",
-        "是怎样的文字，才能在短短一段话里集齐疯狂、崩坏、怪谈、病娇和中式恐怖，让斯蒂芬·金战栗，让《三伏》《烟火》都自愧不如？",
-        "在备忘录里敲下「学校」两个字，不断点击候选栏里的第一个联想词，很快就能得到一段极尽诡异的文字：",
-        "「学校贵阳市实验小学学校新华小学学校金阳小学……」",
-        "为什么偏偏联想到贵阳市的学校？没有人说得清。不少参与这项实验的网友，甚至从未踏足贵州。",
-        "「学校……附近的一家超市发生一起交通意外事件一名男子在路边被一个小女孩拉住了手……」",
-        "新闻的画面逐渐模糊，叙事突然切换到第一人称，化作反复的哀求呢喃：",
-        "「拉住了手说我是个小女孩我是个男孩……我不是一条狗我不是狗我不是小狗……我就是狗我是狗我是狗我不是狗……」",
-        "「学校贵阳市第四十中学高级教师职称制度改革工作会议……我也想要一份报告……你的电话号码是多少……我是真的很喜欢你了……我的小女孩们福气来了，我的小女孩们福气来了，我的小女孩们福气来了……」",
-        "更重要的是，这几乎是完全属于苹果输入法的特供小故事。虽说很明显是词语联想所产生的「幻觉」，但换用其他手机、其他输入法如法炮制，句子很快就会戛然而止，或是拼凑出一长串毫无意义的句子。"
+        "本文来自微信公众号：字母AI，作者：袁心玥，编辑：王靖，题图来自：视觉中国",
+        "据多家外媒报道，OpenAI今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，融资仍然受阻；截至11月底，OpenAI的年化营收仍然停留在500亿美元左右，已经连续两个月基本持平，较第四季度的内部预期低近20%。",
+        "就在12月2日，OpenAI刚刚宣布，ChatGPT的付费用户数量突破了1亿。",
+        "放眼整个互联网行业，能将付费用户做到上亿规模的公司也屈指可数，但对OpenAI而言，这似乎远远不够。按照OpenAI最新的财务预测，明年它还将消耗400亿美元的现金。",
+        "眼下，OpenAI正处于新一轮私募融资和筹备2027年上半年首次公开募股（IPO）的关键阶段，投资人却已经开始对它的增长能力产生疑虑。",
+        "过去的高速增长给了OpenAI大举扩张的底气，但现在，支撑其高速扩张的条件却在恶化，激烈的市场竞争也不允许OpenAI轻易放慢扩张的脚步。",
+        "对于OpenAI而言，增长不足已经成了一个相当严重的问题。",
+        "11月17日，OpenAI发布了GPT-6.2 Astra和GPT-6.2 Sol。",
+        "新模型发布当天，最先在社区里传开的，是来自提前测试用户的负面评价。",
+        "AI创业者、投资人Matt Shumer甚至不想给这两款模型写完整的评测报告，他表示自己此前从未给一款模型写过差评，但这一次，新模型在处理真正复杂的任务时，几乎无法使用；知名开发者Theo Browne则公开了一封自己在测试期间写给OpenAI的长信，标题就叫《我为什么讨厌GPT-6.2 Astra》。"
       ],
       "originalContent": null,
       "source": {
         "name": "虎嗅网·商业搞钱深度"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a41767adb2a25098beccb513d",
-        "original": "https://www.huxiu.com/article/4911191.html?f=rss"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a99675444cea0f498999c07a5",
+        "original": "https://www.huxiu.com/article/4911150.html?f=rss"
       },
-      "publishedAt": "2026-12-05T10:11:57.000Z",
-      "discoveredAt": "2026-12-05T10:21:08.646Z",
+      "publishedAt": "2026-12-05T11:54:20.000Z",
+      "discoveredAt": "2026-12-05T12:21:13.300Z",
       "category": "money",
       "tags": [
         "商业创投",
         "行业动态",
         "现象/趋势",
-        "产品更新"
+        "模型发布"
       ],
-      "score": 97,
+      "score": 98,
       "selected": true,
-      "reason": "虎嗅网精选研判：聚焦「iPhone 输入法的“恐怖谷”，其实一点都…」的一手事实与行业演进信号。",
+      "reason": "资本风向标：深度追踪「OpenAI被困在增长里」背后的投融资逻辑与赛道估值重构。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a41767adb2a25098beccb513d"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a99675444cea0f498999c07a5"
       }
     },
     {
-      "id": "a668f606762e524f3979a54cd",
-      "title": "【虎嗅商业】江小涓：竞争不是对抗，一个完全不同的开放时代到来了",
+      "id": "a400aba40d162e2cb67b4edf6",
+      "title": "【虎嗅商业】这座县级市工业产值两年只多二十五亿，增加值却涨了四个多点",
       "originalTitle": null,
-      "summary": "本文来自微信公众号： 和讯 ，作者：高歌 当前全球贸易多边规则加速失守，WTO最惠国待遇覆盖比例降至约72%，新增关税及贸易限制措施覆盖近11%的进口、创15年新高。与此同时，限制措施“泛安全化”并在全球扩散，关键矿产与两用技术成为焦点。 全球贸易是不是不行了？ 12月5日，由联办集团、和讯共同主办，主题为“跨越分化重构价值”的和讯财经中国2026年会暨第24届财经风云榜在北京举行。",
-      "content": "当前全球贸易多边规则加速失守，WTO最惠国待遇覆盖比例降至约72%，新增关税及贸易限制措施覆盖近11%的进口、创15年新高。与此同时，限制措施“泛安全化”并在全球扩散，关键矿产与两用技术成为焦点。\n\n12月5日，由联办集团、和讯共同主办，主题为“跨越分化重构价值”的和讯财经中国2026年会暨第24届财经风云榜在北京举行。中国社会科学院大学教授、国务院原副秘书长江小涓在“继生+原生全球化”演讲中给出另一幅图景：国际贸易占全球GDP比重停滞十几年后升至历史最高点；今年上半年全球AI相关产品贸易增长67%，贡献近一半贸易增量。\n\n“生而为全球的产品和服务正在驱动新一轮全球化。”她说，但这一轮全球化早已不是中国熟悉的模样。\n\n过去中国做纺织鞋帽玩具，发达国家做高端装备，各做一段、互不竞争，垂直分工很舒适。如今中国转向水平分工，与美国的水平分工比重近90%，互补合作变成竞合。竞争态势变了，开放模式必须跃迁。\n\n1992—2024年，中美水平型贸易占比从44.0%升至89.9%。中国竞争力并未因收入上升削弱：2025年全口径劳动报酬约1.56万美元，仅为美国四分之一，而电动车、光伏组件全球领先。江小涓称之为“竞合新常态”，但竞争不等于对抗——全球水平型贸易占比约80%，德日美韩汽车业激烈竞争却产业链高度联动。\n\n她把先在国内做强、再走出去称为“继生全球化”：出口空间收窄而竞争力增强，产业转向“出口+对外投资”双线并行，到海外建厂、合资、授权技术，把技术、就业与税收留在当地。改革开放初期，中国劳动力占全球28%、资金不到3%，“引进来”是自然选择；40年后投资与技术能力长足发展，“短的引进来，长的到全球配置”。“走出去”则由要素配比变化内生驱动，而非政策推动。\n\n原生全球化没有“先国内后国外”的过程。江小涓认为，这是由技术特性和商业逻辑决定的：技术上，网络与AI使基础模型和数据以极低成本复制复用，“远在天涯和近在咫尺，对用户都是无感的”；商业上，模型训练成本极高、增加用户的边际成本很低，“在全球寻求用户，是必选的商业模式”。\n\n而中国在AI产业链每层都有“为全球”能力：电力能源占数据中心运营成本四到六成，中国拥有全球最大电力系统和可再生能源装机；算力层工程化能力强；模型层“中美两家最强大”，开源模型影响力突出；应用层凭超大规模市场积累全球最丰富场景。前三季度集成电路出口增长99%，工业机器人增长17%；AI相关服务贸易占比从30年前10%升至50%以上。\n\n江小涓说：“竞争合作现在是底座，要以互利共赢为目标提升全球市场运营水平，形成更开放的政策环境，同时强化风险控制。”\n\n以中美关系为例，双方确立“建设性战略稳定关系”并加上“基于尊重、公平、对等”六字。其中，“稳定”针对的正是竞争对手之间的关系——避免逐底竞争、防止把竞争推向对抗。",
+      "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官 栏目说明“城市产业资本观察”每期看一座城市、一个区县或一个区域：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。本期是县级市篇，看江苏太仓。 太仓的统计公报里有两个数，摆在一起看，会让人停一下。 2024年，全市规模以上工业产值3408.35亿元。2025年3433.58亿元，两年多了25亿，涨幅不到一个点。",
+      "content": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官\n\n栏目说明“城市产业资本观察”每期看一座城市、一个区县或一个区域：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。本期是县级市篇，看江苏太仓。\n\n太仓的统计公报里有两个数，摆在一起看，会让人停一下。\n\n2024年，全市规模以上工业产值3408.35亿元。2025年3433.58亿元，两年多了25亿，涨幅不到一个点。\n\n同一段时间，规上工业增加值涨了4.6%，地区生产总值涨了5.3%，2026年前三季度GDP又涨5.2%。\n\n产值和增加值，差的那几个点就是价格。这篇要拆的，是这25亿背后，太仓到底在挣什么钱。\n\n数字不复杂，一行一行看：规上工业产值2024年3408.35亿元，涨4.3%，2025年3433.58亿元，涨0.5%，2026年前三季度2566.18亿元，涨1.5%。2024年以后，这条线几乎是一条平的。\n\n投资那条线2025年还在涨，2026年掉头往下：2025年全社会固定资产投资578.12亿元，涨2.8%，工业投资268.19亿元，涨4.1%；到2026年前三季度，固定资产投资386.75亿元，比去年同期跌了21.8%，工业投资170.98亿元，跌23.9%。\n\n外资那条线也在降，2026年前三季度实际使用外资3.64亿美元，比去年同期少四分之一。\n\n有意思的是年初那份计划：2026年太仓给自己定的固定资产投资目标是530亿元，而2025年实际完成的是578.12亿元。这把尺子自己往下调了48亿，说明降不是突然掉下来的，做计划的时候就料到了。",
       "paragraphs": [
-        "当前全球贸易多边规则加速失守，WTO最惠国待遇覆盖比例降至约72%，新增关税及贸易限制措施覆盖近11%的进口、创15年新高。与此同时，限制措施“泛安全化”并在全球扩散，关键矿产与两用技术成为焦点。",
-        "12月5日，由联办集团、和讯共同主办，主题为“跨越分化重构价值”的和讯财经中国2026年会暨第24届财经风云榜在北京举行。中国社会科学院大学教授、国务院原副秘书长江小涓在“继生+原生全球化”演讲中给出另一幅图景：国际贸易占全球GDP比重停滞十几年后升至历史最高点；今年上半年全球AI相关产品贸易增长67%，贡献近一半贸易增量。",
-        "“生而为全球的产品和服务正在驱动新一轮全球化。”她说，但这一轮全球化早已不是中国熟悉的模样。",
-        "过去中国做纺织鞋帽玩具，发达国家做高端装备，各做一段、互不竞争，垂直分工很舒适。如今中国转向水平分工，与美国的水平分工比重近90%，互补合作变成竞合。竞争态势变了，开放模式必须跃迁。",
-        "1992—2024年，中美水平型贸易占比从44.0%升至89.9%。中国竞争力并未因收入上升削弱：2025年全口径劳动报酬约1.56万美元，仅为美国四分之一，而电动车、光伏组件全球领先。江小涓称之为“竞合新常态”，但竞争不等于对抗——全球水平型贸易占比约80%，德日美韩汽车业激烈竞争却产业链高度联动。",
-        "她把先在国内做强、再走出去称为“继生全球化”：出口空间收窄而竞争力增强，产业转向“出口+对外投资”双线并行，到海外建厂、合资、授权技术，把技术、就业与税收留在当地。改革开放初期，中国劳动力占全球28%、资金不到3%，“引进来”是自然选择；40年后投资与技术能力长足发展，“短的引进来，长的到全球配置”。“走出去”则由要素配比变化内生驱动，而非政策推动。",
-        "原生全球化没有“先国内后国外”的过程。江小涓认为，这是由技术特性和商业逻辑决定的：技术上，网络与AI使基础模型和数据以极低成本复制复用，“远在天涯和近在咫尺，对用户都是无感的”；商业上，模型训练成本极高、增加用户的边际成本很低，“在全球寻求用户，是必选的商业模式”。",
-        "而中国在AI产业链每层都有“为全球”能力：电力能源占数据中心运营成本四到六成，中国拥有全球最大电力系统和可再生能源装机；算力层工程化能力强；模型层“中美两家最强大”，开源模型影响力突出；应用层凭超大规模市场积累全球最丰富场景。前三季度集成电路出口增长99%，工业机器人增长17%；AI相关服务贸易占比从30年前10%升至50%以上。",
-        "江小涓说：“竞争合作现在是底座，要以互利共赢为目标提升全球市场运营水平，形成更开放的政策环境，同时强化风险控制。”",
-        "以中美关系为例，双方确立“建设性战略稳定关系”并加上“基于尊重、公平、对等”六字。其中，“稳定”针对的正是竞争对手之间的关系——避免逐底竞争、防止把竞争推向对抗。"
+        "本文来自微信公众号： 投融湾智库 ，作者：核位产业官",
+        "栏目说明“城市产业资本观察”每期看一座城市、一个区县或一个区域：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。本期是县级市篇，看江苏太仓。",
+        "太仓的统计公报里有两个数，摆在一起看，会让人停一下。",
+        "2024年，全市规模以上工业产值3408.35亿元。2025年3433.58亿元，两年多了25亿，涨幅不到一个点。",
+        "同一段时间，规上工业增加值涨了4.6%，地区生产总值涨了5.3%，2026年前三季度GDP又涨5.2%。",
+        "产值和增加值，差的那几个点就是价格。这篇要拆的，是这25亿背后，太仓到底在挣什么钱。",
+        "数字不复杂，一行一行看：规上工业产值2024年3408.35亿元，涨4.3%，2025年3433.58亿元，涨0.5%，2026年前三季度2566.18亿元，涨1.5%。2024年以后，这条线几乎是一条平的。",
+        "投资那条线2025年还在涨，2026年掉头往下：2025年全社会固定资产投资578.12亿元，涨2.8%，工业投资268.19亿元，涨4.1%；到2026年前三季度，固定资产投资386.75亿元，比去年同期跌了21.8%，工业投资170.98亿元，跌23.9%。",
+        "外资那条线也在降，2026年前三季度实际使用外资3.64亿美元，比去年同期少四分之一。",
+        "有意思的是年初那份计划：2026年太仓给自己定的固定资产投资目标是530亿元，而2025年实际完成的是578.12亿元。这把尺子自己往下调了48亿，说明降不是突然掉下来的，做计划的时候就料到了。"
       ],
       "originalContent": null,
       "source": {
         "name": "虎嗅网·商业搞钱深度"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a668f606762e524f3979a54cd",
-        "original": "https://www.huxiu.com/article/4911190.html?f=rss"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a400aba40d162e2cb67b4edf6",
+        "original": "https://www.huxiu.com/article/4911202.html?f=rss"
       },
-      "publishedAt": "2026-12-05T10:07:55.000Z",
-      "discoveredAt": "2026-12-05T10:21:09.404Z",
+      "publishedAt": "2026-12-05T11:20:33.000Z",
+      "discoveredAt": "2026-12-05T11:50:59.558Z",
       "category": "money",
       "tags": [
         "商业创投",
         "行业动态",
-        "现象/趋势",
-        "安全/对齐",
-        "政策/监管"
+        "现象/趋势"
       ],
       "score": 97,
       "selected": true,
-      "reason": "虎嗅网精选研判：聚焦「江小涓：竞争不是对抗，一个完全不同的开放时代…」的一手事实与行业演进信号。",
+      "reason": "虎嗅网精选研判：聚焦「这座县级市工业产值两年只多二十五亿，增加值却…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a668f606762e524f3979a54cd"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a400aba40d162e2cb67b4edf6"
+      }
+    },
+    {
+      "id": "ade621ac06bcf2402a37ac262",
+      "title": "【虎嗅商业】三十万辆整车、全球第一的车载镜头，都装在一个县级市里",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官 栏目说明“城市产业资本观察”每期看一座城市、一个区县或一个区域：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。本期是县级市篇，看浙江余姚。 余姚2026年前三季度地区生产总值1360.46亿元，增速6.3%，在宁波各区县市里排第二。这样一个跑在前面的县，2025年的账上有一行不好看：固定资产投资比上年降了12.5%。 到了2026年，同样这条线掉了个头。",
+      "content": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官\n\n栏目说明“城市产业资本观察”每期看一座城市、一个区县或一个区域：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。本期是县级市篇，看浙江余姚。\n\n余姚2026年前三季度地区生产总值1360.46亿元，增速6.3%，在宁波各区县市里排第二。这样一个跑在前面的县，2025年的账上有一行不好看：固定资产投资比上年降了12.5%。\n\n到了2026年，同样这条线掉了个头。前三季度固定资产投资涨6.3%，其中工业投资140.9亿元，涨21.8%，总量在宁波各区县市里排第一。\n\n一年之间，从“不投”到“猛投”，中间发生了什么？这篇想弄明白的，就是这笔钱到底是谁掏的、为什么这时候掏。\n\n固定资产投资12.5%的跌幅，听上去像整个县都不想干了，拆开看不是这样。\n\n2025年，余姚的制造业投资还是涨的，涨3.5%，占全部投资的39.0%。真正塌下去的是房地产：房地产开发投资96.58亿元，降22.9%；商品房销售面积69.16万平方米，降10.3%。\n\n所以那12.5%不是工厂不投了，是楼盘不建了。工厂那一头一直在投，只是投得慢；到2026年前三季度，慢的变快了：工业投资140.9亿元，涨21.8%；制造业投资122.3亿元，涨15.9%，总量在宁波排第二；高新技术产业投资涨23.6%，占全部投资的31.0%。\n\n还有一个数更能说明钱是谁的：2026年上半年，余姚民间投资占固定资产投资的48.2%，在宁波各区县市里排第一。将近一半的投资，是民营企业自己掏的钱。\n\n2026年11月，宁波日报把几个项目点了名。中意宁波生态园里，一家做金属科技的企业上了“年产50万套新能源电池箱温成形生产线”，用的是现有厂房，叫“零土地”技改，就是把旧设备换掉，不新占地。同一个月，中亿智能的“年产100套人形机器人精密部件智能生产检测线”在推进，专门补机器人核心零部件的短板。再往下数，丰茂的智能底盘热控系统、明讯实业的新能源汽车电池包核心组件、三力信的“年产1000万台高性能流体电磁阀”，都是这一类。",
+      "paragraphs": [
+        "本文来自微信公众号： 投融湾智库 ，作者：核位产业官",
+        "栏目说明“城市产业资本观察”每期看一座城市、一个区县或一个区域：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。本期是县级市篇，看浙江余姚。",
+        "余姚2026年前三季度地区生产总值1360.46亿元，增速6.3%，在宁波各区县市里排第二。这样一个跑在前面的县，2025年的账上有一行不好看：固定资产投资比上年降了12.5%。",
+        "到了2026年，同样这条线掉了个头。前三季度固定资产投资涨6.3%，其中工业投资140.9亿元，涨21.8%，总量在宁波各区县市里排第一。",
+        "一年之间，从“不投”到“猛投”，中间发生了什么？这篇想弄明白的，就是这笔钱到底是谁掏的、为什么这时候掏。",
+        "固定资产投资12.5%的跌幅，听上去像整个县都不想干了，拆开看不是这样。",
+        "2025年，余姚的制造业投资还是涨的，涨3.5%，占全部投资的39.0%。真正塌下去的是房地产：房地产开发投资96.58亿元，降22.9%；商品房销售面积69.16万平方米，降10.3%。",
+        "所以那12.5%不是工厂不投了，是楼盘不建了。工厂那一头一直在投，只是投得慢；到2026年前三季度，慢的变快了：工业投资140.9亿元，涨21.8%；制造业投资122.3亿元，涨15.9%，总量在宁波排第二；高新技术产业投资涨23.6%，占全部投资的31.0%。",
+        "还有一个数更能说明钱是谁的：2026年上半年，余姚民间投资占固定资产投资的48.2%，在宁波各区县市里排第一。将近一半的投资，是民营企业自己掏的钱。",
+        "2026年11月，宁波日报把几个项目点了名。中意宁波生态园里，一家做金属科技的企业上了“年产50万套新能源电池箱温成形生产线”，用的是现有厂房，叫“零土地”技改，就是把旧设备换掉，不新占地。同一个月，中亿智能的“年产100套人形机器人精密部件智能生产检测线”在推进，专门补机器人核心零部件的短板。再往下数，丰茂的智能底盘热控系统、明讯实业的新能源汽车电池包核心组件、三力信的“年产1000万台高性能流体电磁阀”，都是这一类。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ade621ac06bcf2402a37ac262",
+        "original": "https://www.huxiu.com/article/4911201.html?f=rss"
+      },
+      "publishedAt": "2026-12-05T11:18:23.000Z",
+      "discoveredAt": "2026-12-05T11:51:00.322Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「三十万辆整车、全球第一的车载镜头，都装在一个…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ade621ac06bcf2402a37ac262"
       }
     }
   ]
