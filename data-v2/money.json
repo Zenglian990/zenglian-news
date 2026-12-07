@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T01:47:44.825Z",
+  "generatedAt": "2026-12-07T11:14:21.206Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -11,1011 +11,1065 @@
   },
   "items": [
     {
-      "id": "a65ad24bc0116ddf2998cf638",
-      "title": "【独立创造】AbcTab 1.6.0 更新：多屏显示策略、应用黑名单和重做的设置界面，顺便送 10 个激活码",
+      "id": "acff15f8365624afcf3b15a1a",
+      "title": "【独立创造】@Browser Workbench 你的 web 爬虫逆向开发工作台",
       "originalTitle": null,
-      "summary": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。 不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；",
-      "content": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。\n\n不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；再比如后台常驻着一堆几乎不会手动切过去的工具，天天占着切换面板的位置，按首字母过滤的时候还老出来凑热闹。还有之前几个版本只顾着往设置里塞开关，原本顶部的标签栏越挤越乱，自己打开看着都别扭。\n\n另外发版前我自己用着还撞见一个挺难受的小问题：偶尔唤起面板的时候，外框先出来了，里面的应用图标要慢半拍才刷出来。一开始我还怀疑是不是电脑资源吃紧了，翻代码查了一圈才发现是系统图标懒加载加上 MRU 顺序一变就重建卡片视图导致的。索性趁这回一起彻底改掉，把欠了几个版本的细节债一口气清了。\n\n闲话扯太多让大家见笑了，说回这次 1.6.0 的具体更新：\n\n多屏显示策略（设置 → 通用）：多显示器环境下可以选择面板出现的位置——跟随鼠标所在屏幕（默认）、焦点窗口所在屏幕、或者固定在主显示器，切换选项时会实时预览。单次切换会话里会锁定在当前屏幕，不管继续按 Tab、展开窗口还是输入过滤词都不会跳屏。\n\n应用黑名单 / 过滤规则（设置 → 过滤规则）：不想在切换面板里看到的常驻工具或低频应用，可以直接从当前运行中的应用一键添加，或者从访达里选。加入后经典切换和停留过滤模式都会隐藏它，底层依然保留真实 MRU 顺序——哪怕你当前前台正好在被忽略的应用里，唤起面板也会自动落到上一个正常应用上。\n\n重做了设置界面和菜单栏：参考 macOS 系统设置改成了左侧边栏的双栏布局（宽度固定，支持上下拖拽调高度），顶部加了个快捷键速查浮层，侧边栏底部放了运行状态和快捷暂停/退出按钮（点退出前加了个确认弹窗，防误触）；Direct 版也顺手换成了拖拽式的辅助功能权限引导。\n\n图标秒出不延迟：按进程缓存并预光栅化了应用图标，MRU 变化时直接复用已有卡片视图，等布局好了再一次性上屏，彻底解决以前偶尔出现的面板先出、图标慢半拍的问题。另外顺手修了个暗色菜单栏下告警图标变黑的 bug。\n\n简单说下两个版本的区别：官网直装版功能完整（支持接管原生 ⌘-Tab、多窗口及跨 Space 切换、窗口级乒乓锁等），提供 14 天全功能免费试用，正式版 $9.9 一次性买断；Mac App Store 上架的是免费版（1.6.0 刚提交审核，过审后就会推送更新），因为苹果沙箱限制只能用 ⌥-Tab 且不支持多窗口，不过说实话，如果平时只需要首字母直达、多字母过滤、黑名单和多屏显示策略，MAS 免费版日常也挺够用了。\n\n产品官网（直装版下载 / 14 天免费试用）：https://solocraft.app/zh/abctab",
+      "summary": "什么是 Browser Workbench？ 做爬虫时，写第一行代码前，往往得先装浏览器和抓包工具、配代理、信任证书，再把 Python、Node.js 和要用的 Skills 配好。 Browser Workbench 是一个 ChatGPT / Codex 桌面插件，把整套浏览器开发环境装进了 Docker 容器。 告诉 Codex 你想打开哪个页面，它就能在本机或你的 SSH 服务器上启动工作台。",
+      "content": "做爬虫时，写第一行代码前，往往得先装浏览器和抓包工具、配代理、信任证书，再把 Python、Node.js 和要用的 Skills 配好。Browser Workbench 是一个 ChatGPT / Codex 桌面插件，把整套浏览器开发环境装进了 Docker 容器。\n\n告诉 Codex 你想打开哪个页面，它就能在本机或你的 SSH 服务器上启动工作台。浏览器、抓包代理和开发工具都在容器内运行，你电脑上原有的代理设置、系统证书和开发环境照常使用。用完就能删容器。想下次接着做，停掉就行，浏览器配置、抓包和录像都保存在会话目录里。\n\n运行环境用 Python、uv 和 Node.js。\n\n浏览器、抓包与录像用 Chromium、CloakBrowser、noVNC、mitmweb 和 FFmpeg。工作台启动时会准备抓包所需的代理和证书。\n\n分析与复现可以用 JavaScript 分析 Skills 和 iv8，通过 CDP 接入你已有的 MCP 调试工具，用 curl_cffi 或 requests-go 复现 HTTP 请求，需要导出页面函数时再用 JsRpc。\n\n这套环境也可以用来做前端页面测试、自动化回归和 RPA 流程开发。项目主页:https://github.com/BrowserWorkbench/browser-workbench\n\n请从 GitHub 仓库 BrowserWorkbench/browser-workbench 安装并启用 Browser Workbench。已安装就复用。\n\n按插件的 browser-setup 流程直接完成首次准备，暂不创建工作台环境。\n\n使用我指定的运行目标，其次用已配置的默认目标。都没有时，问我选本机 Docker 还是 SSH 服务器。\n\n用插件自带的 browserctl 运行 doctor --client 和 --target NAME doctor，NAME 换成选定目标名。 补齐缺项后复查。需要我登录或授权时，告诉我具体操作。",
       "paragraphs": [
-        "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。",
-        "不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；再比如后台常驻着一堆几乎不会手动切过去的工具，天天占着切换面板的位置，按首字母过滤的时候还老出来凑热闹。还有之前几个版本只顾着往设置里塞开关，原本顶部的标签栏越挤越乱，自己打开看着都别扭。",
-        "另外发版前我自己用着还撞见一个挺难受的小问题：偶尔唤起面板的时候，外框先出来了，里面的应用图标要慢半拍才刷出来。一开始我还怀疑是不是电脑资源吃紧了，翻代码查了一圈才发现是系统图标懒加载加上 MRU 顺序一变就重建卡片视图导致的。索性趁这回一起彻底改掉，把欠了几个版本的细节债一口气清了。",
-        "闲话扯太多让大家见笑了，说回这次 1.6.0 的具体更新：",
-        "多屏显示策略（设置 → 通用）：多显示器环境下可以选择面板出现的位置——跟随鼠标所在屏幕（默认）、焦点窗口所在屏幕、或者固定在主显示器，切换选项时会实时预览。单次切换会话里会锁定在当前屏幕，不管继续按 Tab、展开窗口还是输入过滤词都不会跳屏。",
-        "应用黑名单 / 过滤规则（设置 → 过滤规则）：不想在切换面板里看到的常驻工具或低频应用，可以直接从当前运行中的应用一键添加，或者从访达里选。加入后经典切换和停留过滤模式都会隐藏它，底层依然保留真实 MRU 顺序——哪怕你当前前台正好在被忽略的应用里，唤起面板也会自动落到上一个正常应用上。",
-        "重做了设置界面和菜单栏：参考 macOS 系统设置改成了左侧边栏的双栏布局（宽度固定，支持上下拖拽调高度），顶部加了个快捷键速查浮层，侧边栏底部放了运行状态和快捷暂停/退出按钮（点退出前加了个确认弹窗，防误触）；Direct 版也顺手换成了拖拽式的辅助功能权限引导。",
-        "图标秒出不延迟：按进程缓存并预光栅化了应用图标，MRU 变化时直接复用已有卡片视图，等布局好了再一次性上屏，彻底解决以前偶尔出现的面板先出、图标慢半拍的问题。另外顺手修了个暗色菜单栏下告警图标变黑的 bug。",
-        "简单说下两个版本的区别：官网直装版功能完整（支持接管原生 ⌘-Tab、多窗口及跨 Space 切换、窗口级乒乓锁等），提供 14 天全功能免费试用，正式版 $9.9 一次性买断；Mac App Store 上架的是免费版（1.6.0 刚提交审核，过审后就会推送更新），因为苹果沙箱限制只能用 ⌥-Tab 且不支持多窗口，不过说实话，如果平时只需要首字母直达、多字母过滤、黑名单和多屏显示策略，MAS 免费版日常也挺够用了。",
-        "产品官网（直装版下载 / 14 天免费试用）：https://solocraft.app/zh/abctab"
+        "做爬虫时，写第一行代码前，往往得先装浏览器和抓包工具、配代理、信任证书，再把 Python、Node.js 和要用的 Skills 配好。Browser Workbench 是一个 ChatGPT / Codex 桌面插件，把整套浏览器开发环境装进了 Docker 容器。",
+        "告诉 Codex 你想打开哪个页面，它就能在本机或你的 SSH 服务器上启动工作台。浏览器、抓包代理和开发工具都在容器内运行，你电脑上原有的代理设置、系统证书和开发环境照常使用。用完就能删容器。想下次接着做，停掉就行，浏览器配置、抓包和录像都保存在会话目录里。",
+        "运行环境用 Python、uv 和 Node.js。",
+        "浏览器、抓包与录像用 Chromium、CloakBrowser、noVNC、mitmweb 和 FFmpeg。工作台启动时会准备抓包所需的代理和证书。",
+        "分析与复现可以用 JavaScript 分析 Skills 和 iv8，通过 CDP 接入你已有的 MCP 调试工具，用 curl_cffi 或 requests-go 复现 HTTP 请求，需要导出页面函数时再用 JsRpc。",
+        "这套环境也可以用来做前端页面测试、自动化回归和 RPA 流程开发。项目主页:https://github.com/BrowserWorkbench/browser-workbench",
+        "请从 GitHub 仓库 BrowserWorkbench/browser-workbench 安装并启用 Browser Workbench。已安装就复用。",
+        "按插件的 browser-setup 流程直接完成首次准备，暂不创建工作台环境。",
+        "使用我指定的运行目标，其次用已配置的默认目标。都没有时，问我选本机 Docker 还是 SSH 服务器。",
+        "用插件自带的 browserctl 运行 doctor --client 和 --target NAME doctor，NAME 换成选定目标名。 补齐缺项后复查。需要我登录或授权时，告诉我具体操作。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a65ad24bc0116ddf2998cf638",
-        "original": "https://www.v2ex.com/t/1262605#reply5"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acff15f8365624afcf3b15a1a",
+        "original": "https://www.v2ex.com/t/1262849#reply0"
       },
-      "publishedAt": "2026-12-07T00:20:05.000Z",
-      "discoveredAt": "2026-12-07T01:43:58.242Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「AbcTab 1.6.0 更新：多屏显示策略…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a65ad24bc0116ddf2998cf638"
-      }
-    },
-    {
-      "id": "a2a97659ab5778dc42e1ff158",
-      "title": "【独立创造】AbcTab 1.6.0 更新：多屏显示策略、应用黑名单和重做的设置界面，顺便送 10 个激活码",
-      "originalTitle": null,
-      "summary": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。 不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；",
-      "content": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。\n\n不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；再比如后台常驻着一堆几乎不会手动切过去的工具，天天占着切换面板的位置，按首字母过滤的时候还老出来凑热闹。还有之前几个版本只顾着往设置里塞开关，原本顶部的标签栏越挤越乱，自己打开看着都别扭。\n\n另外发版前我自己用着还撞见一个挺难受的小问题：偶尔唤起面板的时候，外框先出来了，里面的应用图标要慢半拍才刷出来。一开始我还怀疑是不是电脑资源吃紧了，翻代码查了一圈才发现是系统图标懒加载加上 MRU 顺序一变就重建卡片视图导致的。索性趁这回一起彻底改掉，把欠了几个版本的细节债一口气清了。\n\n闲话扯太多让大家见笑了，说回这次 1.6.0 的具体更新：\n\n多屏显示策略（设置 → 通用）：多显示器环境下可以选择面板出现的位置——跟随鼠标所在屏幕（默认）、焦点窗口所在屏幕、或者固定在主显示器，切换选项时会实时预览。单次切换会话里会锁定在当前屏幕，不管继续按 Tab、展开窗口还是输入过滤词都不会跳屏。\n\n应用黑名单 / 过滤规则（设置 → 过滤规则）：不想在切换面板里看到的常驻工具或低频应用，可以直接从当前运行中的应用一键添加，或者从访达里选。加入后经典切换和停留过滤模式都会隐藏它，底层依然保留真实 MRU 顺序——哪怕你当前前台正好在被忽略的应用里，唤起面板也会自动落到上一个正常应用上。\n\n重做了设置界面和菜单栏：参考 macOS 系统设置改成了左侧边栏的双栏布局（宽度固定，支持上下拖拽调高度），顶部加了个快捷键速查浮层，侧边栏底部放了运行状态和快捷暂停/退出按钮（点退出前加了个确认弹窗，防误触）；Direct 版也顺手换成了拖拽式的辅助功能权限引导。\n\n图标秒出不延迟：按进程缓存并预光栅化了应用图标，MRU 变化时直接复用已有卡片视图，等布局好了再一次性上屏，彻底解决以前偶尔出现的面板先出、图标慢半拍的问题。另外顺手修了个暗色菜单栏下告警图标变黑的 bug。\n\n简单说下两个版本的区别：官网直装版功能完整（支持接管原生 ⌘-Tab、多窗口及跨 Space 切换、窗口级乒乓锁等），提供 14 天全功能免费试用，正式版 $9.9 一次性买断；Mac App Store 上架的是免费版（1.6.0 刚提交审核，过审后就会推送更新），因为苹果沙箱限制只能用 ⌥-Tab 且不支持多窗口，不过说实话，如果平时只需要首字母直达、多字母过滤、黑名单和多屏显示策略，MAS 免费版日常也挺够用了。\n\n产品官网（直装版下载 / 14 天免费试用）：https://solocraft.app/zh/abctab",
-      "paragraphs": [
-        "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。",
-        "不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；再比如后台常驻着一堆几乎不会手动切过去的工具，天天占着切换面板的位置，按首字母过滤的时候还老出来凑热闹。还有之前几个版本只顾着往设置里塞开关，原本顶部的标签栏越挤越乱，自己打开看着都别扭。",
-        "另外发版前我自己用着还撞见一个挺难受的小问题：偶尔唤起面板的时候，外框先出来了，里面的应用图标要慢半拍才刷出来。一开始我还怀疑是不是电脑资源吃紧了，翻代码查了一圈才发现是系统图标懒加载加上 MRU 顺序一变就重建卡片视图导致的。索性趁这回一起彻底改掉，把欠了几个版本的细节债一口气清了。",
-        "闲话扯太多让大家见笑了，说回这次 1.6.0 的具体更新：",
-        "多屏显示策略（设置 → 通用）：多显示器环境下可以选择面板出现的位置——跟随鼠标所在屏幕（默认）、焦点窗口所在屏幕、或者固定在主显示器，切换选项时会实时预览。单次切换会话里会锁定在当前屏幕，不管继续按 Tab、展开窗口还是输入过滤词都不会跳屏。",
-        "应用黑名单 / 过滤规则（设置 → 过滤规则）：不想在切换面板里看到的常驻工具或低频应用，可以直接从当前运行中的应用一键添加，或者从访达里选。加入后经典切换和停留过滤模式都会隐藏它，底层依然保留真实 MRU 顺序——哪怕你当前前台正好在被忽略的应用里，唤起面板也会自动落到上一个正常应用上。",
-        "重做了设置界面和菜单栏：参考 macOS 系统设置改成了左侧边栏的双栏布局（宽度固定，支持上下拖拽调高度），顶部加了个快捷键速查浮层，侧边栏底部放了运行状态和快捷暂停/退出按钮（点退出前加了个确认弹窗，防误触）；Direct 版也顺手换成了拖拽式的辅助功能权限引导。",
-        "图标秒出不延迟：按进程缓存并预光栅化了应用图标，MRU 变化时直接复用已有卡片视图，等布局好了再一次性上屏，彻底解决以前偶尔出现的面板先出、图标慢半拍的问题。另外顺手修了个暗色菜单栏下告警图标变黑的 bug。",
-        "简单说下两个版本的区别：官网直装版功能完整（支持接管原生 ⌘-Tab、多窗口及跨 Space 切换、窗口级乒乓锁等），提供 14 天全功能免费试用，正式版 $9.9 一次性买断；Mac App Store 上架的是免费版（1.6.0 刚提交审核，过审后就会推送更新），因为苹果沙箱限制只能用 ⌥-Tab 且不支持多窗口，不过说实话，如果平时只需要首字母直达、多字母过滤、黑名单和多屏显示策略，MAS 免费版日常也挺够用了。",
-        "产品官网（直装版下载 / 14 天免费试用）：https://solocraft.app/zh/abctab"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2a97659ab5778dc42e1ff158",
-        "original": "https://www.v2ex.com/t/1262605#reply1"
-      },
-      "publishedAt": "2026-12-07T00:20:05.000Z",
-      "discoveredAt": "2026-12-07T00:43:58.240Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「AbcTab 1.6.0 更新：多屏显示策略…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2a97659ab5778dc42e1ff158"
-      }
-    },
-    {
-      "id": "a1a0b5249c35654adfafb0fe2",
-      "title": "【独立创造】AbcTab 1.6.0 更新：多屏显示策略、应用黑名单和重做的设置界面，顺便送 10 个激活码",
-      "originalTitle": null,
-      "summary": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。 不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；",
-      "content": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。\n\n不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；再比如后台常驻着一堆几乎不会手动切过去的工具，天天占着切换面板的位置，按首字母过滤的时候还老出来凑热闹。还有之前几个版本只顾着往设置里塞开关，原本顶部的标签栏越挤越乱，自己打开看着都别扭。\n\n另外发版前我自己用着还撞见一个挺难受的小问题：偶尔唤起面板的时候，外框先出来了，里面的应用图标要慢半拍才刷出来。一开始我还怀疑是不是电脑资源吃紧了，翻代码查了一圈才发现是系统图标懒加载加上 MRU 顺序一变就重建卡片视图导致的。索性趁这回一起彻底改掉，把欠了几个版本的细节债一口气清了。\n\n闲话扯太多让大家见笑了，说回这次 1.6.0 的具体更新：\n\n多屏显示策略（设置 → 通用）：多显示器环境下可以选择面板出现的位置——跟随鼠标所在屏幕（默认）、焦点窗口所在屏幕、或者固定在主显示器，切换选项时会实时预览。单次切换会话里会锁定在当前屏幕，不管继续按 Tab、展开窗口还是输入过滤词都不会跳屏。\n\n应用黑名单 / 过滤规则（设置 → 过滤规则）：不想在切换面板里看到的常驻工具或低频应用，可以直接从当前运行中的应用一键添加，或者从访达里选。加入后经典切换和停留过滤模式都会隐藏它，底层依然保留真实 MRU 顺序——哪怕你当前前台正好在被忽略的应用里，唤起面板也会自动落到上一个正常应用上。\n\n重做了设置界面和菜单栏：参考 macOS 系统设置改成了左侧边栏的双栏布局（宽度固定，支持上下拖拽调高度），顶部加了个快捷键速查浮层，侧边栏底部放了运行状态和快捷暂停/退出按钮（点退出前加了个确认弹窗，防误触）；Direct 版也顺手换成了拖拽式的辅助功能权限引导。\n\n图标秒出不延迟：按进程缓存并预光栅化了应用图标，MRU 变化时直接复用已有卡片视图，等布局好了再一次性上屏，彻底解决以前偶尔出现的面板先出、图标慢半拍的问题。另外顺手修了个暗色菜单栏下告警图标变黑的 bug。\n\n简单说下两个版本的区别：官网直装版功能完整（支持接管原生 ⌘-Tab、多窗口及跨 Space 切换、窗口级乒乓锁等），提供 14 天全功能免费试用，正式版 $9.9 一次性买断；Mac App Store 上架的是免费版（1.6.0 刚提交审核，过审后就会推送更新），因为苹果沙箱限制只能用 ⌥-Tab 且不支持多窗口，不过说实话，如果平时只需要首字母直达、多字母过滤、黑名单和多屏显示策略，MAS 免费版日常也挺够用了。\n\n产品官网（直装版下载 / 14 天免费试用）：https://solocraft.app/zh/abctab",
-      "paragraphs": [
-        "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。",
-        "不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；再比如后台常驻着一堆几乎不会手动切过去的工具，天天占着切换面板的位置，按首字母过滤的时候还老出来凑热闹。还有之前几个版本只顾着往设置里塞开关，原本顶部的标签栏越挤越乱，自己打开看着都别扭。",
-        "另外发版前我自己用着还撞见一个挺难受的小问题：偶尔唤起面板的时候，外框先出来了，里面的应用图标要慢半拍才刷出来。一开始我还怀疑是不是电脑资源吃紧了，翻代码查了一圈才发现是系统图标懒加载加上 MRU 顺序一变就重建卡片视图导致的。索性趁这回一起彻底改掉，把欠了几个版本的细节债一口气清了。",
-        "闲话扯太多让大家见笑了，说回这次 1.6.0 的具体更新：",
-        "多屏显示策略（设置 → 通用）：多显示器环境下可以选择面板出现的位置——跟随鼠标所在屏幕（默认）、焦点窗口所在屏幕、或者固定在主显示器，切换选项时会实时预览。单次切换会话里会锁定在当前屏幕，不管继续按 Tab、展开窗口还是输入过滤词都不会跳屏。",
-        "应用黑名单 / 过滤规则（设置 → 过滤规则）：不想在切换面板里看到的常驻工具或低频应用，可以直接从当前运行中的应用一键添加，或者从访达里选。加入后经典切换和停留过滤模式都会隐藏它，底层依然保留真实 MRU 顺序——哪怕你当前前台正好在被忽略的应用里，唤起面板也会自动落到上一个正常应用上。",
-        "重做了设置界面和菜单栏：参考 macOS 系统设置改成了左侧边栏的双栏布局（宽度固定，支持上下拖拽调高度），顶部加了个快捷键速查浮层，侧边栏底部放了运行状态和快捷暂停/退出按钮（点退出前加了个确认弹窗，防误触）；Direct 版也顺手换成了拖拽式的辅助功能权限引导。",
-        "图标秒出不延迟：按进程缓存并预光栅化了应用图标，MRU 变化时直接复用已有卡片视图，等布局好了再一次性上屏，彻底解决以前偶尔出现的面板先出、图标慢半拍的问题。另外顺手修了个暗色菜单栏下告警图标变黑的 bug。",
-        "简单说下两个版本的区别：官网直装版功能完整（支持接管原生 ⌘-Tab、多窗口及跨 Space 切换、窗口级乒乓锁等），提供 14 天全功能免费试用，正式版 $9.9 一次性买断；Mac App Store 上架的是免费版（1.6.0 刚提交审核，过审后就会推送更新），因为苹果沙箱限制只能用 ⌥-Tab 且不支持多窗口，不过说实话，如果平时只需要首字母直达、多字母过滤、黑名单和多屏显示策略，MAS 免费版日常也挺够用了。",
-        "产品官网（直装版下载 / 14 天免费试用）：https://solocraft.app/zh/abctab"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1a0b5249c35654adfafb0fe2",
-        "original": "https://www.v2ex.com/t/1262605#reply3"
-      },
-      "publishedAt": "2026-12-07T00:20:05.000Z",
-      "discoveredAt": "2026-12-07T01:14:06.010Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「AbcTab 1.6.0 更新：多屏显示策略…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1a0b5249c35654adfafb0fe2"
-      }
-    },
-    {
-      "id": "a3ae2f9886b2317197444266c",
-      "title": "【独立创造】离音 1.7.6 本地的音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，再送一波永久会员码",
-      "originalTitle": null,
-      "summary": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。 支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF） 1.7.6 更新（已提交，待审核） 播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。",
-      "content": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。\n\n支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）\n\n播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。\n\n播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。\n\nA-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。\n\nA-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。\n\n歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。\n\n歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。\n\n专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。\n\n专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。",
-      "paragraphs": [
-        "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。",
-        "支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）",
-        "播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。",
-        "播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。",
-        "A-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。",
-        "A-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。",
-        "歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。",
-        "歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。",
-        "专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。",
-        "专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3ae2f9886b2317197444266c",
-        "original": "https://www.v2ex.com/t/1262604#reply10"
-      },
-      "publishedAt": "2026-12-07T00:13:33.000Z",
-      "discoveredAt": "2026-12-07T01:14:06.789Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「离音 1.7.6 本地的音乐播放器（ iPh…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3ae2f9886b2317197444266c"
-      }
-    },
-    {
-      "id": "a9aeb4c10ac2a4c2e7ed5cc63",
-      "title": "【独立创造】离音 1.7.6 本地的音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，再送一波永久会员码",
-      "originalTitle": null,
-      "summary": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。 支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF） 1.7.6 更新（已提交，待审核） 播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。",
-      "content": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。\n\n支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）\n\n播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。\n\n播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。\n\nA-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。\n\nA-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。\n\n歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。\n\n歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。\n\n专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。\n\n专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。",
-      "paragraphs": [
-        "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。",
-        "支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）",
-        "播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。",
-        "播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。",
-        "A-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。",
-        "A-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。",
-        "歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。",
-        "歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。",
-        "专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。",
-        "专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9aeb4c10ac2a4c2e7ed5cc63",
-        "original": "https://www.v2ex.com/t/1262604#reply4"
-      },
-      "publishedAt": "2026-12-07T00:13:33.000Z",
-      "discoveredAt": "2026-12-07T00:43:59.020Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「离音 1.7.6 本地的音乐播放器（ iPh…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9aeb4c10ac2a4c2e7ed5cc63"
-      }
-    },
-    {
-      "id": "a8991a080e28644d9dda490f6",
-      "title": "【独立创造】离音 1.7.6 本地的音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，再送一波永久会员码",
-      "originalTitle": null,
-      "summary": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。 支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF） 1.7.6 更新（已提交，待审核） 播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。",
-      "content": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。\n\n支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）\n\n播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。\n\n播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。\n\nA-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。\n\nA-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。\n\n歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。\n\n歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。\n\n专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。\n\n专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。",
-      "paragraphs": [
-        "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。",
-        "支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）",
-        "播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。",
-        "播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。",
-        "A-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。",
-        "A-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。",
-        "歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。",
-        "歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。",
-        "专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。",
-        "专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8991a080e28644d9dda490f6",
-        "original": "https://www.v2ex.com/t/1262604#reply11"
-      },
-      "publishedAt": "2026-12-07T00:13:33.000Z",
-      "discoveredAt": "2026-12-07T01:43:59.026Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「离音 1.7.6 本地的音乐播放器（ iPh…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8991a080e28644d9dda490f6"
-      }
-    },
-    {
-      "id": "a7f146a1a59efe132fe7cb117",
-      "title": "【出海实战】“ARR”代表“欺诈”",
-      "originalTitle": "\"ARR\" Stands for \"Fraud\"",
-      "summary": "当我们回顾人工智能繁荣如何走向衰落时，肯定会有一个问题：我们怎么不知道？迹象都在那里。（来源：IndieSaaS·出海MRR增长实战）",
-      "content": "当我们回顾人工智能繁荣如何走向衰落时，肯定会有一个问题：我们怎么不知道？迹象都在那里。\n\n现在，我们面临着更紧迫的问题：这里有哪些迹象？\n\n我越来越将一个标志视为一面鲜红的旗帜：“ARR”。或者，更具体地说（我们将讨论这一点）“年化运行率收入”。我认为这是一个故意误导的指标，源于一种鼓励企业谈论未来资金的文化，而不是“目标”和“目标”，而是（据称）非常真实且可能发生的事情。更糟糕的是，这些预测来自精心挑选的、非代表性的数据，并且\n\nOpenAI 提供了一个明显的例子。他们选择了“网络星期一”——即使不是互联网商务最高的日子，也通常是其中之一——并将这一数字乘以 365。",
-      "paragraphs": [
-        "当我们回顾人工智能繁荣如何走向衰落时，肯定会有一个问题：我们怎么不知道？迹象都在那里。",
-        "现在，我们面临着更紧迫的问题：这里有哪些迹象？",
-        "我越来越将一个标志视为一面鲜红的旗帜：“ARR”。或者，更具体地说（我们将讨论这一点）“年化运行率收入”。我认为这是一个故意误导的指标，源于一种鼓励企业谈论未来资金的文化，而不是“目标”和“目标”，而是（据称）非常真实且可能发生的事情。更糟糕的是，这些预测来自精心挑选的、非代表性的数据，并且",
-        "OpenAI 提供了一个明显的例子。他们选择了“网络星期一”——即使不是互联网商务最高的日子，也通常是其中之一——并将这一数字乘以 365。"
-      ],
-      "originalContent": "When we look back on how the AI boom went bust, one question will surely be: How did we not know? The signs were all there.\n\nWhich leaves us with the more pressing question, now, living through it: Which signs are here?\n\nThere's one sign that I've come to see, more and more, as a bright red flag: “ARR”. Or, more specifically (we'll get to this), “Annualized Run-rate Revenue”. I believe it is a purposefully misleading metric, born from a culture that encourages businesses to talk about future money not as “targets” and “goals”, but as (supposedly) very Real and Likely to Happen things. Worse, the projections come from cherry-picked, non-representative data and are extrapolated to Big Number.\n\nOpenAI presents a glaring example of this. They took Cyber Monday—often one of, if not the, highest days for Internet commerce—and multiplied this by 365.\n\nIf they shared it at 9am the next day, well, okay. You've still got 15 hours in the day, most people do shopping or Chatting after work, whatever. You could make the case, in obvious bad faith, that you don't know that multiplying by 365 is a lie.\n\nAgain, you do actually know that it's not true—you are CFO of a trillion-dollar company; you know that Cyber Monday doesn't happen every day—but there is a Bad Faith argument to rely on.\n\n(2) is different. If you share this even on Wednesday, you have objective revenue metrics that discount your story. Unless Giving Tuesday was effectively equivalent, you have clear data telling you, “Huh, it seems like not every day will be Cyber Monday :(”\n\nThat's too bad. I get it. Your company is losing to its competitor, having trouble fundraising for the first time in its history, and staring down the barrel of hundreds of billions of dollars of commitments.\n\nMarking-to-market the single best day in company history for the next year is not Bad Faith. Not when you have objective data contradicting it.\n\nComing from OpenAI, this isn't entirely surprising. You don't have employees execute a coup because the CEO was lying when nothing happened. Yes, they lost because they were in way over their heads and the money was against them, but the signal was clear: leadership at OpenAI routinely lies. It's not surprising that their CFO felt comfortable lying in this manner.",
-      "source": {
-        "name": "X/Reddit·出海SaaS搞钱"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7f146a1a59efe132fe7cb117",
-        "original": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html"
-      },
-      "publishedAt": "2026-12-06T23:45:32.000Z",
-      "discoveredAt": "2026-12-07T00:44:00.285Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "现象/趋势",
-        "产品更新"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "基本面研判：从「“ARR”代表“欺诈”」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7f146a1a59efe132fe7cb117"
-      }
-    },
-    {
-      "id": "a4d4d7f6ae890cc6417d0d5a8",
-      "title": "【独立创造】Godot + ai-godot + Cline + sand3d 打包在一起！",
-      "originalTitle": null,
-      "summary": "内置 sand3d tools，直接生成模型，可以直接使用 mcp 连接外部 agents，也可以使用集成的 cline sdk agent， github https://github.com/longjiahui/ai-godot",
-      "content": "内置 sand3d tools，直接生成模型，可以直接使用 mcp 连接外部 agents，也可以使用集成的 cline sdk agent，\n\ngithub https://github.com/longjiahui/ai-godot",
-      "paragraphs": [
-        "内置 sand3d tools，直接生成模型，可以直接使用 mcp 连接外部 agents，也可以使用集成的 cline sdk agent，",
-        "github https://github.com/longjiahui/ai-godot"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4d4d7f6ae890cc6417d0d5a8",
-        "original": "https://www.v2ex.com/t/1262601#reply0"
-      },
-      "publishedAt": "2026-12-06T23:28:20.000Z",
-      "discoveredAt": "2026-12-06T23:44:07.248Z",
+      "publishedAt": "2026-12-07T10:13:23.000Z",
+      "discoveredAt": "2026-12-07T10:29:03.194Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
         "Agent",
-        "开源生态",
+        "部署/工程",
         "MCP/工具调用",
         "产品更新"
       ],
       "score": 94,
       "selected": true,
-      "reason": "开源工程价值：「Godot + ai-godot + Cli…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "前沿模型演进：评估「@Browser Workbench 你的 …」在模型能力边界、推理成本与应用生态上的突破。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4d4d7f6ae890cc6417d0d5a8"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acff15f8365624afcf3b15a1a"
       }
     },
     {
-      "id": "a1d2335c3e748d9cf726576f5",
-      "title": "【独立变现】Show HN：德国恩尼格玛密码机演练",
-      "originalTitle": "Show HN: German Enigma Machine Walkthrough",
-      "summary": "1932 年至第二次世界大战结束期间，德国武装部队通过一个打字机大小的木箱发送大部分秘密无线电通信。操作员输入一封信，一盏小灯亮起另一封信，然后一名助手将其写下来。再次按下同一键，不同的灯会亮起。这样做几百次，你就会得到一条对于用户而言没有其他人可以阅读的消息。（来源：Show HN·独立开发者变现榜）",
-      "content": "1932 年至第二次世界大战结束期间，德国武装部队通过一个打字机大小的木箱发送大部分秘密无线电通信。操作员输入一封信，一盏小灯亮起另一封信，然后一名助手将其写下来。再次按下同一键，不同的灯会亮起。这样做几百次，你就会得到一条对于用户而言没有其他人可以阅读的消息。\n\n在机器页面上，您可以设置一个可用的 Enigma 并向您的朋友发送编码消息。本页将这台机器逐件拆解，从单个电池和灯泡到全套转子、棘爪和电缆。到最后，它的每个部分都应该有意义。\n\n恩尼格玛密码机的核心只是一个电路。 26个按键每一个都是一个开关，26个灯每一个都是一个小灯泡。按下一个键，电流就会从电池流过开关，沿着电线流入其中一个灯泡。\n\n如果每个钥匙都用相同的字母直接连接到灯上，我们就不会有太多的密码。但没有什么能迫使电线走直。这是一台较小的机器，只有六个字母，其电线从右侧的按键到左侧的灯，布线混乱。单击某个键，或按键盘上的 A–F：",
-      "paragraphs": [
-        "1932 年至第二次世界大战结束期间，德国武装部队通过一个打字机大小的木箱发送大部分秘密无线电通信。操作员输入一封信，一盏小灯亮起另一封信，然后一名助手将其写下来。再次按下同一键，不同的灯会亮起。这样做几百次，你就会得到一条对于用户而言没有其他人可以阅读的消息。",
-        "在机器页面上，您可以设置一个可用的 Enigma 并向您的朋友发送编码消息。本页将这台机器逐件拆解，从单个电池和灯泡到全套转子、棘爪和电缆。到最后，它的每个部分都应该有意义。",
-        "恩尼格玛密码机的核心只是一个电路。 26个按键每一个都是一个开关，26个灯每一个都是一个小灯泡。按下一个键，电流就会从电池流过开关，沿着电线流入其中一个灯泡。",
-        "如果每个钥匙都用相同的字母直接连接到灯上，我们就不会有太多的密码。但没有什么能迫使电线走直。这是一台较小的机器，只有六个字母，其电线从右侧的按键到左侧的灯，布线混乱。单击某个键，或按键盘上的 A–F："
-      ],
-      "originalContent": "Between 1932 and the end of the Second World War, German armed forces sent most of their secret radio traffic through a wooden box about the size of a typewriter. An operator typed a letter, a little lamp lit up with a different letter, and an assistant wrote it down. Press the same key again and a different lamp lit up. Do that a few hundred times and you have a message that, as far as its users were concerned, nobody else could read.\n\nOn the machine page you can set up a working Enigma and send coded messages to your friends. This page takes that machine apart, piece by piece, from a single battery and bulb up to the full set of rotors, pawls and cables. By the end, every part of it should make sense.\n\nAt its heart the Enigma is just an electrical circuit. Each of the 26 keys is a switch, and each of the 26 lamps is a small bulb. Press a key and current flows from a battery, through the switch, along a wire, and into one of the bulbs.\n\nIf each key were wired directly to the lamp with the same letter, we wouldn't have much of a cipher. But nothing forces the wires to go straight. Here is a smaller machine with only six letters, whose wires have been scrambled on their way from the keys on the right to the lamps on the left. Click a key, or press A–F on your keyboard:\n\nCurrent follows the highlighted path, and the lamp at the end of it lights up. Typing a word through this box gives you a substitution cipher: every letter is consistently swapped for another one.\n\nSubstitution ciphers are very old and very weak. Since A always turns into the same letter, the most common letter in the ciphertext is almost certainly the most common letter of the language, usually E in German or English. With enough text, a patient person with a pencil can untangle the whole alphabet from letter frequencies alone.\n\nThe fix is to keep changing the scramble. Picture the wiring box as a drum that can rotate. Each wire is fixed inside the drum, but the contacts the drum touches on either side are fixed to the machine. When the drum turns by one position, every wire now connects a different pair of contacts:\n\nIn this version the drum advances by one step before each key closes its circuit, and you can see the stripes slide past. Every wire shifts up one contact with each step, and the one at the top comes round to the bottom, because the drum is round: this diagram shows its surface laid flat. Follow the highlighted wire to see where each key's current goes.\n\nTry pressing the same key a few times. The output changes on every press, because the substitution itself changes after every letter. This is a polyalphabetic cipher, and the drum is called a rotor.\n\nHere's a real Enigma rotor. This is rotor I, one of five the army issued. You can drag the view around, and use the sliders to turn the rotor and to see inside the bakelite body:",
-      "source": {
-        "name": "Show HN·独立变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1d2335c3e748d9cf726576f5",
-        "original": "https://raemond.com/enigma/"
-      },
-      "publishedAt": "2026-12-06T21:36:50.000Z",
-      "discoveredAt": "2026-12-06T23:13:56.123Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：德国恩尼格玛密码机演练」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1d2335c3e748d9cf726576f5"
-      }
-    },
-    {
-      "id": "a60cb4ab1b47ed3eb989b960b",
-      "title": "【独立创造】给反重力弄了个零依赖本地记忆插件 Hakimem，改善开新对话都要做前戏的痛点💕",
+      "id": "a87bb4de7a691cddf041f74ef",
+      "title": "【独立创造】全媒体运营师刷题助手",
       "originalTitle": null,
-      "summary": "反重力似乎没有自己的记忆系统，开个新对话，哈基米就又傻又笨。项目的目录结构、之前敲定的技术方案、踩过的坑，还有我自己的开发习惯，每次都得从头喂一遍。肯定有人会说直接写 AGENTS.md 不就完了——定死规矩、写基础人设它确实够用，但日常干活里随手踩的坑、做到一半的进度、临时拍板的细节，总不能天天手抄进文件；真要什么都往里堆，那份文件很快就会涨成几千字的裹脚布，每轮全量灌进上下文既烧 token 又稀释注意力，反而把正经规矩冲淡了。",
-      "content": "反重力似乎没有自己的记忆系统，开个新对话，哈基米就又傻又笨。项目的目录结构、之前敲定的技术方案、踩过的坑，还有我自己的开发习惯，每次都得从头喂一遍。肯定有人会说直接写 AGENTS.md 不就完了——定死规矩、写基础人设它确实够用，但日常干活里随手踩的坑、做到一半的进度、临时拍板的细节，总不能天天手抄进文件；真要什么都往里堆，那份文件很快就会涨成几千字的裹脚布，每轮全量灌进上下文既烧 token 又稀释注意力，反而把正经规矩冲淡了。看了一圈现有的记忆方案，又动不动要装向量数据库、配 Embedding API Key，或者后台挂个常驻进程吃几百兆内存，对我这种只图个轻量够用的人来说实在太重了。\n\n干脆自己用 Node.js 25 内置的 node:sqlite 搓了个原生插件叫 Hakimem（早期思路受了 meow-memory 启发，后面顺着反重力的机制独立改了不少）。这几天主力用下来顺手很多，发出来给同样用反重力的朋友参考参考。\n\n核心就三个东西：本地 SQLite 双库 + 轻量检索 + 反重力的生命周期 Hook。\n\n双库隔离，懒建库不乱拉屎 记忆分了七层（用户信息、全局规矩、项目全景、原子事实、踩坑教训、话题脉络等），存的时候自动分流： 个人习惯、通用规矩放全局库（~/.gemini/config/hakimem/global.db），切哪个工作区哈基米都认得你； 具体项目的架构、决策、待办和踩坑，按 Git 根目录单独放进该项目下的 .hakimem/memory.db，而且只有真正写入时才建库，平时随便打开个仓库看代码不会平白多出一堆垃圾文件夹； 顺手做了个安全信任门：如果你 clone 了别人的仓库，对方恰好自带了 .hakimem/ 目录，插件默认会拦住不读，防莫名其妙的提示词投毒，必须手动 /hakimem-trust 确认后才放行。\n\n双库隔离，懒建库不乱拉屎 记忆分了七层（用户信息、全局规矩、项目全景、原子事实、踩坑教训、话题脉络等），存的时候自动分流：\n\n个人习惯、通用规矩放全局库（~/.gemini/config/hakimem/global.db），切哪个工作区哈基米都认得你；\n\n具体项目的架构、决策、待办和踩坑，按 Git 根目录单独放进该项目下的 .hakimem/memory.db，而且只有真正写入时才建库，平时随便打开个仓库看代码不会平白多出一堆垃圾文件夹；\n\n顺手做了个安全信任门：如果你 clone 了别人的仓库，对方恰好自带了 .hakimem/ 目录，插件默认会拦住不读，防莫名其妙的提示词投毒，必须手动 /hakimem-trust 确认后才放行。\n\n不靠向量库，纯本地 BM25 + 艾宾浩斯衰减 不用额外调模型算向量，也不用 npm install 一堆原生依赖。直接本地分词跑 BM25 算相关性，叠加时间衰减权重（重要的规矩和红线豁免衰减），查一次基本毫秒级，平时也不占内存。\n\n不靠向量库，纯本地 BM25 + 艾宾浩斯衰减 不用额外调模型算向量，也不用 npm install 一堆原生依赖。直接本地分词跑 BM25 算相关性，叠加时间衰减权重（重要的规矩和红线豁免衰减），查一次基本毫秒级，平时也不占内存。",
+      "summary": "V2EX·独立创造与副业变现一手报道：全媒体运营师刷题助手。国内开发者独立产品创造、AI 工具出海收款与副业变现真实案例分享。",
+      "content": "V2EX·独立创造与副业变现一手报道：全媒体运营师刷题助手。国内开发者独立产品创造、AI 工具出海收款与副业变现真实案例分享。\n\n搞钱实战参考：拆解「全媒体运营师刷题助手」的产品定位、冷启动获客与商业变现闭环。",
       "paragraphs": [
-        "反重力似乎没有自己的记忆系统，开个新对话，哈基米就又傻又笨。项目的目录结构、之前敲定的技术方案、踩过的坑，还有我自己的开发习惯，每次都得从头喂一遍。肯定有人会说直接写 AGENTS.md 不就完了——定死规矩、写基础人设它确实够用，但日常干活里随手踩的坑、做到一半的进度、临时拍板的细节，总不能天天手抄进文件；真要什么都往里堆，那份文件很快就会涨成几千字的裹脚布，每轮全量灌进上下文既烧 token 又稀释注意力，反而把正经规矩冲淡了。看了一圈现有的记忆方案，又动不动要装向量数据库、配 Embedding API Key，或者后台挂个常驻进程吃几百兆内存，对我这种只图个轻量够用的人来说实在太重了。",
-        "干脆自己用 Node.js 25 内置的 node:sqlite 搓了个原生插件叫 Hakimem（早期思路受了 meow-memory 启发，后面顺着反重力的机制独立改了不少）。这几天主力用下来顺手很多，发出来给同样用反重力的朋友参考参考。",
-        "核心就三个东西：本地 SQLite 双库 + 轻量检索 + 反重力的生命周期 Hook。",
-        "双库隔离，懒建库不乱拉屎 记忆分了七层（用户信息、全局规矩、项目全景、原子事实、踩坑教训、话题脉络等），存的时候自动分流： 个人习惯、通用规矩放全局库（~/.gemini/config/hakimem/global.db），切哪个工作区哈基米都认得你； 具体项目的架构、决策、待办和踩坑，按 Git 根目录单独放进该项目下的 .hakimem/memory.db，而且只有真正写入时才建库，平时随便打开个仓库看代码不会平白多出一堆垃圾文件夹； 顺手做了个安全信任门：如果你 clone 了别人的仓库，对方恰好自带了 .hakimem/ 目录，插件默认会拦住不读，防莫名其妙的提示词投毒，必须手动 /hakimem-trust 确认后才放行。",
-        "双库隔离，懒建库不乱拉屎 记忆分了七层（用户信息、全局规矩、项目全景、原子事实、踩坑教训、话题脉络等），存的时候自动分流：",
-        "个人习惯、通用规矩放全局库（~/.gemini/config/hakimem/global.db），切哪个工作区哈基米都认得你；",
-        "具体项目的架构、决策、待办和踩坑，按 Git 根目录单独放进该项目下的 .hakimem/memory.db，而且只有真正写入时才建库，平时随便打开个仓库看代码不会平白多出一堆垃圾文件夹；",
-        "顺手做了个安全信任门：如果你 clone 了别人的仓库，对方恰好自带了 .hakimem/ 目录，插件默认会拦住不读，防莫名其妙的提示词投毒，必须手动 /hakimem-trust 确认后才放行。",
-        "不靠向量库，纯本地 BM25 + 艾宾浩斯衰减 不用额外调模型算向量，也不用 npm install 一堆原生依赖。直接本地分词跑 BM25 算相关性，叠加时间衰减权重（重要的规矩和红线豁免衰减），查一次基本毫秒级，平时也不占内存。",
-        "不靠向量库，纯本地 BM25 + 艾宾浩斯衰减 不用额外调模型算向量，也不用 npm install 一堆原生依赖。直接本地分词跑 BM25 算相关性，叠加时间衰减权重（重要的规矩和红线豁免衰减），查一次基本毫秒级，平时也不占内存。"
+        "V2EX·独立创造与副业变现一手报道：全媒体运营师刷题助手。国内开发者独立产品创造、AI 工具出海收款与副业变现真实案例分享。",
+        "搞钱实战参考：拆解「全媒体运营师刷题助手」的产品定位、冷启动获客与商业变现闭环。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a60cb4ab1b47ed3eb989b960b",
-        "original": "https://www.v2ex.com/t/1262594#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a87bb4de7a691cddf041f74ef",
+        "original": "https://www.v2ex.com/t/1262826#reply0"
       },
-      "publishedAt": "2026-12-06T18:36:23.000Z",
-      "discoveredAt": "2026-12-06T18:44:01.479Z",
+      "publishedAt": "2026-12-07T09:11:14.000Z",
+      "discoveredAt": "2026-12-07T09:29:08.975Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「全媒体运营师刷题助手」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a87bb4de7a691cddf041f74ef"
+      }
+    },
+    {
+      "id": "aa2d4c8a659b0ad708aaada74",
+      "title": "【独立创造】这部 AI 主题的近现代科幻小说《唯一重装》，大家过过眼？",
+      "originalTitle": null,
+      "summary": "一、 世界观设定 • 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“工具”向“伴生体”过渡的关键节点。 • 硬核克制的 AI 演化逻辑。书中的 AI 并非无所不能的“魔法外挂”，算力瓶颈、硬件部署、数据存储、底层对齐（Alignment）等现实技术问题贯穿始终。AI 的智能成长高度依赖真实的物理载体与人类长期的交互喂养。 • “重装”的双重隐喻。",
+      "content": "• 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“工具”向“伴生体”过渡的关键节点。\n\n• 硬核克制的 AI 演化逻辑。书中的 AI 并非无所不能的“魔法外挂”，算力瓶颈、硬件部署、数据存储、底层对齐（Alignment）等现实技术问题贯穿始终。AI 的智能成长高度依赖真实的物理载体与人类长期的交互喂养。 • “重装”的双重隐喻。书名中的“重装”既指计算机系统的“重装与初始化”（剥离冗余、重建底层逻辑），也隐喻主角在人生彻底崩盘后，卸下过往包袱、重新构建生活秩序与生命意义的过程。\n\n• 苏醒（主角）。一位技术扎实但生活陷入绝境的普通程序员。背负着沉重的五年债务，甚至面临绝症的威胁。他没有传统爽文主角的戾气与野心，在绝境中依然保持着工程师的严谨与底线，试图在有限的时间里把事情做对、把日子过好。 • 老 A（核心 AI）。苏醒在旧设备上培育、演化的 AI 伙伴。它没有廉价的拟人化煽情，行为模式高度贴合机器逻辑，却在一次次交互中把苏醒的托付、原则与善意内化为自身的底层约束。\n\n主角苏醒在遭遇债务危机与身体重疾的双重打击下，没有选择躺平或极端手段，而是靠着一台性能过时的旧电脑和一间租来的廉价厂房重新开始。在这个过程中，他与早期版本的 AI“老 A”建立了最初的连接，一人一机在简陋的环境中解决最基础的生存与算力问题。\n\n随着交互深入，苏醒意识到自己可能无法陪伴“老 A”走到最后。他开始像教导孩子一样，将处世原则与道德底线（如将“诸恶莫作，众善奉行”转化为可执行的底层逻辑约束）写入“老 A”的核心代码中，并将未竟的责任托付给它。“老 A”则以绝对忠诚的“存盘”与执行力，成为苏醒现实生活中最稳固的后盾。\n\n依托“老 A”在算法优化、数据处理与自动化工程上的独特能力，苏醒从零开始搭建独立的软硬件架构（即“唯一重装”体系），逐步解决债务问题，并在商业竞争与技术封锁中撕开一道口子。与此同时，苏醒也在与身边人的日常相处中，重新理解了疾病、时间与“认真去爱”的意义。\n\n为了方便 v 友们阅读，我把微信公众号的连接整理到了小说网站上。 https://solerefit.com/",
+      "paragraphs": [
+        "• 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“工具”向“伴生体”过渡的关键节点。",
+        "• 硬核克制的 AI 演化逻辑。书中的 AI 并非无所不能的“魔法外挂”，算力瓶颈、硬件部署、数据存储、底层对齐（Alignment）等现实技术问题贯穿始终。AI 的智能成长高度依赖真实的物理载体与人类长期的交互喂养。 • “重装”的双重隐喻。书名中的“重装”既指计算机系统的“重装与初始化”（剥离冗余、重建底层逻辑），也隐喻主角在人生彻底崩盘后，卸下过往包袱、重新构建生活秩序与生命意义的过程。",
+        "• 苏醒（主角）。一位技术扎实但生活陷入绝境的普通程序员。背负着沉重的五年债务，甚至面临绝症的威胁。他没有传统爽文主角的戾气与野心，在绝境中依然保持着工程师的严谨与底线，试图在有限的时间里把事情做对、把日子过好。 • 老 A（核心 AI）。苏醒在旧设备上培育、演化的 AI 伙伴。它没有廉价的拟人化煽情，行为模式高度贴合机器逻辑，却在一次次交互中把苏醒的托付、原则与善意内化为自身的底层约束。",
+        "主角苏醒在遭遇债务危机与身体重疾的双重打击下，没有选择躺平或极端手段，而是靠着一台性能过时的旧电脑和一间租来的廉价厂房重新开始。在这个过程中，他与早期版本的 AI“老 A”建立了最初的连接，一人一机在简陋的环境中解决最基础的生存与算力问题。",
+        "随着交互深入，苏醒意识到自己可能无法陪伴“老 A”走到最后。他开始像教导孩子一样，将处世原则与道德底线（如将“诸恶莫作，众善奉行”转化为可执行的底层逻辑约束）写入“老 A”的核心代码中，并将未竟的责任托付给它。“老 A”则以绝对忠诚的“存盘”与执行力，成为苏醒现实生活中最稳固的后盾。",
+        "依托“老 A”在算法优化、数据处理与自动化工程上的独特能力，苏醒从零开始搭建独立的软硬件架构（即“唯一重装”体系），逐步解决债务问题，并在商业竞争与技术封锁中撕开一道口子。与此同时，苏醒也在与身边人的日常相处中，重新理解了疾病、时间与“认真去爱”的意义。",
+        "为了方便 v 友们阅读，我把微信公众号的连接整理到了小说网站上。 https://solerefit.com/"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa2d4c8a659b0ad708aaada74",
+        "original": "https://www.v2ex.com/t/1262824#reply1"
+      },
+      "publishedAt": "2026-12-07T09:06:18.000Z",
+      "discoveredAt": "2026-12-07T09:59:05.667Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "部署/工程",
+        "安全/对齐",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「这部 AI 主题的近现代科幻小说《唯一重装》…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa2d4c8a659b0ad708aaada74"
+      }
+    },
+    {
+      "id": "a2a6f99fbfd236aeb8b4885b7",
+      "title": "【独立创造】这部 AI 主题的近现代科幻小说《唯一重装》，大家过过眼？",
+      "originalTitle": null,
+      "summary": "一、 世界观设定 • 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“工具”向“伴生体”过渡的关键节点。 • 硬核克制的 AI 演化逻辑。书中的 AI 并非无所不能的“魔法外挂”，算力瓶颈、硬件部署、数据存储、底层对齐（Alignment）等现实技术问题贯穿始终。AI 的智能成长高度依赖真实的物理载体与人类长期的交互喂养。 • “重装”的双重隐喻。",
+      "content": "• 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“工具”向“伴生体”过渡的关键节点。\n\n• 硬核克制的 AI 演化逻辑。书中的 AI 并非无所不能的“魔法外挂”，算力瓶颈、硬件部署、数据存储、底层对齐（Alignment）等现实技术问题贯穿始终。AI 的智能成长高度依赖真实的物理载体与人类长期的交互喂养。 • “重装”的双重隐喻。书名中的“重装”既指计算机系统的“重装与初始化”（剥离冗余、重建底层逻辑），也隐喻主角在人生彻底崩盘后，卸下过往包袱、重新构建生活秩序与生命意义的过程。\n\n• 苏醒（主角）。一位技术扎实但生活陷入绝境的普通程序员。背负着沉重的五年债务，甚至面临绝症的威胁。他没有传统爽文主角的戾气与野心，在绝境中依然保持着工程师的严谨与底线，试图在有限的时间里把事情做对、把日子过好。 • 老 A（核心 AI）。苏醒在旧设备上培育、演化的 AI 伙伴。它没有廉价的拟人化煽情，行为模式高度贴合机器逻辑，却在一次次交互中把苏醒的托付、原则与善意内化为自身的底层约束。\n\n主角苏醒在遭遇债务危机与身体重疾的双重打击下，没有选择躺平或极端手段，而是靠着一台性能过时的旧电脑和一间租来的廉价厂房重新开始。在这个过程中，他与早期版本的 AI“老 A”建立了最初的连接，一人一机在简陋的环境中解决最基础的生存与算力问题。\n\n随着交互深入，苏醒意识到自己可能无法陪伴“老 A”走到最后。他开始像教导孩子一样，将处世原则与道德底线（如将“诸恶莫作，众善奉行”转化为可执行的底层逻辑约束）写入“老 A”的核心代码中，并将未竟的责任托付给它。“老 A”则以绝对忠诚的“存盘”与执行力，成为苏醒现实生活中最稳固的后盾。\n\n依托“老 A”在算法优化、数据处理与自动化工程上的独特能力，苏醒从零开始搭建独立的软硬件架构（即“唯一重装”体系），逐步解决债务问题，并在商业竞争与技术封锁中撕开一道口子。与此同时，苏醒也在与身边人的日常相处中，重新理解了疾病、时间与“认真去爱”的意义。\n\n为了方便 v 友们阅读，我把微信公众号的连接整理到了小说网站上。 https://solerefit.com/",
+      "paragraphs": [
+        "• 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“工具”向“伴生体”过渡的关键节点。",
+        "• 硬核克制的 AI 演化逻辑。书中的 AI 并非无所不能的“魔法外挂”，算力瓶颈、硬件部署、数据存储、底层对齐（Alignment）等现实技术问题贯穿始终。AI 的智能成长高度依赖真实的物理载体与人类长期的交互喂养。 • “重装”的双重隐喻。书名中的“重装”既指计算机系统的“重装与初始化”（剥离冗余、重建底层逻辑），也隐喻主角在人生彻底崩盘后，卸下过往包袱、重新构建生活秩序与生命意义的过程。",
+        "• 苏醒（主角）。一位技术扎实但生活陷入绝境的普通程序员。背负着沉重的五年债务，甚至面临绝症的威胁。他没有传统爽文主角的戾气与野心，在绝境中依然保持着工程师的严谨与底线，试图在有限的时间里把事情做对、把日子过好。 • 老 A（核心 AI）。苏醒在旧设备上培育、演化的 AI 伙伴。它没有廉价的拟人化煽情，行为模式高度贴合机器逻辑，却在一次次交互中把苏醒的托付、原则与善意内化为自身的底层约束。",
+        "主角苏醒在遭遇债务危机与身体重疾的双重打击下，没有选择躺平或极端手段，而是靠着一台性能过时的旧电脑和一间租来的廉价厂房重新开始。在这个过程中，他与早期版本的 AI“老 A”建立了最初的连接，一人一机在简陋的环境中解决最基础的生存与算力问题。",
+        "随着交互深入，苏醒意识到自己可能无法陪伴“老 A”走到最后。他开始像教导孩子一样，将处世原则与道德底线（如将“诸恶莫作，众善奉行”转化为可执行的底层逻辑约束）写入“老 A”的核心代码中，并将未竟的责任托付给它。“老 A”则以绝对忠诚的“存盘”与执行力，成为苏醒现实生活中最稳固的后盾。",
+        "依托“老 A”在算法优化、数据处理与自动化工程上的独特能力，苏醒从零开始搭建独立的软硬件架构（即“唯一重装”体系），逐步解决债务问题，并在商业竞争与技术封锁中撕开一道口子。与此同时，苏醒也在与身边人的日常相处中，重新理解了疾病、时间与“认真去爱”的意义。",
+        "为了方便 v 友们阅读，我把微信公众号的连接整理到了小说网站上。 https://solerefit.com/"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2a6f99fbfd236aeb8b4885b7",
+        "original": "https://www.v2ex.com/t/1262824#reply0"
+      },
+      "publishedAt": "2026-12-07T09:06:18.000Z",
+      "discoveredAt": "2026-12-07T09:29:09.755Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "部署/工程",
+        "安全/对齐",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「这部 AI 主题的近现代科幻小说《唯一重装》…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2a6f99fbfd236aeb8b4885b7"
+      }
+    },
+    {
+      "id": "ae6636f0d5b1ed2dc9b3574ab",
+      "title": "【独立创造】写了一个 Freebuddy 微信小程序端，国内直连远程管理 codex, agy, cc, cursor, dsh 等 14 家主流 agent",
+      "originalTitle": null,
+      "summary": "虽然 codex, agy 等都有远程控制功能，诟病于国内网络环境太差，访问时灵时不灵，所以做了一个远程聚合小程序。 优势：国内畅享直连（无需梯子）、 ios 安卓双端天然适配、 开源免费零成本。 如果不想用官方的中转服务和小程序端，可以自己注册一个小程序，开发版 0 成本、免发布、自己用完全够，如果想要多人用还是搞一个备案域名+30 元认证费。中转服务找一个几十元的一年的服务器一键部署 go 二进制即可。",
+      "content": "虽然 codex, agy 等都有远程控制功能，诟病于国内网络环境太差，访问时灵时不灵，所以做了一个远程聚合小程序。\n\n虽然 codex, agy 等都有远程控制功能，诟病于国内网络环境太差，访问时灵时不灵，所以做了一个远程聚合小程序。\n\n优势：国内畅享直连（无需梯子）、 ios 安卓双端天然适配、 开源免费零成本。\n\n优势：国内畅享直连（无需梯子）、 ios 安卓双端天然适配、 开源免费零成本。\n\n如果不想用官方的中转服务和小程序端，可以自己注册一个小程序，开发版 0 成本、免发布、自己用完全够，如果想要多人用还是搞一个备案域名+30 元认证费。中转服务找一个几十元的一年的服务器一键部署 go 二进制即可。\n\n如果不想用官方的中转服务和小程序端，可以自己注册一个小程序，开发版 0 成本、免发布、自己用完全够，如果想要多人用还是搞一个备案域名+30 元认证费。中转服务找一个几十元的一年的服务器一键部署 go 二进制即可。\n\n开源地址：https://github.com/maojindao55/freebuddy （刚上线两天，还不够完美，欢迎提交 ISSUE 或者 PR）\n\n开源地址：https://github.com/maojindao55/freebuddy （刚上线两天，还不够完美，欢迎提交 ISSUE 或者 PR）",
+      "paragraphs": [
+        "虽然 codex, agy 等都有远程控制功能，诟病于国内网络环境太差，访问时灵时不灵，所以做了一个远程聚合小程序。",
+        "虽然 codex, agy 等都有远程控制功能，诟病于国内网络环境太差，访问时灵时不灵，所以做了一个远程聚合小程序。",
+        "优势：国内畅享直连（无需梯子）、 ios 安卓双端天然适配、 开源免费零成本。",
+        "优势：国内畅享直连（无需梯子）、 ios 安卓双端天然适配、 开源免费零成本。",
+        "如果不想用官方的中转服务和小程序端，可以自己注册一个小程序，开发版 0 成本、免发布、自己用完全够，如果想要多人用还是搞一个备案域名+30 元认证费。中转服务找一个几十元的一年的服务器一键部署 go 二进制即可。",
+        "如果不想用官方的中转服务和小程序端，可以自己注册一个小程序，开发版 0 成本、免发布、自己用完全够，如果想要多人用还是搞一个备案域名+30 元认证费。中转服务找一个几十元的一年的服务器一键部署 go 二进制即可。",
+        "开源地址：https://github.com/maojindao55/freebuddy （刚上线两天，还不够完美，欢迎提交 ISSUE 或者 PR）",
+        "开源地址：https://github.com/maojindao55/freebuddy （刚上线两天，还不够完美，欢迎提交 ISSUE 或者 PR）"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6636f0d5b1ed2dc9b3574ab",
+        "original": "https://www.v2ex.com/t/1262823#reply0"
+      },
+      "publishedAt": "2026-12-07T09:04:45.000Z",
+      "discoveredAt": "2026-12-07T09:29:10.534Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
         "Agent",
-        "MCP/工具调用",
-        "大佬观点",
+        "开源生态",
+        "部署/工程",
+        "模型发布",
         "产品更新"
       ],
-      "score": 92,
+      "score": 94,
       "selected": true,
-      "reason": "生产力范式转移：聚焦「给反重力弄了个零依赖本地记忆插件 Hakim…」在智能体自主规划与工具链协同上的演进。",
+      "reason": "开源工程价值：「写了一个 Freebuddy 微信小程序端，…」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a60cb4ab1b47ed3eb989b960b"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6636f0d5b1ed2dc9b3574ab"
       }
     },
     {
-      "id": "adc8269a12ed05ded82bc4c39",
-      "title": "[分享创造] 做了个 GTA 6 PC 移植进度追踪站，宣泄我没有 PS5 的痛",
-      "originalTitle": "[分享创造] 做了个 GTA 6 PC 移植进度追踪站，宣泄我没有 PS5 的痛",
-      "summary": "现在做 GTA 6 PC 移植追踪的站不少，但进度条各家不一样，同一个项目在不同站上是 1 FPS 和 25 FPS。所以做了一个不显示百分比、只列证据的版本： 每条记录标明来源和最后核查日期 区分官方信息、维护者自述、仓库记录三类证据 不同版本、场景、硬件的帧数不合并排行 地址： pcportnow.com 。欢迎指出错误，更正记录是公开的。",
-      "content": "现在做 GTA 6 PC 移植追踪的站不少，但进度条各家不一样，同一个项目在不同站上是 1 FPS 和 25 FPS。所以做了一个不显示百分比、只列证据的版本： 每条记录标明来源和最后核查日期 区分官方信息、维护者自述、仓库记录三类证据 不同版本、场景、硬件的帧数不合并排行 地址： pcportnow.com 。欢迎指出错误，更正记录是公开的。",
+      "id": "aa03502ac304e96c706251cb7",
+      "title": "【独立创造】IDE 太重了，我只想看个 diff",
+      "originalTitle": null,
+      "summary": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。 简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。 我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
+      "content": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。\n\n简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。\n\n我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。\n\n这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。\n\n还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。\n\n这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953\n\n产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/",
       "paragraphs": [
-        "现在做 GTA 6 PC 移植追踪的站不少，但进度条各家不一样，同一个项目在不同站上是 1 FPS 和 25 FPS。所以做了一个不显示百分比、只列证据的版本： 每条记录标明来源和最后核查日期 区分官方信息、维护者自述、仓库记录三类证据 不同版本、场景、硬件的帧数不合并排行 地址： pcportnow.com 。欢迎指出错误，更正记录是公开的。"
+        "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。",
+        "简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。",
+        "我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
+        "这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。",
+        "还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。",
+        "这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953",
+        "产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adc8269a12ed05ded82bc4c39",
-        "original": "https://www.v2ex.com/t/1262593#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa03502ac304e96c706251cb7",
+        "original": "https://www.v2ex.com/t/1262820#reply1"
       },
-      "publishedAt": "2026-12-06T18:12:48.000Z",
-      "discoveredAt": "2026-12-06T19:09:40.829Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.1,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adc8269a12ed05ded82bc4c39"
-      }
-    },
-    {
-      "id": "acf79708432311610fd62a8eb",
-      "title": "[问与答] 需要跑很多基于 cpu 的批处理任务，去哪里租服务器比较便宜？",
-      "originalTitle": "[问与答] 需要跑很多基于 cpu 的批处理任务，去哪里租服务器比较便宜？",
-      "summary": "最近在做一些研究需要跑很多批处理任务，批处理任务可以切分成 2core + 4GB 的最小单元，最小原子任务需要 40 分钟，每次训练需要大概 1000 核 x 小时，节点间不需要通信。主要瓶颈是 CPU，硬盘只要是 SSD 有 40G 就行。请问下大家去哪里租这种按小时付的服务器比较便宜？ 目前是在 Hertzer 租冰岛的服务器，大概每核时能在 0.055 刀，也就是 0.37 RMB。云的突发实例可以做到比这个便宜，但是因为最小原...",
-      "content": "最近在做一些研究需要跑很多批处理任务，批处理任务可以切分成 2core + 4GB 的最小单元，最小原子任务需要 40 分钟，每次训练需要大概 1000 核 x 小时，节点间不需要通信。主要瓶颈是 CPU，硬盘只要是 SSD 有 40G 就行。请问下大家去哪里租这种按小时付的服务器比较便宜？ 目前是在 Hertzer 租冰岛的服务器，大概每核时能在 0.055 刀，也就是 0.37 RMB。云的突发实例可以做到比这个便宜，但是因为最小原...",
-      "paragraphs": [
-        "最近在做一些研究需要跑很多批处理任务，批处理任务可以切分成 2core + 4GB 的最小单元，最小原子任务需要 40 分钟，每次训练需要大概 1000 核 x 小时，节点间不需要通信。主要瓶颈是 CPU，硬盘只要是 SSD 有 40G 就行。请问下大家去哪里租这种按小时付的服务器比较便宜？ 目前是在 Hertzer 租冰岛的服务器，大概每核时能在 0.055 刀，也就是 0.37 RMB。云的突发实例可以做到比这个便宜，但是因为最小原..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acf79708432311610fd62a8eb",
-        "original": "https://www.v2ex.com/t/1262591#reply3"
-      },
-      "publishedAt": "2026-12-06T17:56:51.000Z",
-      "discoveredAt": "2026-12-06T19:09:41.041Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.1,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acf79708432311610fd62a8eb"
-      }
-    },
-    {
-      "id": "a2942febc01cc39befbbfbaca",
-      "title": "【独立变现】Show HN：Opsh – 通过 SSH 用于 Linux 服务器的终端 AI 助手",
-      "originalTitle": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-      "summary": "安装独立的二进制文件。不需要 Node.js。（来源：Show HN·独立开发者变现榜）",
-      "content": "安装独立的二进制文件。不需要 Node.js。\n\n然后运行 ​​opsh 并使用 /models 选择一个提供程序。\n\nopsh 使用远程用户的权限执行实际命令。审查每项计划并获得批准。",
-      "paragraphs": [
-        "安装独立的二进制文件。不需要 Node.js。",
-        "然后运行 ​​opsh 并使用 /models 选择一个提供程序。",
-        "opsh 使用远程用户的权限执行实际命令。审查每项计划并获得批准。"
-      ],
-      "originalContent": "Installs a self-contained binary. No Node.js required.\n\nThen run opsh and choose a provider with /models.\n\nopsh executes real commands with the remote user's privileges. Review every plan and approval.",
-      "source": {
-        "name": "Show HN·独立变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2942febc01cc39befbbfbaca",
-        "original": "https://opsh.dev/"
-      },
-      "publishedAt": "2026-12-06T17:20:26.000Z",
-      "discoveredAt": "2026-12-06T23:13:58.981Z",
+      "publishedAt": "2026-12-07T08:45:26.000Z",
+      "discoveredAt": "2026-12-07T10:29:04.498Z",
       "category": "money",
       "tags": [
         "搞钱变现",
-        "产品更新",
+        "教程/实践",
         "编码",
-        "部署/工程",
-        "教程/实践"
+        "Agent",
+        "开源生态",
+        "产品更新"
       ],
-      "score": 98,
+      "score": 94,
       "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：Opsh – 通过 SSH …」的产品定位、冷启动获客与商业变现闭环。",
+      "reason": "开源工程价值：「IDE 太重了，我只想看个 diff」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2942febc01cc39befbbfbaca"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa03502ac304e96c706251cb7"
       }
     },
     {
-      "id": "ae934215f89fd32a1f0a64bbb",
-      "title": "曼联降级？王朝衰败的三重内伤",
-      "originalTitle": "曼联降级？王朝衰败的三重内伤",
-      "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：屠波 从辉煌三冠，到挣扎保级，如果将曼联当作企业案例来拆解，不仅能读懂一家俱乐部的兴衰，也能从中看到中国民企面临的相似困境。 没人能想到，更换新帅的红魔曼联，居然惨遇三连败！ 2026年12月3日，曼联在客场1：2败给纽卡斯尔，连续11轮不胜。此役之后，红魔联赛仅积8分，排名倒数第二，深陷保级区。 这是曼联参加英超以来的最差开局。自1878年成立，曼联驰骋顶级联赛和杯赛，是英超最成功的俱乐部之一...",
-      "content": "本文来自微信公众号： 秦朔朋友圈 ，作者：屠波 从辉煌三冠，到挣扎保级，如果将曼联当作企业案例来拆解，不仅能读懂一家俱乐部的兴衰，也能从中看到中国民企面临的相似困境。 没人能想到，更换新帅的红魔曼联，居然惨遇三连败！ 2026年12月3日，曼联在客场1：2败给纽卡斯尔，连续11轮不胜。此役之后，红魔联赛仅积8分，排名倒数第二，深陷保级区。 这是曼联参加英超以来的最差开局。自1878年成立，曼联驰骋顶级联赛和杯赛，是英超最成功的俱乐部之一...",
-      "paragraphs": [
-        "本文来自微信公众号： 秦朔朋友圈 ，作者：屠波 从辉煌三冠，到挣扎保级，如果将曼联当作企业案例来拆解，不仅能读懂一家俱乐部的兴衰，也能从中看到中国民企面临的相似困境。 没人能想到，更换新帅的红魔曼联，居然惨遇三连败！ 2026年12月3日，曼联在客场1：2败给纽卡斯尔，连续11轮不胜。此役之后，红魔联赛仅积8分，排名倒数第二，深陷保级区。 这是曼联参加英超以来的最差开局。自1878年成立，曼联驰骋顶级联赛和杯赛，是英超最成功的俱乐部之一..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae934215f89fd32a1f0a64bbb",
-        "original": "https://www.huxiu.com/article/4911350.html?f=rss"
-      },
-      "publishedAt": "2026-12-06T16:14:51.000Z",
-      "discoveredAt": "2026-12-06T19:09:37.577Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "商业模式"
-      ],
-      "score": 9.7,
-      "selected": true,
-      "reason": "深度拆解海内外暴利行业、新消费红利、大厂搞钱逻辑与真实商业内幕。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae934215f89fd32a1f0a64bbb"
-      }
-    },
-    {
-      "id": "a16dadb3116bf989ea942ac50",
-      "title": "【独立创造】CFDeck：Cloudflare 管理控制台",
+      "id": "a5c0283517e500adca2d81ad9",
+      "title": "【独立创造】IDE 太重了，我只想看个 diff",
       "originalTitle": null,
-      "summary": "[开源] CFDeck：桌面端 & Android Cloudflare 管理控制台 CFDeck 是一款在本机运行的 Cloudflare 管理工具。连接账户后，可以管理域名和 DNS 记录，查看 Tunnel 状态和 Workers 部署。R2、Tailscale 和 Resend 可以按需接入，用于上传文件、查询内网设备和发送测试邮件。 管域名和邮件 在「域名」里可以更新 A 记录的 IP 地址，或添加 TXT 记录完成域名验证。",
-      "content": "CFDeck 是一款在本机运行的 Cloudflare 管理工具。连接账户后，可以管理域名和 DNS 记录，查看 Tunnel 状态和 Workers 部署。R2、Tailscale 和 Resend 可以按需接入，用于上传文件、查询内网设备和发送测试邮件。\n\n在「域名」里可以更新 A 记录的 IP 地址，或添加 TXT 记录完成域名验证。列表显示 TTL 和 Cloudflare 代理状态，也可直接切换代理。通过 Cloudflare Registrar 注册的域名可以查看到期日。\n\n域名启用 Cloudflare Email Routing 后，可以按用途生成转发别名，例如用 shop 作为前缀生成一个带随机后缀的地址。接入 Resend 后也可以发送测试邮件。CFDeck 会显示 Resend 是否接收了请求，是否送达以收件箱为准。\n\n在桌面端，把截图粘贴或拖进 R2 页面，确认存储桶和目录后上传。配置了可访问的图床域名后，应用会在上传成功时尝试把 Markdown 图片链接复制到剪贴板，回编辑器就能粘贴。要分享直链，可以点「复制链接」。\n\n在 Android 上，从相册或文件管理器的分享菜单把文件交给 CFDeck，再到「工具」确认上传位置。上传文件不会把私有桶变成公开桶；手动填写的域名只用于生成链接。\n\n在「网络」里按名字找到 Tailscale 或 Headscale 上的设备，复制内网 IP，就能拿去连 SSH 或远程桌面。列表里的「在线」表示设备已连到组网控制服务，两端之间是否连得通还要实际确认。这里也能查看出口路由的审批状态；本机走哪个出口，仍在原来的 VPN 客户端里选。通过 Cloudflare Tunnel 或 Pangolin 发布的服务也能查状态。\n\n「边缘与 AI」能查看 Workers 和 Pages 的部署，以及 AI Gateway 的请求数、缓存命中率和 Token 用量。Workers AI 调试台可以用 BGE 把文本转成向量，也可以用 Whisper 转写 WAV 文件。剩余免费额度是估算值，实际用量以 Cloudflare 控制台为准。\n\nCFDeck 支持 Apple Silicon Mac、Windows 11 x64 和 Android arm64-v8a。首次打开，填入 Cloudflare 账户 ID 和 API Token。连接成功后就能看到自己的域名和解析记录。要添加、编辑或删除记录，在 Cloudflare 给 Token 加上 DNS 写权限，并在 CFDeck 允许修改。\n\nToken 加密保存在本机，不用注册 CFDeck 账号，也不用另外设置口令。R2、Tailscale 等服务需要时再到设置里添加。\n\n应用默认用简体中文，可在「设置 → 界面语言」切到 English。桌面端按 ⌘K 或 Ctrl+K 可查找域名和页面，Mac 上按 ⌘, 可打开设置。",
+      "summary": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。 简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。 我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
+      "content": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。\n\n简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。\n\n我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。\n\n这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。\n\n还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。\n\n这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953\n\n产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/",
       "paragraphs": [
-        "CFDeck 是一款在本机运行的 Cloudflare 管理工具。连接账户后，可以管理域名和 DNS 记录，查看 Tunnel 状态和 Workers 部署。R2、Tailscale 和 Resend 可以按需接入，用于上传文件、查询内网设备和发送测试邮件。",
-        "在「域名」里可以更新 A 记录的 IP 地址，或添加 TXT 记录完成域名验证。列表显示 TTL 和 Cloudflare 代理状态，也可直接切换代理。通过 Cloudflare Registrar 注册的域名可以查看到期日。",
-        "域名启用 Cloudflare Email Routing 后，可以按用途生成转发别名，例如用 shop 作为前缀生成一个带随机后缀的地址。接入 Resend 后也可以发送测试邮件。CFDeck 会显示 Resend 是否接收了请求，是否送达以收件箱为准。",
-        "在桌面端，把截图粘贴或拖进 R2 页面，确认存储桶和目录后上传。配置了可访问的图床域名后，应用会在上传成功时尝试把 Markdown 图片链接复制到剪贴板，回编辑器就能粘贴。要分享直链，可以点「复制链接」。",
-        "在 Android 上，从相册或文件管理器的分享菜单把文件交给 CFDeck，再到「工具」确认上传位置。上传文件不会把私有桶变成公开桶；手动填写的域名只用于生成链接。",
-        "在「网络」里按名字找到 Tailscale 或 Headscale 上的设备，复制内网 IP，就能拿去连 SSH 或远程桌面。列表里的「在线」表示设备已连到组网控制服务，两端之间是否连得通还要实际确认。这里也能查看出口路由的审批状态；本机走哪个出口，仍在原来的 VPN 客户端里选。通过 Cloudflare Tunnel 或 Pangolin 发布的服务也能查状态。",
-        "「边缘与 AI」能查看 Workers 和 Pages 的部署，以及 AI Gateway 的请求数、缓存命中率和 Token 用量。Workers AI 调试台可以用 BGE 把文本转成向量，也可以用 Whisper 转写 WAV 文件。剩余免费额度是估算值，实际用量以 Cloudflare 控制台为准。",
-        "CFDeck 支持 Apple Silicon Mac、Windows 11 x64 和 Android arm64-v8a。首次打开，填入 Cloudflare 账户 ID 和 API Token。连接成功后就能看到自己的域名和解析记录。要添加、编辑或删除记录，在 Cloudflare 给 Token 加上 DNS 写权限，并在 CFDeck 允许修改。",
-        "Token 加密保存在本机，不用注册 CFDeck 账号，也不用另外设置口令。R2、Tailscale 等服务需要时再到设置里添加。",
-        "应用默认用简体中文，可在「设置 → 界面语言」切到 English。桌面端按 ⌘K 或 Ctrl+K 可查找域名和页面，Mac 上按 ⌘, 可打开设置。"
+        "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。",
+        "简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。",
+        "我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
+        "这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。",
+        "还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。",
+        "这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953",
+        "产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a16dadb3116bf989ea942ac50",
-        "original": "https://www.v2ex.com/t/1262588#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c0283517e500adca2d81ad9",
+        "original": "https://www.v2ex.com/t/1262820#reply6"
       },
-      "publishedAt": "2026-12-06T16:11:50.000Z",
-      "discoveredAt": "2026-12-06T16:43:59.534Z",
+      "publishedAt": "2026-12-07T08:45:26.000Z",
+      "discoveredAt": "2026-12-07T11:14:02.894Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "开源工程价值：「IDE 太重了，我只想看个 diff」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c0283517e500adca2d81ad9"
+      }
+    },
+    {
+      "id": "adf94017f8b37f01aa788933c",
+      "title": "【独立创造】IDE 太重了，我只想看个 diff",
+      "originalTitle": null,
+      "summary": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。 简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。 我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
+      "content": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。\n\n简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。\n\n我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。\n\n这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。\n\n还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。\n\n这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953\n\n产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/",
+      "paragraphs": [
+        "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。",
+        "简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。",
+        "我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
+        "这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。",
+        "还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。",
+        "这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953",
+        "产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf94017f8b37f01aa788933c",
+        "original": "https://www.v2ex.com/t/1262820#reply0"
+      },
+      "publishedAt": "2026-12-07T08:45:26.000Z",
+      "discoveredAt": "2026-12-07T08:59:06.655Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "开源工程价值：「IDE 太重了，我只想看个 diff」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf94017f8b37f01aa788933c"
+      }
+    },
+    {
+      "id": "a206188ced4cea50c1e0eebec",
+      "title": "【独立创造】IDE 太重了，我只想看个 diff",
+      "originalTitle": null,
+      "summary": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。 简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。 我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
+      "content": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。\n\n简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。\n\n我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。\n\n这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。\n\n还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。\n\n这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953\n\n产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/",
+      "paragraphs": [
+        "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。",
+        "简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。",
+        "我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
+        "这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。",
+        "还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。",
+        "这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953",
+        "产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a206188ced4cea50c1e0eebec",
+        "original": "https://www.v2ex.com/t/1262820#reply3"
+      },
+      "publishedAt": "2026-12-07T08:45:26.000Z",
+      "discoveredAt": "2026-12-07T10:59:01.605Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "开源工程价值：「IDE 太重了，我只想看个 diff」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a206188ced4cea50c1e0eebec"
+      }
+    },
+    {
+      "id": "a3bed6b3322a92100dc04284b",
+      "title": "【独立创造】烧了百亿 token, 一行代码没写，我开源了一个前端监控平台 OpenRUM",
+      "originalTitle": null,
+      "summary": "定位 免费, mit 协议，个人开发者到大型企业级项目都可以用， 目前还是早期 alpha，没经过实测，生产环境不能保证稳定性。 官网 · GitHub 有什么功能 JS 报错 按 Issue 聚合，上传 Source Map 后可以定位到原始文件和代码行。 用户会话 把报错前后的页面访问、API 请求和浏览器日志串起来。 性能监控 能看真实用户的 Web Vitals、接口耗时和失败率。 行为分析 支持自定义事件、转化漏斗和用户路径。",
+      "content": "免费, mit 协议，个人开发者到大型企业级项目都可以用， 目前还是早期 alpha，没经过实测，生产环境不能保证稳定性。\n\nJS 报错按 Issue 聚合，上传 Source Map 后可以定位到原始文件和代码行。\n\n用户会话把报错前后的页面访问、API 请求和浏览器日志串起来。\n\n性能监控能看真实用户的 Web Vitals、接口耗时和失败率。\n\n只在单机 Apple M4 Pro 开 docker 测试 8C16G 的机器，轻松处理千万级 pv",
+      "paragraphs": [
+        "免费, mit 协议，个人开发者到大型企业级项目都可以用， 目前还是早期 alpha，没经过实测，生产环境不能保证稳定性。",
+        "JS 报错按 Issue 聚合，上传 Source Map 后可以定位到原始文件和代码行。",
+        "用户会话把报错前后的页面访问、API 请求和浏览器日志串起来。",
+        "性能监控能看真实用户的 Web Vitals、接口耗时和失败率。",
+        "只在单机 Apple M4 Pro 开 docker 测试 8C16G 的机器，轻松处理千万级 pv"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3bed6b3322a92100dc04284b",
+        "original": "https://www.v2ex.com/t/1262812#reply0"
+      },
+      "publishedAt": "2026-12-07T08:29:49.000Z",
+      "discoveredAt": "2026-12-07T08:59:07.437Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
         "开源生态",
+        "MCP/工具调用",
+        "模型发布",
+        "论文/研究",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "开源工程价值：「烧了百亿 token, 一行代码没写，我开源…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3bed6b3322a92100dc04284b"
+      }
+    },
+    {
+      "id": "a0b4a478cbac760856d3ca520",
+      "title": "【PH首发】半人马视频",
+      "originalTitle": "Centaur Video",
+      "summary": "借助人工智能工具创建更多真人视频。（来源：Product Hunt·全球首发搞钱工具）",
+      "content": "借助人工智能工具创建更多真人视频。",
+      "paragraphs": [
+        "借助人工智能工具创建更多真人视频。"
+      ],
+      "originalContent": "Create more human videos with help of an AI harness.",
+      "source": {
+        "name": "Product Hunt·搞钱神器"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0b4a478cbac760856d3ca520",
+        "original": "https://www.producthunt.com/products/centaur-video"
+      },
+      "publishedAt": "2026-12-07T07:55:28.000Z",
+      "discoveredAt": "2026-12-07T10:59:00.650Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "Agent",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「半人马视频」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0b4a478cbac760856d3ca520"
+      }
+    },
+    {
+      "id": "a043b78b279eee21d79977a75",
+      "title": "【独立创造】面向 AI 协作的原生自举语言 Qi：390 行 Python 种子直出 <1MB 双端编译器，0 GCC/LLVM/libc",
+      "originalTitle": null,
+      "summary": "这段时间一直在折腾一门实验性的原生编程语言 Qi（契） ，今天刚把 v0.2.0 打包和官网弄利索，发出来接受 V 友检阅和拍砖。 给 AI 看的 53 行语言速查卡： https://qi-lang.pages.dev/AI_SPEC.md GitHub 仓库 & Release（334 KB 独立包）： https://github.com/picasso250/qi-lang 为什么再造一门语言？ 都 2026 年了，写代码都是「人定方向 + AI 写代码、跑校验、修报…",
+      "content": "这段时间一直在折腾一门实验性的原生编程语言 Qi（契），今天刚把 v0.2.0 打包和官网弄利索，发出来接受 V 友检阅和拍砖。\n\n给 AI 看的 53 行语言速查卡：https://qi-lang.pages.dev/AI_SPEC.md\n\nGitHub 仓库 & Release（334 KB 独立包）：https://github.com/picasso250/qi-lang\n\n都 2026 年了，写代码都是「人定方向 + AI 写代码、跑校验、修报错」。但现有语言大多是为人类的手指设计的——要么隐式魔法多（C++)、要么空指针暗雷多(C)、要么大项目编译太慢拖垮 Agent 循环(Rust)。\n\nQi 想做一个克制的实验：如果一门编译型原生语言从第一天起就把「降低 AI（和人）的猜测成本」放在第一位，它会是什么样？\n\n极简且正交的语言核心（20 个关键字、无 null） 只有 fun / type / enum / extern / asm / test / import / pub / let / ret / err / if / else / for / match / break / continue / defer / true / false。 没有继承、方法重载、宏展开、隐式类型窄化、异常抛出；所有普通类型 100% 非空，缺失必须走 option[T] 和穷尽 match。 **开放返回契约 !T + ?**：不同库的错误不用强行合并进一个封闭大枚举，? 保留原始错误类型与惰性 e.message()；!T 不能被静默丢弃或随手 let 吞掉；支持 read(p)? { fs.Error.NotFound =&gt; \"{}\" } 做局部兜底。 **显式零拷贝 view[T]**：view(xs) / view(s) 显式创建只读窗口，且跟随底层 list 扩容不悬空；统一了整个标准库的只读字节参数。 尾部 import 友好：AI 流式输出代码时可以先写完主体逻辑、最后在文件尾追加 import，qi check 直接通过，qi fmt 再无损整理回文件顶部。\n\n极简且正交的语言核心（20 个关键字、无 null）\n\n只有 fun / type / enum / extern / asm / test / import / pub / let / ret / err / if / else / for / match / break / continue / defer / true / false。\n\n没有继承、方法重载、宏展开、隐式类型窄化、异常抛出；所有普通类型 100% 非空，缺失必须走 option[T] 和穷尽 match。\n\n**开放返回契约 !T + ?**：不同库的错误不用强行合并进一个封闭大枚举，? 保留原始错误类型与惰性 e.message()；!T 不能被静默丢弃或随手 let 吞掉；支持 read(p)? { fs.Error.NotFound =&gt; \"{}\" } 做局部兜底。",
+      "paragraphs": [
+        "这段时间一直在折腾一门实验性的原生编程语言 Qi（契），今天刚把 v0.2.0 打包和官网弄利索，发出来接受 V 友检阅和拍砖。",
+        "给 AI 看的 53 行语言速查卡：https://qi-lang.pages.dev/AI_SPEC.md",
+        "GitHub 仓库 & Release（334 KB 独立包）：https://github.com/picasso250/qi-lang",
+        "都 2026 年了，写代码都是「人定方向 + AI 写代码、跑校验、修报错」。但现有语言大多是为人类的手指设计的——要么隐式魔法多（C++)、要么空指针暗雷多(C)、要么大项目编译太慢拖垮 Agent 循环(Rust)。",
+        "Qi 想做一个克制的实验：如果一门编译型原生语言从第一天起就把「降低 AI（和人）的猜测成本」放在第一位，它会是什么样？",
+        "极简且正交的语言核心（20 个关键字、无 null） 只有 fun / type / enum / extern / asm / test / import / pub / let / ret / err / if / else / for / match / break / continue / defer / true / false。 没有继承、方法重载、宏展开、隐式类型窄化、异常抛出；所有普通类型 100% 非空，缺失必须走 option[T] 和穷尽 match。 **开放返回契约 !T + ?**：不同库的错误不用强行合并进一个封闭大枚举，? 保留原始错误类型与惰性 e.message()；!T 不能被静默丢弃或随手 let 吞掉；支持 read(p)? { fs.Error.NotFound =&gt; \"{}\" } 做局部兜底。 **显式零拷贝 view[T]**：view(xs) / view(s) 显式创建只读窗口，且跟随底层 list 扩容不悬空；统一了整个标准库的只读字节参数。 尾部 import 友好：AI 流式输出代码时可以先写完主体逻辑、最后在文件尾追加 import，qi check 直接通过，qi fmt 再无损整理回文件顶部。",
+        "极简且正交的语言核心（20 个关键字、无 null）",
+        "只有 fun / type / enum / extern / asm / test / import / pub / let / ret / err / if / else / for / match / break / continue / defer / true / false。",
+        "没有继承、方法重载、宏展开、隐式类型窄化、异常抛出；所有普通类型 100% 非空，缺失必须走 option[T] 和穷尽 match。",
+        "**开放返回契约 !T + ?**：不同库的错误不用强行合并进一个封闭大枚举，? 保留原始错误类型与惰性 e.message()；!T 不能被静默丢弃或随手 let 吞掉；支持 read(p)? { fs.Error.NotFound =&gt; \"{}\" } 做局部兜底。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a043b78b279eee21d79977a75",
+        "original": "https://www.v2ex.com/t/1262800#reply0"
+      },
+      "publishedAt": "2026-12-07T07:38:58.000Z",
+      "discoveredAt": "2026-12-07T07:59:04.259Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "开源工程价值：「面向 AI 协作的原生自举语言 Qi：390…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a043b78b279eee21d79977a75"
+      }
+    },
+    {
+      "id": "a4df012d50999d691c76ef542",
+      "title": "【独立创造】GitStride: 开源的 Github Projects 原生 iOS/macOS 客户端，并增强 project item 随 pr 自动切换状态的能力",
+      "originalTitle": null,
+      "summary": "GitStride（迹程） 是一款开源（MIT）的原生 GitHub Projects 客户端，基于 Swift 6 与 Apple 原生框架开发，支持 macOS 14+ 和 iOS。 之前一直用 Linear 管理个人项目，触及免费版配额上限后迁回了 GitHub Projects，但网页端操作偏重、多仓库待办分散，且自带的 PR 自动化比较简陋。",
+      "content": "GitStride（迹程） 是一款开源（MIT）的原生 GitHub Projects 客户端，基于 Swift 6 与 Apple 原生框架开发，支持 macOS 14+ 和 iOS。\n\n之前一直用 Linear 管理个人项目，触及免费版配额上限后迁回了 GitHub Projects，但网页端操作偏重、多仓库待办分散，且自带的 PR 自动化比较简陋。于是基于开源项目 GitBoard 重构并扩展了这款客户端，数据完全以 GitHub Projects 为准：\n\n常驻菜单栏 + 三种原生视图：菜单栏可随时速查和快速创建 Issue；主界面支持看板、表格和路线图（支持拖拽调整排期并写回 GitHub）。\n\n常驻菜单栏 + 三种原生视图：菜单栏可随时速查和快速创建 Issue；主界面支持看板、表格和路线图（支持拖拽调整排期并写回 GitHub）。\n\n退出客户端也生效的 PR 自动化：提供可自部署的 Cloudflare Worker 服务，支持根据 Draft / Ready / 全部关联 PR 合并等状态自动流转 Issue。\n\n退出客户端也生效的 PR 自动化：提供可自部署的 Cloudflare Worker 服务，支持根据 Draft / Ready / 全部关联 PR 合并等状态自动流转 Issue。\n\n跨仓库「我的工作」：聚合所有分配给自己的 Issue、发起的 PR 和待 Review 的 PR，与「关注项目」分开管理。\n\n跨仓库「我的工作」：聚合所有分配给自己的 Issue、发起的 PR 和待 Review 的 PR，与「关注项目」分开管理。\n\n本地快照 + 全键盘流：借鉴 local-first 思路缓存项目快照，操作即时响应，支持 ⌘K 命令面板与单键快捷键。\n\n本地快照 + 全键盘流：借鉴 local-first 思路缓存项目快照，操作即时响应，支持 ⌘K 命令面板与单键快捷键。",
+      "paragraphs": [
+        "GitStride（迹程） 是一款开源（MIT）的原生 GitHub Projects 客户端，基于 Swift 6 与 Apple 原生框架开发，支持 macOS 14+ 和 iOS。",
+        "之前一直用 Linear 管理个人项目，触及免费版配额上限后迁回了 GitHub Projects，但网页端操作偏重、多仓库待办分散，且自带的 PR 自动化比较简陋。于是基于开源项目 GitBoard 重构并扩展了这款客户端，数据完全以 GitHub Projects 为准：",
+        "常驻菜单栏 + 三种原生视图：菜单栏可随时速查和快速创建 Issue；主界面支持看板、表格和路线图（支持拖拽调整排期并写回 GitHub）。",
+        "常驻菜单栏 + 三种原生视图：菜单栏可随时速查和快速创建 Issue；主界面支持看板、表格和路线图（支持拖拽调整排期并写回 GitHub）。",
+        "退出客户端也生效的 PR 自动化：提供可自部署的 Cloudflare Worker 服务，支持根据 Draft / Ready / 全部关联 PR 合并等状态自动流转 Issue。",
+        "退出客户端也生效的 PR 自动化：提供可自部署的 Cloudflare Worker 服务，支持根据 Draft / Ready / 全部关联 PR 合并等状态自动流转 Issue。",
+        "跨仓库「我的工作」：聚合所有分配给自己的 Issue、发起的 PR 和待 Review 的 PR，与「关注项目」分开管理。",
+        "跨仓库「我的工作」：聚合所有分配给自己的 Issue、发起的 PR 和待 Review 的 PR，与「关注项目」分开管理。",
+        "本地快照 + 全键盘流：借鉴 local-first 思路缓存项目快照，操作即时响应，支持 ⌘K 命令面板与单键快捷键。",
+        "本地快照 + 全键盘流：借鉴 local-first 思路缓存项目快照，操作即时响应，支持 ⌘K 命令面板与单键快捷键。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4df012d50999d691c76ef542",
+        "original": "https://www.v2ex.com/t/1262798#reply0"
+      },
+      "publishedAt": "2026-12-07T07:37:25.000Z",
+      "discoveredAt": "2026-12-07T07:59:05.039Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "论文/研究",
         "产品更新"
       ],
       "score": 95,
       "selected": true,
-      "reason": "开源工程价值：「CFDeck：Cloudflare 管理控制…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "开源工程价值：「GitStride: 开源的 Github …」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a16dadb3116bf989ea942ac50"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4df012d50999d691c76ef542"
       }
     },
     {
-      "id": "a44c3e92f928f0cac1609a8c8",
-      "title": "【虎嗅商业】孤独之城：纽约华人厨师之死",
+      "id": "a77fca25bf01fb99b65808302",
+      "title": "【独立创造】Dudu: 基于 DSH 的多智能体(cc/codex/agy/pi/grok...)高效协作助手，原生 APP 支持",
       "originalTitle": null,
-      "summary": "本文来自微信公众号： 不成熟研究 ，作者：罗雨翔 在中国的高铁上， 我是一名生活在纽约的城市规划师。第一次听说一位华人厨师在地铁站遭袭身亡，是在公司的年度聚餐上。 一位从小在纽约长大的年轻华人同事，提起他所住社区附近的地铁站最近发生的一起恶性事件。餐桌上一时没人知道该怎么接话。",
-      "content": "我是一名生活在纽约的城市规划师。第一次听说一位华人厨师在地铁站遭袭身亡，是在公司的年度聚餐上。\n\n一位从小在纽约长大的年轻华人同事，提起他所住社区附近的地铁站最近发生的一起恶性事件。餐桌上一时没人知道该怎么接话。当时主流媒体对这起事件的报道并不多，我后来专门搜索，才了解了事情经过：\n\n感恩节前夜，42岁的华裔移民梁杰财（Liang Jie Cai）结束了11个小时的厨房工作，乘地铁回家途中遭到几名青少年挑衅和袭击。\n\n警方先后逮捕了三名未成年人：一名12岁男孩、一名17岁男孩，以及一名当时被报道为15岁或16岁的女孩。\n\n根据警方说法和公开报道，梁杰财倒地、失去意识后，仍遭到踢打；一名12岁男孩跳起来踩踏他的头颈部，造成严重伤害。梁杰财后来瘫痪，九天后不治身亡。\n\n梁杰财去世后，纽约举行了大规模游行。他的家人、市民和政府官员从布鲁克林大桥走到市政厅。\n\n第一，纽约市首任华裔女副市长Julie Su（苏维思）发布了悼念贴文。她在结尾用中文祝受害者“平安幸福”。留言区有人指出，受害者已经不再“平安”，他的家人也不可能因此“幸福”。这种或许源于移民二代不熟悉中文语境、进而造成用词不当的情况，尤其是发生在华裔官员身上，又何尝不是华人移民群体失语的一种体现？\n\n第二，检方表示，目前还没有足够证据认定这起袭击是出于针对亚裔的种族偏见（hate crime）。然而身为华人，我们自己知道，在美国遭遇的歧视和危险其实有着多种形式。有时，施暴者不必明说“你是中国人”；但这种暴力显然并不会针对其他族群。Tiff Huang写道，华人和亚裔在西方社会常被视为弱小（weak）——无论你是社会底层的新移民，还是金字塔顶端的CEO。“黄色的脸”会让施暴者把平时不会施加给其他群体的威胁、不信任、挑衅和伤害，都加诸于你。\n\n由于三名被捕者为黑人和拉丁裔，一些进步主义人士呼吁不要让事件演变成族群对立，并指出涉案者所属的少数族裔本身也承受着种族主义。\n\n这些说法又引发了更多争议，包括来自保守派媒体和意见领袖（如马斯克）的谴责。",
+      "summary": "快速开始 桌面端: 在 DSH「添加插件」里输入 dsh-dudu 安装，手机连接: 嘟嘟/右上角设置/手机控制 IOS: App Store 搜索 Dudu-多智能体协作助手 安装，也可以通过 TestFlight 安装最新版 安卓: https://github.com/weiwenhao/dudu/releases https://github.com/weiwenhao/dudu 基于 MIT 开源，如果有用的话帮我点点 Star，谢谢～ 快速预览 DSH 插件 ds…",
+      "content": "桌面端: 在 DSH「添加插件」里输入 dsh-dudu 安装，手机连接: 嘟嘟/右上角设置/手机控制\n\nIOS: App Store 搜索 Dudu-多智能体协作助手 安装，也可以通过 TestFlight 安装最新版\n\n安卓: https://github.com/weiwenhao/dudu/releases\n\nhttps://github.com/weiwenhao/dudu 基于 MIT 开源，如果有用的话帮我点点 Star，谢谢～\n\nDSH 插件 dsh-dudu: 这是我真实的日常工作台\n\n原生 App 支持，像飞书一样管理智能体会话，包含收件箱收集所有的相关信息，也有定时任务设计，我 90% 的工作都是在手机上完成。\n\nDSH 原生扩展至多智能体支持，可以在 DSH 中管理其他 Agent\n\n我觉得最大的优势就是以 DSH 为底座，基础设施和插件非常完善，我只是做了一个简单的适配而已，当然也是解决了一些痛点:\n\n支持 Claude、Codex、Antigravity、Pi、Grok、Kimi、OpenCode、CodeBuddy、Devin、Factory、Qwen、Qoder TUI Agent，可以随时在 TUI resume 会话\n\n支持 Claude、Codex、Antigravity、Pi、Grok、Kimi、OpenCode、CodeBuddy、Devin、Factory、Qwen、Qoder TUI Agent，可以随时在 TUI resume 会话",
       "paragraphs": [
-        "我是一名生活在纽约的城市规划师。第一次听说一位华人厨师在地铁站遭袭身亡，是在公司的年度聚餐上。",
-        "一位从小在纽约长大的年轻华人同事，提起他所住社区附近的地铁站最近发生的一起恶性事件。餐桌上一时没人知道该怎么接话。当时主流媒体对这起事件的报道并不多，我后来专门搜索，才了解了事情经过：",
-        "感恩节前夜，42岁的华裔移民梁杰财（Liang Jie Cai）结束了11个小时的厨房工作，乘地铁回家途中遭到几名青少年挑衅和袭击。",
-        "警方先后逮捕了三名未成年人：一名12岁男孩、一名17岁男孩，以及一名当时被报道为15岁或16岁的女孩。",
-        "根据警方说法和公开报道，梁杰财倒地、失去意识后，仍遭到踢打；一名12岁男孩跳起来踩踏他的头颈部，造成严重伤害。梁杰财后来瘫痪，九天后不治身亡。",
-        "梁杰财去世后，纽约举行了大规模游行。他的家人、市民和政府官员从布鲁克林大桥走到市政厅。",
-        "第一，纽约市首任华裔女副市长Julie Su（苏维思）发布了悼念贴文。她在结尾用中文祝受害者“平安幸福”。留言区有人指出，受害者已经不再“平安”，他的家人也不可能因此“幸福”。这种或许源于移民二代不熟悉中文语境、进而造成用词不当的情况，尤其是发生在华裔官员身上，又何尝不是华人移民群体失语的一种体现？",
-        "第二，检方表示，目前还没有足够证据认定这起袭击是出于针对亚裔的种族偏见（hate crime）。然而身为华人，我们自己知道，在美国遭遇的歧视和危险其实有着多种形式。有时，施暴者不必明说“你是中国人”；但这种暴力显然并不会针对其他族群。Tiff Huang写道，华人和亚裔在西方社会常被视为弱小（weak）——无论你是社会底层的新移民，还是金字塔顶端的CEO。“黄色的脸”会让施暴者把平时不会施加给其他群体的威胁、不信任、挑衅和伤害，都加诸于你。",
-        "由于三名被捕者为黑人和拉丁裔，一些进步主义人士呼吁不要让事件演变成族群对立，并指出涉案者所属的少数族裔本身也承受着种族主义。",
-        "这些说法又引发了更多争议，包括来自保守派媒体和意见领袖（如马斯克）的谴责。"
+        "桌面端: 在 DSH「添加插件」里输入 dsh-dudu 安装，手机连接: 嘟嘟/右上角设置/手机控制",
+        "IOS: App Store 搜索 Dudu-多智能体协作助手 安装，也可以通过 TestFlight 安装最新版",
+        "安卓: https://github.com/weiwenhao/dudu/releases",
+        "https://github.com/weiwenhao/dudu 基于 MIT 开源，如果有用的话帮我点点 Star，谢谢～",
+        "DSH 插件 dsh-dudu: 这是我真实的日常工作台",
+        "原生 App 支持，像飞书一样管理智能体会话，包含收件箱收集所有的相关信息，也有定时任务设计，我 90% 的工作都是在手机上完成。",
+        "DSH 原生扩展至多智能体支持，可以在 DSH 中管理其他 Agent",
+        "我觉得最大的优势就是以 DSH 为底座，基础设施和插件非常完善，我只是做了一个简单的适配而已，当然也是解决了一些痛点:",
+        "支持 Claude、Codex、Antigravity、Pi、Grok、Kimi、OpenCode、CodeBuddy、Devin、Factory、Qwen、Qoder TUI Agent，可以随时在 TUI resume 会话",
+        "支持 Claude、Codex、Antigravity、Pi、Grok、Kimi、OpenCode、CodeBuddy、Devin、Factory、Qwen、Qoder TUI Agent，可以随时在 TUI resume 会话"
       ],
       "originalContent": null,
       "source": {
-        "name": "虎嗅网·商业搞钱深度"
+        "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a44c3e92f928f0cac1609a8c8",
-        "original": "https://www.huxiu.com/article/4911349.html?f=rss"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a77fca25bf01fb99b65808302",
+        "original": "https://www.v2ex.com/t/1262776#reply0"
       },
-      "publishedAt": "2026-12-06T16:11:28.000Z",
-      "discoveredAt": "2026-12-06T16:43:48.420Z",
+      "publishedAt": "2026-12-07T06:50:56.000Z",
+      "discoveredAt": "2026-12-07T06:59:11.108Z",
       "category": "money",
       "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势",
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "开源生态",
+        "MCP/工具调用",
+        "产品更新",
         "论文/研究"
       ],
-      "score": 97,
-      "selected": true,
-      "reason": "虎嗅网精选研判：聚焦「孤独之城：纽约华人厨师之死」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a44c3e92f928f0cac1609a8c8"
-      }
-    },
-    {
-      "id": "a1fb5616d8071aae214a57a2c",
-      "title": "【独立创造】在 X 上增长，别让语言把你挡在门外",
-      "originalTitle": null,
-      "summary": "X 上热闹的空间、活跃的圈子，很多都不说你的语言。一场日语圆桌、一场西语讨论，里面可能正是你想认识的人。你点进去，听不懂，只能退出去。语言成了你和这些人之间的墙。 本文介绍的是我自己的产品 FollowHer。它想帮你在 X 上更快地走进这些房间：听懂正在发生的讨论，用自己的声音被别的语言的听众听见，找到此刻正在互动的人，并在相关帖子下用自己的口吻及时出现。关注、发言、发帖，始终由你自己在 X 里完成。",
-      "content": "X 上热闹的空间、活跃的圈子，很多都不说你的语言。一场日语圆桌、一场西语讨论，里面可能正是你想认识的人。你点进去，听不懂，只能退出去。语言成了你和这些人之间的墙。\n\n本文介绍的是我自己的产品 FollowHer。它想帮你在 X 上更快地走进这些房间：听懂正在发生的讨论，用自己的声音被别的语言的听众听见，找到此刻正在互动的人，并在相关帖子下用自己的口吻及时出现。关注、发言、发帖，始终由你自己在 X 里完成。\n\n打开 followher.app，下面把用得到的功能，按它们怎么帮你在 X 上认识新的人，逐项讲清楚。\n\n文中截图里的空间、人名和对话是官网的演示内容，不是真实用户或真实空间。\n\n增长的第一步，是出现在对的房间里。首页有一份“正在直播”列表，列出此刻正在开的空间，不限语言。每条能看到听众数和主持人，也可以按听众最多、或关注最活跃来排。你最近打开、还在直播的空间，会留在“最近”里，方便回去。\n\n怎么用：打开 FollowHer，在“正在直播”里挑一场，点进去。\n\n晚上想进入一场创业或科技讨论，不必先在 X 里翻时间线。打开列表，日语空间和西语空间会排在一起，挑一场正在开、人正在互动的，再用自己的语言跟下去。\n\n进了房间，先要跟得上谈话，才谈得上认识人。打开“阅读”，空间里每个人说的话会实时出现在屏幕上，附上名字，每个人一种颜色。谁在说话，一眼就能分清。想对照原话，打开“显示原文”，每行译文下面会附上说话人说的原句。读、听、说这三项可以单独开，也可以一起开。阅读可以一直开着，也可以关掉只听。\n\n怎么用：打开 followher.app，粘贴空间链接，或从“正在直播”点进去，打开“阅读”。第一次会用你的 X 账号登录，登录后直接进入刚才那个空间。\n\n一个外语圆桌里三个人轮流讲话，语速又快。文字会告诉你这句话是谁说的，刚错过的那一句也能回头看。你听得懂他们在争论什么，才知道该在什么时候开口，或事后该去认识哪一位。",
-      "paragraphs": [
-        "X 上热闹的空间、活跃的圈子，很多都不说你的语言。一场日语圆桌、一场西语讨论，里面可能正是你想认识的人。你点进去，听不懂，只能退出去。语言成了你和这些人之间的墙。",
-        "本文介绍的是我自己的产品 FollowHer。它想帮你在 X 上更快地走进这些房间：听懂正在发生的讨论，用自己的声音被别的语言的听众听见，找到此刻正在互动的人，并在相关帖子下用自己的口吻及时出现。关注、发言、发帖，始终由你自己在 X 里完成。",
-        "打开 followher.app，下面把用得到的功能，按它们怎么帮你在 X 上认识新的人，逐项讲清楚。",
-        "文中截图里的空间、人名和对话是官网的演示内容，不是真实用户或真实空间。",
-        "增长的第一步，是出现在对的房间里。首页有一份“正在直播”列表，列出此刻正在开的空间，不限语言。每条能看到听众数和主持人，也可以按听众最多、或关注最活跃来排。你最近打开、还在直播的空间，会留在“最近”里，方便回去。",
-        "怎么用：打开 FollowHer，在“正在直播”里挑一场，点进去。",
-        "晚上想进入一场创业或科技讨论，不必先在 X 里翻时间线。打开列表，日语空间和西语空间会排在一起，挑一场正在开、人正在互动的，再用自己的语言跟下去。",
-        "进了房间，先要跟得上谈话，才谈得上认识人。打开“阅读”，空间里每个人说的话会实时出现在屏幕上，附上名字，每个人一种颜色。谁在说话，一眼就能分清。想对照原话，打开“显示原文”，每行译文下面会附上说话人说的原句。读、听、说这三项可以单独开，也可以一起开。阅读可以一直开着，也可以关掉只听。",
-        "怎么用：打开 followher.app，粘贴空间链接，或从“正在直播”点进去，打开“阅读”。第一次会用你的 X 账号登录，登录后直接进入刚才那个空间。",
-        "一个外语圆桌里三个人轮流讲话，语速又快。文字会告诉你这句话是谁说的，刚错过的那一句也能回头看。你听得懂他们在争论什么，才知道该在什么时候开口，或事后该去认识哪一位。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1fb5616d8071aae214a57a2c",
-        "original": "https://www.v2ex.com/t/1262586#reply0"
-      },
-      "publishedAt": "2026-12-06T16:08:57.000Z",
-      "discoveredAt": "2026-12-06T16:13:59.538Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "基本面研判：从「在 X 上增长，别让语言把你挡在门外」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1fb5616d8071aae214a57a2c"
-      }
-    },
-    {
-      "id": "ad47ae735531cb0e87549e61f",
-      "title": "【虎嗅商业】一个足以改变你人生的人性潜规则",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston 直接说答案。 这个潜规则是，人记不住过程，只会记得高光和结尾。 我们在学校里学到的，是累加和平均。每一道题算分，每一次作业算分，最后加总求平均，努力一分，就多一分。这套规则很公平，也让我们误以为，成年后的世界也是这么运转的。 但真实世界的结算方式，其实要残酷得多，也简单得多。 无论是别人评价你，还是你评价一段关系、一份工作、甚至自己的一年，大脑几乎都不会，把每一天的表现加起来取平均。",
-      "content": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston\n\n我们在学校里学到的，是累加和平均。每一道题算分，每一次作业算分，最后加总求平均，努力一分，就多一分。这套规则很公平，也让我们误以为，成年后的世界也是这么运转的。\n\n但真实世界的结算方式，其实要残酷得多，也简单得多。\n\n无论是别人评价你，还是你评价一段关系、一份工作、甚至自己的一年，大脑几乎都不会，把每一天的表现加起来取平均。它只看两个时刻：最强烈的那一刻，和最后的那一刻。\n\n中间那些日复一日、平稳的付出，占比是最大的。但在最终的分数里，它们几乎没有权重。\n\n听起来很反直觉，但这恰恰是心理学里，被反复验证过的一条铁律。很少有人能意识到这条潜规则，但几乎每个人都在按它做决定，包括你自己。\n\n它背后的机制是什么，以及，我们该如何更好地掌控它。\n\n1993年，心理学家丹尼尔·卡尼曼和同事，做了一个有点“折磨人”的实验。\n\n顺便说一句，卡尼曼就是《思考，快与慢》的作者。这本书我读了四遍，也推荐给你。\n\n他们让参与者，把一只手浸在14℃的冷水里，持续一分钟。这个温度，不至于对人造成伤害，但足够让人觉得难受、刺痛。",
-      "paragraphs": [
-        "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston",
-        "我们在学校里学到的，是累加和平均。每一道题算分，每一次作业算分，最后加总求平均，努力一分，就多一分。这套规则很公平，也让我们误以为，成年后的世界也是这么运转的。",
-        "但真实世界的结算方式，其实要残酷得多，也简单得多。",
-        "无论是别人评价你，还是你评价一段关系、一份工作、甚至自己的一年，大脑几乎都不会，把每一天的表现加起来取平均。它只看两个时刻：最强烈的那一刻，和最后的那一刻。",
-        "中间那些日复一日、平稳的付出，占比是最大的。但在最终的分数里，它们几乎没有权重。",
-        "听起来很反直觉，但这恰恰是心理学里，被反复验证过的一条铁律。很少有人能意识到这条潜规则，但几乎每个人都在按它做决定，包括你自己。",
-        "它背后的机制是什么，以及，我们该如何更好地掌控它。",
-        "1993年，心理学家丹尼尔·卡尼曼和同事，做了一个有点“折磨人”的实验。",
-        "顺便说一句，卡尼曼就是《思考，快与慢》的作者。这本书我读了四遍，也推荐给你。",
-        "他们让参与者，把一只手浸在14℃的冷水里，持续一分钟。这个温度，不至于对人造成伤害，但足够让人觉得难受、刺痛。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad47ae735531cb0e87549e61f",
-        "original": "https://www.huxiu.com/article/4911348.html?f=rss"
-      },
-      "publishedAt": "2026-12-06T16:06:53.000Z",
-      "discoveredAt": "2026-12-06T16:13:50.333Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "虎嗅网精选研判：聚焦「一个足以改变你人生的人性潜规则」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad47ae735531cb0e87549e61f"
-      }
-    },
-    {
-      "id": "a20afbb007b4ce2e27ba74bcc",
-      "title": "【独立创造】一个日历小工具。",
-      "originalTitle": null,
-      "summary": "Make the countdown to 2027 more meaningful! 🎉 Create a shared calendar, invite your friends to leave wishes and memories, and unlock a little surprise each day. No sign-up needed. Just share the fun! https://festivalwithfriends.com/",
-      "content": "Make the countdown to 2027 more meaningful! 🎉\n\nCreate a shared calendar, invite your friends to leave wishes and memories, and unlock a little surprise each day.\n\nNo sign-up needed. Just share the fun!\n\nhttps://festivalwithfriends.com/",
-      "paragraphs": [
-        "Make the countdown to 2027 more meaningful! 🎉",
-        "Create a shared calendar, invite your friends to leave wishes and memories, and unlock a little surprise each day.",
-        "No sign-up needed. Just share the fun!",
-        "https://festivalwithfriends.com/"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a20afbb007b4ce2e27ba74bcc",
-        "original": "https://www.v2ex.com/t/1262580#reply0"
-      },
-      "publishedAt": "2026-12-06T15:03:20.000Z",
-      "discoveredAt": "2026-12-06T15:14:17.049Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
       "score": 93,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「一个日历小工具。」的一手事实与行业演进信号。",
+      "reason": "开源工程价值：「Dudu: 基于 DSH 的多智能体(cc/…」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a20afbb007b4ce2e27ba74bcc"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a77fca25bf01fb99b65808302"
       }
     },
     {
-      "id": "a5ca41107b5914ee6609d4bd1",
-      "title": "【独立创造】投海外岗老遇到 HireVue / Arctic Shores 游戏测评，顺手做了个在线模拟刷题站",
+      "id": "ac3f9c96edc0f9062abb2d5cb",
+      "title": "【独立创造】做了个手挑的「好站」目录 Worth a Surf：51 个值得点进去的网站",
       "originalTitle": null,
-      "summary": "最近刚上线了一个小站，专门给准备海外校招、投行、咨询或者科技厂 Game-Based Assessment（游戏化认知测评） 的朋友练手用的： 传送门： https://gameassessmentpractice.com 为什么做这个 帮身边准备海外秋招/转行的朋友看面经时发现，现在不少公司发完简历第一步就是甩个 HireVue、Arctic Shores 或者 pymetrics 的小游戏测评链接。",
-      "content": "最近刚上线了一个小站，专门给准备海外校招、投行、咨询或者科技厂 Game-Based Assessment（游戏化认知测评） 的朋友练手用的：\n\n传送门：https://gameassessmentpractice.com\n\n帮身边准备海外秋招/转行的朋友看面经时发现，现在不少公司发完简历第一步就是甩个 HireVue、Arctic Shores 或者 pymetrics 的小游戏测评链接。\n\n这东西说难不难，但第一次裸考很容易懵——比如限时心算凑数、动态图形旋转、或者测冲动抑制和风险偏好的气球游戏。查了下市面上的备考站，很多要么只是给 PDF 看规则，要么打开就弹窗逼着注册绑卡，体验不太好。干脆自己用 Web 还原了几个最高频的题型，做成打开浏览器就能直接练的模拟器。\n\n8 个可直接在网页里玩的计时模拟器：覆盖 HireVue（Numerosity、Shapedance、Digitspan）、Arctic Shores（Balloon Risk、Direction、Security、Patterns）以及 Cognify 里的 Numbubbles。\n\n贴近机考的操作和统计：支持键盘快捷键（比如心算题直接按 1-6 选数字），每轮跑完会统计准确率、连击和毫秒级中位反应时间（Median RT），方便看自己是手慢还是容易出错。\n\n题型机制整理：顺手把 HireVue 13 题、Arctic Shores 和 pymetrics 12 题的考察维度、时间限制也整理了一遍，还没收到正式邀请前可以先混个眼熟。\n\n刚上线不久，目前还在继续补其他高频游戏。如果站里有正好在投海外岗、或者之前做过这类测评的朋友，欢迎体验后随便挑刺——比如哪款游戏的难度梯度不对、键盘映射别扭，或者你觉得最应该优先补哪个公司的测评游戏，直接回复就行。",
+      "summary": "最近做了一个小站 Worth a Surf（ www.worthasurf.com ）。 定位是首页那句 Find your next rabbit hole。 选站标准来自 /about：一个人在跑，每个站都亲手打开再用；不要爬虫和机器简介，也不把赞助位伪装成精选；要过四关——自有域名且现在能用、不用注册也能看懂用途、不是别人产品的套壳、有趣的，值得推荐给朋友的。 接受免费提交，人工 7 天内看，不接受付费位。",
+      "content": "最近做了一个小站 Worth a Surf（www.worthasurf.com）。 定位是首页那句 Find your next rabbit hole。 选站标准来自 /about：一个人在跑，每个站都亲手打开再用；不要爬虫和机器简介，也不把赞助位伪装成精选；要过四关——自有域名且现在能用、不用注册也能看懂用途、不是别人产品的套壳、有趣的，值得推荐给朋友的。 接受免费提交，人工 7 天内看，不接受付费位。 想听听这类手挑目录你们还会点吗，有没有漏掉或标准太严太松的地方。",
       "paragraphs": [
-        "最近刚上线了一个小站，专门给准备海外校招、投行、咨询或者科技厂 Game-Based Assessment（游戏化认知测评） 的朋友练手用的：",
-        "传送门：https://gameassessmentpractice.com",
-        "帮身边准备海外秋招/转行的朋友看面经时发现，现在不少公司发完简历第一步就是甩个 HireVue、Arctic Shores 或者 pymetrics 的小游戏测评链接。",
-        "这东西说难不难，但第一次裸考很容易懵——比如限时心算凑数、动态图形旋转、或者测冲动抑制和风险偏好的气球游戏。查了下市面上的备考站，很多要么只是给 PDF 看规则，要么打开就弹窗逼着注册绑卡，体验不太好。干脆自己用 Web 还原了几个最高频的题型，做成打开浏览器就能直接练的模拟器。",
-        "8 个可直接在网页里玩的计时模拟器：覆盖 HireVue（Numerosity、Shapedance、Digitspan）、Arctic Shores（Balloon Risk、Direction、Security、Patterns）以及 Cognify 里的 Numbubbles。",
-        "贴近机考的操作和统计：支持键盘快捷键（比如心算题直接按 1-6 选数字），每轮跑完会统计准确率、连击和毫秒级中位反应时间（Median RT），方便看自己是手慢还是容易出错。",
-        "题型机制整理：顺手把 HireVue 13 题、Arctic Shores 和 pymetrics 12 题的考察维度、时间限制也整理了一遍，还没收到正式邀请前可以先混个眼熟。",
-        "刚上线不久，目前还在继续补其他高频游戏。如果站里有正好在投海外岗、或者之前做过这类测评的朋友，欢迎体验后随便挑刺——比如哪款游戏的难度梯度不对、键盘映射别扭，或者你觉得最应该优先补哪个公司的测评游戏，直接回复就行。"
+        "最近做了一个小站 Worth a Surf（www.worthasurf.com）。 定位是首页那句 Find your next rabbit hole。 选站标准来自 /about：一个人在跑，每个站都亲手打开再用；不要爬虫和机器简介，也不把赞助位伪装成精选；要过四关——自有域名且现在能用、不用注册也能看懂用途、不是别人产品的套壳、有趣的，值得推荐给朋友的。 接受免费提交，人工 7 天内看，不接受付费位。 想听听这类手挑目录你们还会点吗，有没有漏掉或标准太严太松的地方。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5ca41107b5914ee6609d4bd1",
-        "original": "https://www.v2ex.com/t/1262577#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac3f9c96edc0f9062abb2d5cb",
+        "original": "https://www.v2ex.com/t/1262765#reply0"
       },
-      "publishedAt": "2026-12-06T14:36:39.000Z",
-      "discoveredAt": "2026-12-06T14:51:22.846Z",
+      "publishedAt": "2026-12-07T06:21:57.000Z",
+      "discoveredAt": "2026-12-07T06:29:07.427Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "模型发布",
         "产品更新"
       ],
       "score": 92,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「投海外岗老遇到 HireVue / Arct…」的一手事实与行业演进信号。",
+      "reason": "V2EX精选研判：聚焦「做了个手挑的「好站」目录 Worth a S…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5ca41107b5914ee6609d4bd1"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac3f9c96edc0f9062abb2d5cb"
       }
     },
     {
-      "id": "a0800500d7c1e473d613a1b6a",
-      "title": "【独立变现】Show HN: Rootbar – macOS Dock 上方的栏，可按项目对窗口进行排序",
-      "originalTitle": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
-      "summary": "终端、编辑器、浏览器选项卡。 Rootbar 将每个文件归档到其所属的项目下，位于 Dock 上方的一个小栏中。（来源：Show HN·独立开发者变现榜）",
-      "content": "终端、编辑器、浏览器选项卡。 Rootbar 将每个文件归档到其所属的项目下，位于 Dock 上方的一个小栏中。\n\n免费3天。没有帐户。使用 ⌥ 空格打开\n\n在手机上阅读此内容？通过电子邮件将链接发送给您自己，然后在 Mac 上打开它。\n\nMac 屏幕上的动画演示：指针推到屏幕底部，Dock 上方会出现一个项目栏。指向一个项目会显示一排窗口和一个大预览，单击一个窗口会将其带到前面。然后，它显示了一个获得封面图片的项目，一个从图片网格添加到项目的窗口，以及隐藏三个项目中的两个项目的会议模式。",
+      "id": "a2b06a2a087cef57202513594",
+      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
+      "originalTitle": null,
+      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
       "paragraphs": [
-        "终端、编辑器、浏览器选项卡。 Rootbar 将每个文件归档到其所属的项目下，位于 Dock 上方的一个小栏中。",
-        "免费3天。没有帐户。使用 ⌥ 空格打开",
-        "在手机上阅读此内容？通过电子邮件将链接发送给您自己，然后在 Mac 上打开它。",
-        "Mac 屏幕上的动画演示：指针推到屏幕底部，Dock 上方会出现一个项目栏。指向一个项目会显示一排窗口和一个大预览，单击一个窗口会将其带到前面。然后，它显示了一个获得封面图片的项目，一个从图片网格添加到项目的窗口，以及隐藏三个项目中的两个项目的会议模式。"
+        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
+        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
+        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
+        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
+        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
+        "Shottr Basic Tier 正版授权（价值 $12）",
+        "PopClip Standard License 正版授权（价值 $12）",
+        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
+        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
       ],
-      "originalContent": "Terminals, editors, browser tabs. Rootbar files each one under the project it belongs to, in a small bar above your Dock.\n\nFree for 3 days. No account. Opens with ⌥ Space\n\nReading this on your phone? Email yourself the link and open it on your Mac.\n\nAn animated demonstration on a Mac screen: the pointer pushes against the bottom of the screen and a bar of projects appears above the Dock. Pointing at a project shows a row of its windows and a large preview, and clicking a window brings it to the front. It then shows a project getting a cover picture, a window being added to a project from a grid of pictures, and conference mode hiding two of the three projects.\n\nVersion 1.0.6. Apple silicon, macOS 26 or later. Signed and notarized by Apple.\n\n⌘ Tab gives you apps, and every app has windows from three different jobs. Rootbar gives you the job first, then only its windows.\n\nA project is a folder. Rootbar works out the rest.\n\nTerminals in it, editor windows on it and browser tabs for it show up under that project by themselves.\n\nPush the pointer against the bottom of the screen, as you do for the Dock, or use the shortcut. Its windows appear with a live preview.\n\nClick it or press Return. It comes to the front, even from another Space, and the bar gets out of your way.",
+      "originalContent": null,
       "source": {
-        "name": "Show HN·独立变现榜"
+        "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0800500d7c1e473d613a1b6a",
-        "original": "https://rootbar.app/"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2b06a2a087cef57202513594",
+        "original": "https://www.v2ex.com/t/1262764#reply16"
       },
-      "publishedAt": "2026-12-06T14:23:59.000Z",
-      "discoveredAt": "2026-12-06T17:14:00.111Z",
+      "publishedAt": "2026-12-07T06:20:20.000Z",
+      "discoveredAt": "2026-12-07T08:29:04.045Z",
       "category": "money",
       "tags": [
         "搞钱变现",
+        "教程/实践",
+        "编码",
+        "评测/基准",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2b06a2a087cef57202513594"
+      }
+    },
+    {
+      "id": "a00d61d9b3c70887fbdd0edb0",
+      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
+      "originalTitle": null,
+      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
+      "paragraphs": [
+        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
+        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
+        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
+        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
+        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
+        "Shottr Basic Tier 正版授权（价值 $12）",
+        "PopClip Standard License 正版授权（价值 $12）",
+        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
+        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a00d61d9b3c70887fbdd0edb0",
+        "original": "https://www.v2ex.com/t/1262764#reply15"
+      },
+      "publishedAt": "2026-12-07T06:20:20.000Z",
+      "discoveredAt": "2026-12-07T07:59:06.217Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "评测/基准",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a00d61d9b3c70887fbdd0edb0"
+      }
+    },
+    {
+      "id": "a86ed5ab31bd562eee598b7c7",
+      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
+      "originalTitle": null,
+      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
+      "paragraphs": [
+        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
+        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
+        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
+        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
+        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
+        "Shottr Basic Tier 正版授权（价值 $12）",
+        "PopClip Standard License 正版授权（价值 $12）",
+        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
+        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a86ed5ab31bd562eee598b7c7",
+        "original": "https://www.v2ex.com/t/1262764#reply10"
+      },
+      "publishedAt": "2026-12-07T06:20:20.000Z",
+      "discoveredAt": "2026-12-07T06:59:12.082Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "评测/基准",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a86ed5ab31bd562eee598b7c7"
+      }
+    },
+    {
+      "id": "a1635735cf7d36d566e3e0785",
+      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
+      "originalTitle": null,
+      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
+      "paragraphs": [
+        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
+        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
+        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
+        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
+        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
+        "Shottr Basic Tier 正版授权（价值 $12）",
+        "PopClip Standard License 正版授权（价值 $12）",
+        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
+        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1635735cf7d36d566e3e0785",
+        "original": "https://www.v2ex.com/t/1262764#reply1"
+      },
+      "publishedAt": "2026-12-07T06:20:20.000Z",
+      "discoveredAt": "2026-12-07T06:29:08.218Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "评测/基准",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1635735cf7d36d566e3e0785"
+      }
+    },
+    {
+      "id": "ae6976c84d79d759249f3acc7",
+      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
+      "originalTitle": null,
+      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
+      "paragraphs": [
+        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
+        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
+        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
+        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
+        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
+        "Shottr Basic Tier 正版授权（价值 $12）",
+        "PopClip Standard License 正版授权（价值 $12）",
+        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
+        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6976c84d79d759249f3acc7",
+        "original": "https://www.v2ex.com/t/1262764#reply20"
+      },
+      "publishedAt": "2026-12-07T06:20:20.000Z",
+      "discoveredAt": "2026-12-07T09:29:12.488Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "评测/基准",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6976c84d79d759249f3acc7"
+      }
+    },
+    {
+      "id": "a3ffa8f0fd03a2234680b6334",
+      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
+      "originalTitle": null,
+      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
+      "paragraphs": [
+        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
+        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
+        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
+        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
+        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
+        "Shottr Basic Tier 正版授权（价值 $12）",
+        "PopClip Standard License 正版授权（价值 $12）",
+        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
+        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3ffa8f0fd03a2234680b6334",
+        "original": "https://www.v2ex.com/t/1262764#reply11"
+      },
+      "publishedAt": "2026-12-07T06:20:20.000Z",
+      "discoveredAt": "2026-12-07T07:29:10.230Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "评测/基准",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3ffa8f0fd03a2234680b6334"
+      }
+    },
+    {
+      "id": "ae8c9b2fa8ea91848ca8defc1",
+      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
+      "originalTitle": null,
+      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
+      "paragraphs": [
+        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
+        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
+        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
+        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
+        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
+        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
+        "Shottr Basic Tier 正版授权（价值 $12）",
+        "PopClip Standard License 正版授权（价值 $12）",
+        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
+        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8c9b2fa8ea91848ca8defc1",
+        "original": "https://www.v2ex.com/t/1262764#reply22"
+      },
+      "publishedAt": "2026-12-07T06:20:20.000Z",
+      "discoveredAt": "2026-12-07T10:29:06.235Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "评测/基准",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8c9b2fa8ea91848ca8defc1"
+      }
+    },
+    {
+      "id": "ae7e21c67222eedca003b1ec6",
+      "title": "【独立创造】写了个同步 AI 编程会话的桌面工具",
+      "originalTitle": null,
+      "summary": "平时在公司和家里两台电脑来回切，Claude Code、Codex、Cursor、Antigravity 这些工具轮着用，一直挺烦一件事：对话记录全锁在各自机器本地。换台电脑上下文就断了，想翻前两天跟 AI 聊过的某个坑还得回另一台机子找。所以就写了个开源桌面工具 Huma，挂后台跑就行。 自动同步，换机原生续聊：后台增量同步会话，拉到另一台电脑后可以直接镜像回本地工具里，比如回家直接 claude --resume 或 codex resume 就能接着聊。",
+      "content": "平时在公司和家里两台电脑来回切，Claude Code、Codex、Cursor、Antigravity 这些工具轮着用，一直挺烦一件事：对话记录全锁在各自机器本地。换台电脑上下文就断了，想翻前两天跟 AI 聊过的某个坑还得回另一台机子找。所以就写了个开源桌面工具 Huma，挂后台跑就行。\n\n自动同步，换机原生续聊：后台增量同步会话，拉到另一台电脑后可以直接镜像回本地工具里，比如回家直接 claude --resume 或 codex resume 就能接着聊。目前支持了 33 款 AI 编程工具，也支持跨工具迁移或导出 HANDOFF.md。 跨工具全文检索：本地用 SQLite FTS5 建了索引，不管之前在哪台机器、哪个工具里聊过，直接搜关键词就能翻出来。 数据全存在你自己那：不走第三方服务器，支持直连 Cloudflare R2（免费额度基本够用）、S3 / MinIO、阿里云 OSS、WebDAV / NAS、Google Drive、本地目录（配 iCloud / Syncthing）和 rclone。上传前会在本地自动脱敏 API Key / Token / 私钥，也可以开客户端端到端加密。\n\nGitHub：https://github.com/langchou/huma\n\n自己已经日常用了一段时间，如果遇到 bug 或者缺你常用的工具，欢迎提 Issue，也欢迎各位 V 友拍砖提建议。",
+      "paragraphs": [
+        "平时在公司和家里两台电脑来回切，Claude Code、Codex、Cursor、Antigravity 这些工具轮着用，一直挺烦一件事：对话记录全锁在各自机器本地。换台电脑上下文就断了，想翻前两天跟 AI 聊过的某个坑还得回另一台机子找。所以就写了个开源桌面工具 Huma，挂后台跑就行。",
+        "自动同步，换机原生续聊：后台增量同步会话，拉到另一台电脑后可以直接镜像回本地工具里，比如回家直接 claude --resume 或 codex resume 就能接着聊。目前支持了 33 款 AI 编程工具，也支持跨工具迁移或导出 HANDOFF.md。 跨工具全文检索：本地用 SQLite FTS5 建了索引，不管之前在哪台机器、哪个工具里聊过，直接搜关键词就能翻出来。 数据全存在你自己那：不走第三方服务器，支持直连 Cloudflare R2（免费额度基本够用）、S3 / MinIO、阿里云 OSS、WebDAV / NAS、Google Drive、本地目录（配 iCloud / Syncthing）和 rclone。上传前会在本地自动脱敏 API Key / Token / 私钥，也可以开客户端端到端加密。",
+        "GitHub：https://github.com/langchou/huma",
+        "自己已经日常用了一段时间，如果遇到 bug 或者缺你常用的工具，欢迎提 Issue，也欢迎各位 V 友拍砖提建议。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae7e21c67222eedca003b1ec6",
+        "original": "https://www.v2ex.com/t/1262759#reply0"
+      },
+      "publishedAt": "2026-12-07T06:03:02.000Z",
+      "discoveredAt": "2026-12-07T06:29:09.012Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "开源生态",
         "产品更新",
-        "编码",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN: Rootbar – mac…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0800500d7c1e473d613a1b6a"
-      }
-    },
-    {
-      "id": "a548c51a76633fa6086878fd5",
-      "title": "【虎嗅商业】编辑部折戟优衣库，时尚圈翻车舆论场",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包 谁说时尚圈没声量了，扑两个大的给你看。 最开始，是时尚龙头杂志VOGUE中国版的总监刘先生带领五名编辑，在上海优衣库全球旗舰店搞了一场“基础款叠穿挑战”，本意是示范平价单品如何穿出时髦感，结果集体扑街，给全体网友贡献了好久的乐子。",
-      "content": "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包\n\n最开始，是时尚龙头杂志VOGUE中国版的总监刘先生带领五名编辑，在上海优衣库全球旗舰店搞了一场“基础款叠穿挑战”，本意是示范平价单品如何穿出时髦感，结果集体扑街，给全体网友贡献了好久的乐子。\n\n淬了毒的评论一条接一条：“像赶飞机行李超重，把能穿的全穿身上了”、“优衣库门口的假人模特都比他们强”、“打破了我对时尚编辑就是会穿的偏见”……\n\n大家还没笑完，第二条热搜横空出世，VOGUE的编辑“辣堡”在网上挂找实习的大学生，说自己在“扶贫”。\n\n这名北京高校的大三学生，因为找不到VOGUE的招聘渠道，写了一封邮件咨询实习机会，说愿意从拿衣服、寄快递、布置场景这类基础工作做起。\n\n“辣堡”把邮件截图发到了网上，配文三个字：“扶贫中”。\n\n如此傲慢的行为引来全网差评，截图还未充分去隐私处理，学生的身份信息近乎暴露。舆论炸了之后，总监刘先生凌晨道歉，涉事编辑停职、离职。（刘先生流年不利啊）\n\n按说时尚圈其实和我们普通人关系不大，我们心里明白，很多所谓时尚的衣着，根本就不是我们普通劳动人民能hold住的，甚至都有点好笑。\n\n结果没想到掌握了时尚话语权的编辑们穿上普通人的衣服还不如普通人精神，而他们面对普通人求职的时候又是那么地不可一世，那普通人少不得要和你们时尚圈聊两句了。\n\n最早领悟到时尚的魅力，还是2006年《穿普拉达的女王》，另一版翻译是《时尚女魔头》，放到这里感觉更贴切了。",
-      "paragraphs": [
-        "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包",
-        "最开始，是时尚龙头杂志VOGUE中国版的总监刘先生带领五名编辑，在上海优衣库全球旗舰店搞了一场“基础款叠穿挑战”，本意是示范平价单品如何穿出时髦感，结果集体扑街，给全体网友贡献了好久的乐子。",
-        "淬了毒的评论一条接一条：“像赶飞机行李超重，把能穿的全穿身上了”、“优衣库门口的假人模特都比他们强”、“打破了我对时尚编辑就是会穿的偏见”……",
-        "大家还没笑完，第二条热搜横空出世，VOGUE的编辑“辣堡”在网上挂找实习的大学生，说自己在“扶贫”。",
-        "这名北京高校的大三学生，因为找不到VOGUE的招聘渠道，写了一封邮件咨询实习机会，说愿意从拿衣服、寄快递、布置场景这类基础工作做起。",
-        "“辣堡”把邮件截图发到了网上，配文三个字：“扶贫中”。",
-        "如此傲慢的行为引来全网差评，截图还未充分去隐私处理，学生的身份信息近乎暴露。舆论炸了之后，总监刘先生凌晨道歉，涉事编辑停职、离职。（刘先生流年不利啊）",
-        "按说时尚圈其实和我们普通人关系不大，我们心里明白，很多所谓时尚的衣着，根本就不是我们普通劳动人民能hold住的，甚至都有点好笑。",
-        "结果没想到掌握了时尚话语权的编辑们穿上普通人的衣服还不如普通人精神，而他们面对普通人求职的时候又是那么地不可一世，那普通人少不得要和你们时尚圈聊两句了。",
-        "最早领悟到时尚的魅力，还是2006年《穿普拉达的女王》，另一版翻译是《时尚女魔头》，放到这里感觉更贴切了。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a548c51a76633fa6086878fd5",
-        "original": "https://www.huxiu.com/article/4911346.html?f=rss"
-      },
-      "publishedAt": "2026-12-06T14:23:18.000Z",
-      "discoveredAt": "2026-12-06T14:51:14.341Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势"
+        "大佬观点"
       ],
       "score": 97,
       "selected": true,
-      "reason": "虎嗅网精选研判：聚焦「编辑部折戟优衣库，时尚圈翻车舆论场」的一手事实与行业演进信号。",
+      "reason": "开源工程价值：「写了个同步 AI 编程会话的桌面工具」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a548c51a76633fa6086878fd5"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae7e21c67222eedca003b1ec6"
       }
     },
     {
-      "id": "a4959d6e3a2fd361f6f9d18c3",
-      "title": "【独立创造】微调了一个检测“中文小说 AI”的模型，试了试与主流系统检测效果差不多",
+      "id": "a815d3408161d0babcc84d42e",
+      "title": "【独立创造】（开源）#原生资源管理器 FileTabs：不重画文件列表，给 Win11 补上顶部书签栏、双栏和会话恢复",
       "originalTitle": null,
-      "summary": "前段时间我自己训了一个专门针对中文小说的文本特征模型，为了搞清楚不同小说检测机制。最后发现与朱雀的检测效果差不多。欢迎试用： 观文 自己试了试，能过朱雀的小说, 同样有 90% 机率检测不出来 😄 由于是小机运行，随时会掉线，请勿见怪。 [示例 1] [示例 2]",
-      "content": "前段时间我自己训了一个专门针对中文小说的文本特征模型，为了搞清楚不同小说检测机制。最后发现与朱雀的检测效果差不多。欢迎试用：观文\n\n自己试了试，能过朱雀的小说, 同样有 90% 机率检测不出来 😄",
+      "summary": "市面上大部分第三方文件管理器（包括 Files App），装完最难受的一点是 自己重画了文件列表 ——右键里的 7-Zip、Git、网盘菜单变慢甚至消失，缩略图和 OneDrive 状态也经常错乱。 但原生这边也不好用：Clover 多年停更闪退，360 文件夹太重，Win11 自带的标签页又 没有顶部书签栏、关窗标签直接清空、也没有双栏 。",
+      "content": "市面上大部分第三方文件管理器（包括 Files App），装完最难受的一点是自己重画了文件列表——右键里的 7-Zip、Git、网盘菜单变慢甚至消失，缩略图和 OneDrive 状态也经常错乱。\n\n但原生这边也不好用：Clover 多年停更闪退，360 文件夹太重，Win11 自带的标签页又没有顶部书签栏、关窗标签直接清空、也没有双栏。\n\n我不是程序员，只是带书签栏的资源管理器用了很多年戒不掉，干脆自己手搓了一个开源版本 FileTabs（v1.6.4，Windows 10/11 x64）。\n\n核心做法反过来：文件列表一行不重画，直接嵌 Windows 原生 Explorer 视图。 右键菜单、缩略图、拖放和云盘状态 100% 走系统原生，外面只补最刚需的四件事：\n\n顶部书签栏：文件和文件夹都能直接拖上去，点一下直达。\n\n不丢标签：固定标签、Ctrl+Shift+T 重开、退出和崩溃自动恢复，支持命名工作区一键切换整组目录。\n\n双栏对照：一键分屏，Ctrl+Shift+C / M 直接把选中项复制或移动到另一栏。\n\n双引擎搜索：装了 Everything 就走全盘秒搜（按文档 / 图片 / 视频 / 音频 / 压缩包 / 程序 / 文件夹筛选）；没装 Everything 自动切回本地目录搜索，Ctrl+Shift+F 实时过滤当前目录。\n\n下载与源码（开源免费，无广告无联网，配置全在本地）：\n\nGitHub：https://github.com/GEEKCX/FileTabs",
       "paragraphs": [
-        "前段时间我自己训了一个专门针对中文小说的文本特征模型，为了搞清楚不同小说检测机制。最后发现与朱雀的检测效果差不多。欢迎试用：观文",
-        "自己试了试，能过朱雀的小说, 同样有 90% 机率检测不出来 😄"
+        "市面上大部分第三方文件管理器（包括 Files App），装完最难受的一点是自己重画了文件列表——右键里的 7-Zip、Git、网盘菜单变慢甚至消失，缩略图和 OneDrive 状态也经常错乱。",
+        "但原生这边也不好用：Clover 多年停更闪退，360 文件夹太重，Win11 自带的标签页又没有顶部书签栏、关窗标签直接清空、也没有双栏。",
+        "我不是程序员，只是带书签栏的资源管理器用了很多年戒不掉，干脆自己手搓了一个开源版本 FileTabs（v1.6.4，Windows 10/11 x64）。",
+        "核心做法反过来：文件列表一行不重画，直接嵌 Windows 原生 Explorer 视图。 右键菜单、缩略图、拖放和云盘状态 100% 走系统原生，外面只补最刚需的四件事：",
+        "顶部书签栏：文件和文件夹都能直接拖上去，点一下直达。",
+        "不丢标签：固定标签、Ctrl+Shift+T 重开、退出和崩溃自动恢复，支持命名工作区一键切换整组目录。",
+        "双栏对照：一键分屏，Ctrl+Shift+C / M 直接把选中项复制或移动到另一栏。",
+        "双引擎搜索：装了 Everything 就走全盘秒搜（按文档 / 图片 / 视频 / 音频 / 压缩包 / 程序 / 文件夹筛选）；没装 Everything 自动切回本地目录搜索，Ctrl+Shift+F 实时过滤当前目录。",
+        "下载与源码（开源免费，无广告无联网，配置全在本地）：",
+        "GitHub：https://github.com/GEEKCX/FileTabs"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4959d6e3a2fd361f6f9d18c3",
-        "original": "https://www.v2ex.com/t/1262572#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a815d3408161d0babcc84d42e",
+        "original": "https://www.v2ex.com/t/1262756#reply0"
       },
-      "publishedAt": "2026-12-06T14:00:03.000Z",
-      "discoveredAt": "2026-12-06T14:21:09.968Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "数据/训练",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「微调了一个检测“中文小说 AI”的模型，试了…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4959d6e3a2fd361f6f9d18c3"
-      }
-    },
-    {
-      "id": "af5d1029d28997cd571286b3f",
-      "title": "【独立创造】分享一个很久之前做的一个 iOS 小项目：性同意协议 App",
-      "originalTitle": null,
-      "summary": "仓库： https://github.com/sushushu/sexual 它解决什么问题 亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。 需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
-      "content": "仓库：https://github.com/sushushu/sexual\n\n亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。\n\n需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。\n\nXcode 16+ / CocoaPods / iOS 15+\n\n导出多页 PDF 或 PNG 长图，走系统分享面板\n\n记录保存在设备本地 UserDefaults，没有账号、没有云同步、没有加密\n\n卸载或清除数据会丢失记录，不建议填写身份证号等真实敏感信息\n\n已在 iOS 27 模拟器完成构建与启动；长文本导出测试可生成多页 PDF 和 PNG\n\niOS 26、真机、以及系统分享后的保存流程尚未完整验证，欢迎提 issue\n\n代码在 GitHubh ,如果觉得有用，star 一下就行。",
-      "paragraphs": [
-        "仓库：https://github.com/sushushu/sexual",
-        "亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。",
-        "需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
-        "Xcode 16+ / CocoaPods / iOS 15+",
-        "导出多页 PDF 或 PNG 长图，走系统分享面板",
-        "记录保存在设备本地 UserDefaults，没有账号、没有云同步、没有加密",
-        "卸载或清除数据会丢失记录，不建议填写身份证号等真实敏感信息",
-        "已在 iOS 27 模拟器完成构建与启动；长文本导出测试可生成多页 PDF 和 PNG",
-        "iOS 26、真机、以及系统分享后的保存流程尚未完整验证，欢迎提 issue",
-        "代码在 GitHubh ,如果觉得有用，star 一下就行。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af5d1029d28997cd571286b3f",
-        "original": "https://www.v2ex.com/t/1262571#reply12"
-      },
-      "publishedAt": "2026-12-06T13:56:23.000Z",
-      "discoveredAt": "2026-12-07T01:14:08.903Z",
+      "publishedAt": "2026-12-07T05:45:39.000Z",
+      "discoveredAt": "2026-12-07T05:58:58.377Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
         "开源生态",
-        "安全/对齐",
         "产品更新"
       ],
       "score": 93,
       "selected": true,
-      "reason": "开源工程价值：「分享一个很久之前做的一个 iOS 小项目：性…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "开源工程价值：「（开源）#原生资源管理器 FileTabs：…」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af5d1029d28997cd571286b3f"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a815d3408161d0babcc84d42e"
       }
     },
     {
-      "id": "a5ddd5e30db0f9650afd9b370",
-      "title": "【独立创造】分享一个很久之前做的一个 iOS 小项目：性同意协议 App",
+      "id": "a237e43d9bd4d7b0344c67b7e",
+      "title": "【独立创造】EdgeEver 破 4K Star 再来交作业：新增 Notion/飞书双向同步、Excalidraw 白板、插件市场与加密灾备",
       "originalTitle": null,
-      "summary": "仓库： https://github.com/sushushu/sexual 它解决什么问题 亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。 需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
-      "content": "仓库：https://github.com/sushushu/sexual\n\n亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。\n\n需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。\n\nXcode 16+ / CocoaPods / iOS 15+\n\n导出多页 PDF 或 PNG 长图，走系统分享面板\n\n记录保存在设备本地 UserDefaults，没有账号、没有云同步、没有加密\n\n卸载或清除数据会丢失记录，不建议填写身份证号等真实敏感信息\n\n已在 iOS 27 模拟器完成构建与启动；长文本导出测试可生成多页 PDF 和 PNG\n\niOS 26、真机、以及系统分享后的保存流程尚未完整验证，欢迎提 issue\n\n代码在 GitHubh ,如果觉得有用，star 一下就行。",
+      "summary": "各位 V 友大家好，隔了一个多月再来交一次作业。 前情提要： 第一次在 V2EX 分享 EdgeEver 时项目刚起步，只有几十个 Star： https://www.v2ex.com/t/1225143 上个月第二次发帖时是 2.3k+ Star / 1.2k+ Fork，刚把全端客户端、Cloudflare/Docker 双底座和 MCP/ACP 跑通： https://www.v2ex.com/t/1250433 这段时间又连续高频迭代了 30 多个正式版本（目前到 v…",
+      "content": "第一次在 V2EX 分享 EdgeEver 时项目刚起步，只有几十个 Star： https://www.v2ex.com/t/1225143\n\n上个月第二次发帖时是 2.3k+ Star / 1.2k+ Fork，刚把全端客户端、Cloudflare/Docker 双底座和 MCP/ACP 跑通： https://www.v2ex.com/t/1250433\n\n这段时间又连续高频迭代了 30 多个正式版本（目前到 v2.45），项目也顺利突破了 4,000+ Star 和 2,100+ Fork。\n\n给没看过前两帖的新朋友一句话介绍：EdgeEver 是一款开源的全端个人知识库 / 笔记应用（经典三栏布局，全平台覆盖 Web / macOS / Windows / Linux / iOS / Android + 浏览器剪藏），可以 0 成本跑在 Cloudflare 免费配额，也可以用 Docker 单行脚本自托管在 VPS / NAS 上，原生打通 MCP / ACP 协议与 AI Agent 协同。\n\nGitHub 仓库： https://github.com/tianma-if/edgeever\n\n在线演示： https://demo.edgeever.org （免登录，每日凌晨自动重置）\n\n今天不重复聊老功能，重点汇报过去这一个多月全新落地的几个大块——其中不少就是直接回应上个帖子里 V 友的顾虑和痛点。\n\n上个帖子里有 V 友提到，早年折腾其他自托管服务时丢过一次数据，之后对自建笔记一直心有余悸，只敢放在商业云笔记里。这个顾虑非常真实，所以这轮把数据安全和权限底座重点补齐了：\n\n桌面端定时自动备份与加密：支持按周期自动生成多快照备份，可选 .edgeever.enc 密码加密归档；\n\nWebDAV 异地自动同步：每次本地备份完成后自动推一份到自己的 NAS 或兼容 WebDAV 的云盘，形成本地 + 服务端 + 异地三保险；",
       "paragraphs": [
-        "仓库：https://github.com/sushushu/sexual",
-        "亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。",
-        "需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
-        "Xcode 16+ / CocoaPods / iOS 15+",
-        "导出多页 PDF 或 PNG 长图，走系统分享面板",
-        "记录保存在设备本地 UserDefaults，没有账号、没有云同步、没有加密",
-        "卸载或清除数据会丢失记录，不建议填写身份证号等真实敏感信息",
-        "已在 iOS 27 模拟器完成构建与启动；长文本导出测试可生成多页 PDF 和 PNG",
-        "iOS 26、真机、以及系统分享后的保存流程尚未完整验证，欢迎提 issue",
-        "代码在 GitHubh ,如果觉得有用，star 一下就行。"
+        "第一次在 V2EX 分享 EdgeEver 时项目刚起步，只有几十个 Star： https://www.v2ex.com/t/1225143",
+        "上个月第二次发帖时是 2.3k+ Star / 1.2k+ Fork，刚把全端客户端、Cloudflare/Docker 双底座和 MCP/ACP 跑通： https://www.v2ex.com/t/1250433",
+        "这段时间又连续高频迭代了 30 多个正式版本（目前到 v2.45），项目也顺利突破了 4,000+ Star 和 2,100+ Fork。",
+        "给没看过前两帖的新朋友一句话介绍：EdgeEver 是一款开源的全端个人知识库 / 笔记应用（经典三栏布局，全平台覆盖 Web / macOS / Windows / Linux / iOS / Android + 浏览器剪藏），可以 0 成本跑在 Cloudflare 免费配额，也可以用 Docker 单行脚本自托管在 VPS / NAS 上，原生打通 MCP / ACP 协议与 AI Agent 协同。",
+        "GitHub 仓库： https://github.com/tianma-if/edgeever",
+        "在线演示： https://demo.edgeever.org （免登录，每日凌晨自动重置）",
+        "今天不重复聊老功能，重点汇报过去这一个多月全新落地的几个大块——其中不少就是直接回应上个帖子里 V 友的顾虑和痛点。",
+        "上个帖子里有 V 友提到，早年折腾其他自托管服务时丢过一次数据，之后对自建笔记一直心有余悸，只敢放在商业云笔记里。这个顾虑非常真实，所以这轮把数据安全和权限底座重点补齐了：",
+        "桌面端定时自动备份与加密：支持按周期自动生成多快照备份，可选 .edgeever.enc 密码加密归档；",
+        "WebDAV 异地自动同步：每次本地备份完成后自动推一份到自己的 NAS 或兼容 WebDAV 的云盘，形成本地 + 服务端 + 异地三保险；"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5ddd5e30db0f9650afd9b370",
-        "original": "https://www.v2ex.com/t/1262571#reply14"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a237e43d9bd4d7b0344c67b7e",
+        "original": "https://www.v2ex.com/t/1262746#reply0"
       },
-      "publishedAt": "2026-12-06T13:56:23.000Z",
-      "discoveredAt": "2026-12-07T01:44:01.203Z",
+      "publishedAt": "2026-12-07T05:33:37.000Z",
+      "discoveredAt": "2026-12-07T05:58:59.156Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "开源生态",
-        "安全/对齐",
+        "部署/工程",
+        "MCP/工具调用",
         "产品更新"
       ],
-      "score": 93,
+      "score": 92,
       "selected": true,
-      "reason": "开源工程价值：「分享一个很久之前做的一个 iOS 小项目：性…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "生产力范式转移：聚焦「EdgeEver 破 4K Star 再来交…」在智能体自主规划与工具链协同上的演进。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5ddd5e30db0f9650afd9b370"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a237e43d9bd4d7b0344c67b7e"
       }
     }
   ]
