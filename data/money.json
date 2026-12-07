@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T19:08:01.571Z",
+  "generatedAt": "2026-12-07T01:47:44.825Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -10,6 +10,376 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "a65ad24bc0116ddf2998cf638",
+      "title": "【独立创造】AbcTab 1.6.0 更新：多屏显示策略、应用黑名单和重做的设置界面，顺便送 10 个激活码",
+      "originalTitle": null,
+      "summary": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。 不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；",
+      "content": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。\n\n不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；再比如后台常驻着一堆几乎不会手动切过去的工具，天天占着切换面板的位置，按首字母过滤的时候还老出来凑热闹。还有之前几个版本只顾着往设置里塞开关，原本顶部的标签栏越挤越乱，自己打开看着都别扭。\n\n另外发版前我自己用着还撞见一个挺难受的小问题：偶尔唤起面板的时候，外框先出来了，里面的应用图标要慢半拍才刷出来。一开始我还怀疑是不是电脑资源吃紧了，翻代码查了一圈才发现是系统图标懒加载加上 MRU 顺序一变就重建卡片视图导致的。索性趁这回一起彻底改掉，把欠了几个版本的细节债一口气清了。\n\n闲话扯太多让大家见笑了，说回这次 1.6.0 的具体更新：\n\n多屏显示策略（设置 → 通用）：多显示器环境下可以选择面板出现的位置——跟随鼠标所在屏幕（默认）、焦点窗口所在屏幕、或者固定在主显示器，切换选项时会实时预览。单次切换会话里会锁定在当前屏幕，不管继续按 Tab、展开窗口还是输入过滤词都不会跳屏。\n\n应用黑名单 / 过滤规则（设置 → 过滤规则）：不想在切换面板里看到的常驻工具或低频应用，可以直接从当前运行中的应用一键添加，或者从访达里选。加入后经典切换和停留过滤模式都会隐藏它，底层依然保留真实 MRU 顺序——哪怕你当前前台正好在被忽略的应用里，唤起面板也会自动落到上一个正常应用上。\n\n重做了设置界面和菜单栏：参考 macOS 系统设置改成了左侧边栏的双栏布局（宽度固定，支持上下拖拽调高度），顶部加了个快捷键速查浮层，侧边栏底部放了运行状态和快捷暂停/退出按钮（点退出前加了个确认弹窗，防误触）；Direct 版也顺手换成了拖拽式的辅助功能权限引导。\n\n图标秒出不延迟：按进程缓存并预光栅化了应用图标，MRU 变化时直接复用已有卡片视图，等布局好了再一次性上屏，彻底解决以前偶尔出现的面板先出、图标慢半拍的问题。另外顺手修了个暗色菜单栏下告警图标变黑的 bug。\n\n简单说下两个版本的区别：官网直装版功能完整（支持接管原生 ⌘-Tab、多窗口及跨 Space 切换、窗口级乒乓锁等），提供 14 天全功能免费试用，正式版 $9.9 一次性买断；Mac App Store 上架的是免费版（1.6.0 刚提交审核，过审后就会推送更新），因为苹果沙箱限制只能用 ⌥-Tab 且不支持多窗口，不过说实话，如果平时只需要首字母直达、多字母过滤、黑名单和多屏显示策略，MAS 免费版日常也挺够用了。\n\n产品官网（直装版下载 / 14 天免费试用）：https://solocraft.app/zh/abctab",
+      "paragraphs": [
+        "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。",
+        "不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；再比如后台常驻着一堆几乎不会手动切过去的工具，天天占着切换面板的位置，按首字母过滤的时候还老出来凑热闹。还有之前几个版本只顾着往设置里塞开关，原本顶部的标签栏越挤越乱，自己打开看着都别扭。",
+        "另外发版前我自己用着还撞见一个挺难受的小问题：偶尔唤起面板的时候，外框先出来了，里面的应用图标要慢半拍才刷出来。一开始我还怀疑是不是电脑资源吃紧了，翻代码查了一圈才发现是系统图标懒加载加上 MRU 顺序一变就重建卡片视图导致的。索性趁这回一起彻底改掉，把欠了几个版本的细节债一口气清了。",
+        "闲话扯太多让大家见笑了，说回这次 1.6.0 的具体更新：",
+        "多屏显示策略（设置 → 通用）：多显示器环境下可以选择面板出现的位置——跟随鼠标所在屏幕（默认）、焦点窗口所在屏幕、或者固定在主显示器，切换选项时会实时预览。单次切换会话里会锁定在当前屏幕，不管继续按 Tab、展开窗口还是输入过滤词都不会跳屏。",
+        "应用黑名单 / 过滤规则（设置 → 过滤规则）：不想在切换面板里看到的常驻工具或低频应用，可以直接从当前运行中的应用一键添加，或者从访达里选。加入后经典切换和停留过滤模式都会隐藏它，底层依然保留真实 MRU 顺序——哪怕你当前前台正好在被忽略的应用里，唤起面板也会自动落到上一个正常应用上。",
+        "重做了设置界面和菜单栏：参考 macOS 系统设置改成了左侧边栏的双栏布局（宽度固定，支持上下拖拽调高度），顶部加了个快捷键速查浮层，侧边栏底部放了运行状态和快捷暂停/退出按钮（点退出前加了个确认弹窗，防误触）；Direct 版也顺手换成了拖拽式的辅助功能权限引导。",
+        "图标秒出不延迟：按进程缓存并预光栅化了应用图标，MRU 变化时直接复用已有卡片视图，等布局好了再一次性上屏，彻底解决以前偶尔出现的面板先出、图标慢半拍的问题。另外顺手修了个暗色菜单栏下告警图标变黑的 bug。",
+        "简单说下两个版本的区别：官网直装版功能完整（支持接管原生 ⌘-Tab、多窗口及跨 Space 切换、窗口级乒乓锁等），提供 14 天全功能免费试用，正式版 $9.9 一次性买断；Mac App Store 上架的是免费版（1.6.0 刚提交审核，过审后就会推送更新），因为苹果沙箱限制只能用 ⌥-Tab 且不支持多窗口，不过说实话，如果平时只需要首字母直达、多字母过滤、黑名单和多屏显示策略，MAS 免费版日常也挺够用了。",
+        "产品官网（直装版下载 / 14 天免费试用）：https://solocraft.app/zh/abctab"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a65ad24bc0116ddf2998cf638",
+        "original": "https://www.v2ex.com/t/1262605#reply5"
+      },
+      "publishedAt": "2026-12-07T00:20:05.000Z",
+      "discoveredAt": "2026-12-07T01:43:58.242Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「AbcTab 1.6.0 更新：多屏显示策略…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a65ad24bc0116ddf2998cf638"
+      }
+    },
+    {
+      "id": "a2a97659ab5778dc42e1ff158",
+      "title": "【独立创造】AbcTab 1.6.0 更新：多屏显示策略、应用黑名单和重做的设置界面，顺便送 10 个激活码",
+      "originalTitle": null,
+      "summary": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。 不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；",
+      "content": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。\n\n不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；再比如后台常驻着一堆几乎不会手动切过去的工具，天天占着切换面板的位置，按首字母过滤的时候还老出来凑热闹。还有之前几个版本只顾着往设置里塞开关，原本顶部的标签栏越挤越乱，自己打开看着都别扭。\n\n另外发版前我自己用着还撞见一个挺难受的小问题：偶尔唤起面板的时候，外框先出来了，里面的应用图标要慢半拍才刷出来。一开始我还怀疑是不是电脑资源吃紧了，翻代码查了一圈才发现是系统图标懒加载加上 MRU 顺序一变就重建卡片视图导致的。索性趁这回一起彻底改掉，把欠了几个版本的细节债一口气清了。\n\n闲话扯太多让大家见笑了，说回这次 1.6.0 的具体更新：\n\n多屏显示策略（设置 → 通用）：多显示器环境下可以选择面板出现的位置——跟随鼠标所在屏幕（默认）、焦点窗口所在屏幕、或者固定在主显示器，切换选项时会实时预览。单次切换会话里会锁定在当前屏幕，不管继续按 Tab、展开窗口还是输入过滤词都不会跳屏。\n\n应用黑名单 / 过滤规则（设置 → 过滤规则）：不想在切换面板里看到的常驻工具或低频应用，可以直接从当前运行中的应用一键添加，或者从访达里选。加入后经典切换和停留过滤模式都会隐藏它，底层依然保留真实 MRU 顺序——哪怕你当前前台正好在被忽略的应用里，唤起面板也会自动落到上一个正常应用上。\n\n重做了设置界面和菜单栏：参考 macOS 系统设置改成了左侧边栏的双栏布局（宽度固定，支持上下拖拽调高度），顶部加了个快捷键速查浮层，侧边栏底部放了运行状态和快捷暂停/退出按钮（点退出前加了个确认弹窗，防误触）；Direct 版也顺手换成了拖拽式的辅助功能权限引导。\n\n图标秒出不延迟：按进程缓存并预光栅化了应用图标，MRU 变化时直接复用已有卡片视图，等布局好了再一次性上屏，彻底解决以前偶尔出现的面板先出、图标慢半拍的问题。另外顺手修了个暗色菜单栏下告警图标变黑的 bug。\n\n简单说下两个版本的区别：官网直装版功能完整（支持接管原生 ⌘-Tab、多窗口及跨 Space 切换、窗口级乒乓锁等），提供 14 天全功能免费试用，正式版 $9.9 一次性买断；Mac App Store 上架的是免费版（1.6.0 刚提交审核，过审后就会推送更新），因为苹果沙箱限制只能用 ⌥-Tab 且不支持多窗口，不过说实话，如果平时只需要首字母直达、多字母过滤、黑名单和多屏显示策略，MAS 免费版日常也挺够用了。\n\n产品官网（直装版下载 / 14 天免费试用）：https://solocraft.app/zh/abctab",
+      "paragraphs": [
+        "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。",
+        "不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；再比如后台常驻着一堆几乎不会手动切过去的工具，天天占着切换面板的位置，按首字母过滤的时候还老出来凑热闹。还有之前几个版本只顾着往设置里塞开关，原本顶部的标签栏越挤越乱，自己打开看着都别扭。",
+        "另外发版前我自己用着还撞见一个挺难受的小问题：偶尔唤起面板的时候，外框先出来了，里面的应用图标要慢半拍才刷出来。一开始我还怀疑是不是电脑资源吃紧了，翻代码查了一圈才发现是系统图标懒加载加上 MRU 顺序一变就重建卡片视图导致的。索性趁这回一起彻底改掉，把欠了几个版本的细节债一口气清了。",
+        "闲话扯太多让大家见笑了，说回这次 1.6.0 的具体更新：",
+        "多屏显示策略（设置 → 通用）：多显示器环境下可以选择面板出现的位置——跟随鼠标所在屏幕（默认）、焦点窗口所在屏幕、或者固定在主显示器，切换选项时会实时预览。单次切换会话里会锁定在当前屏幕，不管继续按 Tab、展开窗口还是输入过滤词都不会跳屏。",
+        "应用黑名单 / 过滤规则（设置 → 过滤规则）：不想在切换面板里看到的常驻工具或低频应用，可以直接从当前运行中的应用一键添加，或者从访达里选。加入后经典切换和停留过滤模式都会隐藏它，底层依然保留真实 MRU 顺序——哪怕你当前前台正好在被忽略的应用里，唤起面板也会自动落到上一个正常应用上。",
+        "重做了设置界面和菜单栏：参考 macOS 系统设置改成了左侧边栏的双栏布局（宽度固定，支持上下拖拽调高度），顶部加了个快捷键速查浮层，侧边栏底部放了运行状态和快捷暂停/退出按钮（点退出前加了个确认弹窗，防误触）；Direct 版也顺手换成了拖拽式的辅助功能权限引导。",
+        "图标秒出不延迟：按进程缓存并预光栅化了应用图标，MRU 变化时直接复用已有卡片视图，等布局好了再一次性上屏，彻底解决以前偶尔出现的面板先出、图标慢半拍的问题。另外顺手修了个暗色菜单栏下告警图标变黑的 bug。",
+        "简单说下两个版本的区别：官网直装版功能完整（支持接管原生 ⌘-Tab、多窗口及跨 Space 切换、窗口级乒乓锁等），提供 14 天全功能免费试用，正式版 $9.9 一次性买断；Mac App Store 上架的是免费版（1.6.0 刚提交审核，过审后就会推送更新），因为苹果沙箱限制只能用 ⌥-Tab 且不支持多窗口，不过说实话，如果平时只需要首字母直达、多字母过滤、黑名单和多屏显示策略，MAS 免费版日常也挺够用了。",
+        "产品官网（直装版下载 / 14 天免费试用）：https://solocraft.app/zh/abctab"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2a97659ab5778dc42e1ff158",
+        "original": "https://www.v2ex.com/t/1262605#reply1"
+      },
+      "publishedAt": "2026-12-07T00:20:05.000Z",
+      "discoveredAt": "2026-12-07T00:43:58.240Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「AbcTab 1.6.0 更新：多屏显示策略…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2a97659ab5778dc42e1ff158"
+      }
+    },
+    {
+      "id": "a1a0b5249c35654adfafb0fe2",
+      "title": "【独立创造】AbcTab 1.6.0 更新：多屏显示策略、应用黑名单和重做的设置界面，顺便送 10 个激活码",
+      "originalTitle": null,
+      "summary": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。 不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；",
+      "content": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。\n\n不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；再比如后台常驻着一堆几乎不会手动切过去的工具，天天占着切换面板的位置，按首字母过滤的时候还老出来凑热闹。还有之前几个版本只顾着往设置里塞开关，原本顶部的标签栏越挤越乱，自己打开看着都别扭。\n\n另外发版前我自己用着还撞见一个挺难受的小问题：偶尔唤起面板的时候，外框先出来了，里面的应用图标要慢半拍才刷出来。一开始我还怀疑是不是电脑资源吃紧了，翻代码查了一圈才发现是系统图标懒加载加上 MRU 顺序一变就重建卡片视图导致的。索性趁这回一起彻底改掉，把欠了几个版本的细节债一口气清了。\n\n闲话扯太多让大家见笑了，说回这次 1.6.0 的具体更新：\n\n多屏显示策略（设置 → 通用）：多显示器环境下可以选择面板出现的位置——跟随鼠标所在屏幕（默认）、焦点窗口所在屏幕、或者固定在主显示器，切换选项时会实时预览。单次切换会话里会锁定在当前屏幕，不管继续按 Tab、展开窗口还是输入过滤词都不会跳屏。\n\n应用黑名单 / 过滤规则（设置 → 过滤规则）：不想在切换面板里看到的常驻工具或低频应用，可以直接从当前运行中的应用一键添加，或者从访达里选。加入后经典切换和停留过滤模式都会隐藏它，底层依然保留真实 MRU 顺序——哪怕你当前前台正好在被忽略的应用里，唤起面板也会自动落到上一个正常应用上。\n\n重做了设置界面和菜单栏：参考 macOS 系统设置改成了左侧边栏的双栏布局（宽度固定，支持上下拖拽调高度），顶部加了个快捷键速查浮层，侧边栏底部放了运行状态和快捷暂停/退出按钮（点退出前加了个确认弹窗，防误触）；Direct 版也顺手换成了拖拽式的辅助功能权限引导。\n\n图标秒出不延迟：按进程缓存并预光栅化了应用图标，MRU 变化时直接复用已有卡片视图，等布局好了再一次性上屏，彻底解决以前偶尔出现的面板先出、图标慢半拍的问题。另外顺手修了个暗色菜单栏下告警图标变黑的 bug。\n\n简单说下两个版本的区别：官网直装版功能完整（支持接管原生 ⌘-Tab、多窗口及跨 Space 切换、窗口级乒乓锁等），提供 14 天全功能免费试用，正式版 $9.9 一次性买断；Mac App Store 上架的是免费版（1.6.0 刚提交审核，过审后就会推送更新），因为苹果沙箱限制只能用 ⌥-Tab 且不支持多窗口，不过说实话，如果平时只需要首字母直达、多字母过滤、黑名单和多屏显示策略，MAS 免费版日常也挺够用了。\n\n产品官网（直装版下载 / 14 天免费试用）：https://solocraft.app/zh/abctab",
+      "paragraphs": [
+        "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。",
+        "不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕去了；再比如后台常驻着一堆几乎不会手动切过去的工具，天天占着切换面板的位置，按首字母过滤的时候还老出来凑热闹。还有之前几个版本只顾着往设置里塞开关，原本顶部的标签栏越挤越乱，自己打开看着都别扭。",
+        "另外发版前我自己用着还撞见一个挺难受的小问题：偶尔唤起面板的时候，外框先出来了，里面的应用图标要慢半拍才刷出来。一开始我还怀疑是不是电脑资源吃紧了，翻代码查了一圈才发现是系统图标懒加载加上 MRU 顺序一变就重建卡片视图导致的。索性趁这回一起彻底改掉，把欠了几个版本的细节债一口气清了。",
+        "闲话扯太多让大家见笑了，说回这次 1.6.0 的具体更新：",
+        "多屏显示策略（设置 → 通用）：多显示器环境下可以选择面板出现的位置——跟随鼠标所在屏幕（默认）、焦点窗口所在屏幕、或者固定在主显示器，切换选项时会实时预览。单次切换会话里会锁定在当前屏幕，不管继续按 Tab、展开窗口还是输入过滤词都不会跳屏。",
+        "应用黑名单 / 过滤规则（设置 → 过滤规则）：不想在切换面板里看到的常驻工具或低频应用，可以直接从当前运行中的应用一键添加，或者从访达里选。加入后经典切换和停留过滤模式都会隐藏它，底层依然保留真实 MRU 顺序——哪怕你当前前台正好在被忽略的应用里，唤起面板也会自动落到上一个正常应用上。",
+        "重做了设置界面和菜单栏：参考 macOS 系统设置改成了左侧边栏的双栏布局（宽度固定，支持上下拖拽调高度），顶部加了个快捷键速查浮层，侧边栏底部放了运行状态和快捷暂停/退出按钮（点退出前加了个确认弹窗，防误触）；Direct 版也顺手换成了拖拽式的辅助功能权限引导。",
+        "图标秒出不延迟：按进程缓存并预光栅化了应用图标，MRU 变化时直接复用已有卡片视图，等布局好了再一次性上屏，彻底解决以前偶尔出现的面板先出、图标慢半拍的问题。另外顺手修了个暗色菜单栏下告警图标变黑的 bug。",
+        "简单说下两个版本的区别：官网直装版功能完整（支持接管原生 ⌘-Tab、多窗口及跨 Space 切换、窗口级乒乓锁等），提供 14 天全功能免费试用，正式版 $9.9 一次性买断；Mac App Store 上架的是免费版（1.6.0 刚提交审核，过审后就会推送更新），因为苹果沙箱限制只能用 ⌥-Tab 且不支持多窗口，不过说实话，如果平时只需要首字母直达、多字母过滤、黑名单和多屏显示策略，MAS 免费版日常也挺够用了。",
+        "产品官网（直装版下载 / 14 天免费试用）：https://solocraft.app/zh/abctab"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1a0b5249c35654adfafb0fe2",
+        "original": "https://www.v2ex.com/t/1262605#reply3"
+      },
+      "publishedAt": "2026-12-07T00:20:05.000Z",
+      "discoveredAt": "2026-12-07T01:14:06.010Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「AbcTab 1.6.0 更新：多屏显示策略…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1a0b5249c35654adfafb0fe2"
+      }
+    },
+    {
+      "id": "a3ae2f9886b2317197444266c",
+      "title": "【独立创造】离音 1.7.6 本地的音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，再送一波永久会员码",
+      "originalTitle": null,
+      "summary": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。 支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF） 1.7.6 更新（已提交，待审核） 播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。",
+      "content": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。\n\n支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）\n\n播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。\n\n播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。\n\nA-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。\n\nA-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。\n\n歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。\n\n歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。\n\n专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。\n\n专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。",
+      "paragraphs": [
+        "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。",
+        "支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）",
+        "播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。",
+        "播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。",
+        "A-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。",
+        "A-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。",
+        "歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。",
+        "歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。",
+        "专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。",
+        "专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3ae2f9886b2317197444266c",
+        "original": "https://www.v2ex.com/t/1262604#reply10"
+      },
+      "publishedAt": "2026-12-07T00:13:33.000Z",
+      "discoveredAt": "2026-12-07T01:14:06.789Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「离音 1.7.6 本地的音乐播放器（ iPh…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3ae2f9886b2317197444266c"
+      }
+    },
+    {
+      "id": "a9aeb4c10ac2a4c2e7ed5cc63",
+      "title": "【独立创造】离音 1.7.6 本地的音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，再送一波永久会员码",
+      "originalTitle": null,
+      "summary": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。 支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF） 1.7.6 更新（已提交，待审核） 播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。",
+      "content": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。\n\n支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）\n\n播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。\n\n播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。\n\nA-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。\n\nA-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。\n\n歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。\n\n歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。\n\n专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。\n\n专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。",
+      "paragraphs": [
+        "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。",
+        "支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）",
+        "播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。",
+        "播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。",
+        "A-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。",
+        "A-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。",
+        "歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。",
+        "歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。",
+        "专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。",
+        "专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9aeb4c10ac2a4c2e7ed5cc63",
+        "original": "https://www.v2ex.com/t/1262604#reply4"
+      },
+      "publishedAt": "2026-12-07T00:13:33.000Z",
+      "discoveredAt": "2026-12-07T00:43:59.020Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「离音 1.7.6 本地的音乐播放器（ iPh…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9aeb4c10ac2a4c2e7ed5cc63"
+      }
+    },
+    {
+      "id": "a8991a080e28644d9dda490f6",
+      "title": "【独立创造】离音 1.7.6 本地的音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，再送一波永久会员码",
+      "originalTitle": null,
+      "summary": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。 支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF） 1.7.6 更新（已提交，待审核） 播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。",
+      "content": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。\n\n支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）\n\n播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。\n\n播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。\n\nA-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。\n\nA-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。\n\n歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。\n\n歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。\n\n专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。\n\n专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。",
+      "paragraphs": [
+        "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。",
+        "支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）",
+        "播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。",
+        "播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab 收成一个，顶部分段切换，并且会记住你上次停在哪一个。三个分类的行样式、点击规则统一：点歌曲就播、点分组就进详情。收藏也在这个 tab 里，支持多选移除。",
+        "A-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。",
+        "A-B 复读 播放页 More 菜单设 A 点，设完 A 后进度条下方会出现「A 0:42 · 设置 B」胶囊，一点就在当前播放头设 B；设好后变成「A 0:42 – B 1:13」，右侧 × 清除。进度条上有 A/B 标记和区间色带。循环由引擎按采样帧调度，循环点没有咔哒声和进度抖动；切歌、上一首/下一首、拖出区间都会自动清除。只在本次会话内有效，不写入持久化，免费。",
+        "歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。",
+        "歌词外观可以调 字号（小/中/大）、行距（紧凑/标准/宽松）、对齐（左/中/右）、背景（封面渐变/纯黑/浅色），外加「跟随系统字号」。入口两个：歌词页右上「格式」按钮，或 设置 → 高级设置 → 歌词外观。设置页自带实时预览卡，改动立刻回写已打开的歌词页。默认值等于 1.7.5 的观感，不设置就完全不变。免费。",
+        "专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。",
+        "专辑有了自己的页面 以前点专辑是「立即播放」；现在点进去是一张专辑页：封面、专辑名、专辑艺术家、曲目数和总时长、全部曲目。页内可以整张播放、随机播放，或把整张加入队列。曲目排序按 CUE 分段 + 文件名自然序，不新增 track/disc 字段。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8991a080e28644d9dda490f6",
+        "original": "https://www.v2ex.com/t/1262604#reply11"
+      },
+      "publishedAt": "2026-12-07T00:13:33.000Z",
+      "discoveredAt": "2026-12-07T01:43:59.026Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「离音 1.7.6 本地的音乐播放器（ iPh…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8991a080e28644d9dda490f6"
+      }
+    },
+    {
+      "id": "a7f146a1a59efe132fe7cb117",
+      "title": "【出海实战】“ARR”代表“欺诈”",
+      "originalTitle": "\"ARR\" Stands for \"Fraud\"",
+      "summary": "当我们回顾人工智能繁荣如何走向衰落时，肯定会有一个问题：我们怎么不知道？迹象都在那里。（来源：IndieSaaS·出海MRR增长实战）",
+      "content": "当我们回顾人工智能繁荣如何走向衰落时，肯定会有一个问题：我们怎么不知道？迹象都在那里。\n\n现在，我们面临着更紧迫的问题：这里有哪些迹象？\n\n我越来越将一个标志视为一面鲜红的旗帜：“ARR”。或者，更具体地说（我们将讨论这一点）“年化运行率收入”。我认为这是一个故意误导的指标，源于一种鼓励企业谈论未来资金的文化，而不是“目标”和“目标”，而是（据称）非常真实且可能发生的事情。更糟糕的是，这些预测来自精心挑选的、非代表性的数据，并且\n\nOpenAI 提供了一个明显的例子。他们选择了“网络星期一”——即使不是互联网商务最高的日子，也通常是其中之一——并将这一数字乘以 365。",
+      "paragraphs": [
+        "当我们回顾人工智能繁荣如何走向衰落时，肯定会有一个问题：我们怎么不知道？迹象都在那里。",
+        "现在，我们面临着更紧迫的问题：这里有哪些迹象？",
+        "我越来越将一个标志视为一面鲜红的旗帜：“ARR”。或者，更具体地说（我们将讨论这一点）“年化运行率收入”。我认为这是一个故意误导的指标，源于一种鼓励企业谈论未来资金的文化，而不是“目标”和“目标”，而是（据称）非常真实且可能发生的事情。更糟糕的是，这些预测来自精心挑选的、非代表性的数据，并且",
+        "OpenAI 提供了一个明显的例子。他们选择了“网络星期一”——即使不是互联网商务最高的日子，也通常是其中之一——并将这一数字乘以 365。"
+      ],
+      "originalContent": "When we look back on how the AI boom went bust, one question will surely be: How did we not know? The signs were all there.\n\nWhich leaves us with the more pressing question, now, living through it: Which signs are here?\n\nThere's one sign that I've come to see, more and more, as a bright red flag: “ARR”. Or, more specifically (we'll get to this), “Annualized Run-rate Revenue”. I believe it is a purposefully misleading metric, born from a culture that encourages businesses to talk about future money not as “targets” and “goals”, but as (supposedly) very Real and Likely to Happen things. Worse, the projections come from cherry-picked, non-representative data and are extrapolated to Big Number.\n\nOpenAI presents a glaring example of this. They took Cyber Monday—often one of, if not the, highest days for Internet commerce—and multiplied this by 365.\n\nIf they shared it at 9am the next day, well, okay. You've still got 15 hours in the day, most people do shopping or Chatting after work, whatever. You could make the case, in obvious bad faith, that you don't know that multiplying by 365 is a lie.\n\nAgain, you do actually know that it's not true—you are CFO of a trillion-dollar company; you know that Cyber Monday doesn't happen every day—but there is a Bad Faith argument to rely on.\n\n(2) is different. If you share this even on Wednesday, you have objective revenue metrics that discount your story. Unless Giving Tuesday was effectively equivalent, you have clear data telling you, “Huh, it seems like not every day will be Cyber Monday :(”\n\nThat's too bad. I get it. Your company is losing to its competitor, having trouble fundraising for the first time in its history, and staring down the barrel of hundreds of billions of dollars of commitments.\n\nMarking-to-market the single best day in company history for the next year is not Bad Faith. Not when you have objective data contradicting it.\n\nComing from OpenAI, this isn't entirely surprising. You don't have employees execute a coup because the CEO was lying when nothing happened. Yes, they lost because they were in way over their heads and the money was against them, but the signal was clear: leadership at OpenAI routinely lies. It's not surprising that their CFO felt comfortable lying in this manner.",
+      "source": {
+        "name": "X/Reddit·出海SaaS搞钱"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7f146a1a59efe132fe7cb117",
+        "original": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html"
+      },
+      "publishedAt": "2026-12-06T23:45:32.000Z",
+      "discoveredAt": "2026-12-07T00:44:00.285Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "现象/趋势",
+        "产品更新"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "基本面研判：从「“ARR”代表“欺诈”」关键财务指标洞察行业龙头商业化变现能力。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7f146a1a59efe132fe7cb117"
+      }
+    },
+    {
+      "id": "a4d4d7f6ae890cc6417d0d5a8",
+      "title": "【独立创造】Godot + ai-godot + Cline + sand3d 打包在一起！",
+      "originalTitle": null,
+      "summary": "内置 sand3d tools，直接生成模型，可以直接使用 mcp 连接外部 agents，也可以使用集成的 cline sdk agent， github https://github.com/longjiahui/ai-godot",
+      "content": "内置 sand3d tools，直接生成模型，可以直接使用 mcp 连接外部 agents，也可以使用集成的 cline sdk agent，\n\ngithub https://github.com/longjiahui/ai-godot",
+      "paragraphs": [
+        "内置 sand3d tools，直接生成模型，可以直接使用 mcp 连接外部 agents，也可以使用集成的 cline sdk agent，",
+        "github https://github.com/longjiahui/ai-godot"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4d4d7f6ae890cc6417d0d5a8",
+        "original": "https://www.v2ex.com/t/1262601#reply0"
+      },
+      "publishedAt": "2026-12-06T23:28:20.000Z",
+      "discoveredAt": "2026-12-06T23:44:07.248Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "开源生态",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "开源工程价值：「Godot + ai-godot + Cli…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4d4d7f6ae890cc6417d0d5a8"
+      }
+    },
+    {
+      "id": "a1d2335c3e748d9cf726576f5",
+      "title": "【独立变现】Show HN：德国恩尼格玛密码机演练",
+      "originalTitle": "Show HN: German Enigma Machine Walkthrough",
+      "summary": "1932 年至第二次世界大战结束期间，德国武装部队通过一个打字机大小的木箱发送大部分秘密无线电通信。操作员输入一封信，一盏小灯亮起另一封信，然后一名助手将其写下来。再次按下同一键，不同的灯会亮起。这样做几百次，你就会得到一条对于用户而言没有其他人可以阅读的消息。（来源：Show HN·独立开发者变现榜）",
+      "content": "1932 年至第二次世界大战结束期间，德国武装部队通过一个打字机大小的木箱发送大部分秘密无线电通信。操作员输入一封信，一盏小灯亮起另一封信，然后一名助手将其写下来。再次按下同一键，不同的灯会亮起。这样做几百次，你就会得到一条对于用户而言没有其他人可以阅读的消息。\n\n在机器页面上，您可以设置一个可用的 Enigma 并向您的朋友发送编码消息。本页将这台机器逐件拆解，从单个电池和灯泡到全套转子、棘爪和电缆。到最后，它的每个部分都应该有意义。\n\n恩尼格玛密码机的核心只是一个电路。 26个按键每一个都是一个开关，26个灯每一个都是一个小灯泡。按下一个键，电流就会从电池流过开关，沿着电线流入其中一个灯泡。\n\n如果每个钥匙都用相同的字母直接连接到灯上，我们就不会有太多的密码。但没有什么能迫使电线走直。这是一台较小的机器，只有六个字母，其电线从右侧的按键到左侧的灯，布线混乱。单击某个键，或按键盘上的 A–F：",
+      "paragraphs": [
+        "1932 年至第二次世界大战结束期间，德国武装部队通过一个打字机大小的木箱发送大部分秘密无线电通信。操作员输入一封信，一盏小灯亮起另一封信，然后一名助手将其写下来。再次按下同一键，不同的灯会亮起。这样做几百次，你就会得到一条对于用户而言没有其他人可以阅读的消息。",
+        "在机器页面上，您可以设置一个可用的 Enigma 并向您的朋友发送编码消息。本页将这台机器逐件拆解，从单个电池和灯泡到全套转子、棘爪和电缆。到最后，它的每个部分都应该有意义。",
+        "恩尼格玛密码机的核心只是一个电路。 26个按键每一个都是一个开关，26个灯每一个都是一个小灯泡。按下一个键，电流就会从电池流过开关，沿着电线流入其中一个灯泡。",
+        "如果每个钥匙都用相同的字母直接连接到灯上，我们就不会有太多的密码。但没有什么能迫使电线走直。这是一台较小的机器，只有六个字母，其电线从右侧的按键到左侧的灯，布线混乱。单击某个键，或按键盘上的 A–F："
+      ],
+      "originalContent": "Between 1932 and the end of the Second World War, German armed forces sent most of their secret radio traffic through a wooden box about the size of a typewriter. An operator typed a letter, a little lamp lit up with a different letter, and an assistant wrote it down. Press the same key again and a different lamp lit up. Do that a few hundred times and you have a message that, as far as its users were concerned, nobody else could read.\n\nOn the machine page you can set up a working Enigma and send coded messages to your friends. This page takes that machine apart, piece by piece, from a single battery and bulb up to the full set of rotors, pawls and cables. By the end, every part of it should make sense.\n\nAt its heart the Enigma is just an electrical circuit. Each of the 26 keys is a switch, and each of the 26 lamps is a small bulb. Press a key and current flows from a battery, through the switch, along a wire, and into one of the bulbs.\n\nIf each key were wired directly to the lamp with the same letter, we wouldn't have much of a cipher. But nothing forces the wires to go straight. Here is a smaller machine with only six letters, whose wires have been scrambled on their way from the keys on the right to the lamps on the left. Click a key, or press A–F on your keyboard:\n\nCurrent follows the highlighted path, and the lamp at the end of it lights up. Typing a word through this box gives you a substitution cipher: every letter is consistently swapped for another one.\n\nSubstitution ciphers are very old and very weak. Since A always turns into the same letter, the most common letter in the ciphertext is almost certainly the most common letter of the language, usually E in German or English. With enough text, a patient person with a pencil can untangle the whole alphabet from letter frequencies alone.\n\nThe fix is to keep changing the scramble. Picture the wiring box as a drum that can rotate. Each wire is fixed inside the drum, but the contacts the drum touches on either side are fixed to the machine. When the drum turns by one position, every wire now connects a different pair of contacts:\n\nIn this version the drum advances by one step before each key closes its circuit, and you can see the stripes slide past. Every wire shifts up one contact with each step, and the one at the top comes round to the bottom, because the drum is round: this diagram shows its surface laid flat. Follow the highlighted wire to see where each key's current goes.\n\nTry pressing the same key a few times. The output changes on every press, because the substitution itself changes after every letter. This is a polyalphabetic cipher, and the drum is called a rotor.\n\nHere's a real Enigma rotor. This is rotor I, one of five the army issued. You can drag the view around, and use the sliders to turn the rotor and to see inside the bakelite body:",
+      "source": {
+        "name": "Show HN·独立变现榜"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1d2335c3e748d9cf726576f5",
+        "original": "https://raemond.com/enigma/"
+      },
+      "publishedAt": "2026-12-06T21:36:50.000Z",
+      "discoveredAt": "2026-12-06T23:13:56.123Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "编码",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「Show HN：德国恩尼格玛密码机演练」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1d2335c3e748d9cf726576f5"
+      }
+    },
     {
       "id": "a60cb4ab1b47ed3eb989b960b",
       "title": "【独立创造】给反重力弄了个零依赖本地记忆插件 Hakimem，改善开新对话都要做前戏的痛点💕",
@@ -57,6 +427,142 @@
       }
     },
     {
+      "id": "adc8269a12ed05ded82bc4c39",
+      "title": "[分享创造] 做了个 GTA 6 PC 移植进度追踪站，宣泄我没有 PS5 的痛",
+      "originalTitle": "[分享创造] 做了个 GTA 6 PC 移植进度追踪站，宣泄我没有 PS5 的痛",
+      "summary": "现在做 GTA 6 PC 移植追踪的站不少，但进度条各家不一样，同一个项目在不同站上是 1 FPS 和 25 FPS。所以做了一个不显示百分比、只列证据的版本： 每条记录标明来源和最后核查日期 区分官方信息、维护者自述、仓库记录三类证据 不同版本、场景、硬件的帧数不合并排行 地址： pcportnow.com 。欢迎指出错误，更正记录是公开的。",
+      "content": "现在做 GTA 6 PC 移植追踪的站不少，但进度条各家不一样，同一个项目在不同站上是 1 FPS 和 25 FPS。所以做了一个不显示百分比、只列证据的版本： 每条记录标明来源和最后核查日期 区分官方信息、维护者自述、仓库记录三类证据 不同版本、场景、硬件的帧数不合并排行 地址： pcportnow.com 。欢迎指出错误，更正记录是公开的。",
+      "paragraphs": [
+        "现在做 GTA 6 PC 移植追踪的站不少，但进度条各家不一样，同一个项目在不同站上是 1 FPS 和 25 FPS。所以做了一个不显示百分比、只列证据的版本： 每条记录标明来源和最后核查日期 区分官方信息、维护者自述、仓库记录三类证据 不同版本、场景、硬件的帧数不合并排行 地址： pcportnow.com 。欢迎指出错误，更正记录是公开的。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adc8269a12ed05ded82bc4c39",
+        "original": "https://www.v2ex.com/t/1262593#reply0"
+      },
+      "publishedAt": "2026-12-06T18:12:48.000Z",
+      "discoveredAt": "2026-12-06T19:09:40.829Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "副业"
+      ],
+      "score": 9.1,
+      "selected": true,
+      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adc8269a12ed05ded82bc4c39"
+      }
+    },
+    {
+      "id": "acf79708432311610fd62a8eb",
+      "title": "[问与答] 需要跑很多基于 cpu 的批处理任务，去哪里租服务器比较便宜？",
+      "originalTitle": "[问与答] 需要跑很多基于 cpu 的批处理任务，去哪里租服务器比较便宜？",
+      "summary": "最近在做一些研究需要跑很多批处理任务，批处理任务可以切分成 2core + 4GB 的最小单元，最小原子任务需要 40 分钟，每次训练需要大概 1000 核 x 小时，节点间不需要通信。主要瓶颈是 CPU，硬盘只要是 SSD 有 40G 就行。请问下大家去哪里租这种按小时付的服务器比较便宜？ 目前是在 Hertzer 租冰岛的服务器，大概每核时能在 0.055 刀，也就是 0.37 RMB。云的突发实例可以做到比这个便宜，但是因为最小原...",
+      "content": "最近在做一些研究需要跑很多批处理任务，批处理任务可以切分成 2core + 4GB 的最小单元，最小原子任务需要 40 分钟，每次训练需要大概 1000 核 x 小时，节点间不需要通信。主要瓶颈是 CPU，硬盘只要是 SSD 有 40G 就行。请问下大家去哪里租这种按小时付的服务器比较便宜？ 目前是在 Hertzer 租冰岛的服务器，大概每核时能在 0.055 刀，也就是 0.37 RMB。云的突发实例可以做到比这个便宜，但是因为最小原...",
+      "paragraphs": [
+        "最近在做一些研究需要跑很多批处理任务，批处理任务可以切分成 2core + 4GB 的最小单元，最小原子任务需要 40 分钟，每次训练需要大概 1000 核 x 小时，节点间不需要通信。主要瓶颈是 CPU，硬盘只要是 SSD 有 40G 就行。请问下大家去哪里租这种按小时付的服务器比较便宜？ 目前是在 Hertzer 租冰岛的服务器，大概每核时能在 0.055 刀，也就是 0.37 RMB。云的突发实例可以做到比这个便宜，但是因为最小原..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acf79708432311610fd62a8eb",
+        "original": "https://www.v2ex.com/t/1262591#reply3"
+      },
+      "publishedAt": "2026-12-06T17:56:51.000Z",
+      "discoveredAt": "2026-12-06T19:09:41.041Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "副业"
+      ],
+      "score": 9.1,
+      "selected": true,
+      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acf79708432311610fd62a8eb"
+      }
+    },
+    {
+      "id": "a2942febc01cc39befbbfbaca",
+      "title": "【独立变现】Show HN：Opsh – 通过 SSH 用于 Linux 服务器的终端 AI 助手",
+      "originalTitle": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "summary": "安装独立的二进制文件。不需要 Node.js。（来源：Show HN·独立开发者变现榜）",
+      "content": "安装独立的二进制文件。不需要 Node.js。\n\n然后运行 ​​opsh 并使用 /models 选择一个提供程序。\n\nopsh 使用远程用户的权限执行实际命令。审查每项计划并获得批准。",
+      "paragraphs": [
+        "安装独立的二进制文件。不需要 Node.js。",
+        "然后运行 ​​opsh 并使用 /models 选择一个提供程序。",
+        "opsh 使用远程用户的权限执行实际命令。审查每项计划并获得批准。"
+      ],
+      "originalContent": "Installs a self-contained binary. No Node.js required.\n\nThen run opsh and choose a provider with /models.\n\nopsh executes real commands with the remote user's privileges. Review every plan and approval.",
+      "source": {
+        "name": "Show HN·独立变现榜"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2942febc01cc39befbbfbaca",
+        "original": "https://opsh.dev/"
+      },
+      "publishedAt": "2026-12-06T17:20:26.000Z",
+      "discoveredAt": "2026-12-06T23:13:58.981Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "编码",
+        "部署/工程",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「Show HN：Opsh – 通过 SSH …」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2942febc01cc39befbbfbaca"
+      }
+    },
+    {
+      "id": "ae934215f89fd32a1f0a64bbb",
+      "title": "曼联降级？王朝衰败的三重内伤",
+      "originalTitle": "曼联降级？王朝衰败的三重内伤",
+      "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：屠波 从辉煌三冠，到挣扎保级，如果将曼联当作企业案例来拆解，不仅能读懂一家俱乐部的兴衰，也能从中看到中国民企面临的相似困境。 没人能想到，更换新帅的红魔曼联，居然惨遇三连败！ 2026年12月3日，曼联在客场1：2败给纽卡斯尔，连续11轮不胜。此役之后，红魔联赛仅积8分，排名倒数第二，深陷保级区。 这是曼联参加英超以来的最差开局。自1878年成立，曼联驰骋顶级联赛和杯赛，是英超最成功的俱乐部之一...",
+      "content": "本文来自微信公众号： 秦朔朋友圈 ，作者：屠波 从辉煌三冠，到挣扎保级，如果将曼联当作企业案例来拆解，不仅能读懂一家俱乐部的兴衰，也能从中看到中国民企面临的相似困境。 没人能想到，更换新帅的红魔曼联，居然惨遇三连败！ 2026年12月3日，曼联在客场1：2败给纽卡斯尔，连续11轮不胜。此役之后，红魔联赛仅积8分，排名倒数第二，深陷保级区。 这是曼联参加英超以来的最差开局。自1878年成立，曼联驰骋顶级联赛和杯赛，是英超最成功的俱乐部之一...",
+      "paragraphs": [
+        "本文来自微信公众号： 秦朔朋友圈 ，作者：屠波 从辉煌三冠，到挣扎保级，如果将曼联当作企业案例来拆解，不仅能读懂一家俱乐部的兴衰，也能从中看到中国民企面临的相似困境。 没人能想到，更换新帅的红魔曼联，居然惨遇三连败！ 2026年12月3日，曼联在客场1：2败给纽卡斯尔，连续11轮不胜。此役之后，红魔联赛仅积8分，排名倒数第二，深陷保级区。 这是曼联参加英超以来的最差开局。自1878年成立，曼联驰骋顶级联赛和杯赛，是英超最成功的俱乐部之一..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae934215f89fd32a1f0a64bbb",
+        "original": "https://www.huxiu.com/article/4911350.html?f=rss"
+      },
+      "publishedAt": "2026-12-06T16:14:51.000Z",
+      "discoveredAt": "2026-12-06T19:09:37.577Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "商业模式"
+      ],
+      "score": 9.7,
+      "selected": true,
+      "reason": "深度拆解海内外暴利行业、新消费红利、大厂搞钱逻辑与真实商业内幕。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae934215f89fd32a1f0a64bbb"
+      }
+    },
+    {
       "id": "a16dadb3116bf989ea942ac50",
       "title": "【独立创造】CFDeck：Cloudflare 管理控制台",
       "originalTitle": null,
@@ -101,6 +607,49 @@
       }
     },
     {
+      "id": "a44c3e92f928f0cac1609a8c8",
+      "title": "【虎嗅商业】孤独之城：纽约华人厨师之死",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 不成熟研究 ，作者：罗雨翔 在中国的高铁上， 我是一名生活在纽约的城市规划师。第一次听说一位华人厨师在地铁站遭袭身亡，是在公司的年度聚餐上。 一位从小在纽约长大的年轻华人同事，提起他所住社区附近的地铁站最近发生的一起恶性事件。餐桌上一时没人知道该怎么接话。",
+      "content": "我是一名生活在纽约的城市规划师。第一次听说一位华人厨师在地铁站遭袭身亡，是在公司的年度聚餐上。\n\n一位从小在纽约长大的年轻华人同事，提起他所住社区附近的地铁站最近发生的一起恶性事件。餐桌上一时没人知道该怎么接话。当时主流媒体对这起事件的报道并不多，我后来专门搜索，才了解了事情经过：\n\n感恩节前夜，42岁的华裔移民梁杰财（Liang Jie Cai）结束了11个小时的厨房工作，乘地铁回家途中遭到几名青少年挑衅和袭击。\n\n警方先后逮捕了三名未成年人：一名12岁男孩、一名17岁男孩，以及一名当时被报道为15岁或16岁的女孩。\n\n根据警方说法和公开报道，梁杰财倒地、失去意识后，仍遭到踢打；一名12岁男孩跳起来踩踏他的头颈部，造成严重伤害。梁杰财后来瘫痪，九天后不治身亡。\n\n梁杰财去世后，纽约举行了大规模游行。他的家人、市民和政府官员从布鲁克林大桥走到市政厅。\n\n第一，纽约市首任华裔女副市长Julie Su（苏维思）发布了悼念贴文。她在结尾用中文祝受害者“平安幸福”。留言区有人指出，受害者已经不再“平安”，他的家人也不可能因此“幸福”。这种或许源于移民二代不熟悉中文语境、进而造成用词不当的情况，尤其是发生在华裔官员身上，又何尝不是华人移民群体失语的一种体现？\n\n第二，检方表示，目前还没有足够证据认定这起袭击是出于针对亚裔的种族偏见（hate crime）。然而身为华人，我们自己知道，在美国遭遇的歧视和危险其实有着多种形式。有时，施暴者不必明说“你是中国人”；但这种暴力显然并不会针对其他族群。Tiff Huang写道，华人和亚裔在西方社会常被视为弱小（weak）——无论你是社会底层的新移民，还是金字塔顶端的CEO。“黄色的脸”会让施暴者把平时不会施加给其他群体的威胁、不信任、挑衅和伤害，都加诸于你。\n\n由于三名被捕者为黑人和拉丁裔，一些进步主义人士呼吁不要让事件演变成族群对立，并指出涉案者所属的少数族裔本身也承受着种族主义。\n\n这些说法又引发了更多争议，包括来自保守派媒体和意见领袖（如马斯克）的谴责。",
+      "paragraphs": [
+        "我是一名生活在纽约的城市规划师。第一次听说一位华人厨师在地铁站遭袭身亡，是在公司的年度聚餐上。",
+        "一位从小在纽约长大的年轻华人同事，提起他所住社区附近的地铁站最近发生的一起恶性事件。餐桌上一时没人知道该怎么接话。当时主流媒体对这起事件的报道并不多，我后来专门搜索，才了解了事情经过：",
+        "感恩节前夜，42岁的华裔移民梁杰财（Liang Jie Cai）结束了11个小时的厨房工作，乘地铁回家途中遭到几名青少年挑衅和袭击。",
+        "警方先后逮捕了三名未成年人：一名12岁男孩、一名17岁男孩，以及一名当时被报道为15岁或16岁的女孩。",
+        "根据警方说法和公开报道，梁杰财倒地、失去意识后，仍遭到踢打；一名12岁男孩跳起来踩踏他的头颈部，造成严重伤害。梁杰财后来瘫痪，九天后不治身亡。",
+        "梁杰财去世后，纽约举行了大规模游行。他的家人、市民和政府官员从布鲁克林大桥走到市政厅。",
+        "第一，纽约市首任华裔女副市长Julie Su（苏维思）发布了悼念贴文。她在结尾用中文祝受害者“平安幸福”。留言区有人指出，受害者已经不再“平安”，他的家人也不可能因此“幸福”。这种或许源于移民二代不熟悉中文语境、进而造成用词不当的情况，尤其是发生在华裔官员身上，又何尝不是华人移民群体失语的一种体现？",
+        "第二，检方表示，目前还没有足够证据认定这起袭击是出于针对亚裔的种族偏见（hate crime）。然而身为华人，我们自己知道，在美国遭遇的歧视和危险其实有着多种形式。有时，施暴者不必明说“你是中国人”；但这种暴力显然并不会针对其他族群。Tiff Huang写道，华人和亚裔在西方社会常被视为弱小（weak）——无论你是社会底层的新移民，还是金字塔顶端的CEO。“黄色的脸”会让施暴者把平时不会施加给其他群体的威胁、不信任、挑衅和伤害，都加诸于你。",
+        "由于三名被捕者为黑人和拉丁裔，一些进步主义人士呼吁不要让事件演变成族群对立，并指出涉案者所属的少数族裔本身也承受着种族主义。",
+        "这些说法又引发了更多争议，包括来自保守派媒体和意见领袖（如马斯克）的谴责。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a44c3e92f928f0cac1609a8c8",
+        "original": "https://www.huxiu.com/article/4911349.html?f=rss"
+      },
+      "publishedAt": "2026-12-06T16:11:28.000Z",
+      "discoveredAt": "2026-12-06T16:43:48.420Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势",
+        "论文/研究"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「孤独之城：纽约华人厨师之死」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a44c3e92f928f0cac1609a8c8"
+      }
+    },
+    {
       "id": "a1fb5616d8071aae214a57a2c",
       "title": "【独立创造】在 X 上增长，别让语言把你挡在门外",
       "originalTitle": null,
@@ -141,6 +690,48 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1fb5616d8071aae214a57a2c"
+      }
+    },
+    {
+      "id": "ad47ae735531cb0e87549e61f",
+      "title": "【虎嗅商业】一个足以改变你人生的人性潜规则",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston 直接说答案。 这个潜规则是，人记不住过程，只会记得高光和结尾。 我们在学校里学到的，是累加和平均。每一道题算分，每一次作业算分，最后加总求平均，努力一分，就多一分。这套规则很公平，也让我们误以为，成年后的世界也是这么运转的。 但真实世界的结算方式，其实要残酷得多，也简单得多。 无论是别人评价你，还是你评价一段关系、一份工作、甚至自己的一年，大脑几乎都不会，把每一天的表现加起来取平均。",
+      "content": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston\n\n我们在学校里学到的，是累加和平均。每一道题算分，每一次作业算分，最后加总求平均，努力一分，就多一分。这套规则很公平，也让我们误以为，成年后的世界也是这么运转的。\n\n但真实世界的结算方式，其实要残酷得多，也简单得多。\n\n无论是别人评价你，还是你评价一段关系、一份工作、甚至自己的一年，大脑几乎都不会，把每一天的表现加起来取平均。它只看两个时刻：最强烈的那一刻，和最后的那一刻。\n\n中间那些日复一日、平稳的付出，占比是最大的。但在最终的分数里，它们几乎没有权重。\n\n听起来很反直觉，但这恰恰是心理学里，被反复验证过的一条铁律。很少有人能意识到这条潜规则，但几乎每个人都在按它做决定，包括你自己。\n\n它背后的机制是什么，以及，我们该如何更好地掌控它。\n\n1993年，心理学家丹尼尔·卡尼曼和同事，做了一个有点“折磨人”的实验。\n\n顺便说一句，卡尼曼就是《思考，快与慢》的作者。这本书我读了四遍，也推荐给你。\n\n他们让参与者，把一只手浸在14℃的冷水里，持续一分钟。这个温度，不至于对人造成伤害，但足够让人觉得难受、刺痛。",
+      "paragraphs": [
+        "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston",
+        "我们在学校里学到的，是累加和平均。每一道题算分，每一次作业算分，最后加总求平均，努力一分，就多一分。这套规则很公平，也让我们误以为，成年后的世界也是这么运转的。",
+        "但真实世界的结算方式，其实要残酷得多，也简单得多。",
+        "无论是别人评价你，还是你评价一段关系、一份工作、甚至自己的一年，大脑几乎都不会，把每一天的表现加起来取平均。它只看两个时刻：最强烈的那一刻，和最后的那一刻。",
+        "中间那些日复一日、平稳的付出，占比是最大的。但在最终的分数里，它们几乎没有权重。",
+        "听起来很反直觉，但这恰恰是心理学里，被反复验证过的一条铁律。很少有人能意识到这条潜规则，但几乎每个人都在按它做决定，包括你自己。",
+        "它背后的机制是什么，以及，我们该如何更好地掌控它。",
+        "1993年，心理学家丹尼尔·卡尼曼和同事，做了一个有点“折磨人”的实验。",
+        "顺便说一句，卡尼曼就是《思考，快与慢》的作者。这本书我读了四遍，也推荐给你。",
+        "他们让参与者，把一只手浸在14℃的冷水里，持续一分钟。这个温度，不至于对人造成伤害，但足够让人觉得难受、刺痛。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad47ae735531cb0e87549e61f",
+        "original": "https://www.huxiu.com/article/4911348.html?f=rss"
+      },
+      "publishedAt": "2026-12-06T16:06:53.000Z",
+      "discoveredAt": "2026-12-06T16:13:50.333Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「一个足以改变你人生的人性潜规则」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad47ae735531cb0e87549e61f"
       }
     },
     {
@@ -260,6 +851,48 @@
       }
     },
     {
+      "id": "a548c51a76633fa6086878fd5",
+      "title": "【虎嗅商业】编辑部折戟优衣库，时尚圈翻车舆论场",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包 谁说时尚圈没声量了，扑两个大的给你看。 最开始，是时尚龙头杂志VOGUE中国版的总监刘先生带领五名编辑，在上海优衣库全球旗舰店搞了一场“基础款叠穿挑战”，本意是示范平价单品如何穿出时髦感，结果集体扑街，给全体网友贡献了好久的乐子。",
+      "content": "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包\n\n最开始，是时尚龙头杂志VOGUE中国版的总监刘先生带领五名编辑，在上海优衣库全球旗舰店搞了一场“基础款叠穿挑战”，本意是示范平价单品如何穿出时髦感，结果集体扑街，给全体网友贡献了好久的乐子。\n\n淬了毒的评论一条接一条：“像赶飞机行李超重，把能穿的全穿身上了”、“优衣库门口的假人模特都比他们强”、“打破了我对时尚编辑就是会穿的偏见”……\n\n大家还没笑完，第二条热搜横空出世，VOGUE的编辑“辣堡”在网上挂找实习的大学生，说自己在“扶贫”。\n\n这名北京高校的大三学生，因为找不到VOGUE的招聘渠道，写了一封邮件咨询实习机会，说愿意从拿衣服、寄快递、布置场景这类基础工作做起。\n\n“辣堡”把邮件截图发到了网上，配文三个字：“扶贫中”。\n\n如此傲慢的行为引来全网差评，截图还未充分去隐私处理，学生的身份信息近乎暴露。舆论炸了之后，总监刘先生凌晨道歉，涉事编辑停职、离职。（刘先生流年不利啊）\n\n按说时尚圈其实和我们普通人关系不大，我们心里明白，很多所谓时尚的衣着，根本就不是我们普通劳动人民能hold住的，甚至都有点好笑。\n\n结果没想到掌握了时尚话语权的编辑们穿上普通人的衣服还不如普通人精神，而他们面对普通人求职的时候又是那么地不可一世，那普通人少不得要和你们时尚圈聊两句了。\n\n最早领悟到时尚的魅力，还是2006年《穿普拉达的女王》，另一版翻译是《时尚女魔头》，放到这里感觉更贴切了。",
+      "paragraphs": [
+        "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包",
+        "最开始，是时尚龙头杂志VOGUE中国版的总监刘先生带领五名编辑，在上海优衣库全球旗舰店搞了一场“基础款叠穿挑战”，本意是示范平价单品如何穿出时髦感，结果集体扑街，给全体网友贡献了好久的乐子。",
+        "淬了毒的评论一条接一条：“像赶飞机行李超重，把能穿的全穿身上了”、“优衣库门口的假人模特都比他们强”、“打破了我对时尚编辑就是会穿的偏见”……",
+        "大家还没笑完，第二条热搜横空出世，VOGUE的编辑“辣堡”在网上挂找实习的大学生，说自己在“扶贫”。",
+        "这名北京高校的大三学生，因为找不到VOGUE的招聘渠道，写了一封邮件咨询实习机会，说愿意从拿衣服、寄快递、布置场景这类基础工作做起。",
+        "“辣堡”把邮件截图发到了网上，配文三个字：“扶贫中”。",
+        "如此傲慢的行为引来全网差评，截图还未充分去隐私处理，学生的身份信息近乎暴露。舆论炸了之后，总监刘先生凌晨道歉，涉事编辑停职、离职。（刘先生流年不利啊）",
+        "按说时尚圈其实和我们普通人关系不大，我们心里明白，很多所谓时尚的衣着，根本就不是我们普通劳动人民能hold住的，甚至都有点好笑。",
+        "结果没想到掌握了时尚话语权的编辑们穿上普通人的衣服还不如普通人精神，而他们面对普通人求职的时候又是那么地不可一世，那普通人少不得要和你们时尚圈聊两句了。",
+        "最早领悟到时尚的魅力，还是2006年《穿普拉达的女王》，另一版翻译是《时尚女魔头》，放到这里感觉更贴切了。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a548c51a76633fa6086878fd5",
+        "original": "https://www.huxiu.com/article/4911346.html?f=rss"
+      },
+      "publishedAt": "2026-12-06T14:23:18.000Z",
+      "discoveredAt": "2026-12-06T14:51:14.341Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「编辑部折戟优衣库，时尚圈翻车舆论场」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a548c51a76633fa6086878fd5"
+      }
+    },
+    {
       "id": "a4959d6e3a2fd361f6f9d18c3",
       "title": "【独立创造】微调了一个检测“中文小说 AI”的模型，试了试与主流系统检测效果差不多",
       "originalTitle": null,
@@ -296,7 +929,7 @@
       }
     },
     {
-      "id": "a951211c6d2e4dea4197098e5",
+      "id": "af5d1029d28997cd571286b3f",
       "title": "【独立创造】分享一个很久之前做的一个 iOS 小项目：性同意协议 App",
       "originalTitle": null,
       "summary": "仓库： https://github.com/sushushu/sexual 它解决什么问题 亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。 需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
@@ -318,11 +951,11 @@
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a951211c6d2e4dea4197098e5",
-        "original": "https://www.v2ex.com/t/1262571#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af5d1029d28997cd571286b3f",
+        "original": "https://www.v2ex.com/t/1262571#reply12"
       },
       "publishedAt": "2026-12-06T13:56:23.000Z",
-      "discoveredAt": "2026-12-06T14:21:10.725Z",
+      "discoveredAt": "2026-12-07T01:14:08.903Z",
       "category": "money",
       "tags": [
         "搞钱变现",
@@ -337,11 +970,11 @@
       "reason": "开源工程价值：「分享一个很久之前做的一个 iOS 小项目：性…」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a951211c6d2e4dea4197098e5"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af5d1029d28997cd571286b3f"
       }
     },
     {
-      "id": "a5c9a02dd088299ad645d7b37",
+      "id": "a5ddd5e30db0f9650afd9b370",
       "title": "【独立创造】分享一个很久之前做的一个 iOS 小项目：性同意协议 App",
       "originalTitle": null,
       "summary": "仓库： https://github.com/sushushu/sexual 它解决什么问题 亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。 需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
@@ -363,11 +996,11 @@
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c9a02dd088299ad645d7b37",
-        "original": "https://www.v2ex.com/t/1262571#reply7"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5ddd5e30db0f9650afd9b370",
+        "original": "https://www.v2ex.com/t/1262571#reply14"
       },
       "publishedAt": "2026-12-06T13:56:23.000Z",
-      "discoveredAt": "2026-12-06T16:44:01.055Z",
+      "discoveredAt": "2026-12-07T01:44:01.203Z",
       "category": "money",
       "tags": [
         "搞钱变现",
@@ -382,657 +1015,7 @@
       "reason": "开源工程价值：「分享一个很久之前做的一个 iOS 小项目：性…」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c9a02dd088299ad645d7b37"
-      }
-    },
-    {
-      "id": "a0c23e843d833c24c5c649ae4",
-      "title": "【独立创造】分享一个很久之前做的一个 iOS 小项目：性同意协议 App",
-      "originalTitle": null,
-      "summary": "仓库： https://github.com/sushushu/sexual 它解决什么问题 亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。 需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
-      "content": "仓库：https://github.com/sushushu/sexual\n\n亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。\n\n需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。\n\nXcode 16+ / CocoaPods / iOS 15+\n\n导出多页 PDF 或 PNG 长图，走系统分享面板\n\n记录保存在设备本地 UserDefaults，没有账号、没有云同步、没有加密\n\n卸载或清除数据会丢失记录，不建议填写身份证号等真实敏感信息\n\n已在 iOS 27 模拟器完成构建与启动；长文本导出测试可生成多页 PDF 和 PNG\n\niOS 26、真机、以及系统分享后的保存流程尚未完整验证，欢迎提 issue\n\n代码在 GitHubh ,如果觉得有用，star 一下就行。",
-      "paragraphs": [
-        "仓库：https://github.com/sushushu/sexual",
-        "亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。",
-        "需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
-        "Xcode 16+ / CocoaPods / iOS 15+",
-        "导出多页 PDF 或 PNG 长图，走系统分享面板",
-        "记录保存在设备本地 UserDefaults，没有账号、没有云同步、没有加密",
-        "卸载或清除数据会丢失记录，不建议填写身份证号等真实敏感信息",
-        "已在 iOS 27 模拟器完成构建与启动；长文本导出测试可生成多页 PDF 和 PNG",
-        "iOS 26、真机、以及系统分享后的保存流程尚未完整验证，欢迎提 issue",
-        "代码在 GitHubh ,如果觉得有用，star 一下就行。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0c23e843d833c24c5c649ae4",
-        "original": "https://www.v2ex.com/t/1262571#reply6"
-      },
-      "publishedAt": "2026-12-06T13:56:23.000Z",
-      "discoveredAt": "2026-12-06T16:14:00.921Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "安全/对齐",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "开源工程价值：「分享一个很久之前做的一个 iOS 小项目：性…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0c23e843d833c24c5c649ae4"
-      }
-    },
-    {
-      "id": "afa9708929a7c88026f329e85",
-      "title": "【独立创造】分享一个很久之前做的一个 iOS 小项目：性同意协议 App",
-      "originalTitle": null,
-      "summary": "仓库： https://github.com/sushushu/sexual 它解决什么问题 亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。 需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
-      "content": "仓库：https://github.com/sushushu/sexual\n\n亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。\n\n需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。\n\nXcode 16+ / CocoaPods / iOS 15+\n\n导出多页 PDF 或 PNG 长图，走系统分享面板\n\n记录保存在设备本地 UserDefaults，没有账号、没有云同步、没有加密\n\n卸载或清除数据会丢失记录，不建议填写身份证号等真实敏感信息\n\n已在 iOS 27 模拟器完成构建与启动；长文本导出测试可生成多页 PDF 和 PNG\n\niOS 26、真机、以及系统分享后的保存流程尚未完整验证，欢迎提 issue\n\n代码在 GitHubh ,如果觉得有用，star 一下就行。",
-      "paragraphs": [
-        "仓库：https://github.com/sushushu/sexual",
-        "亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。",
-        "需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
-        "Xcode 16+ / CocoaPods / iOS 15+",
-        "导出多页 PDF 或 PNG 长图，走系统分享面板",
-        "记录保存在设备本地 UserDefaults，没有账号、没有云同步、没有加密",
-        "卸载或清除数据会丢失记录，不建议填写身份证号等真实敏感信息",
-        "已在 iOS 27 模拟器完成构建与启动；长文本导出测试可生成多页 PDF 和 PNG",
-        "iOS 26、真机、以及系统分享后的保存流程尚未完整验证，欢迎提 issue",
-        "代码在 GitHubh ,如果觉得有用，star 一下就行。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afa9708929a7c88026f329e85",
-        "original": "https://www.v2ex.com/t/1262571#reply2"
-      },
-      "publishedAt": "2026-12-06T13:56:23.000Z",
-      "discoveredAt": "2026-12-06T14:51:23.789Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "安全/对齐",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "开源工程价值：「分享一个很久之前做的一个 iOS 小项目：性…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afa9708929a7c88026f329e85"
-      }
-    },
-    {
-      "id": "afa18fe9a7c0c30259b237d14",
-      "title": "【独立创造】分享一个很久之前做的一个 iOS 小项目：性同意协议 App",
-      "originalTitle": null,
-      "summary": "仓库： https://github.com/sushushu/sexual 它解决什么问题 亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。 需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
-      "content": "仓库：https://github.com/sushushu/sexual\n\n亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。\n\n需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。\n\nXcode 16+ / CocoaPods / iOS 15+\n\n导出多页 PDF 或 PNG 长图，走系统分享面板\n\n记录保存在设备本地 UserDefaults，没有账号、没有云同步、没有加密\n\n卸载或清除数据会丢失记录，不建议填写身份证号等真实敏感信息\n\n已在 iOS 27 模拟器完成构建与启动；长文本导出测试可生成多页 PDF 和 PNG\n\niOS 26、真机、以及系统分享后的保存流程尚未完整验证，欢迎提 issue\n\n代码在 GitHubh ,如果觉得有用，star 一下就行。",
-      "paragraphs": [
-        "仓库：https://github.com/sushushu/sexual",
-        "亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。",
-        "需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
-        "Xcode 16+ / CocoaPods / iOS 15+",
-        "导出多页 PDF 或 PNG 长图，走系统分享面板",
-        "记录保存在设备本地 UserDefaults，没有账号、没有云同步、没有加密",
-        "卸载或清除数据会丢失记录，不建议填写身份证号等真实敏感信息",
-        "已在 iOS 27 模拟器完成构建与启动；长文本导出测试可生成多页 PDF 和 PNG",
-        "iOS 26、真机、以及系统分享后的保存流程尚未完整验证，欢迎提 issue",
-        "代码在 GitHubh ,如果觉得有用，star 一下就行。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afa18fe9a7c0c30259b237d14",
-        "original": "https://www.v2ex.com/t/1262571#reply11"
-      },
-      "publishedAt": "2026-12-06T13:56:23.000Z",
-      "discoveredAt": "2026-12-06T17:43:58.194Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "安全/对齐",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "开源工程价值：「分享一个很久之前做的一个 iOS 小项目：性…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afa18fe9a7c0c30259b237d14"
-      }
-    },
-    {
-      "id": "ae115d2d32996cad3f29cab52",
-      "title": "【独立创造】分享一个很久之前做的一个 iOS 小项目：性同意协议 App",
-      "originalTitle": null,
-      "summary": "仓库： https://github.com/sushushu/sexual 它解决什么问题 亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。 需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
-      "content": "仓库：https://github.com/sushushu/sexual\n\n亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。\n\n需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。\n\nXcode 16+ / CocoaPods / iOS 15+\n\n导出多页 PDF 或 PNG 长图，走系统分享面板\n\n记录保存在设备本地 UserDefaults，没有账号、没有云同步、没有加密\n\n卸载或清除数据会丢失记录，不建议填写身份证号等真实敏感信息\n\n已在 iOS 27 模拟器完成构建与启动；长文本导出测试可生成多页 PDF 和 PNG\n\niOS 26、真机、以及系统分享后的保存流程尚未完整验证，欢迎提 issue\n\n代码在 GitHubh ,如果觉得有用，star 一下就行。",
-      "paragraphs": [
-        "仓库：https://github.com/sushushu/sexual",
-        "亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易各执一词。这个小工具把「开始前」的意愿、边界和安全措施结构化记录下来，双方当场确认、事后可查。",
-        "需要说明：书面记录不能替代实时沟通，项目不提供法律意见，也不保证记录具有法律效力。",
-        "Xcode 16+ / CocoaPods / iOS 15+",
-        "导出多页 PDF 或 PNG 长图，走系统分享面板",
-        "记录保存在设备本地 UserDefaults，没有账号、没有云同步、没有加密",
-        "卸载或清除数据会丢失记录，不建议填写身份证号等真实敏感信息",
-        "已在 iOS 27 模拟器完成构建与启动；长文本导出测试可生成多页 PDF 和 PNG",
-        "iOS 26、真机、以及系统分享后的保存流程尚未完整验证，欢迎提 issue",
-        "代码在 GitHubh ,如果觉得有用，star 一下就行。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae115d2d32996cad3f29cab52",
-        "original": "https://www.v2ex.com/t/1262571#reply8"
-      },
-      "publishedAt": "2026-12-06T13:56:23.000Z",
-      "discoveredAt": "2026-12-06T17:13:59.286Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "安全/对齐",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "开源工程价值：「分享一个很久之前做的一个 iOS 小项目：性…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae115d2d32996cad3f29cab52"
-      }
-    },
-    {
-      "id": "a16f7738e3431538ccd52315a",
-      "title": "【独立创造】〖开发者自荐〗聊记｜微信聊天记录 · 远程归档、搜索与导出",
-      "originalTitle": null,
-      "summary": "软件名称 聊记 一句简介 在电脑上归档、搜索微信聊天记录，也可以把指定会话和日期范围导出成离线网页包。 应用平台 Windows x64。Mac 测试版支持 macOS 14 及以上的 M 系列电脑。桌面端可在本机使用，首次建档需要电脑微信处于登录状态。 是否收费 目前官网安装包可免费下载。 应用简介 大家好，我是聊记的开发者。比如想把一次旅行群里约好的集合地点和发过的路线图留一份，以后记得一句话时，也能搜到当时的上下文。 在聊记里可以按关键词找对话。",
-      "content": "在电脑上归档、搜索微信聊天记录，也可以把指定会话和日期范围导出成离线网页包。\n\nWindows x64。Mac 测试版支持 macOS 14 及以上的 M 系列电脑。桌面端可在本机使用，首次建档需要电脑微信处于登录状态。\n\n大家好，我是聊记的开发者。比如想把一次旅行群里约好的集合地点和发过的路线图留一份，以后记得一句话时，也能搜到当时的上下文。 在聊记里可以按关键词找对话。想带走某段记录时，选一个联系人或群、设定日期范围、勾选要保留的附件，然后导出 ZIP。解压后打开「打开聊天记录.html」，浏览器就能翻阅和搜索。把整个文件夹拷到移动硬盘，断网也能打开。\n\n如果希望在另一台设备上留一份，可以把电脑里的聊天档案同步备份到自己部署的服务。同步以后，用手机或另一台电脑的浏览器登录，就能在线预览和回看已经同步的聊天记录。\n\n官网首页有合成聊天示例，可以先搜「旅行」试一下。试用过离线导出的朋友，欢迎告诉我哪一步最容易卡住，是选日期、选附件，还是解压后打开网页。\n\nhttps://liaoji.gcdev.dev/",
-      "paragraphs": [
-        "在电脑上归档、搜索微信聊天记录，也可以把指定会话和日期范围导出成离线网页包。",
-        "Windows x64。Mac 测试版支持 macOS 14 及以上的 M 系列电脑。桌面端可在本机使用，首次建档需要电脑微信处于登录状态。",
-        "大家好，我是聊记的开发者。比如想把一次旅行群里约好的集合地点和发过的路线图留一份，以后记得一句话时，也能搜到当时的上下文。 在聊记里可以按关键词找对话。想带走某段记录时，选一个联系人或群、设定日期范围、勾选要保留的附件，然后导出 ZIP。解压后打开「打开聊天记录.html」，浏览器就能翻阅和搜索。把整个文件夹拷到移动硬盘，断网也能打开。",
-        "如果希望在另一台设备上留一份，可以把电脑里的聊天档案同步备份到自己部署的服务。同步以后，用手机或另一台电脑的浏览器登录，就能在线预览和回看已经同步的聊天记录。",
-        "官网首页有合成聊天示例，可以先搜「旅行」试一下。试用过离线导出的朋友，欢迎告诉我哪一步最容易卡住，是选日期、选附件，还是解压后打开网页。",
-        "https://liaoji.gcdev.dev/"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a16f7738e3431538ccd52315a",
-        "original": "https://www.v2ex.com/t/1262568#reply0"
-      },
-      "publishedAt": "2026-12-06T13:28:45.000Z",
-      "discoveredAt": "2026-12-06T13:51:17.588Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "大佬观点",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「〖开发者自荐〗聊记｜微信聊天记录 · 远程归…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a16f7738e3431538ccd52315a"
-      }
-    },
-    {
-      "id": "a2d4e321291ec0e3bdb6fd2c9",
-      "title": "【独立创造】项目落地 25 天后：Super Agent 做了什么、推翻了什么",
-      "originalTitle": null,
-      "summary": "11 月 11 日我在这里发过一篇 《我用 10 天，把 Super-agent 架构做成了一个 7×24 小时在线的产品》 。那篇讲的是架构和落地过程，结尾列了三条后续规划。25 天过去了，回来交作业。 这次不讲架构，只讲作为第一个用户，我自己用下来有什么变化。先报几个数： (1)这 25 天提交了将近 180 次。全部在 super-agent 上开发完成，用 super-agent 开发它自己，感觉挺奇妙的。 (2)增加桌面端从没有做到 0.1.6。",
-      "content": "11 月 11 日我在这里发过一篇《我用 10 天，把 Super-agent 架构做成了一个 7×24 小时在线的产品》。那篇讲的是架构和落地过程，结尾列了三条后续规划。25 天过去了，回来交作业。\n\n这次不讲架构，只讲作为第一个用户，我自己用下来有什么变化。先报几个数： (1)这 25 天提交了将近 180 次。全部在 super-agent 上开发完成，用 super-agent 开发它自己，感觉挺奇妙的。 (2)增加桌面端从没有做到 0.1.6。\n\n现在我在微信里就能找到 Super Agent。发一句“看下昨晚的测试为什么挂了”，它把活交给我电脑上对口的 bot，做完把结论发回微信。发语音也行，它收到的是转好的文字。绑定就是扫个码。\n\nTelegram 多一样：可以把它拉进群。群里谁的话算数、哪些活它可以不等人 @ 就接，由我写规则来定。默认是“只观察”：它只记下“这条我本来会接”，不动手，看几天觉得靠谱再放开。另外，群里只被允许提问的人，问不出我有哪些 bot、哪些电脑、哪些项目。\n\n上一篇里接入电脑要装 Node、敲命令，当时写了一句“后期可能集成进桌面版”。现在是一个安装包，macOS（Apple 芯片和 Intel）和 Windows 都有，装好登录，电脑就接入了。\n\n桌面版最要紧的一点：关掉窗口，它在后台继续跑。bot 照常在线，微信照常能派活。窗口是给我看的，活不是靠窗口干的。\n\n上一篇讲“主动”这个特征时提过 schedule 触发，现在有了：让某个 bot 每天、每周或者每隔一段时间，把一件事做一遍。每次运行都是一个全新的会话，互不干扰。结果可以发到微信。\n\n这里有个细节：在微信里收到定时任务的结果，直接回一句“第二条展开说说”，这句话会回到那次运行的会话里接着问，答案再回到微信。不用开电脑，也不用想“这是哪个会话”。\n\n每个 bot 更像一个专人了。 可以单独写指令、单独选模型和思考强度、单独配 MCP。头像能选形状和颜色，干活的时候它会跟着动。\n\n汇报改成了三段。 第一行是结论，下面几条要点，最后是“需要你做什么”。之前的要求是“一两句话总结”，听着简洁，实际出来是一整段用分号连起来的长句。",
-      "paragraphs": [
-        "11 月 11 日我在这里发过一篇《我用 10 天，把 Super-agent 架构做成了一个 7×24 小时在线的产品》。那篇讲的是架构和落地过程，结尾列了三条后续规划。25 天过去了，回来交作业。",
-        "这次不讲架构，只讲作为第一个用户，我自己用下来有什么变化。先报几个数： (1)这 25 天提交了将近 180 次。全部在 super-agent 上开发完成，用 super-agent 开发它自己，感觉挺奇妙的。 (2)增加桌面端从没有做到 0.1.6。",
-        "现在我在微信里就能找到 Super Agent。发一句“看下昨晚的测试为什么挂了”，它把活交给我电脑上对口的 bot，做完把结论发回微信。发语音也行，它收到的是转好的文字。绑定就是扫个码。",
-        "Telegram 多一样：可以把它拉进群。群里谁的话算数、哪些活它可以不等人 @ 就接，由我写规则来定。默认是“只观察”：它只记下“这条我本来会接”，不动手，看几天觉得靠谱再放开。另外，群里只被允许提问的人，问不出我有哪些 bot、哪些电脑、哪些项目。",
-        "上一篇里接入电脑要装 Node、敲命令，当时写了一句“后期可能集成进桌面版”。现在是一个安装包，macOS（Apple 芯片和 Intel）和 Windows 都有，装好登录，电脑就接入了。",
-        "桌面版最要紧的一点：关掉窗口，它在后台继续跑。bot 照常在线，微信照常能派活。窗口是给我看的，活不是靠窗口干的。",
-        "上一篇讲“主动”这个特征时提过 schedule 触发，现在有了：让某个 bot 每天、每周或者每隔一段时间，把一件事做一遍。每次运行都是一个全新的会话，互不干扰。结果可以发到微信。",
-        "这里有个细节：在微信里收到定时任务的结果，直接回一句“第二条展开说说”，这句话会回到那次运行的会话里接着问，答案再回到微信。不用开电脑，也不用想“这是哪个会话”。",
-        "每个 bot 更像一个专人了。 可以单独写指令、单独选模型和思考强度、单独配 MCP。头像能选形状和颜色，干活的时候它会跟着动。",
-        "汇报改成了三段。 第一行是结论，下面几条要点，最后是“需要你做什么”。之前的要求是“一两句话总结”，听着简洁，实际出来是一整段用分号连起来的长句。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2d4e321291ec0e3bdb6fd2c9",
-        "original": "https://www.v2ex.com/t/1262565#reply0"
-      },
-      "publishedAt": "2026-12-06T12:54:45.000Z",
-      "discoveredAt": "2026-12-06T13:21:16.121Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "部署/工程",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「项目落地 25 天后：Super Agent…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2d4e321291ec0e3bdb6fd2c9"
-      }
-    },
-    {
-      "id": "aa20b139b357f2b5bf23de753",
-      "title": "【独立创造】用多余 token 做的摸鱼用 V2EX 终端",
-      "originalTitle": null,
-      "summary": "项目网址： https://github.com/enriquephl/v2exe 因为怀念大学上课时用 ssh 偷看 bss 摸鱼的时光，之前 token 没用完的时候顺手设计了 V2EX 用的终端客户端。 只做完第一版 token 就不够用了 大家无聊可以点评一下 后端是 rust，部分实现借鑑 github 上能找到的其他开源 V2EX 后端/终端。",
-      "content": "项目网址：https://github.com/enriquephl/v2exe\n\n因为怀念大学上课时用 ssh 偷看 bss 摸鱼的时光，之前 token 没用完的时候顺手设计了 V2EX 用的终端客户端。只做完第一版 token 就不够用了 大家无聊可以点评一下\n\n后端是 rust，部分实现借鑑 github 上能找到的其他开源 V2EX 后端/终端。[参考项目已列在 README.md 中，感谢各位 V 友前辈]\n\n目前只有在我的电脑上编译跑通过，如果有人有兴趣玩我再接着做。",
-      "paragraphs": [
-        "项目网址：https://github.com/enriquephl/v2exe",
-        "因为怀念大学上课时用 ssh 偷看 bss 摸鱼的时光，之前 token 没用完的时候顺手设计了 V2EX 用的终端客户端。只做完第一版 token 就不够用了 大家无聊可以点评一下",
-        "后端是 rust，部分实现借鑑 github 上能找到的其他开源 V2EX 后端/终端。[参考项目已列在 README.md 中，感谢各位 V 友前辈]",
-        "目前只有在我的电脑上编译跑通过，如果有人有兴趣玩我再接着做。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa20b139b357f2b5bf23de753",
-        "original": "https://www.v2ex.com/t/1262562#reply0"
-      },
-      "publishedAt": "2026-12-06T12:15:32.000Z",
-      "discoveredAt": "2026-12-06T12:21:16.109Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "开源工程价值：「用多余 token 做的摸鱼用 V2EX 终…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa20b139b357f2b5bf23de753"
-      }
-    },
-    {
-      "id": "aa9261c2544170c64c0e27943",
-      "title": "【独立创造】用多余 token 做的摸鱼用 V2EX 终端",
-      "originalTitle": null,
-      "summary": "项目网址： https://github.com/enriquephl/v2exe 因为怀念大学上课时用 ssh 偷看 bss 摸鱼的时光，之前 token 没用完的时候顺手设计了 V2EX 用的终端客户端。 只做完第一版 token 就不够用了 大家无聊可以点评一下 后端是 rust，部分实现借鑑 github 上能找到的其他开源 V2EX 后端/终端。",
-      "content": "项目网址：https://github.com/enriquephl/v2exe\n\n因为怀念大学上课时用 ssh 偷看 bss 摸鱼的时光，之前 token 没用完的时候顺手设计了 V2EX 用的终端客户端。只做完第一版 token 就不够用了 大家无聊可以点评一下\n\n后端是 rust，部分实现借鑑 github 上能找到的其他开源 V2EX 后端/终端。[参考项目已列在 README.md 中，感谢各位 V 友前辈]\n\n目前只有在我的电脑上编译跑通过，如果有人有兴趣玩我再接着做。",
-      "paragraphs": [
-        "项目网址：https://github.com/enriquephl/v2exe",
-        "因为怀念大学上课时用 ssh 偷看 bss 摸鱼的时光，之前 token 没用完的时候顺手设计了 V2EX 用的终端客户端。只做完第一版 token 就不够用了 大家无聊可以点评一下",
-        "后端是 rust，部分实现借鑑 github 上能找到的其他开源 V2EX 后端/终端。[参考项目已列在 README.md 中，感谢各位 V 友前辈]",
-        "目前只有在我的电脑上编译跑通过，如果有人有兴趣玩我再接着做。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa9261c2544170c64c0e27943",
-        "original": "https://www.v2ex.com/t/1262562#reply3"
-      },
-      "publishedAt": "2026-12-06T12:15:32.000Z",
-      "discoveredAt": "2026-12-06T12:51:16.355Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "开源工程价值：「用多余 token 做的摸鱼用 V2EX 终…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa9261c2544170c64c0e27943"
-      }
-    },
-    {
-      "id": "a6c9afa91fe70f9ed58d0776a",
-      "title": "【独立创造】用多余 token 做的摸鱼用 V2EX 终端",
-      "originalTitle": null,
-      "summary": "项目网址： https://github.com/enriquephl/v2exe 因为怀念大学上课时用 ssh 偷看 bss 摸鱼的时光，之前 token 没用完的时候顺手设计了 V2EX 用的终端客户端。 只做完第一版 token 就不够用了 大家无聊可以点评一下 后端是 rust，部分实现借鑑 github 上能找到的其他开源 V2EX 后端/终端。",
-      "content": "项目网址：https://github.com/enriquephl/v2exe\n\n因为怀念大学上课时用 ssh 偷看 bss 摸鱼的时光，之前 token 没用完的时候顺手设计了 V2EX 用的终端客户端。只做完第一版 token 就不够用了 大家无聊可以点评一下\n\n后端是 rust，部分实现借鑑 github 上能找到的其他开源 V2EX 后端/终端。[参考项目已列在 README.md 中，感谢各位 V 友前辈]\n\n目前只有在我的电脑上编译跑通过，如果有人有兴趣玩我再接着做。",
-      "paragraphs": [
-        "项目网址：https://github.com/enriquephl/v2exe",
-        "因为怀念大学上课时用 ssh 偷看 bss 摸鱼的时光，之前 token 没用完的时候顺手设计了 V2EX 用的终端客户端。只做完第一版 token 就不够用了 大家无聊可以点评一下",
-        "后端是 rust，部分实现借鑑 github 上能找到的其他开源 V2EX 后端/终端。[参考项目已列在 README.md 中，感谢各位 V 友前辈]",
-        "目前只有在我的电脑上编译跑通过，如果有人有兴趣玩我再接着做。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6c9afa91fe70f9ed58d0776a",
-        "original": "https://www.v2ex.com/t/1262562#reply4"
-      },
-      "publishedAt": "2026-12-06T12:15:32.000Z",
-      "discoveredAt": "2026-12-06T17:14:00.427Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "开源工程价值：「用多余 token 做的摸鱼用 V2EX 终…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6c9afa91fe70f9ed58d0776a"
-      }
-    },
-    {
-      "id": "acc17d254fea94f977965f82e",
-      "title": "[开源软件] 我做了一个网页给你推荐各种有意思的开源软件",
-      "originalTitle": "[开源软件] 我做了一个网页给你推荐各种有意思的开源软件",
-      "summary": "每天 follow github trending 或者各种 X 账号，你发现来回就那么几个或者 10 几个 trending repos 推荐来推荐去？各种重复推荐和内容污染你的时间线？各种噪音可能让我真觉得开源软件和社区真的完蛋，大家都没啥可做了，无非就是这个 skill 那个 skill, 这个 Openxxx 那个 OpenXXX。但实际情况可能完全不一样，在 AI 的时代开源软件和社区可能远比我们想的更为有趣(想法上是，技术上...",
-      "content": "每天 follow github trending 或者各种 X 账号，你发现来回就那么几个或者 10 几个 trending repos 推荐来推荐去？各种重复推荐和内容污染你的时间线？各种噪音可能让我真觉得开源软件和社区真的完蛋，大家都没啥可做了，无非就是这个 skill 那个 skill, 这个 Openxxx 那个 OpenXXX。但实际情况可能完全不一样，在 AI 的时代开源软件和社区可能远比我们想的更为有趣(想法上是，技术上...",
-      "paragraphs": [
-        "每天 follow github trending 或者各种 X 账号，你发现来回就那么几个或者 10 几个 trending repos 推荐来推荐去？各种重复推荐和内容污染你的时间线？各种噪音可能让我真觉得开源软件和社区真的完蛋，大家都没啥可做了，无非就是这个 skill 那个 skill, 这个 Openxxx 那个 OpenXXX。但实际情况可能完全不一样，在 AI 的时代开源软件和社区可能远比我们想的更为有趣(想法上是，技术上..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acc17d254fea94f977965f82e",
-        "original": "https://www.v2ex.com/t/1262550#reply0"
-      },
-      "publishedAt": "2026-12-06T10:04:37.000Z",
-      "discoveredAt": "2026-12-06T10:08:31.484Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.7,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acc17d254fea94f977965f82e"
-      }
-    },
-    {
-      "id": "a0d05520119e9e048153172af",
-      "title": "[编程] 历时 3 个月，发布我的编程语言：Emo",
-      "originalTitle": "[编程] 历时 3 个月，发布我的编程语言：Emo",
-      "summary": "介绍视频在这里： https://www.bilibili.com/video/BV1YtCMzMEHR/?vd_source=eac57d23025c06a23af985f3ce0640d3 Emo 官网： https://www.emo-lang.cn Emo = Go 的简洁、C 的速度、Ruby 的优雅。",
-      "content": "介绍视频在这里： https://www.bilibili.com/video/BV1YtCMzMEHR/?vd_source=eac57d23025c06a23af985f3ce0640d3 Emo 官网： https://www.emo-lang.cn Emo = Go 的简洁、C 的速度、Ruby 的优雅。",
-      "paragraphs": [
-        "介绍视频在这里： https://www.bilibili.com/video/BV1YtCMzMEHR/?vd_source=eac57d23025c06a23af985f3ce0640d3 Emo 官网： https://www.emo-lang.cn Emo = Go 的简洁、C 的速度、Ruby 的优雅。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0d05520119e9e048153172af",
-        "original": "https://www.v2ex.com/t/1262548#reply1"
-      },
-      "publishedAt": "2026-12-06T09:54:36.000Z",
-      "discoveredAt": "2026-12-06T10:08:31.704Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.2,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0d05520119e9e048153172af"
-      }
-    },
-    {
-      "id": "a2b812203cad80d2d74d62db7",
-      "title": "[AI Agent 智能体] 大家是怎样管理项目中团队和个人的 AGENTS.md 的？",
-      "originalTitle": "[AI Agent 智能体] 大家是怎样管理项目中团队和个人的 AGENTS.md 的？",
-      "summary": "团队项目中的 AGENTS.md 通常由 Git 统一管理，但每个人都有自己的开发习惯和本地开发环境。 以 Codex 为例，个人全局的 ~/.codex/ AGENTS.md 不适合存放项目特有的指令，因为针对不同项目可能还有不同的个人指令。直接修改项目的 AGENTS.md 又容易产生 Git 冲突。而 AGENTS.override.md 是替换而不是追加团队指令。 和 ChatGPT 讨论了一下，它建议这样管理： ~/.code...",
-      "content": "团队项目中的 AGENTS.md 通常由 Git 统一管理，但每个人都有自己的开发习惯和本地开发环境。 以 Codex 为例，个人全局的 ~/.codex/ AGENTS.md 不适合存放项目特有的指令，因为针对不同项目可能还有不同的个人指令。直接修改项目的 AGENTS.md 又容易产生 Git 冲突。而 AGENTS.override.md 是替换而不是追加团队指令。 和 ChatGPT 讨论了一下，它建议这样管理： ~/.code...",
-      "paragraphs": [
-        "团队项目中的 AGENTS.md 通常由 Git 统一管理，但每个人都有自己的开发习惯和本地开发环境。 以 Codex 为例，个人全局的 ~/.codex/ AGENTS.md 不适合存放项目特有的指令，因为针对不同项目可能还有不同的个人指令。直接修改项目的 AGENTS.md 又容易产生 Git 冲突。而 AGENTS.override.md 是替换而不是追加团队指令。 和 ChatGPT 讨论了一下，它建议这样管理： ~/.code..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2b812203cad80d2d74d62db7",
-        "original": "https://www.v2ex.com/t/1262547#reply0"
-      },
-      "publishedAt": "2026-12-06T09:53:34.000Z",
-      "discoveredAt": "2026-12-06T10:08:31.924Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.3,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2b812203cad80d2d74d62db7"
-      }
-    },
-    {
-      "id": "a8059163264e28176f01f9d10",
-      "title": "【独立创造】做了个纯浏览器本地运行的 SVG 品牌交付包生成器：1 个 SVG 出 36 个上线与交稿文件（零上传）",
-      "originalTitle": null,
-      "summary": "每次做独立项目上线或者帮客户收尾建站，最烦的就是同一套重复体力活：把 SVG Logo 清理一遍、做深色底反白和纯黑单色版、导一堆透明 PNG/WebP、拼多尺寸 favicon.ico 和 PWA 图标、去 Figma 凑一张 1200×630 OG 分享图、再手写一遍 Tailwind CSS 变量……而且市面上不少同类在线工具都需要注册账号并把源文件上传到服务器。",
-      "content": "每次做独立项目上线或者帮客户收尾建站，最烦的就是同一套重复体力活：把 SVG Logo 清理一遍、做深色底反白和纯黑单色版、导一堆透明 PNG/WebP、拼多尺寸 favicon.ico 和 PWA 图标、去 Figma 凑一张 1200×630 OG 分享图、再手写一遍 Tailwind CSS 变量……而且市面上不少同类在线工具都需要注册账号并把源文件上传到服务器。\n\n所以自己做了个纯前端本地运行的工具 BrandShip Studio：https://brandship.tabwright.dev/\n\n所有处理（XSS 清理、单色重绘、Canvas 光栅化、二进制多帧 .ico 封装、ZIP 打包）全部在本地浏览器完成，你的 SVG 永远不会发到后端。\n\n拖进 1 个主 SVG（首页有 Try Demo Logo 按钮可免登录直接试玩），一次生成 4 大目录共 36 个文件：\n\n**离线 brand-hub.html**：打进 ZIP 的单文件交互手册，自带“使用场景选择器”（浅色网页 / 深色背景 / 社媒头像 / 前端代码），发给客户或非设计同事双击打开就能挑对文件、一键复制 HEX 色号和代码，没有托管费也永不失效。Step 3 里用独立严格 CSP 沙箱 iframe（connect-src 'none'）做了实时交互预览。\n\n极简权限配套 Edge 扩展：19 KB MV3，不申请 ，只在点击图标时通过 activeTab + scripting 提取当前页面的 SVG Logo、配色和字体，走 5 分钟一次性 session 交给 Studio。\n\n首页点 Try Demo Logo 免登录即可在线预览全部 36 个文件与交互式 brand-hub.html，清理后的 original.svg 和多帧 favicon.ico 也支持直接导出。\n\n欢迎各位 V 友体验拍砖！特别想听听大家两方面的建议：\n\n生成的 tailwind-theme.css（Tailwind v4 @theme）和 BrandLogo.tsx 是否符合大家平时的工程习惯？\n\n下个版本（v1.1）更值得先补哪个功能：可打印的甲方 PDF 品牌规范单，还是 SVG 交付体检（检测未转曲 、隐藏图层、内嵌 base64 位图）？",
-      "paragraphs": [
-        "每次做独立项目上线或者帮客户收尾建站，最烦的就是同一套重复体力活：把 SVG Logo 清理一遍、做深色底反白和纯黑单色版、导一堆透明 PNG/WebP、拼多尺寸 favicon.ico 和 PWA 图标、去 Figma 凑一张 1200×630 OG 分享图、再手写一遍 Tailwind CSS 变量……而且市面上不少同类在线工具都需要注册账号并把源文件上传到服务器。",
-        "所以自己做了个纯前端本地运行的工具 BrandShip Studio：https://brandship.tabwright.dev/",
-        "所有处理（XSS 清理、单色重绘、Canvas 光栅化、二进制多帧 .ico 封装、ZIP 打包）全部在本地浏览器完成，你的 SVG 永远不会发到后端。",
-        "拖进 1 个主 SVG（首页有 Try Demo Logo 按钮可免登录直接试玩），一次生成 4 大目录共 36 个文件：",
-        "**离线 brand-hub.html**：打进 ZIP 的单文件交互手册，自带“使用场景选择器”（浅色网页 / 深色背景 / 社媒头像 / 前端代码），发给客户或非设计同事双击打开就能挑对文件、一键复制 HEX 色号和代码，没有托管费也永不失效。Step 3 里用独立严格 CSP 沙箱 iframe（connect-src 'none'）做了实时交互预览。",
-        "极简权限配套 Edge 扩展：19 KB MV3，不申请 ，只在点击图标时通过 activeTab + scripting 提取当前页面的 SVG Logo、配色和字体，走 5 分钟一次性 session 交给 Studio。",
-        "首页点 Try Demo Logo 免登录即可在线预览全部 36 个文件与交互式 brand-hub.html，清理后的 original.svg 和多帧 favicon.ico 也支持直接导出。",
-        "欢迎各位 V 友体验拍砖！特别想听听大家两方面的建议：",
-        "生成的 tailwind-theme.css（Tailwind v4 @theme）和 BrandLogo.tsx 是否符合大家平时的工程习惯？",
-        "下个版本（v1.1）更值得先补哪个功能：可打印的甲方 PDF 品牌规范单，还是 SVG 交付体检（检测未转曲 、隐藏图层、内嵌 base64 位图）？"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8059163264e28176f01f9d10",
-        "original": "https://www.v2ex.com/t/1262545#reply0"
-      },
-      "publishedAt": "2026-12-06T09:43:30.000Z",
-      "discoveredAt": "2026-12-06T09:51:26.754Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "部署/工程",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「做了个纯浏览器本地运行的 SVG 品牌交付包…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8059163264e28176f01f9d10"
-      }
-    },
-    {
-      "id": "aa902479bd4fe55d958cf32ec",
-      "title": "【独立创造】独立开发群晖助手的这几个月，我又给 NAS 客户端加了一些实用功能",
-      "originalTitle": null,
-      "summary": "之前在 V 站分享过自己开发的群晖 NAS 客户端 SYNO Assistant（群晖助手）。 这段时间一直在根据使用体验和用户反馈进行迭代，最近主要完善了以下几个方面： 文件管理 优化大文件上传，移除之前的 500 MiB 单文件上传限制。 支持文件夹内搜索、列表与网格切换。 支持批量控制上传和下载任务。 支持 NAS 端文件压缩和解压。 多设备管理 将登录账号按 NAS 设备分组。 支持配置多个备用连接地址。 优化内外网连接切换和账号切换体验。",
-      "content": "之前在 V 站分享过自己开发的群晖 NAS 客户端 SYNO Assistant（群晖助手）。\n\n这段时间一直在根据使用体验和用户反馈进行迭代，最近主要完善了以下几个方面：\n\n优化大文件上传，移除之前的 500 MiB 单文件上传限制。\n\n支持 Virtual Machine Manager 虚拟机管理。\n\n支持 Docker、Cloud Sync、套件管理和硬件状态监控。\n\n支持 Jellyfin、Emby、Immich 和 Navidrome 等第三方服务。\n\n目前已经支持 iPhone、iPad 和 Mac。\n\n作为独立开发者，比起不断堆功能，我更希望把 NAS 用户真正高频使用的场景做好。\n\n想请教一下各位群晖用户：你们平时在手机上管理 NAS 时，最常使用的功能是什么？还有哪些场景是现有客户端做得不够好的？\n\nApp Store： https://apps.apple.com/cn/app/id6761318963",
-      "paragraphs": [
-        "之前在 V 站分享过自己开发的群晖 NAS 客户端 SYNO Assistant（群晖助手）。",
-        "这段时间一直在根据使用体验和用户反馈进行迭代，最近主要完善了以下几个方面：",
-        "优化大文件上传，移除之前的 500 MiB 单文件上传限制。",
-        "支持 Virtual Machine Manager 虚拟机管理。",
-        "支持 Docker、Cloud Sync、套件管理和硬件状态监控。",
-        "支持 Jellyfin、Emby、Immich 和 Navidrome 等第三方服务。",
-        "目前已经支持 iPhone、iPad 和 Mac。",
-        "作为独立开发者，比起不断堆功能，我更希望把 NAS 用户真正高频使用的场景做好。",
-        "想请教一下各位群晖用户：你们平时在手机上管理 NAS 时，最常使用的功能是什么？还有哪些场景是现有客户端做得不够好的？",
-        "App Store： https://apps.apple.com/cn/app/id6761318963"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa902479bd4fe55d958cf32ec",
-        "original": "https://www.v2ex.com/t/1262544#reply0"
-      },
-      "publishedAt": "2026-12-06T09:43:00.000Z",
-      "discoveredAt": "2026-12-06T09:51:27.516Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「独立开发群晖助手的这几个月，我又给 NAS …」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa902479bd4fe55d958cf32ec"
-      }
-    },
-    {
-      "id": "a5b916a80eaeb4e6765446170",
-      "title": "【虎嗅商业】京东方接盘全球第四大电视厂？",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 大橘财经 ，作者：汤普济 近日，韩国有消息称京东方正在接洽LG电子电视业务的代工与合资运营事宜。业内还有另一种说法，是LG电子酝酿把其电视的制造、品牌、运营业务一起打包，寻求接盘者，该公司还在与海尔接触，但与京东方的进展是最快的。 对此消息，京东方投资者工作人员没有直接否认，但表示不对媒体报道做评价和回应。 相关报道称，LG电子考虑扩大中低端液晶电视的外包生产。即使京东方等公司负责生产，LG品牌本身也会保持下去。",
-      "content": "近日，韩国有消息称京东方正在接洽LG电子电视业务的代工与合资运营事宜。业内还有另一种说法，是LG电子酝酿把其电视的制造、品牌、运营业务一起打包，寻求接盘者，该公司还在与海尔接触，但与京东方的进展是最快的。\n\n对此消息，京东方投资者工作人员没有直接否认，但表示不对媒体报道做评价和回应。\n\n相关报道称，LG电子考虑扩大中低端液晶电视的外包生产。即使京东方等公司负责生产，LG品牌本身也会保持下去。LG电子在美国、欧洲等主要市场建立的现有销售网络和品牌认知度将得到充分利用。\n\n这种重组模式参考了日本索尼的案例。此前索尼表示，中国TCL持股51%、索尼以持有49%股份的形式推进了电视业务合资法人的成立。将经营权交给中国企业，但保留部分股份，减轻制造、库存等硬件事业负担。LG电子也计划在业务竞争力进一步削弱之前，进行结构调整，确保谈判能力，增强对电场、空调、机器人等未来成长事业的投资能力。\n\n然而根据另一家韩国媒体的报道，LG电子坚决否认了媒体关于其拟将电视业务出售给中国显示制造商京东方的报道，同时承认公司正在审查各项提升经营效率的措施。\n\n2025年4月，LG Display将所持广州液晶电视面板及模组企业股权出售给TCL华星，此后停止生产电视用液晶面板。\n\n京东方和LG已在电视面板和整机制造上开展合作。据Omdia预测，LG电子2026年将采购约1990万片电视用液晶面板，其中约900万片来自京东方，占约45%，居各供应商之首。CINNO Research首席分析师周华表示，LG电子也是京东方电视面板业务的前三大客户之一。\n\n双方的整机合作可以追溯至2017年。京东方2025年4月披露，旗下京东方视讯曾就LG电子北美项目签署代工协议，涉及产品开发、材料使用、交付和质量保证，双方当时拟续签协议。洛图科技数据显示，今年10月，京东方视讯出货约113万台，同比增长20.1%，在全球专业电视代工厂中排名第二，客户还包括Vizio、小米和海信。\n\n今年三季度，LG的电视出货量仍在增长。据集邦咨询统计，全球电视出货量为4794万台，同比下降3.6%。三星以17.5%的份额居首，TCL和海信分别占15.6%和15.5%。LG电子出货620万台，同比增长6.9%，以12.9%的份额排在第四。\n\n同期，包含电视业务在内的LG电子媒体娱乐事业部营收5.02万亿韩元，同比增长7.9%，营业利润从上年同期亏损3026亿韩元转为盈利1467亿韩元。LG将同比改善归因于OLED等高端产品和新兴市场销售增长。",
-      "paragraphs": [
-        "近日，韩国有消息称京东方正在接洽LG电子电视业务的代工与合资运营事宜。业内还有另一种说法，是LG电子酝酿把其电视的制造、品牌、运营业务一起打包，寻求接盘者，该公司还在与海尔接触，但与京东方的进展是最快的。",
-        "对此消息，京东方投资者工作人员没有直接否认，但表示不对媒体报道做评价和回应。",
-        "相关报道称，LG电子考虑扩大中低端液晶电视的外包生产。即使京东方等公司负责生产，LG品牌本身也会保持下去。LG电子在美国、欧洲等主要市场建立的现有销售网络和品牌认知度将得到充分利用。",
-        "这种重组模式参考了日本索尼的案例。此前索尼表示，中国TCL持股51%、索尼以持有49%股份的形式推进了电视业务合资法人的成立。将经营权交给中国企业，但保留部分股份，减轻制造、库存等硬件事业负担。LG电子也计划在业务竞争力进一步削弱之前，进行结构调整，确保谈判能力，增强对电场、空调、机器人等未来成长事业的投资能力。",
-        "然而根据另一家韩国媒体的报道，LG电子坚决否认了媒体关于其拟将电视业务出售给中国显示制造商京东方的报道，同时承认公司正在审查各项提升经营效率的措施。",
-        "2025年4月，LG Display将所持广州液晶电视面板及模组企业股权出售给TCL华星，此后停止生产电视用液晶面板。",
-        "京东方和LG已在电视面板和整机制造上开展合作。据Omdia预测，LG电子2026年将采购约1990万片电视用液晶面板，其中约900万片来自京东方，占约45%，居各供应商之首。CINNO Research首席分析师周华表示，LG电子也是京东方电视面板业务的前三大客户之一。",
-        "双方的整机合作可以追溯至2017年。京东方2025年4月披露，旗下京东方视讯曾就LG电子北美项目签署代工协议，涉及产品开发、材料使用、交付和质量保证，双方当时拟续签协议。洛图科技数据显示，今年10月，京东方视讯出货约113万台，同比增长20.1%，在全球专业电视代工厂中排名第二，客户还包括Vizio、小米和海信。",
-        "今年三季度，LG的电视出货量仍在增长。据集邦咨询统计，全球电视出货量为4794万台，同比下降3.6%。三星以17.5%的份额居首，TCL和海信分别占15.6%和15.5%。LG电子出货620万台，同比增长6.9%，以12.9%的份额排在第四。",
-        "同期，包含电视业务在内的LG电子媒体娱乐事业部营收5.02万亿韩元，同比增长7.9%，营业利润从上年同期亏损3026亿韩元转为盈利1467亿韩元。LG将同比改善归因于OLED等高端产品和新兴市场销售增长。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5b916a80eaeb4e6765446170",
-        "original": "https://www.huxiu.com/article/4911314.html?f=rss"
-      },
-      "publishedAt": "2026-12-06T09:31:08.000Z",
-      "discoveredAt": "2026-12-06T09:51:05.489Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「京东方接盘全球第四大电视厂？」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5b916a80eaeb4e6765446170"
-      }
-    },
-    {
-      "id": "a6151939f71edd159bf6223f3",
-      "title": "【虎嗅商业】要避免再次下台，黄仁勋必须做好三件事",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 字母榜 ，作者：小金牙 美国参议院银行委员会的听证会上，参议员沃诺克问黄仁勋，有没有想过，几年前他是执掌英伟达的合适人选，现在却未必。 沃诺克接着问，“黄先生，你觉得自己不可替代吗？” 黄仁勋回答，“我不这么认为。” 就在这场听证会期间，特朗普却公开发帖，说在这个行业，没人比得上黄仁勋。他还特意提到，英伟达正在研发比Blackwell强得多的芯片。不过，同一天接受采访时，特朗普也说，共和党议员尽可以继续调查。如果查出新情况，他可能会改变对黄仁勋的看法。",
-      "content": "美国参议院银行委员会的听证会上，参议员沃诺克问黄仁勋，有没有想过，几年前他是执掌英伟达的合适人选，现在却未必。\n\n就在这场听证会期间，特朗普却公开发帖，说在这个行业，没人比得上黄仁勋。他还特意提到，英伟达正在研发比Blackwell强得多的芯片。不过，同一天接受采访时，特朗普也说，共和党议员尽可以继续调查。如果查出新情况，他可能会改变对黄仁勋的看法。\n\n白宫人白宫魂，政治人物的身段何其灵活，更何况这个人是特朗普。特朗普帮黄仁勋回到了英伟达，但这份支持能维持多久，黄仁勋说了不算。\n\n归来不是结束，只是一场挑战的开端，甚至有可能是黄仁勋迄今为止职业生涯中最大的一场挑战。黄仁勋要避免二次离职的命运，一方面取决于特朗普，但更关键，是让英伟达重回正轨。\n\n特朗普再次被记者问到黄仁勋时的表态很有意思，他说，黄仁勋手里还有一款芯片要推出，比Blackwell好得多，再往后还有一款，比这款还要好。\n\n特朗普甚至表示：“你把他（黄仁勋）换掉，就没芯片了。”\n\n按英伟达公布的时间表，公司计划在2027年推出Vera Rubin Ultra，2028年推出Feynman。\n\n11月17日，时任临时CEO克雷斯在财报会上说，Rubin平台从8月开始量产出货，第一个季度就带来了近200亿美元收入。大型云厂商拿到设备后，大约一个月就能用起来，比上一代省了一半时间。\n\n黄仁勋要延续这样的成绩，得碾压一批已经会自己造芯片亦或是蠢蠢欲动在谋划的老客户。\n\n12月1日，亚马逊在自家云计算大会上推出了搭载Rubin的云服务器。同一场大会上，亚马逊也发布了自己的推理芯片Trainium3SR，专门用来加快AI模型生成回答的速度。",
-      "paragraphs": [
-        "美国参议院银行委员会的听证会上，参议员沃诺克问黄仁勋，有没有想过，几年前他是执掌英伟达的合适人选，现在却未必。",
-        "就在这场听证会期间，特朗普却公开发帖，说在这个行业，没人比得上黄仁勋。他还特意提到，英伟达正在研发比Blackwell强得多的芯片。不过，同一天接受采访时，特朗普也说，共和党议员尽可以继续调查。如果查出新情况，他可能会改变对黄仁勋的看法。",
-        "白宫人白宫魂，政治人物的身段何其灵活，更何况这个人是特朗普。特朗普帮黄仁勋回到了英伟达，但这份支持能维持多久，黄仁勋说了不算。",
-        "归来不是结束，只是一场挑战的开端，甚至有可能是黄仁勋迄今为止职业生涯中最大的一场挑战。黄仁勋要避免二次离职的命运，一方面取决于特朗普，但更关键，是让英伟达重回正轨。",
-        "特朗普再次被记者问到黄仁勋时的表态很有意思，他说，黄仁勋手里还有一款芯片要推出，比Blackwell好得多，再往后还有一款，比这款还要好。",
-        "特朗普甚至表示：“你把他（黄仁勋）换掉，就没芯片了。”",
-        "按英伟达公布的时间表，公司计划在2027年推出Vera Rubin Ultra，2028年推出Feynman。",
-        "11月17日，时任临时CEO克雷斯在财报会上说，Rubin平台从8月开始量产出货，第一个季度就带来了近200亿美元收入。大型云厂商拿到设备后，大约一个月就能用起来，比上一代省了一半时间。",
-        "黄仁勋要延续这样的成绩，得碾压一批已经会自己造芯片亦或是蠢蠢欲动在谋划的老客户。",
-        "12月1日，亚马逊在自家云计算大会上推出了搭载Rubin的云服务器。同一场大会上，亚马逊也发布了自己的推理芯片Trainium3SR，专门用来加快AI模型生成回答的速度。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6151939f71edd159bf6223f3",
-        "original": "https://www.huxiu.com/article/4911310.html?f=rss"
-      },
-      "publishedAt": "2026-12-06T09:30:38.000Z",
-      "discoveredAt": "2026-12-06T09:51:06.251Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「要避免再次下台，黄仁勋必须做好三件事」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6151939f71edd159bf6223f3"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5ddd5e30db0f9650afd9b370"
       }
     }
   ]
