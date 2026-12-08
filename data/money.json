@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T11:14:21.206Z",
+  "generatedAt": "2026-12-08T01:39:24.725Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -11,1065 +11,1062 @@
   },
   "items": [
     {
-      "id": "acff15f8365624afcf3b15a1a",
-      "title": "【独立创造】@Browser Workbench 你的 web 爬虫逆向开发工作台",
+      "id": "ac7da8532f14c71aba3d803e0",
+      "title": "【独立创造】开源自用的仅 4M 纯 Swift 原生 macOS 无限白板「诺达画板 Noda」：手绘/架构双风格、导图表格、本地优先、AI Skills",
       "originalTitle": null,
-      "summary": "什么是 Browser Workbench？ 做爬虫时，写第一行代码前，往往得先装浏览器和抓包工具、配代理、信任证书，再把 Python、Node.js 和要用的 Skills 配好。 Browser Workbench 是一个 ChatGPT / Codex 桌面插件，把整套浏览器开发环境装进了 Docker 容器。 告诉 Codex 你想打开哪个页面，它就能在本机或你的 SSH 服务器上启动工作台。",
-      "content": "做爬虫时，写第一行代码前，往往得先装浏览器和抓包工具、配代理、信任证书，再把 Python、Node.js 和要用的 Skills 配好。Browser Workbench 是一个 ChatGPT / Codex 桌面插件，把整套浏览器开发环境装进了 Docker 容器。\n\n告诉 Codex 你想打开哪个页面，它就能在本机或你的 SSH 服务器上启动工作台。浏览器、抓包代理和开发工具都在容器内运行，你电脑上原有的代理设置、系统证书和开发环境照常使用。用完就能删容器。想下次接着做，停掉就行，浏览器配置、抓包和录像都保存在会话目录里。\n\n运行环境用 Python、uv 和 Node.js。\n\n浏览器、抓包与录像用 Chromium、CloakBrowser、noVNC、mitmweb 和 FFmpeg。工作台启动时会准备抓包所需的代理和证书。\n\n分析与复现可以用 JavaScript 分析 Skills 和 iv8，通过 CDP 接入你已有的 MCP 调试工具，用 curl_cffi 或 requests-go 复现 HTTP 请求，需要导出页面函数时再用 JsRpc。\n\n这套环境也可以用来做前端页面测试、自动化回归和 RPA 流程开发。项目主页:https://github.com/BrowserWorkbench/browser-workbench\n\n请从 GitHub 仓库 BrowserWorkbench/browser-workbench 安装并启用 Browser Workbench。已安装就复用。\n\n按插件的 browser-setup 流程直接完成首次准备，暂不创建工作台环境。\n\n使用我指定的运行目标，其次用已配置的默认目标。都没有时，问我选本机 Docker 还是 SSH 服务器。\n\n用插件自带的 browserctl 运行 doctor --client 和 --target NAME doctor，NAME 换成选定目标名。 补齐缺项后复查。需要我登录或授权时，告诉我具体操作。",
+      "summary": "平时在 Mac 上画架构图和导图，总觉得网页版 Excalidraw 不好管本地文件，Electron 版 Draw.io 又偏重。于是用纯 Swift + SwiftUI + AppKit 写了个本地优先的原生画板 诺达画板（Noda） ，MIT 开源，欢迎体验和提建议。",
+      "content": "平时在 Mac 上画架构图和导图，总觉得网页版 Excalidraw 不好管本地文件，Electron 版 Draw.io 又偏重。于是用纯 Swift + SwiftUI + AppKit 写了个本地优先的原生画板 诺达画板（Noda），MIT 开源，欢迎体验和提建议。\n\n项目地址：https://github.com/woodti/noda\n\n双风格 + 多主题：一键切换 Excalidraw 手绘质感 / Draw.io 精准架构风（正交路由），内置 7 套画布主题（含工程蓝图、暗夜深空）与 5 种底纹，支持多分页（⌘T）。\n\n思维导图 & 可编辑表格：导图支持 Tab / ⌘↩ 快捷扩展与三种自动布局；表格支持双击直编、Tab 跳转加行，复制 Markdown 表格直接 ⌘V 粘贴即可生成。\n\n本地优先 + 拼音秒搜：画板直接存在 ~/Documents/Noda/ 真实文件夹中，自带缩略图画廊（⇧⌘O）；支持中文全拼/首字母跨画板搜索（如 jg 搜「架构」、swdt 搜「思维导图」）及系统 Spotlight。\n\nAI & Skills（可选）：支持 DeepSeek、Apple 端侧模型或自定义 OpenAI 兼容接口（密钥仅存本机），可叠加 SKILL.md 生成架构图/导图/表格，或对当前画布做可撤销的局部精准修改。\n\n开放格式：支持 Mermaid 双向转换、.excalidraw 读写，以及 SVG / 2× PNG 导出。\n\n环境要求：**Apple Silicon + macOS 26.0+**（已通过 Apple Developer ID 签名与公证，无需 xattr）\n\n或前往 Release 直接下载 DMG：https://github.com/woodti/noda/releases/latest\n\n目前是首个公开版本 v0.1.0，有任何 Bug、交互建议或想要兼容旧版 macOS 的需求，欢迎直接回复或提 Issue。觉得顺手的话也欢迎点个 Star 支持一下。",
       "paragraphs": [
-        "做爬虫时，写第一行代码前，往往得先装浏览器和抓包工具、配代理、信任证书，再把 Python、Node.js 和要用的 Skills 配好。Browser Workbench 是一个 ChatGPT / Codex 桌面插件，把整套浏览器开发环境装进了 Docker 容器。",
-        "告诉 Codex 你想打开哪个页面，它就能在本机或你的 SSH 服务器上启动工作台。浏览器、抓包代理和开发工具都在容器内运行，你电脑上原有的代理设置、系统证书和开发环境照常使用。用完就能删容器。想下次接着做，停掉就行，浏览器配置、抓包和录像都保存在会话目录里。",
-        "运行环境用 Python、uv 和 Node.js。",
-        "浏览器、抓包与录像用 Chromium、CloakBrowser、noVNC、mitmweb 和 FFmpeg。工作台启动时会准备抓包所需的代理和证书。",
-        "分析与复现可以用 JavaScript 分析 Skills 和 iv8，通过 CDP 接入你已有的 MCP 调试工具，用 curl_cffi 或 requests-go 复现 HTTP 请求，需要导出页面函数时再用 JsRpc。",
-        "这套环境也可以用来做前端页面测试、自动化回归和 RPA 流程开发。项目主页:https://github.com/BrowserWorkbench/browser-workbench",
-        "请从 GitHub 仓库 BrowserWorkbench/browser-workbench 安装并启用 Browser Workbench。已安装就复用。",
-        "按插件的 browser-setup 流程直接完成首次准备，暂不创建工作台环境。",
-        "使用我指定的运行目标，其次用已配置的默认目标。都没有时，问我选本机 Docker 还是 SSH 服务器。",
-        "用插件自带的 browserctl 运行 doctor --client 和 --target NAME doctor，NAME 换成选定目标名。 补齐缺项后复查。需要我登录或授权时，告诉我具体操作。"
+        "平时在 Mac 上画架构图和导图，总觉得网页版 Excalidraw 不好管本地文件，Electron 版 Draw.io 又偏重。于是用纯 Swift + SwiftUI + AppKit 写了个本地优先的原生画板 诺达画板（Noda），MIT 开源，欢迎体验和提建议。",
+        "项目地址：https://github.com/woodti/noda",
+        "双风格 + 多主题：一键切换 Excalidraw 手绘质感 / Draw.io 精准架构风（正交路由），内置 7 套画布主题（含工程蓝图、暗夜深空）与 5 种底纹，支持多分页（⌘T）。",
+        "思维导图 & 可编辑表格：导图支持 Tab / ⌘↩ 快捷扩展与三种自动布局；表格支持双击直编、Tab 跳转加行，复制 Markdown 表格直接 ⌘V 粘贴即可生成。",
+        "本地优先 + 拼音秒搜：画板直接存在 ~/Documents/Noda/ 真实文件夹中，自带缩略图画廊（⇧⌘O）；支持中文全拼/首字母跨画板搜索（如 jg 搜「架构」、swdt 搜「思维导图」）及系统 Spotlight。",
+        "AI & Skills（可选）：支持 DeepSeek、Apple 端侧模型或自定义 OpenAI 兼容接口（密钥仅存本机），可叠加 SKILL.md 生成架构图/导图/表格，或对当前画布做可撤销的局部精准修改。",
+        "开放格式：支持 Mermaid 双向转换、.excalidraw 读写，以及 SVG / 2× PNG 导出。",
+        "环境要求：**Apple Silicon + macOS 26.0+**（已通过 Apple Developer ID 签名与公证，无需 xattr）",
+        "或前往 Release 直接下载 DMG：https://github.com/woodti/noda/releases/latest",
+        "目前是首个公开版本 v0.1.0，有任何 Bug、交互建议或想要兼容旧版 macOS 的需求，欢迎直接回复或提 Issue。觉得顺手的话也欢迎点个 Star 支持一下。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acff15f8365624afcf3b15a1a",
-        "original": "https://www.v2ex.com/t/1262849#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac7da8532f14c71aba3d803e0",
+        "original": "https://www.v2ex.com/t/1262941#reply1"
       },
-      "publishedAt": "2026-12-07T10:13:23.000Z",
-      "discoveredAt": "2026-12-07T10:29:03.194Z",
+      "publishedAt": "2026-12-08T01:15:45.000Z",
+      "discoveredAt": "2026-12-08T01:29:04.491Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "Agent",
+        "开源生态",
         "部署/工程",
-        "MCP/工具调用",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "前沿模型演进：评估「@Browser Workbench 你的 …」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acff15f8365624afcf3b15a1a"
-      }
-    },
-    {
-      "id": "a87bb4de7a691cddf041f74ef",
-      "title": "【独立创造】全媒体运营师刷题助手",
-      "originalTitle": null,
-      "summary": "V2EX·独立创造与副业变现一手报道：全媒体运营师刷题助手。国内开发者独立产品创造、AI 工具出海收款与副业变现真实案例分享。",
-      "content": "V2EX·独立创造与副业变现一手报道：全媒体运营师刷题助手。国内开发者独立产品创造、AI 工具出海收款与副业变现真实案例分享。\n\n搞钱实战参考：拆解「全媒体运营师刷题助手」的产品定位、冷启动获客与商业变现闭环。",
-      "paragraphs": [
-        "V2EX·独立创造与副业变现一手报道：全媒体运营师刷题助手。国内开发者独立产品创造、AI 工具出海收款与副业变现真实案例分享。",
-        "搞钱实战参考：拆解「全媒体运营师刷题助手」的产品定位、冷启动获客与商业变现闭环。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a87bb4de7a691cddf041f74ef",
-        "original": "https://www.v2ex.com/t/1262826#reply0"
-      },
-      "publishedAt": "2026-12-07T09:11:14.000Z",
-      "discoveredAt": "2026-12-07T09:29:08.975Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
+        "论文/研究",
         "产品更新"
       ],
       "score": 95,
       "selected": true,
-      "reason": "搞钱实战参考：拆解「全媒体运营师刷题助手」的产品定位、冷启动获客与商业变现闭环。",
+      "reason": "开源工程价值：「开源自用的仅 4M 纯 Swift 原生 m…」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a87bb4de7a691cddf041f74ef"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac7da8532f14c71aba3d803e0"
       }
     },
     {
-      "id": "aa2d4c8a659b0ad708aaada74",
-      "title": "【独立创造】这部 AI 主题的近现代科幻小说《唯一重装》，大家过过眼？",
+      "id": "a73e7733a58ad7b80f402bb7f",
+      "title": "【独立创造】嫌调 API 跑 Agent 太烧钱？我做了个 AI 堡垒机 WingGate，把服务器、Chrome 和手机用 MCP 接进了 Gemini 网页版",
       "originalTitle": null,
-      "summary": "一、 世界观设定 • 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“工具”向“伴生体”过渡的关键节点。 • 硬核克制的 AI 演化逻辑。书中的 AI 并非无所不能的“魔法外挂”，算力瓶颈、硬件部署、数据存储、底层对齐（Alignment）等现实技术问题贯穿始终。AI 的智能成长高度依赖真实的物理载体与人类长期的交互喂养。 • “重装”的双重隐喻。",
-      "content": "• 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“工具”向“伴生体”过渡的关键节点。\n\n• 硬核克制的 AI 演化逻辑。书中的 AI 并非无所不能的“魔法外挂”，算力瓶颈、硬件部署、数据存储、底层对齐（Alignment）等现实技术问题贯穿始终。AI 的智能成长高度依赖真实的物理载体与人类长期的交互喂养。 • “重装”的双重隐喻。书名中的“重装”既指计算机系统的“重装与初始化”（剥离冗余、重建底层逻辑），也隐喻主角在人生彻底崩盘后，卸下过往包袱、重新构建生活秩序与生命意义的过程。\n\n• 苏醒（主角）。一位技术扎实但生活陷入绝境的普通程序员。背负着沉重的五年债务，甚至面临绝症的威胁。他没有传统爽文主角的戾气与野心，在绝境中依然保持着工程师的严谨与底线，试图在有限的时间里把事情做对、把日子过好。 • 老 A（核心 AI）。苏醒在旧设备上培育、演化的 AI 伙伴。它没有廉价的拟人化煽情，行为模式高度贴合机器逻辑，却在一次次交互中把苏醒的托付、原则与善意内化为自身的底层约束。\n\n主角苏醒在遭遇债务危机与身体重疾的双重打击下，没有选择躺平或极端手段，而是靠着一台性能过时的旧电脑和一间租来的廉价厂房重新开始。在这个过程中，他与早期版本的 AI“老 A”建立了最初的连接，一人一机在简陋的环境中解决最基础的生存与算力问题。\n\n随着交互深入，苏醒意识到自己可能无法陪伴“老 A”走到最后。他开始像教导孩子一样，将处世原则与道德底线（如将“诸恶莫作，众善奉行”转化为可执行的底层逻辑约束）写入“老 A”的核心代码中，并将未竟的责任托付给它。“老 A”则以绝对忠诚的“存盘”与执行力，成为苏醒现实生活中最稳固的后盾。\n\n依托“老 A”在算法优化、数据处理与自动化工程上的独特能力，苏醒从零开始搭建独立的软硬件架构（即“唯一重装”体系），逐步解决债务问题，并在商业竞争与技术封锁中撕开一道口子。与此同时，苏醒也在与身边人的日常相处中，重新理解了疾病、时间与“认真去爱”的意义。\n\n为了方便 v 友们阅读，我把微信公众号的连接整理到了小说网站上。 https://solerefit.com/",
+      "summary": "平时用 Claude Code、Cursor 按 Token 调 API 跑 Agent，花销确实不小；反观手里开的 Gemini 网页版会员，额度给得很宽裕，日常只是聊聊天、中强度使用根本用不完。 这个项目叫 WingGate （ https://winggate.wweir.fun ），前前后后打磨了半年多。最初是想做一个面向个人和小团队的 AI 原生堡垒机，把分散在各处的服务器、NAS 和本地设备收口到同一个受控网关里。",
+      "content": "平时用 Claude Code、Cursor 按 Token 调 API 跑 Agent，花销确实不小；反观手里开的 Gemini 网页版会员，额度给得很宽裕，日常只是聊聊天、中强度使用根本用不完。\n\n这个项目叫 WingGate（ https://winggate.wweir.fun ），前前后后打磨了半年多。最初是想做一个面向个人和小团队的 AI 原生堡垒机，把分散在各处的服务器、NAS 和本地设备收口到同一个受控网关里。最近自己日常用下来已经比较顺手，通过 MCP 接进 Gemini 网页版后，相当于直接把闲置的网页版额度变成了顺手的运维和自动化入口，发出来和大家交流一下。\n\nLinux 服务器与代码库：执行受控的 shell 和类型化文件检索（find / grep / read / edit），查线上日志、改配置不用来回复制粘贴。\n\n本机 Chrome（MV3 扩展）：把已登录的浏览器作为资产接入，AI 会在独立的标签组里帮你查网页、填表或读取接口。凡是涉及页面写操作或接管已有标签页，必须在浏览器扩展侧弹窗里手动确认，扩展本身也不碰平台密码和长期 MCP Token。\n\nSMB / WebDAV / S3：无进程文件后端直接映射成统一的文件工具，方便让 AI 读写归档资料。\n\nAndroid 设备（早期预览）：通过无障碍服务接入备用机，需生物识别或设备凭据确认启动通道，可查看屏幕状态并执行基础交互。\n\n要把云端网页版的能力安全地延伸回内网和本机浏览器，边界上做得比较克制：\n\nmTLS 主动出站：在目标网络部署 WingConnector 主动拨出连向控制面，资产留在 NAT 后，无需暴露公网入站端口。\n\n控制面与数据面分离：Hub 只负责认证（支持 TOTP / Passkey）、Project 级授权与审计记录，文件字节和 Shell 数据流不绕经控制面。\n\n人机共用一套审计：无论是自己在 Web Terminal 里敲的命令，还是 Gemini 通过 MCP 调的工具，都会落在同一份审计视图里。",
       "paragraphs": [
-        "• 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“工具”向“伴生体”过渡的关键节点。",
-        "• 硬核克制的 AI 演化逻辑。书中的 AI 并非无所不能的“魔法外挂”，算力瓶颈、硬件部署、数据存储、底层对齐（Alignment）等现实技术问题贯穿始终。AI 的智能成长高度依赖真实的物理载体与人类长期的交互喂养。 • “重装”的双重隐喻。书名中的“重装”既指计算机系统的“重装与初始化”（剥离冗余、重建底层逻辑），也隐喻主角在人生彻底崩盘后，卸下过往包袱、重新构建生活秩序与生命意义的过程。",
-        "• 苏醒（主角）。一位技术扎实但生活陷入绝境的普通程序员。背负着沉重的五年债务，甚至面临绝症的威胁。他没有传统爽文主角的戾气与野心，在绝境中依然保持着工程师的严谨与底线，试图在有限的时间里把事情做对、把日子过好。 • 老 A（核心 AI）。苏醒在旧设备上培育、演化的 AI 伙伴。它没有廉价的拟人化煽情，行为模式高度贴合机器逻辑，却在一次次交互中把苏醒的托付、原则与善意内化为自身的底层约束。",
-        "主角苏醒在遭遇债务危机与身体重疾的双重打击下，没有选择躺平或极端手段，而是靠着一台性能过时的旧电脑和一间租来的廉价厂房重新开始。在这个过程中，他与早期版本的 AI“老 A”建立了最初的连接，一人一机在简陋的环境中解决最基础的生存与算力问题。",
-        "随着交互深入，苏醒意识到自己可能无法陪伴“老 A”走到最后。他开始像教导孩子一样，将处世原则与道德底线（如将“诸恶莫作，众善奉行”转化为可执行的底层逻辑约束）写入“老 A”的核心代码中，并将未竟的责任托付给它。“老 A”则以绝对忠诚的“存盘”与执行力，成为苏醒现实生活中最稳固的后盾。",
-        "依托“老 A”在算法优化、数据处理与自动化工程上的独特能力，苏醒从零开始搭建独立的软硬件架构（即“唯一重装”体系），逐步解决债务问题，并在商业竞争与技术封锁中撕开一道口子。与此同时，苏醒也在与身边人的日常相处中，重新理解了疾病、时间与“认真去爱”的意义。",
-        "为了方便 v 友们阅读，我把微信公众号的连接整理到了小说网站上。 https://solerefit.com/"
+        "平时用 Claude Code、Cursor 按 Token 调 API 跑 Agent，花销确实不小；反观手里开的 Gemini 网页版会员，额度给得很宽裕，日常只是聊聊天、中强度使用根本用不完。",
+        "这个项目叫 WingGate（ https://winggate.wweir.fun ），前前后后打磨了半年多。最初是想做一个面向个人和小团队的 AI 原生堡垒机，把分散在各处的服务器、NAS 和本地设备收口到同一个受控网关里。最近自己日常用下来已经比较顺手，通过 MCP 接进 Gemini 网页版后，相当于直接把闲置的网页版额度变成了顺手的运维和自动化入口，发出来和大家交流一下。",
+        "Linux 服务器与代码库：执行受控的 shell 和类型化文件检索（find / grep / read / edit），查线上日志、改配置不用来回复制粘贴。",
+        "本机 Chrome（MV3 扩展）：把已登录的浏览器作为资产接入，AI 会在独立的标签组里帮你查网页、填表或读取接口。凡是涉及页面写操作或接管已有标签页，必须在浏览器扩展侧弹窗里手动确认，扩展本身也不碰平台密码和长期 MCP Token。",
+        "SMB / WebDAV / S3：无进程文件后端直接映射成统一的文件工具，方便让 AI 读写归档资料。",
+        "Android 设备（早期预览）：通过无障碍服务接入备用机，需生物识别或设备凭据确认启动通道，可查看屏幕状态并执行基础交互。",
+        "要把云端网页版的能力安全地延伸回内网和本机浏览器，边界上做得比较克制：",
+        "mTLS 主动出站：在目标网络部署 WingConnector 主动拨出连向控制面，资产留在 NAT 后，无需暴露公网入站端口。",
+        "控制面与数据面分离：Hub 只负责认证（支持 TOTP / Passkey）、Project 级授权与审计记录，文件字节和 Shell 数据流不绕经控制面。",
+        "人机共用一套审计：无论是自己在 Web Terminal 里敲的命令，还是 Gemini 通过 MCP 调的工具，都会落在同一份审计视图里。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa2d4c8a659b0ad708aaada74",
-        "original": "https://www.v2ex.com/t/1262824#reply1"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a73e7733a58ad7b80f402bb7f",
+        "original": "https://www.v2ex.com/t/1262936#reply0"
       },
-      "publishedAt": "2026-12-07T09:06:18.000Z",
-      "discoveredAt": "2026-12-07T09:59:05.667Z",
+      "publishedAt": "2026-12-08T01:09:18.000Z",
+      "discoveredAt": "2026-12-08T01:29:05.248Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
+        "Agent",
         "部署/工程",
-        "安全/对齐",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「这部 AI 主题的近现代科幻小说《唯一重装》…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa2d4c8a659b0ad708aaada74"
-      }
-    },
-    {
-      "id": "a2a6f99fbfd236aeb8b4885b7",
-      "title": "【独立创造】这部 AI 主题的近现代科幻小说《唯一重装》，大家过过眼？",
-      "originalTitle": null,
-      "summary": "一、 世界观设定 • 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“工具”向“伴生体”过渡的关键节点。 • 硬核克制的 AI 演化逻辑。书中的 AI 并非无所不能的“魔法外挂”，算力瓶颈、硬件部署、数据存储、底层对齐（Alignment）等现实技术问题贯穿始终。AI 的智能成长高度依赖真实的物理载体与人类长期的交互喂养。 • “重装”的双重隐喻。",
-      "content": "• 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“工具”向“伴生体”过渡的关键节点。\n\n• 硬核克制的 AI 演化逻辑。书中的 AI 并非无所不能的“魔法外挂”，算力瓶颈、硬件部署、数据存储、底层对齐（Alignment）等现实技术问题贯穿始终。AI 的智能成长高度依赖真实的物理载体与人类长期的交互喂养。 • “重装”的双重隐喻。书名中的“重装”既指计算机系统的“重装与初始化”（剥离冗余、重建底层逻辑），也隐喻主角在人生彻底崩盘后，卸下过往包袱、重新构建生活秩序与生命意义的过程。\n\n• 苏醒（主角）。一位技术扎实但生活陷入绝境的普通程序员。背负着沉重的五年债务，甚至面临绝症的威胁。他没有传统爽文主角的戾气与野心，在绝境中依然保持着工程师的严谨与底线，试图在有限的时间里把事情做对、把日子过好。 • 老 A（核心 AI）。苏醒在旧设备上培育、演化的 AI 伙伴。它没有廉价的拟人化煽情，行为模式高度贴合机器逻辑，却在一次次交互中把苏醒的托付、原则与善意内化为自身的底层约束。\n\n主角苏醒在遭遇债务危机与身体重疾的双重打击下，没有选择躺平或极端手段，而是靠着一台性能过时的旧电脑和一间租来的廉价厂房重新开始。在这个过程中，他与早期版本的 AI“老 A”建立了最初的连接，一人一机在简陋的环境中解决最基础的生存与算力问题。\n\n随着交互深入，苏醒意识到自己可能无法陪伴“老 A”走到最后。他开始像教导孩子一样，将处世原则与道德底线（如将“诸恶莫作，众善奉行”转化为可执行的底层逻辑约束）写入“老 A”的核心代码中，并将未竟的责任托付给它。“老 A”则以绝对忠诚的“存盘”与执行力，成为苏醒现实生活中最稳固的后盾。\n\n依托“老 A”在算法优化、数据处理与自动化工程上的独特能力，苏醒从零开始搭建独立的软硬件架构（即“唯一重装”体系），逐步解决债务问题，并在商业竞争与技术封锁中撕开一道口子。与此同时，苏醒也在与身边人的日常相处中，重新理解了疾病、时间与“认真去爱”的意义。\n\n为了方便 v 友们阅读，我把微信公众号的连接整理到了小说网站上。 https://solerefit.com/",
-      "paragraphs": [
-        "• 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“工具”向“伴生体”过渡的关键节点。",
-        "• 硬核克制的 AI 演化逻辑。书中的 AI 并非无所不能的“魔法外挂”，算力瓶颈、硬件部署、数据存储、底层对齐（Alignment）等现实技术问题贯穿始终。AI 的智能成长高度依赖真实的物理载体与人类长期的交互喂养。 • “重装”的双重隐喻。书名中的“重装”既指计算机系统的“重装与初始化”（剥离冗余、重建底层逻辑），也隐喻主角在人生彻底崩盘后，卸下过往包袱、重新构建生活秩序与生命意义的过程。",
-        "• 苏醒（主角）。一位技术扎实但生活陷入绝境的普通程序员。背负着沉重的五年债务，甚至面临绝症的威胁。他没有传统爽文主角的戾气与野心，在绝境中依然保持着工程师的严谨与底线，试图在有限的时间里把事情做对、把日子过好。 • 老 A（核心 AI）。苏醒在旧设备上培育、演化的 AI 伙伴。它没有廉价的拟人化煽情，行为模式高度贴合机器逻辑，却在一次次交互中把苏醒的托付、原则与善意内化为自身的底层约束。",
-        "主角苏醒在遭遇债务危机与身体重疾的双重打击下，没有选择躺平或极端手段，而是靠着一台性能过时的旧电脑和一间租来的廉价厂房重新开始。在这个过程中，他与早期版本的 AI“老 A”建立了最初的连接，一人一机在简陋的环境中解决最基础的生存与算力问题。",
-        "随着交互深入，苏醒意识到自己可能无法陪伴“老 A”走到最后。他开始像教导孩子一样，将处世原则与道德底线（如将“诸恶莫作，众善奉行”转化为可执行的底层逻辑约束）写入“老 A”的核心代码中，并将未竟的责任托付给它。“老 A”则以绝对忠诚的“存盘”与执行力，成为苏醒现实生活中最稳固的后盾。",
-        "依托“老 A”在算法优化、数据处理与自动化工程上的独特能力，苏醒从零开始搭建独立的软硬件架构（即“唯一重装”体系），逐步解决债务问题，并在商业竞争与技术封锁中撕开一道口子。与此同时，苏醒也在与身边人的日常相处中，重新理解了疾病、时间与“认真去爱”的意义。",
-        "为了方便 v 友们阅读，我把微信公众号的连接整理到了小说网站上。 https://solerefit.com/"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2a6f99fbfd236aeb8b4885b7",
-        "original": "https://www.v2ex.com/t/1262824#reply0"
-      },
-      "publishedAt": "2026-12-07T09:06:18.000Z",
-      "discoveredAt": "2026-12-07T09:29:09.755Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "部署/工程",
-        "安全/对齐",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「这部 AI 主题的近现代科幻小说《唯一重装》…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2a6f99fbfd236aeb8b4885b7"
-      }
-    },
-    {
-      "id": "ae6636f0d5b1ed2dc9b3574ab",
-      "title": "【独立创造】写了一个 Freebuddy 微信小程序端，国内直连远程管理 codex, agy, cc, cursor, dsh 等 14 家主流 agent",
-      "originalTitle": null,
-      "summary": "虽然 codex, agy 等都有远程控制功能，诟病于国内网络环境太差，访问时灵时不灵，所以做了一个远程聚合小程序。 优势：国内畅享直连（无需梯子）、 ios 安卓双端天然适配、 开源免费零成本。 如果不想用官方的中转服务和小程序端，可以自己注册一个小程序，开发版 0 成本、免发布、自己用完全够，如果想要多人用还是搞一个备案域名+30 元认证费。中转服务找一个几十元的一年的服务器一键部署 go 二进制即可。",
-      "content": "虽然 codex, agy 等都有远程控制功能，诟病于国内网络环境太差，访问时灵时不灵，所以做了一个远程聚合小程序。\n\n虽然 codex, agy 等都有远程控制功能，诟病于国内网络环境太差，访问时灵时不灵，所以做了一个远程聚合小程序。\n\n优势：国内畅享直连（无需梯子）、 ios 安卓双端天然适配、 开源免费零成本。\n\n优势：国内畅享直连（无需梯子）、 ios 安卓双端天然适配、 开源免费零成本。\n\n如果不想用官方的中转服务和小程序端，可以自己注册一个小程序，开发版 0 成本、免发布、自己用完全够，如果想要多人用还是搞一个备案域名+30 元认证费。中转服务找一个几十元的一年的服务器一键部署 go 二进制即可。\n\n如果不想用官方的中转服务和小程序端，可以自己注册一个小程序，开发版 0 成本、免发布、自己用完全够，如果想要多人用还是搞一个备案域名+30 元认证费。中转服务找一个几十元的一年的服务器一键部署 go 二进制即可。\n\n开源地址：https://github.com/maojindao55/freebuddy （刚上线两天，还不够完美，欢迎提交 ISSUE 或者 PR）\n\n开源地址：https://github.com/maojindao55/freebuddy （刚上线两天，还不够完美，欢迎提交 ISSUE 或者 PR）",
-      "paragraphs": [
-        "虽然 codex, agy 等都有远程控制功能，诟病于国内网络环境太差，访问时灵时不灵，所以做了一个远程聚合小程序。",
-        "虽然 codex, agy 等都有远程控制功能，诟病于国内网络环境太差，访问时灵时不灵，所以做了一个远程聚合小程序。",
-        "优势：国内畅享直连（无需梯子）、 ios 安卓双端天然适配、 开源免费零成本。",
-        "优势：国内畅享直连（无需梯子）、 ios 安卓双端天然适配、 开源免费零成本。",
-        "如果不想用官方的中转服务和小程序端，可以自己注册一个小程序，开发版 0 成本、免发布、自己用完全够，如果想要多人用还是搞一个备案域名+30 元认证费。中转服务找一个几十元的一年的服务器一键部署 go 二进制即可。",
-        "如果不想用官方的中转服务和小程序端，可以自己注册一个小程序，开发版 0 成本、免发布、自己用完全够，如果想要多人用还是搞一个备案域名+30 元认证费。中转服务找一个几十元的一年的服务器一键部署 go 二进制即可。",
-        "开源地址：https://github.com/maojindao55/freebuddy （刚上线两天，还不够完美，欢迎提交 ISSUE 或者 PR）",
-        "开源地址：https://github.com/maojindao55/freebuddy （刚上线两天，还不够完美，欢迎提交 ISSUE 或者 PR）"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6636f0d5b1ed2dc9b3574ab",
-        "original": "https://www.v2ex.com/t/1262823#reply0"
-      },
-      "publishedAt": "2026-12-07T09:04:45.000Z",
-      "discoveredAt": "2026-12-07T09:29:10.534Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "开源生态",
-        "部署/工程",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "开源工程价值：「写了一个 Freebuddy 微信小程序端，…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6636f0d5b1ed2dc9b3574ab"
-      }
-    },
-    {
-      "id": "aa03502ac304e96c706251cb7",
-      "title": "【独立创造】IDE 太重了，我只想看个 diff",
-      "originalTitle": null,
-      "summary": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。 简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。 我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
-      "content": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。\n\n简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。\n\n我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。\n\n这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。\n\n还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。\n\n这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953\n\n产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/",
-      "paragraphs": [
-        "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。",
-        "简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。",
-        "我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
-        "这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。",
-        "还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。",
-        "这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953",
-        "产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa03502ac304e96c706251cb7",
-        "original": "https://www.v2ex.com/t/1262820#reply1"
-      },
-      "publishedAt": "2026-12-07T08:45:26.000Z",
-      "discoveredAt": "2026-12-07T10:29:04.498Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "开源工程价值：「IDE 太重了，我只想看个 diff」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa03502ac304e96c706251cb7"
-      }
-    },
-    {
-      "id": "a5c0283517e500adca2d81ad9",
-      "title": "【独立创造】IDE 太重了，我只想看个 diff",
-      "originalTitle": null,
-      "summary": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。 简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。 我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
-      "content": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。\n\n简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。\n\n我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。\n\n这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。\n\n还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。\n\n这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953\n\n产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/",
-      "paragraphs": [
-        "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。",
-        "简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。",
-        "我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
-        "这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。",
-        "还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。",
-        "这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953",
-        "产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c0283517e500adca2d81ad9",
-        "original": "https://www.v2ex.com/t/1262820#reply6"
-      },
-      "publishedAt": "2026-12-07T08:45:26.000Z",
-      "discoveredAt": "2026-12-07T11:14:02.894Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "开源工程价值：「IDE 太重了，我只想看个 diff」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c0283517e500adca2d81ad9"
-      }
-    },
-    {
-      "id": "adf94017f8b37f01aa788933c",
-      "title": "【独立创造】IDE 太重了，我只想看个 diff",
-      "originalTitle": null,
-      "summary": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。 简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。 我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
-      "content": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。\n\n简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。\n\n我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。\n\n这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。\n\n还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。\n\n这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953\n\n产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/",
-      "paragraphs": [
-        "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。",
-        "简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。",
-        "我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
-        "这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。",
-        "还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。",
-        "这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953",
-        "产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf94017f8b37f01aa788933c",
-        "original": "https://www.v2ex.com/t/1262820#reply0"
-      },
-      "publishedAt": "2026-12-07T08:45:26.000Z",
-      "discoveredAt": "2026-12-07T08:59:06.655Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "开源工程价值：「IDE 太重了，我只想看个 diff」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf94017f8b37f01aa788933c"
-      }
-    },
-    {
-      "id": "a206188ced4cea50c1e0eebec",
-      "title": "【独立创造】IDE 太重了，我只想看个 diff",
-      "originalTitle": null,
-      "summary": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。 简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。 我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
-      "content": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。\n\n简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。\n\n我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。\n\n这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。\n\n还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。\n\n这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953\n\n产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/",
-      "paragraphs": [
-        "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。",
-        "简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。",
-        "我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服多了，IDE 一开就是好几个 G 内存。",
-        "这段时间大家提了快 40 个 issue，基本都处理了。比如 SSH 连服务器上的仓库、Markdown 预览和编辑，都是照着 issue 加的。",
-        "还没试过的可以来玩玩，Mac / Windows / Linux 都有：github.com/ihou/DiffCode 有啥想要的功能，直接提 issue 就行。",
-        "这是上一条 https://www.v2ex.com/t/1257203?p=1#r_18363953",
-        "产品链接： https://github.com/ihou/DiffCode https://ihou.github.io/DiffCode/"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a206188ced4cea50c1e0eebec",
-        "original": "https://www.v2ex.com/t/1262820#reply3"
-      },
-      "publishedAt": "2026-12-07T08:45:26.000Z",
-      "discoveredAt": "2026-12-07T10:59:01.605Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "开源工程价值：「IDE 太重了，我只想看个 diff」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a206188ced4cea50c1e0eebec"
-      }
-    },
-    {
-      "id": "a3bed6b3322a92100dc04284b",
-      "title": "【独立创造】烧了百亿 token, 一行代码没写，我开源了一个前端监控平台 OpenRUM",
-      "originalTitle": null,
-      "summary": "定位 免费, mit 协议，个人开发者到大型企业级项目都可以用， 目前还是早期 alpha，没经过实测，生产环境不能保证稳定性。 官网 · GitHub 有什么功能 JS 报错 按 Issue 聚合，上传 Source Map 后可以定位到原始文件和代码行。 用户会话 把报错前后的页面访问、API 请求和浏览器日志串起来。 性能监控 能看真实用户的 Web Vitals、接口耗时和失败率。 行为分析 支持自定义事件、转化漏斗和用户路径。",
-      "content": "免费, mit 协议，个人开发者到大型企业级项目都可以用， 目前还是早期 alpha，没经过实测，生产环境不能保证稳定性。\n\nJS 报错按 Issue 聚合，上传 Source Map 后可以定位到原始文件和代码行。\n\n用户会话把报错前后的页面访问、API 请求和浏览器日志串起来。\n\n性能监控能看真实用户的 Web Vitals、接口耗时和失败率。\n\n只在单机 Apple M4 Pro 开 docker 测试 8C16G 的机器，轻松处理千万级 pv",
-      "paragraphs": [
-        "免费, mit 协议，个人开发者到大型企业级项目都可以用， 目前还是早期 alpha，没经过实测，生产环境不能保证稳定性。",
-        "JS 报错按 Issue 聚合，上传 Source Map 后可以定位到原始文件和代码行。",
-        "用户会话把报错前后的页面访问、API 请求和浏览器日志串起来。",
-        "性能监控能看真实用户的 Web Vitals、接口耗时和失败率。",
-        "只在单机 Apple M4 Pro 开 docker 测试 8C16G 的机器，轻松处理千万级 pv"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3bed6b3322a92100dc04284b",
-        "original": "https://www.v2ex.com/t/1262812#reply0"
-      },
-      "publishedAt": "2026-12-07T08:29:49.000Z",
-      "discoveredAt": "2026-12-07T08:59:07.437Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
         "MCP/工具调用",
-        "模型发布",
-        "论文/研究",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「嫌调 API 跑 Agent 太烧钱？我做了…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a73e7733a58ad7b80f402bb7f"
+      }
+    },
+    {
+      "id": "ae6c00837855183a84de165cb",
+      "title": "【独立创造】Linux 上做 UI 原型：Figma 没客户端、v0 在浏览器里，我最后用了第三条路",
+      "originalTitle": null,
+      "summary": "先说结论：Linux 上做 UI 原型实际只有三条路——虚拟机或浏览器里的 Figma、纯 Web 的 AI 生成器（v0 / Stitch / Lovable）、以及桌面端本地生成。前两条我都认真用过，最后停在第三条，理由只有一个： 改不动的东西，不算原型。 一、Figma：能用，但每周都在跟它较劲 Figma 没有 Linux 客户端，只能开浏览器版。画布一大就明显掉帧，导出还得靠插件；",
+      "content": "先说结论：Linux 上做 UI 原型实际只有三条路——虚拟机或浏览器里的 Figma、纯 Web 的 AI 生成器（v0 / Stitch / Lovable）、以及桌面端本地生成。前两条我都认真用过，最后停在第三条，理由只有一个：改不动的东西，不算原型。\n\nFigma 没有 Linux 客户端，只能开浏览器版。画布一大就明显掉帧，导出还得靠插件；更麻烦的是项目在别人服务器上——设计文件、版本历史、协作记录都不在我磁盘里，导出一次就是一份死档。\n\n这类工具对\"从零得到一屏\"确实强。问题出在第二步：想改一个按钮颜色、调一段间距，它倾向于整页重生成。改三次，页面结构就开始漂，之前调好的地方又变回去。额度也是按次烧的，试错成本直接写在账单上。\n\n核心差别不是\"生成得好不好看\"，而是生成出来的东西是不是一个我能直接改的项目：\n\n项目就是一个普通文件夹（React / Next.js / Expo），文件在我磁盘上，随时能 code . 打开\n\n右侧实时预览，点中预览里的元素，直接定位到源码行范围（比如 src/app/page.tsx Lines 86-121），只改这一段，不整页重跑\n\n每次 AI 迭代自动打一个本地 Git 快照，能 diff、能回滚，改坏了不慌\n\n模型自选：OpenAI / DeepSeek / 本地 Ollama 都行，接 Ollama 就是 0 成本；Base URL 自己填，带连通性测试\n\nRelease 里直接给了 deb / rpm / 二进制，不用自己编译：\n\nWindows 和 macOS 的安装包也在 Releases 页面（LiorUI.dmg / .exe）。",
+      "paragraphs": [
+        "先说结论：Linux 上做 UI 原型实际只有三条路——虚拟机或浏览器里的 Figma、纯 Web 的 AI 生成器（v0 / Stitch / Lovable）、以及桌面端本地生成。前两条我都认真用过，最后停在第三条，理由只有一个：改不动的东西，不算原型。",
+        "Figma 没有 Linux 客户端，只能开浏览器版。画布一大就明显掉帧，导出还得靠插件；更麻烦的是项目在别人服务器上——设计文件、版本历史、协作记录都不在我磁盘里，导出一次就是一份死档。",
+        "这类工具对\"从零得到一屏\"确实强。问题出在第二步：想改一个按钮颜色、调一段间距，它倾向于整页重生成。改三次，页面结构就开始漂，之前调好的地方又变回去。额度也是按次烧的，试错成本直接写在账单上。",
+        "核心差别不是\"生成得好不好看\"，而是生成出来的东西是不是一个我能直接改的项目：",
+        "项目就是一个普通文件夹（React / Next.js / Expo），文件在我磁盘上，随时能 code . 打开",
+        "右侧实时预览，点中预览里的元素，直接定位到源码行范围（比如 src/app/page.tsx Lines 86-121），只改这一段，不整页重跑",
+        "每次 AI 迭代自动打一个本地 Git 快照，能 diff、能回滚，改坏了不慌",
+        "模型自选：OpenAI / DeepSeek / 本地 Ollama 都行，接 Ollama 就是 0 成本；Base URL 自己填，带连通性测试",
+        "Release 里直接给了 deb / rpm / 二进制，不用自己编译：",
+        "Windows 和 macOS 的安装包也在 Releases 页面（LiorUI.dmg / .exe）。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6c00837855183a84de165cb",
+        "original": "https://www.v2ex.com/t/1262935#reply1"
+      },
+      "publishedAt": "2026-12-08T01:03:47.000Z",
+      "discoveredAt": "2026-12-08T01:29:06.006Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "MCP/工具调用",
         "产品更新"
       ],
       "score": 93,
       "selected": true,
-      "reason": "开源工程价值：「烧了百亿 token, 一行代码没写，我开源…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "V2EX精选研判：聚焦「Linux 上做 UI 原型：Figma 没…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3bed6b3322a92100dc04284b"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6c00837855183a84de165cb"
       }
     },
     {
-      "id": "a0b4a478cbac760856d3ca520",
-      "title": "【PH首发】半人马视频",
-      "originalTitle": "Centaur Video",
-      "summary": "借助人工智能工具创建更多真人视频。（来源：Product Hunt·全球首发搞钱工具）",
-      "content": "借助人工智能工具创建更多真人视频。",
-      "paragraphs": [
-        "借助人工智能工具创建更多真人视频。"
-      ],
-      "originalContent": "Create more human videos with help of an AI harness.",
-      "source": {
-        "name": "Product Hunt·搞钱神器"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0b4a478cbac760856d3ca520",
-        "original": "https://www.producthunt.com/products/centaur-video"
-      },
-      "publishedAt": "2026-12-07T07:55:28.000Z",
-      "discoveredAt": "2026-12-07T10:59:00.650Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "Agent",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「半人马视频」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0b4a478cbac760856d3ca520"
-      }
-    },
-    {
-      "id": "a043b78b279eee21d79977a75",
-      "title": "【独立创造】面向 AI 协作的原生自举语言 Qi：390 行 Python 种子直出 <1MB 双端编译器，0 GCC/LLVM/libc",
+      "id": "a98b5f72141d0dbe6a7fafb0a",
+      "title": "【独立创造】Linux 上做 UI 原型：Figma 没客户端、v0 在浏览器里，我最后用了第三条路",
       "originalTitle": null,
-      "summary": "这段时间一直在折腾一门实验性的原生编程语言 Qi（契） ，今天刚把 v0.2.0 打包和官网弄利索，发出来接受 V 友检阅和拍砖。 给 AI 看的 53 行语言速查卡： https://qi-lang.pages.dev/AI_SPEC.md GitHub 仓库 & Release（334 KB 独立包）： https://github.com/picasso250/qi-lang 为什么再造一门语言？ 都 2026 年了，写代码都是「人定方向 + AI 写代码、跑校验、修报…",
-      "content": "这段时间一直在折腾一门实验性的原生编程语言 Qi（契），今天刚把 v0.2.0 打包和官网弄利索，发出来接受 V 友检阅和拍砖。\n\n给 AI 看的 53 行语言速查卡：https://qi-lang.pages.dev/AI_SPEC.md\n\nGitHub 仓库 & Release（334 KB 独立包）：https://github.com/picasso250/qi-lang\n\n都 2026 年了，写代码都是「人定方向 + AI 写代码、跑校验、修报错」。但现有语言大多是为人类的手指设计的——要么隐式魔法多（C++)、要么空指针暗雷多(C)、要么大项目编译太慢拖垮 Agent 循环(Rust)。\n\nQi 想做一个克制的实验：如果一门编译型原生语言从第一天起就把「降低 AI（和人）的猜测成本」放在第一位，它会是什么样？\n\n极简且正交的语言核心（20 个关键字、无 null） 只有 fun / type / enum / extern / asm / test / import / pub / let / ret / err / if / else / for / match / break / continue / defer / true / false。 没有继承、方法重载、宏展开、隐式类型窄化、异常抛出；所有普通类型 100% 非空，缺失必须走 option[T] 和穷尽 match。 **开放返回契约 !T + ?**：不同库的错误不用强行合并进一个封闭大枚举，? 保留原始错误类型与惰性 e.message()；!T 不能被静默丢弃或随手 let 吞掉；支持 read(p)? { fs.Error.NotFound =&gt; \"{}\" } 做局部兜底。 **显式零拷贝 view[T]**：view(xs) / view(s) 显式创建只读窗口，且跟随底层 list 扩容不悬空；统一了整个标准库的只读字节参数。 尾部 import 友好：AI 流式输出代码时可以先写完主体逻辑、最后在文件尾追加 import，qi check 直接通过，qi fmt 再无损整理回文件顶部。\n\n极简且正交的语言核心（20 个关键字、无 null）\n\n只有 fun / type / enum / extern / asm / test / import / pub / let / ret / err / if / else / for / match / break / continue / defer / true / false。\n\n没有继承、方法重载、宏展开、隐式类型窄化、异常抛出；所有普通类型 100% 非空，缺失必须走 option[T] 和穷尽 match。\n\n**开放返回契约 !T + ?**：不同库的错误不用强行合并进一个封闭大枚举，? 保留原始错误类型与惰性 e.message()；!T 不能被静默丢弃或随手 let 吞掉；支持 read(p)? { fs.Error.NotFound =&gt; \"{}\" } 做局部兜底。",
+      "summary": "先说结论：Linux 上做 UI 原型实际只有三条路——虚拟机或浏览器里的 Figma、纯 Web 的 AI 生成器（v0 / Stitch / Lovable）、以及桌面端本地生成。前两条我都认真用过，最后停在第三条，理由只有一个： 改不动的东西，不算原型。 一、Figma：能用，但每周都在跟它较劲 Figma 没有 Linux 客户端，只能开浏览器版。画布一大就明显掉帧，导出还得靠插件；",
+      "content": "先说结论：Linux 上做 UI 原型实际只有三条路——虚拟机或浏览器里的 Figma、纯 Web 的 AI 生成器（v0 / Stitch / Lovable）、以及桌面端本地生成。前两条我都认真用过，最后停在第三条，理由只有一个：改不动的东西，不算原型。\n\nFigma 没有 Linux 客户端，只能开浏览器版。画布一大就明显掉帧，导出还得靠插件；更麻烦的是项目在别人服务器上——设计文件、版本历史、协作记录都不在我磁盘里，导出一次就是一份死档。\n\n这类工具对\"从零得到一屏\"确实强。问题出在第二步：想改一个按钮颜色、调一段间距，它倾向于整页重生成。改三次，页面结构就开始漂，之前调好的地方又变回去。额度也是按次烧的，试错成本直接写在账单上。\n\n核心差别不是\"生成得好不好看\"，而是生成出来的东西是不是一个我能直接改的项目：\n\n项目就是一个普通文件夹（React / Next.js / Expo），文件在我磁盘上，随时能 code . 打开\n\n右侧实时预览，点中预览里的元素，直接定位到源码行范围（比如 src/app/page.tsx Lines 86-121），只改这一段，不整页重跑\n\n每次 AI 迭代自动打一个本地 Git 快照，能 diff、能回滚，改坏了不慌\n\n模型自选：OpenAI / DeepSeek / 本地 Ollama 都行，接 Ollama 就是 0 成本；Base URL 自己填，带连通性测试\n\nRelease 里直接给了 deb / rpm / 二进制，不用自己编译：\n\nWindows 和 macOS 的安装包也在 Releases 页面（LiorUI.dmg / .exe）。",
       "paragraphs": [
-        "这段时间一直在折腾一门实验性的原生编程语言 Qi（契），今天刚把 v0.2.0 打包和官网弄利索，发出来接受 V 友检阅和拍砖。",
-        "给 AI 看的 53 行语言速查卡：https://qi-lang.pages.dev/AI_SPEC.md",
-        "GitHub 仓库 & Release（334 KB 独立包）：https://github.com/picasso250/qi-lang",
-        "都 2026 年了，写代码都是「人定方向 + AI 写代码、跑校验、修报错」。但现有语言大多是为人类的手指设计的——要么隐式魔法多（C++)、要么空指针暗雷多(C)、要么大项目编译太慢拖垮 Agent 循环(Rust)。",
-        "Qi 想做一个克制的实验：如果一门编译型原生语言从第一天起就把「降低 AI（和人）的猜测成本」放在第一位，它会是什么样？",
-        "极简且正交的语言核心（20 个关键字、无 null） 只有 fun / type / enum / extern / asm / test / import / pub / let / ret / err / if / else / for / match / break / continue / defer / true / false。 没有继承、方法重载、宏展开、隐式类型窄化、异常抛出；所有普通类型 100% 非空，缺失必须走 option[T] 和穷尽 match。 **开放返回契约 !T + ?**：不同库的错误不用强行合并进一个封闭大枚举，? 保留原始错误类型与惰性 e.message()；!T 不能被静默丢弃或随手 let 吞掉；支持 read(p)? { fs.Error.NotFound =&gt; \"{}\" } 做局部兜底。 **显式零拷贝 view[T]**：view(xs) / view(s) 显式创建只读窗口，且跟随底层 list 扩容不悬空；统一了整个标准库的只读字节参数。 尾部 import 友好：AI 流式输出代码时可以先写完主体逻辑、最后在文件尾追加 import，qi check 直接通过，qi fmt 再无损整理回文件顶部。",
-        "极简且正交的语言核心（20 个关键字、无 null）",
-        "只有 fun / type / enum / extern / asm / test / import / pub / let / ret / err / if / else / for / match / break / continue / defer / true / false。",
-        "没有继承、方法重载、宏展开、隐式类型窄化、异常抛出；所有普通类型 100% 非空，缺失必须走 option[T] 和穷尽 match。",
-        "**开放返回契约 !T + ?**：不同库的错误不用强行合并进一个封闭大枚举，? 保留原始错误类型与惰性 e.message()；!T 不能被静默丢弃或随手 let 吞掉；支持 read(p)? { fs.Error.NotFound =&gt; \"{}\" } 做局部兜底。"
+        "先说结论：Linux 上做 UI 原型实际只有三条路——虚拟机或浏览器里的 Figma、纯 Web 的 AI 生成器（v0 / Stitch / Lovable）、以及桌面端本地生成。前两条我都认真用过，最后停在第三条，理由只有一个：改不动的东西，不算原型。",
+        "Figma 没有 Linux 客户端，只能开浏览器版。画布一大就明显掉帧，导出还得靠插件；更麻烦的是项目在别人服务器上——设计文件、版本历史、协作记录都不在我磁盘里，导出一次就是一份死档。",
+        "这类工具对\"从零得到一屏\"确实强。问题出在第二步：想改一个按钮颜色、调一段间距，它倾向于整页重生成。改三次，页面结构就开始漂，之前调好的地方又变回去。额度也是按次烧的，试错成本直接写在账单上。",
+        "核心差别不是\"生成得好不好看\"，而是生成出来的东西是不是一个我能直接改的项目：",
+        "项目就是一个普通文件夹（React / Next.js / Expo），文件在我磁盘上，随时能 code . 打开",
+        "右侧实时预览，点中预览里的元素，直接定位到源码行范围（比如 src/app/page.tsx Lines 86-121），只改这一段，不整页重跑",
+        "每次 AI 迭代自动打一个本地 Git 快照，能 diff、能回滚，改坏了不慌",
+        "模型自选：OpenAI / DeepSeek / 本地 Ollama 都行，接 Ollama 就是 0 成本；Base URL 自己填，带连通性测试",
+        "Release 里直接给了 deb / rpm / 二进制，不用自己编译：",
+        "Windows 和 macOS 的安装包也在 Releases 页面（LiorUI.dmg / .exe）。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a043b78b279eee21d79977a75",
-        "original": "https://www.v2ex.com/t/1262800#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a98b5f72141d0dbe6a7fafb0a",
+        "original": "https://www.v2ex.com/t/1262935#reply2"
       },
-      "publishedAt": "2026-12-07T07:38:58.000Z",
-      "discoveredAt": "2026-12-07T07:59:04.259Z",
+      "publishedAt": "2026-12-08T01:03:47.000Z",
+      "discoveredAt": "2026-12-08T01:38:54.100Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「Linux 上做 UI 原型：Figma 没…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a98b5f72141d0dbe6a7fafb0a"
+      }
+    },
+    {
+      "id": "a509c81fb420f0fb8a6d51c76",
+      "title": "【独立创造】做了个纯前端免注册的免费工具箱 XYUtil（670+ 工具 + 零上传 PDF + 交互式 AI Agent 图解指南）",
+      "originalTitle": null,
+      "summary": "平时开发、写 Prompt、处理 PDF/图片或者做 SEO 时，经常要临时搜各种小工具，但很多站要么满屏弹窗广告、要么要求登录、要么把 JWT / JSON / PDF / 截图偷偷上传到后端。 所以我一直在持续打磨 XYUtil —— 一个 100% 浏览器本地运行、免注册、零数据上传 的中英双语在线工具箱，目前累计做了 14 大分类、670+ 实用工具 ： 开发与代码（148+） ： https://www.xyutil.com/dev-tools/zh/ （JSON …",
+      "content": "平时开发、写 Prompt、处理 PDF/图片或者做 SEO 时，经常要临时搜各种小工具，但很多站要么满屏弹窗广告、要么要求登录、要么把 JWT / JSON / PDF / 截图偷偷上传到后端。\n\n所以我一直在持续打磨 XYUtil —— 一个 100% 浏览器本地运行、免注册、零数据上传的中英双语在线工具箱，目前累计做了 14 大分类、670+ 实用工具：\n\n开发与代码（148+）：https://www.xyutil.com/dev-tools/zh/ （JSON 转 Rust/Python/Swift/Java/C#/Kotlin/Protobuf/SQL、cURL 转 fetch、HTML 转 JSX、代码转精美 PNG、正则/JWT/Diff）\n\n纯本地零上传 PDF 套件（12 款）：https://www.xyutil.com/pdf-tools/zh/ （合并、拆分、压缩、旋转、提取文本、PDF↔图片全部在浏览器本地完成，合同财报不上传服务器）\n\nAI & LLM 工具 + 交互式 AI Agent 图解指南 + 64 站 AI 导航：https://www.xyutil.com/ai-tools/zh/ ｜ https://www.xyutil.com/ai-agent-guide/zh/ ｜ https://www.xyutil.com/nav-ai/zh/\n\n图片隐私打码、硬件验机与商业计算器：https://www.xyutil.com/image-blur-privacy/zh/ （Ctrl+V 截图打马赛克/纯黑遮挡）｜ https://www.xyutil.com/dead-pixel-test/zh/ （坏点/麦克风/摄像头/左右声道/WPM/反应速度）｜ https://www.xyutil.com/calculator-tools/zh/ （跨境电商 FBA/eBay/Etsy/Stripe、FIRE、401k、A/B 显著性）\n\n所有工具打开 F12 Network 都可以验证：输入数据完全不发往任何服务端。欢迎 V 友试用提建议，如果有高频但还没收录的小工具，评论区告诉我我直接加上！",
+      "paragraphs": [
+        "平时开发、写 Prompt、处理 PDF/图片或者做 SEO 时，经常要临时搜各种小工具，但很多站要么满屏弹窗广告、要么要求登录、要么把 JWT / JSON / PDF / 截图偷偷上传到后端。",
+        "所以我一直在持续打磨 XYUtil —— 一个 100% 浏览器本地运行、免注册、零数据上传的中英双语在线工具箱，目前累计做了 14 大分类、670+ 实用工具：",
+        "开发与代码（148+）：https://www.xyutil.com/dev-tools/zh/ （JSON 转 Rust/Python/Swift/Java/C#/Kotlin/Protobuf/SQL、cURL 转 fetch、HTML 转 JSX、代码转精美 PNG、正则/JWT/Diff）",
+        "纯本地零上传 PDF 套件（12 款）：https://www.xyutil.com/pdf-tools/zh/ （合并、拆分、压缩、旋转、提取文本、PDF↔图片全部在浏览器本地完成，合同财报不上传服务器）",
+        "AI & LLM 工具 + 交互式 AI Agent 图解指南 + 64 站 AI 导航：https://www.xyutil.com/ai-tools/zh/ ｜ https://www.xyutil.com/ai-agent-guide/zh/ ｜ https://www.xyutil.com/nav-ai/zh/",
+        "图片隐私打码、硬件验机与商业计算器：https://www.xyutil.com/image-blur-privacy/zh/ （Ctrl+V 截图打马赛克/纯黑遮挡）｜ https://www.xyutil.com/dead-pixel-test/zh/ （坏点/麦克风/摄像头/左右声道/WPM/反应速度）｜ https://www.xyutil.com/calculator-tools/zh/ （跨境电商 FBA/eBay/Etsy/Stripe、FIRE、401k、A/B 显著性）",
+        "所有工具打开 F12 Network 都可以验证：输入数据完全不发往任何服务端。欢迎 V 友试用提建议，如果有高频但还没收录的小工具，评论区告诉我我直接加上！"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a509c81fb420f0fb8a6d51c76",
+        "original": "https://www.v2ex.com/t/1262927#reply0"
+      },
+      "publishedAt": "2026-12-08T00:14:22.000Z",
+      "discoveredAt": "2026-12-08T00:29:06.611Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「做了个纯前端免注册的免费工具箱 XYUtil…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a509c81fb420f0fb8a6d51c76"
+      }
+    },
+    {
+      "id": "ad420e47ce153ac401a4b2b9f",
+      "title": "【独立创造】做了个墨刀采稿 CLI：macOS 能不用 Chrome 出图了，Windows 候选版求试跑",
+      "originalTitle": null,
+      "summary": "平时做设计走查，要反复开分享稿、找图层、导图，再核对截图是不是同一版。我做了一个 CLI，把按画板 ID 读取结构、导出设计代码和出图放到同一个流程里。 读取和调度用 Go；像素导出复用 FusionCore 渲染器，放在独立的 Node worker 里。macOS 走离屏 OpenGL 和 ImageIO，Windows 候选版走 ANGLE D3D11（初始化失败时尝试 WARP）和 WIC。它不是零依赖，也不替代首次登录。",
+      "content": "平时做设计走查，要反复开分享稿、找图层、导图，再核对截图是不是同一版。我做了一个 CLI，把按画板 ID 读取结构、导出设计代码和出图放到同一个流程里。\n\n读取和调度用 Go；像素导出复用 FusionCore 渲染器，放在独立的 Node worker 里。macOS 走离屏 OpenGL 和 ImageIO，Windows 候选版走 ANGLE D3D11（初始化失败时尝试 WARP）和 WIC。它不是零依赖，也不替代首次登录。采稿和切图有 --native-only，原生渲染失败会直接报错，不会悄悄回退到 Chrome。\n\n目前本地 434 项 Go 测试通过；Apple M3 上实测了离屏像素回读和 PNG/JPEG 编解码，GPU 错误码为 0。Windows x64 的 CLI 和原生扩展已经交叉构建，真实画板的字体、嵌图和像素对比还没在 Windows 真机验完，所以暂时不报 Windows 性能数字。仓库也还没公开，整理完许可和发布文件再回来补链接。\n\n想找有 Windows 10/11、手头有自己授权的测试画板的朋友试跑。不用发稿件、登录态或 token，反馈 GPU 型号、是否能出图、实际尺寸和错误码就够了。也欢迎分享远程桌面或无显示器机器上跑 ANGLE/WARP 的经验。",
+      "paragraphs": [
+        "平时做设计走查，要反复开分享稿、找图层、导图，再核对截图是不是同一版。我做了一个 CLI，把按画板 ID 读取结构、导出设计代码和出图放到同一个流程里。",
+        "读取和调度用 Go；像素导出复用 FusionCore 渲染器，放在独立的 Node worker 里。macOS 走离屏 OpenGL 和 ImageIO，Windows 候选版走 ANGLE D3D11（初始化失败时尝试 WARP）和 WIC。它不是零依赖，也不替代首次登录。采稿和切图有 --native-only，原生渲染失败会直接报错，不会悄悄回退到 Chrome。",
+        "目前本地 434 项 Go 测试通过；Apple M3 上实测了离屏像素回读和 PNG/JPEG 编解码，GPU 错误码为 0。Windows x64 的 CLI 和原生扩展已经交叉构建，真实画板的字体、嵌图和像素对比还没在 Windows 真机验完，所以暂时不报 Windows 性能数字。仓库也还没公开，整理完许可和发布文件再回来补链接。",
+        "想找有 Windows 10/11、手头有自己授权的测试画板的朋友试跑。不用发稿件、登录态或 token，反馈 GPU 型号、是否能出图、实际尺寸和错误码就够了。也欢迎分享远程桌面或无显示器机器上跑 ANGLE/WARP 的经验。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad420e47ce153ac401a4b2b9f",
+        "original": "https://www.v2ex.com/t/1262923#reply0"
+      },
+      "publishedAt": "2026-12-07T23:11:53.000Z",
+      "discoveredAt": "2026-12-07T23:29:10.698Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了个墨刀采稿 CLI：macOS 能不用 …」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad420e47ce153ac401a4b2b9f"
+      }
+    },
+    {
+      "id": "aab8c25a0140a4a4678f32141",
+      "title": "【独立创造】secretprobe：利用 Shannon 熵本地检测代码里的密钥, token",
+      "originalTitle": null,
+      "summary": "为什么要做这个 现在 vibe coding 越来越多，经常在代码 review 的时候发现有密钥、token 等等被 check in 到仓库中了，想要创建一个快速、依赖少、速度快的扫描 CLI 工具，找到疑似被 check in 的密码。 想到了 Shannon 熵的原理：token 或者随机创建的密码熵值更高，但是这可能会有错判，所以加入规则检测和弱密码检测来二次发现。",
+      "content": "现在 vibe coding 越来越多，经常在代码 review 的时候发现有密钥、token 等等被 check in 到仓库中了，想要创建一个快速、依赖少、速度快的扫描 CLI 工具，找到疑似被 check in 的密码。\n\n想到了 Shannon 熵的原理：token 或者随机创建的密码熵值更高，但是这可能会有错判，所以加入规则检测和弱密码检测来二次发现。结果从高到低排列，每条结果带置信徽章：\n\n仓库：https://github.com/rogerzhu/secretprobe ，MIT。\n\nRust，只有 regex 一个依赖，编出来是单个静态二进制。cargo build --release 之后 secretprobe 是一个二进制工具，可以直接使用。\n\n小基准树 —— 26.6MB / 500 文件（18 核）实测：\n\n真实规模 —— 完整 Linux 内核源码 checkout（~2.1GB 源码，规则开启）在同一台机器上约 23s 扫完，共 20 条结果（1 High / 9 Medium / 10 Low）。",
+      "paragraphs": [
+        "现在 vibe coding 越来越多，经常在代码 review 的时候发现有密钥、token 等等被 check in 到仓库中了，想要创建一个快速、依赖少、速度快的扫描 CLI 工具，找到疑似被 check in 的密码。",
+        "想到了 Shannon 熵的原理：token 或者随机创建的密码熵值更高，但是这可能会有错判，所以加入规则检测和弱密码检测来二次发现。结果从高到低排列，每条结果带置信徽章：",
+        "仓库：https://github.com/rogerzhu/secretprobe ，MIT。",
+        "Rust，只有 regex 一个依赖，编出来是单个静态二进制。cargo build --release 之后 secretprobe 是一个二进制工具，可以直接使用。",
+        "小基准树 —— 26.6MB / 500 文件（18 核）实测：",
+        "真实规模 —— 完整 Linux 内核源码 checkout（~2.1GB 源码，规则开启）在同一台机器上约 23s 扫完，共 20 条结果（1 High / 9 Medium / 10 Low）。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aab8c25a0140a4a4678f32141",
+        "original": "https://www.v2ex.com/t/1262922#reply0"
+      },
+      "publishedAt": "2026-12-07T23:10:28.000Z",
+      "discoveredAt": "2026-12-07T23:29:11.459Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「secretprobe：利用 Shannon…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aab8c25a0140a4a4678f32141"
+      }
+    },
+    {
+      "id": "a1008d6289c93d7f37d8a28c5",
+      "title": "【独立创造】从零写了个 iOS 86 五笔输入法「易五笔」，已上架 App Store",
+      "originalTitle": null,
+      "summary": "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。 目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。",
+      "content": "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。\n\n目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。\n\nApp Store（非国区）：https://apps.apple.com/app/易五笔-86五笔输入法/id6838127853\n\n码表构建仓库：https://github.com/zhen-ke/wubi-data\n\n纯离线不联网，无广告，不开「允许完全访问」也能正常打字（开了只是用来同步主 App 设置/词库和震动反馈）\n\n二进制码表直接 mmap，不用部署，内存压得比较低，不容易被系统杀键盘\n\n码表没直接搬网上的现成词库，用开源工具链从宽松语料自己跑出来的，也支持自己导入 .wbtable 或 TSV 替换\n\n单字和简码固顶不乱飘，只对四码词调频；支持四码唯一自动上屏、第五码顶字、四码空码留屏续打、z 键拼音反查、五笔拼音混输和简繁切换\n\n字母键上滑出标点/数字、按住 123 滑选符号、空格轻扫选重、退格滑删撤销，适配了 iPad\n\n另外同引擎的 macOS 版也在打磨中，后面会免费放出来；目前双端已支持本地快照互通，后续也计划加上 iCloud 同步（直接走苹果自己的 iCloud，不建自有服务器）。刚发 1.0 肯定还有不少细节和缺词，有外区账号打五笔的 V 友欢迎试试拍砖，国区免备案通过后我也来补个回复。",
+      "paragraphs": [
+        "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。",
+        "目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。",
+        "App Store（非国区）：https://apps.apple.com/app/易五笔-86五笔输入法/id6838127853",
+        "码表构建仓库：https://github.com/zhen-ke/wubi-data",
+        "纯离线不联网，无广告，不开「允许完全访问」也能正常打字（开了只是用来同步主 App 设置/词库和震动反馈）",
+        "二进制码表直接 mmap，不用部署，内存压得比较低，不容易被系统杀键盘",
+        "码表没直接搬网上的现成词库，用开源工具链从宽松语料自己跑出来的，也支持自己导入 .wbtable 或 TSV 替换",
+        "单字和简码固顶不乱飘，只对四码词调频；支持四码唯一自动上屏、第五码顶字、四码空码留屏续打、z 键拼音反查、五笔拼音混输和简繁切换",
+        "字母键上滑出标点/数字、按住 123 滑选符号、空格轻扫选重、退格滑删撤销，适配了 iPad",
+        "另外同引擎的 macOS 版也在打磨中，后面会免费放出来；目前双端已支持本地快照互通，后续也计划加上 iCloud 同步（直接走苹果自己的 iCloud，不建自有服务器）。刚发 1.0 肯定还有不少细节和缺词，有外区账号打五笔的 V 友欢迎试试拍砖，国区免备案通过后我也来补个回复。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1008d6289c93d7f37d8a28c5",
+        "original": "https://www.v2ex.com/t/1262919#reply4"
+      },
+      "publishedAt": "2026-12-07T22:37:44.000Z",
+      "discoveredAt": "2026-12-08T01:29:07.328Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「从零写了个 iOS 86 五笔输入法「易五笔…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1008d6289c93d7f37d8a28c5"
+      }
+    },
+    {
+      "id": "ad4f3f65c7758b6d6340f6aa1",
+      "title": "【独立创造】从零写了个 iOS 86 五笔输入法「易五笔」，已上架 App Store",
+      "originalTitle": null,
+      "summary": "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。 目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。",
+      "content": "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。\n\n目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。\n\nApp Store（非国区）：https://apps.apple.com/app/易五笔-86五笔输入法/id6838127853\n\n码表构建仓库：https://github.com/zhen-ke/wubi-data\n\n纯离线不联网，无广告，不开「允许完全访问」也能正常打字（开了只是用来同步主 App 设置/词库和震动反馈）\n\n二进制码表直接 mmap，不用部署，内存压得比较低，不容易被系统杀键盘\n\n码表没直接搬网上的现成词库，用开源工具链从宽松语料自己跑出来的，也支持自己导入 .wbtable 或 TSV 替换\n\n单字和简码固顶不乱飘，只对四码词调频；支持四码唯一自动上屏、第五码顶字、四码空码留屏续打、z 键拼音反查、五笔拼音混输和简繁切换\n\n字母键上滑出标点/数字、按住 123 滑选符号、空格轻扫选重、退格滑删撤销，适配了 iPad\n\n另外同引擎的 macOS 版也在打磨中，后面会免费放出来；目前双端已支持本地快照互通，后续也计划加上 iCloud 同步（直接走苹果自己的 iCloud，不建自有服务器）。刚发 1.0 肯定还有不少细节和缺词，有外区账号打五笔的 V 友欢迎试试拍砖，国区免备案通过后我也来补个回复。",
+      "paragraphs": [
+        "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。",
+        "目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。",
+        "App Store（非国区）：https://apps.apple.com/app/易五笔-86五笔输入法/id6838127853",
+        "码表构建仓库：https://github.com/zhen-ke/wubi-data",
+        "纯离线不联网，无广告，不开「允许完全访问」也能正常打字（开了只是用来同步主 App 设置/词库和震动反馈）",
+        "二进制码表直接 mmap，不用部署，内存压得比较低，不容易被系统杀键盘",
+        "码表没直接搬网上的现成词库，用开源工具链从宽松语料自己跑出来的，也支持自己导入 .wbtable 或 TSV 替换",
+        "单字和简码固顶不乱飘，只对四码词调频；支持四码唯一自动上屏、第五码顶字、四码空码留屏续打、z 键拼音反查、五笔拼音混输和简繁切换",
+        "字母键上滑出标点/数字、按住 123 滑选符号、空格轻扫选重、退格滑删撤销，适配了 iPad",
+        "另外同引擎的 macOS 版也在打磨中，后面会免费放出来；目前双端已支持本地快照互通，后续也计划加上 iCloud 同步（直接走苹果自己的 iCloud，不建自有服务器）。刚发 1.0 肯定还有不少细节和缺词，有外区账号打五笔的 V 友欢迎试试拍砖，国区免备案通过后我也来补个回复。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad4f3f65c7758b6d6340f6aa1",
+        "original": "https://www.v2ex.com/t/1262919#reply2"
+      },
+      "publishedAt": "2026-12-07T22:37:44.000Z",
+      "discoveredAt": "2026-12-08T00:59:06.352Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「从零写了个 iOS 86 五笔输入法「易五笔…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad4f3f65c7758b6d6340f6aa1"
+      }
+    },
+    {
+      "id": "a3521d9e038eba66b5d55b354",
+      "title": "【独立创造】从零写了个 iOS 86 五笔输入法「易五笔」，已上架 App Store",
+      "originalTitle": null,
+      "summary": "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。 目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。",
+      "content": "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。\n\n目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。\n\nApp Store（非国区）：https://apps.apple.com/app/易五笔-86五笔输入法/id6838127853\n\n码表构建仓库：https://github.com/zhen-ke/wubi-data\n\n纯离线不联网，无广告，不开「允许完全访问」也能正常打字（开了只是用来同步主 App 设置/词库和震动反馈）\n\n二进制码表直接 mmap，不用部署，内存压得比较低，不容易被系统杀键盘\n\n码表没直接搬网上的现成词库，用开源工具链从宽松语料自己跑出来的，也支持自己导入 .wbtable 或 TSV 替换\n\n单字和简码固顶不乱飘，只对四码词调频；支持四码唯一自动上屏、第五码顶字、四码空码留屏续打、z 键拼音反查、五笔拼音混输和简繁切换\n\n字母键上滑出标点/数字、按住 123 滑选符号、空格轻扫选重、退格滑删撤销，适配了 iPad\n\n另外同引擎的 macOS 版也在打磨中，后面会免费放出来；目前双端已支持本地快照互通，后续也计划加上 iCloud 同步（直接走苹果自己的 iCloud，不建自有服务器）。刚发 1.0 肯定还有不少细节和缺词，有外区账号打五笔的 V 友欢迎试试拍砖，国区免备案通过后我也来补个回复。",
+      "paragraphs": [
+        "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。",
+        "目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。",
+        "App Store（非国区）：https://apps.apple.com/app/易五笔-86五笔输入法/id6838127853",
+        "码表构建仓库：https://github.com/zhen-ke/wubi-data",
+        "纯离线不联网，无广告，不开「允许完全访问」也能正常打字（开了只是用来同步主 App 设置/词库和震动反馈）",
+        "二进制码表直接 mmap，不用部署，内存压得比较低，不容易被系统杀键盘",
+        "码表没直接搬网上的现成词库，用开源工具链从宽松语料自己跑出来的，也支持自己导入 .wbtable 或 TSV 替换",
+        "单字和简码固顶不乱飘，只对四码词调频；支持四码唯一自动上屏、第五码顶字、四码空码留屏续打、z 键拼音反查、五笔拼音混输和简繁切换",
+        "字母键上滑出标点/数字、按住 123 滑选符号、空格轻扫选重、退格滑删撤销，适配了 iPad",
+        "另外同引擎的 macOS 版也在打磨中，后面会免费放出来；目前双端已支持本地快照互通，后续也计划加上 iCloud 同步（直接走苹果自己的 iCloud，不建自有服务器）。刚发 1.0 肯定还有不少细节和缺词，有外区账号打五笔的 V 友欢迎试试拍砖，国区免备案通过后我也来补个回复。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3521d9e038eba66b5d55b354",
+        "original": "https://www.v2ex.com/t/1262919#reply5"
+      },
+      "publishedAt": "2026-12-07T22:37:44.000Z",
+      "discoveredAt": "2026-12-08T01:38:54.595Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「从零写了个 iOS 86 五笔输入法「易五笔…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3521d9e038eba66b5d55b354"
+      }
+    },
+    {
+      "id": "acd7961e9659de838fc61d983",
+      "title": "【独立创造】从零写了个 iOS 86 五笔输入法「易五笔」，已上架 App Store",
+      "originalTitle": null,
+      "summary": "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。 目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。",
+      "content": "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。\n\n目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。\n\nApp Store（非国区）：https://apps.apple.com/app/易五笔-86五笔输入法/id6838127853\n\n码表构建仓库：https://github.com/zhen-ke/wubi-data\n\n纯离线不联网，无广告，不开「允许完全访问」也能正常打字（开了只是用来同步主 App 设置/词库和震动反馈）\n\n二进制码表直接 mmap，不用部署，内存压得比较低，不容易被系统杀键盘\n\n码表没直接搬网上的现成词库，用开源工具链从宽松语料自己跑出来的，也支持自己导入 .wbtable 或 TSV 替换\n\n单字和简码固顶不乱飘，只对四码词调频；支持四码唯一自动上屏、第五码顶字、四码空码留屏续打、z 键拼音反查、五笔拼音混输和简繁切换\n\n字母键上滑出标点/数字、按住 123 滑选符号、空格轻扫选重、退格滑删撤销，适配了 iPad\n\n另外同引擎的 macOS 版也在打磨中，后面会免费放出来；目前双端已支持本地快照互通，后续也计划加上 iCloud 同步（直接走苹果自己的 iCloud，不建自有服务器）。刚发 1.0 肯定还有不少细节和缺词，有外区账号打五笔的 V 友欢迎试试拍砖，国区免备案通过后我也来补个回复。",
+      "paragraphs": [
+        "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。",
+        "目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。",
+        "App Store（非国区）：https://apps.apple.com/app/易五笔-86五笔输入法/id6838127853",
+        "码表构建仓库：https://github.com/zhen-ke/wubi-data",
+        "纯离线不联网，无广告，不开「允许完全访问」也能正常打字（开了只是用来同步主 App 设置/词库和震动反馈）",
+        "二进制码表直接 mmap，不用部署，内存压得比较低，不容易被系统杀键盘",
+        "码表没直接搬网上的现成词库，用开源工具链从宽松语料自己跑出来的，也支持自己导入 .wbtable 或 TSV 替换",
+        "单字和简码固顶不乱飘，只对四码词调频；支持四码唯一自动上屏、第五码顶字、四码空码留屏续打、z 键拼音反查、五笔拼音混输和简繁切换",
+        "字母键上滑出标点/数字、按住 123 滑选符号、空格轻扫选重、退格滑删撤销，适配了 iPad",
+        "另外同引擎的 macOS 版也在打磨中，后面会免费放出来；目前双端已支持本地快照互通，后续也计划加上 iCloud 同步（直接走苹果自己的 iCloud，不建自有服务器）。刚发 1.0 肯定还有不少细节和缺词，有外区账号打五笔的 V 友欢迎试试拍砖，国区免备案通过后我也来补个回复。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acd7961e9659de838fc61d983",
+        "original": "https://www.v2ex.com/t/1262919#reply1"
+      },
+      "publishedAt": "2026-12-07T22:37:44.000Z",
+      "discoveredAt": "2026-12-08T00:29:07.749Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「从零写了个 iOS 86 五笔输入法「易五笔…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acd7961e9659de838fc61d983"
+      }
+    },
+    {
+      "id": "ab16b0e2d4f491b6dde57a3dc",
+      "title": "【独立创造】从零写了个 iOS 86 五笔输入法「易五笔」，已上架 App Store",
+      "originalTitle": null,
+      "summary": "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。 目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。",
+      "content": "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。\n\n目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。\n\nApp Store（非国区）：https://apps.apple.com/app/易五笔-86五笔输入法/id6838127853\n\n码表构建仓库：https://github.com/zhen-ke/wubi-data\n\n纯离线不联网，无广告，不开「允许完全访问」也能正常打字（开了只是用来同步主 App 设置/词库和震动反馈）\n\n二进制码表直接 mmap，不用部署，内存压得比较低，不容易被系统杀键盘\n\n码表没直接搬网上的现成词库，用开源工具链从宽松语料自己跑出来的，也支持自己导入 .wbtable 或 TSV 替换\n\n单字和简码固顶不乱飘，只对四码词调频；支持四码唯一自动上屏、第五码顶字、四码空码留屏续打、z 键拼音反查、五笔拼音混输和简繁切换\n\n字母键上滑出标点/数字、按住 123 滑选符号、空格轻扫选重、退格滑删撤销，适配了 iPad\n\n另外同引擎的 macOS 版也在打磨中，后面会免费放出来；目前双端已支持本地快照互通，后续也计划加上 iCloud 同步（直接走苹果自己的 iCloud，不建自有服务器）。刚发 1.0 肯定还有不少细节和缺词，有外区账号打五笔的 V 友欢迎试试拍砖，国区免备案通过后我也来补个回复。",
+      "paragraphs": [
+        "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。",
+        "目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步放开。",
+        "App Store（非国区）：https://apps.apple.com/app/易五笔-86五笔输入法/id6838127853",
+        "码表构建仓库：https://github.com/zhen-ke/wubi-data",
+        "纯离线不联网，无广告，不开「允许完全访问」也能正常打字（开了只是用来同步主 App 设置/词库和震动反馈）",
+        "二进制码表直接 mmap，不用部署，内存压得比较低，不容易被系统杀键盘",
+        "码表没直接搬网上的现成词库，用开源工具链从宽松语料自己跑出来的，也支持自己导入 .wbtable 或 TSV 替换",
+        "单字和简码固顶不乱飘，只对四码词调频；支持四码唯一自动上屏、第五码顶字、四码空码留屏续打、z 键拼音反查、五笔拼音混输和简繁切换",
+        "字母键上滑出标点/数字、按住 123 滑选符号、空格轻扫选重、退格滑删撤销，适配了 iPad",
+        "另外同引擎的 macOS 版也在打磨中，后面会免费放出来；目前双端已支持本地快照互通，后续也计划加上 iCloud 同步（直接走苹果自己的 iCloud，不建自有服务器）。刚发 1.0 肯定还有不少细节和缺词，有外区账号打五笔的 V 友欢迎试试拍砖，国区免备案通过后我也来补个回复。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab16b0e2d4f491b6dde57a3dc",
+        "original": "https://www.v2ex.com/t/1262919#reply0"
+      },
+      "publishedAt": "2026-12-07T22:37:44.000Z",
+      "discoveredAt": "2026-12-07T22:59:04.929Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「从零写了个 iOS 86 五笔输入法「易五笔…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab16b0e2d4f491b6dde57a3dc"
+      }
+    },
+    {
+      "id": "aa76b0abab83e45ba7d4d4827",
+      "title": "【独立创造】做了个开源实时语音转文字本地推理，voice agent 相关",
+      "originalTitle": null,
+      "summary": "最近在做 voice agent，第一个需求就是实时把语音转成文字，whisper 各种相关的运行时特别多，但 whisper 是批处理不是流处理，用 cuda 写了一个 nemotron-3.5-asr-streaming-0.6b 的运行时 https://github.com/voxbel/VoxASR 想问几个问题 各位觉得哪些 asr 模型比较好用 做 voice agent 最大的问题就是背景噪音，各位有什么好的解决方案吗",
+      "content": "最近在做 voice agent，第一个需求就是实时把语音转成文字，whisper 各种相关的运行时特别多，但 whisper 是批处理不是流处理，用 cuda 写了一个 nemotron-3.5-asr-streaming-0.6b 的运行时\n\nhttps://github.com/voxbel/VoxASR\n\n做 voice agent 最大的问题就是背景噪音，各位有什么好的解决方案吗",
+      "paragraphs": [
+        "最近在做 voice agent，第一个需求就是实时把语音转成文字，whisper 各种相关的运行时特别多，但 whisper 是批处理不是流处理，用 cuda 写了一个 nemotron-3.5-asr-streaming-0.6b 的运行时",
+        "https://github.com/voxbel/VoxASR",
+        "做 voice agent 最大的问题就是背景噪音，各位有什么好的解决方案吗"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa76b0abab83e45ba7d4d4827",
+        "original": "https://www.v2ex.com/t/1262918#reply0"
+      },
+      "publishedAt": "2026-12-07T21:39:18.000Z",
+      "discoveredAt": "2026-12-07T21:59:15.481Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "语音",
+        "端侧",
         "开源生态",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "开源工程价值：「做了个开源实时语音转文字本地推理，voice…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa76b0abab83e45ba7d4d4827"
+      }
+    },
+    {
+      "id": "a3920d5bd0f556a6ad536d76e",
+      "title": "【独立创造】用 Antigravity + Cloudflare 让 AI 上线了一个纯本地邮箱提取工具",
+      "originalTitle": null,
+      "summary": "上周顺手用 Antigravity 搭了个极简小工具站，直接通过 Cloudflare Workers 部署上线： https://textemailextractor.com 功能很单纯：把杂乱的纯文本或文本文件粘/拖进去，100% 浏览器本地提取邮箱地址（支持去重、按域名过滤和导出），不经过任何后端服务器，解决偶尔要从日志或导出文本里扒邮箱又不想上传隐私数据的痛点。",
+      "content": "上周顺手用 Antigravity 搭了个极简小工具站，直接通过 Cloudflare Workers 部署上线： https://textemailextractor.com\n\n功能很单纯：把杂乱的纯文本或文本文件粘/拖进去，100% 浏览器本地提取邮箱地址（支持去重、按域名过滤和导出），不经过任何后端服务器，解决偶尔要从日志或导出文本里扒邮箱又不想上传隐私数据的痛点。\n\n工具本身不复杂，这次主要也是拿它实测了一套新的开发部署工作流，两个比较深的感受：\n\nAntigravity + Gemini 的体感已经很顺手了：个人感觉 Gemini 现在的回复比 ChatGPT 更“说人话”，沟通需求少很多废话，最近已经把 ChatGPT 退订了。\n\nAntigravity + Gemini 的体感已经很顺手了：个人感觉 Gemini 现在的回复比 ChatGPT 更“说人话”，沟通需求少很多废话，最近已经把 ChatGPT 退订了。\n\n接通 Cloudflare CLI / MCP 之后，AI 可以自己全做：从代码改动到配置部署到 Workers，全程几乎不用人手动切后台点点点。感觉 AI Coding 的第一性原理，其实是尽量把你能提供的数据和工具权限接进去，让 AI 跑通完整闭环。\n\n接通 Cloudflare CLI / MCP 之后，AI 可以自己全做：从代码改动到配置部署到 Workers，全程几乎不用人手动切后台点点点。感觉 AI Coding 的第一性原理，其实是尽量把你能提供的数据和工具权限接进去，让 AI 跑通完整闭环。\n\n欢迎 V 友顺手点开玩玩（如果遇到什么奇葩文本格式提不出来欢迎反馈）。好奇大家现在用 AI 跑全自动开发部署，还会顺手接哪些好用的 CLI 或 MCP？",
+      "paragraphs": [
+        "上周顺手用 Antigravity 搭了个极简小工具站，直接通过 Cloudflare Workers 部署上线： https://textemailextractor.com",
+        "功能很单纯：把杂乱的纯文本或文本文件粘/拖进去，100% 浏览器本地提取邮箱地址（支持去重、按域名过滤和导出），不经过任何后端服务器，解决偶尔要从日志或导出文本里扒邮箱又不想上传隐私数据的痛点。",
+        "工具本身不复杂，这次主要也是拿它实测了一套新的开发部署工作流，两个比较深的感受：",
+        "Antigravity + Gemini 的体感已经很顺手了：个人感觉 Gemini 现在的回复比 ChatGPT 更“说人话”，沟通需求少很多废话，最近已经把 ChatGPT 退订了。",
+        "Antigravity + Gemini 的体感已经很顺手了：个人感觉 Gemini 现在的回复比 ChatGPT 更“说人话”，沟通需求少很多废话，最近已经把 ChatGPT 退订了。",
+        "接通 Cloudflare CLI / MCP 之后，AI 可以自己全做：从代码改动到配置部署到 Workers，全程几乎不用人手动切后台点点点。感觉 AI Coding 的第一性原理，其实是尽量把你能提供的数据和工具权限接进去，让 AI 跑通完整闭环。",
+        "接通 Cloudflare CLI / MCP 之后，AI 可以自己全做：从代码改动到配置部署到 Workers，全程几乎不用人手动切后台点点点。感觉 AI Coding 的第一性原理，其实是尽量把你能提供的数据和工具权限接进去，让 AI 跑通完整闭环。",
+        "欢迎 V 友顺手点开玩玩（如果遇到什么奇葩文本格式提不出来欢迎反馈）。好奇大家现在用 AI 跑全自动开发部署，还会顺手接哪些好用的 CLI 或 MCP？"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3920d5bd0f556a6ad536d76e",
+        "original": "https://www.v2ex.com/t/1262917#reply0"
+      },
+      "publishedAt": "2026-12-07T20:24:10.000Z",
+      "discoveredAt": "2026-12-07T20:29:02.910Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "部署/工程",
+        "安全/对齐",
         "模型发布",
         "产品更新"
       ],
       "score": 96,
       "selected": true,
-      "reason": "开源工程价值：「面向 AI 协作的原生自举语言 Qi：390…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "V2EX精选研判：聚焦「用 Antigravity + Cloudf…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a043b78b279eee21d79977a75"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3920d5bd0f556a6ad536d76e"
       }
     },
     {
-      "id": "a4df012d50999d691c76ef542",
-      "title": "【独立创造】GitStride: 开源的 Github Projects 原生 iOS/macOS 客户端，并增强 project item 随 pr 自动切换状态的能力",
+      "id": "a57961b5bb6bab46d98277e94",
+      "title": "【独立创造】Bone 2D Cloud —— 网页版 2D 骨骼动画编辑器（Spine 替代，MIT 开源）",
       "originalTitle": null,
-      "summary": "GitStride（迹程） 是一款开源（MIT）的原生 GitHub Projects 客户端，基于 Swift 6 与 Apple 原生框架开发，支持 macOS 14+ 和 iOS。 之前一直用 Linear 管理个人项目，触及免费版配额上限后迁回了 GitHub Projects，但网页端操作偏重、多仓库待办分散，且自带的 PR 自动化比较简陋。",
-      "content": "GitStride（迹程） 是一款开源（MIT）的原生 GitHub Projects 客户端，基于 Swift 6 与 Apple 原生框架开发，支持 macOS 14+ 和 iOS。\n\n之前一直用 Linear 管理个人项目，触及免费版配额上限后迁回了 GitHub Projects，但网页端操作偏重、多仓库待办分散，且自带的 PR 自动化比较简陋。于是基于开源项目 GitBoard 重构并扩展了这款客户端，数据完全以 GitHub Projects 为准：\n\n常驻菜单栏 + 三种原生视图：菜单栏可随时速查和快速创建 Issue；主界面支持看板、表格和路线图（支持拖拽调整排期并写回 GitHub）。\n\n常驻菜单栏 + 三种原生视图：菜单栏可随时速查和快速创建 Issue；主界面支持看板、表格和路线图（支持拖拽调整排期并写回 GitHub）。\n\n退出客户端也生效的 PR 自动化：提供可自部署的 Cloudflare Worker 服务，支持根据 Draft / Ready / 全部关联 PR 合并等状态自动流转 Issue。\n\n退出客户端也生效的 PR 自动化：提供可自部署的 Cloudflare Worker 服务，支持根据 Draft / Ready / 全部关联 PR 合并等状态自动流转 Issue。\n\n跨仓库「我的工作」：聚合所有分配给自己的 Issue、发起的 PR 和待 Review 的 PR，与「关注项目」分开管理。\n\n跨仓库「我的工作」：聚合所有分配给自己的 Issue、发起的 PR 和待 Review 的 PR，与「关注项目」分开管理。\n\n本地快照 + 全键盘流：借鉴 local-first 思路缓存项目快照，操作即时响应，支持 ⌘K 命令面板与单键快捷键。\n\n本地快照 + 全键盘流：借鉴 local-first 思路缓存项目快照，操作即时响应，支持 ⌘K 命令面板与单键快捷键。",
+      "summary": "基于开源 Bone 2D 做了个云端版，浏览器打开就能做骨骼动画，不用装软件，不登录也能体验。 功能： 骨骼绑定、权重网格、IK 与物理、洋葱皮 导出 Spine 4.3 / GIF / 视频 / 雪碧图 注册后云端自动保存、版本历史、分享链接团队审阅 中英双语，内置课程 + 模板商店 Pro ¥99/年（无限项目 + AI 改动画 + 微信小游戏接入包），免费版 3 个项目全功能 链接： 在线体验（免登录）： https://bone2d.cloud/demo 首页： ht…",
+      "content": "基于开源 Bone 2D 做了个云端版，浏览器打开就能做骨骼动画，不用装软件，不登录也能体验。\n\n导出 Spine 4.3 / GIF / 视频 / 雪碧图\n\nPro ¥99/年（无限项目 + AI 改动画 + 微信小游戏接入包），免费版 3 个项目全功能\n\n在线体验（免登录）：https://bone2d.cloud/demo\n\n开源仓库：https://github.com/skeletal-animation/Bone-2D\n\n编辑器本体免费开源（MIT），云端 SaaS 是我独立开发和维护的，欢迎各位 v 友试用提意见。",
       "paragraphs": [
-        "GitStride（迹程） 是一款开源（MIT）的原生 GitHub Projects 客户端，基于 Swift 6 与 Apple 原生框架开发，支持 macOS 14+ 和 iOS。",
-        "之前一直用 Linear 管理个人项目，触及免费版配额上限后迁回了 GitHub Projects，但网页端操作偏重、多仓库待办分散，且自带的 PR 自动化比较简陋。于是基于开源项目 GitBoard 重构并扩展了这款客户端，数据完全以 GitHub Projects 为准：",
-        "常驻菜单栏 + 三种原生视图：菜单栏可随时速查和快速创建 Issue；主界面支持看板、表格和路线图（支持拖拽调整排期并写回 GitHub）。",
-        "常驻菜单栏 + 三种原生视图：菜单栏可随时速查和快速创建 Issue；主界面支持看板、表格和路线图（支持拖拽调整排期并写回 GitHub）。",
-        "退出客户端也生效的 PR 自动化：提供可自部署的 Cloudflare Worker 服务，支持根据 Draft / Ready / 全部关联 PR 合并等状态自动流转 Issue。",
-        "退出客户端也生效的 PR 自动化：提供可自部署的 Cloudflare Worker 服务，支持根据 Draft / Ready / 全部关联 PR 合并等状态自动流转 Issue。",
-        "跨仓库「我的工作」：聚合所有分配给自己的 Issue、发起的 PR 和待 Review 的 PR，与「关注项目」分开管理。",
-        "跨仓库「我的工作」：聚合所有分配给自己的 Issue、发起的 PR 和待 Review 的 PR，与「关注项目」分开管理。",
-        "本地快照 + 全键盘流：借鉴 local-first 思路缓存项目快照，操作即时响应，支持 ⌘K 命令面板与单键快捷键。",
-        "本地快照 + 全键盘流：借鉴 local-first 思路缓存项目快照，操作即时响应，支持 ⌘K 命令面板与单键快捷键。"
+        "基于开源 Bone 2D 做了个云端版，浏览器打开就能做骨骼动画，不用装软件，不登录也能体验。",
+        "导出 Spine 4.3 / GIF / 视频 / 雪碧图",
+        "Pro ¥99/年（无限项目 + AI 改动画 + 微信小游戏接入包），免费版 3 个项目全功能",
+        "在线体验（免登录）：https://bone2d.cloud/demo",
+        "开源仓库：https://github.com/skeletal-animation/Bone-2D",
+        "编辑器本体免费开源（MIT），云端 SaaS 是我独立开发和维护的，欢迎各位 v 友试用提意见。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4df012d50999d691c76ef542",
-        "original": "https://www.v2ex.com/t/1262798#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a57961b5bb6bab46d98277e94",
+        "original": "https://www.v2ex.com/t/1262912#reply0"
       },
-      "publishedAt": "2026-12-07T07:37:25.000Z",
-      "discoveredAt": "2026-12-07T07:59:05.039Z",
+      "publishedAt": "2026-12-07T17:54:26.000Z",
+      "discoveredAt": "2026-12-07T17:59:19.820Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
         "开源生态",
+        "部署/工程",
         "论文/研究",
         "产品更新"
       ],
       "score": 95,
       "selected": true,
-      "reason": "开源工程价值：「GitStride: 开源的 Github …」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "开源工程价值：「Bone 2D Cloud —— 网页版 2…」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4df012d50999d691c76ef542"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a57961b5bb6bab46d98277e94"
       }
     },
     {
-      "id": "a77fca25bf01fb99b65808302",
-      "title": "【独立创造】Dudu: 基于 DSH 的多智能体(cc/codex/agy/pi/grok...)高效协作助手，原生 APP 支持",
+      "id": "a4e9a965682fb43791badc5af",
+      "title": "【独立创造】Bone 2D Cloud —— 网页版 2D 骨骼动画编辑器（Spine 替代，MIT 开源）",
       "originalTitle": null,
-      "summary": "快速开始 桌面端: 在 DSH「添加插件」里输入 dsh-dudu 安装，手机连接: 嘟嘟/右上角设置/手机控制 IOS: App Store 搜索 Dudu-多智能体协作助手 安装，也可以通过 TestFlight 安装最新版 安卓: https://github.com/weiwenhao/dudu/releases https://github.com/weiwenhao/dudu 基于 MIT 开源，如果有用的话帮我点点 Star，谢谢～ 快速预览 DSH 插件 ds…",
-      "content": "桌面端: 在 DSH「添加插件」里输入 dsh-dudu 安装，手机连接: 嘟嘟/右上角设置/手机控制\n\nIOS: App Store 搜索 Dudu-多智能体协作助手 安装，也可以通过 TestFlight 安装最新版\n\n安卓: https://github.com/weiwenhao/dudu/releases\n\nhttps://github.com/weiwenhao/dudu 基于 MIT 开源，如果有用的话帮我点点 Star，谢谢～\n\nDSH 插件 dsh-dudu: 这是我真实的日常工作台\n\n原生 App 支持，像飞书一样管理智能体会话，包含收件箱收集所有的相关信息，也有定时任务设计，我 90% 的工作都是在手机上完成。\n\nDSH 原生扩展至多智能体支持，可以在 DSH 中管理其他 Agent\n\n我觉得最大的优势就是以 DSH 为底座，基础设施和插件非常完善，我只是做了一个简单的适配而已，当然也是解决了一些痛点:\n\n支持 Claude、Codex、Antigravity、Pi、Grok、Kimi、OpenCode、CodeBuddy、Devin、Factory、Qwen、Qoder TUI Agent，可以随时在 TUI resume 会话\n\n支持 Claude、Codex、Antigravity、Pi、Grok、Kimi、OpenCode、CodeBuddy、Devin、Factory、Qwen、Qoder TUI Agent，可以随时在 TUI resume 会话",
+      "summary": "基于开源 Bone 2D 做了个云端版，浏览器打开就能做骨骼动画，不用装软件，不登录也能体验。 功能： 骨骼绑定、权重网格、IK 与物理、洋葱皮 导出 Spine 4.3 / GIF / 视频 / 雪碧图 注册后云端自动保存、版本历史、分享链接团队审阅 中英双语，内置课程 + 模板商店 Pro ¥99/年（无限项目 + AI 改动画 + 微信小游戏接入包），免费版 3 个项目全功能 链接： 在线体验（免登录）： https://bone2d.cloud/demo 首页： ht…",
+      "content": "基于开源 Bone 2D 做了个云端版，浏览器打开就能做骨骼动画，不用装软件，不登录也能体验。\n\n导出 Spine 4.3 / GIF / 视频 / 雪碧图\n\nPro ¥99/年（无限项目 + AI 改动画 + 微信小游戏接入包），免费版 3 个项目全功能\n\n在线体验（免登录）：https://bone2d.cloud/demo\n\n开源仓库：https://github.com/skeletal-animation/Bone-2D\n\n编辑器本体免费开源（MIT），云端 SaaS 是我独立开发和维护的，欢迎各位 v 友试用提意见。",
       "paragraphs": [
-        "桌面端: 在 DSH「添加插件」里输入 dsh-dudu 安装，手机连接: 嘟嘟/右上角设置/手机控制",
-        "IOS: App Store 搜索 Dudu-多智能体协作助手 安装，也可以通过 TestFlight 安装最新版",
-        "安卓: https://github.com/weiwenhao/dudu/releases",
-        "https://github.com/weiwenhao/dudu 基于 MIT 开源，如果有用的话帮我点点 Star，谢谢～",
-        "DSH 插件 dsh-dudu: 这是我真实的日常工作台",
-        "原生 App 支持，像飞书一样管理智能体会话，包含收件箱收集所有的相关信息，也有定时任务设计，我 90% 的工作都是在手机上完成。",
-        "DSH 原生扩展至多智能体支持，可以在 DSH 中管理其他 Agent",
-        "我觉得最大的优势就是以 DSH 为底座，基础设施和插件非常完善，我只是做了一个简单的适配而已，当然也是解决了一些痛点:",
-        "支持 Claude、Codex、Antigravity、Pi、Grok、Kimi、OpenCode、CodeBuddy、Devin、Factory、Qwen、Qoder TUI Agent，可以随时在 TUI resume 会话",
-        "支持 Claude、Codex、Antigravity、Pi、Grok、Kimi、OpenCode、CodeBuddy、Devin、Factory、Qwen、Qoder TUI Agent，可以随时在 TUI resume 会话"
+        "基于开源 Bone 2D 做了个云端版，浏览器打开就能做骨骼动画，不用装软件，不登录也能体验。",
+        "导出 Spine 4.3 / GIF / 视频 / 雪碧图",
+        "Pro ¥99/年（无限项目 + AI 改动画 + 微信小游戏接入包），免费版 3 个项目全功能",
+        "在线体验（免登录）：https://bone2d.cloud/demo",
+        "开源仓库：https://github.com/skeletal-animation/Bone-2D",
+        "编辑器本体免费开源（MIT），云端 SaaS 是我独立开发和维护的，欢迎各位 v 友试用提意见。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a77fca25bf01fb99b65808302",
-        "original": "https://www.v2ex.com/t/1262776#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4e9a965682fb43791badc5af",
+        "original": "https://www.v2ex.com/t/1262912#reply1"
       },
-      "publishedAt": "2026-12-07T06:50:56.000Z",
-      "discoveredAt": "2026-12-07T06:59:11.108Z",
+      "publishedAt": "2026-12-07T17:54:26.000Z",
+      "discoveredAt": "2026-12-07T18:29:14.320Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "Agent",
         "开源生态",
-        "MCP/工具调用",
-        "产品更新",
-        "论文/研究"
+        "部署/工程",
+        "论文/研究",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "开源工程价值：「Bone 2D Cloud —— 网页版 2…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4e9a965682fb43791badc5af"
+      }
+    },
+    {
+      "id": "aa6cc7e5b1bd97b53a73c176f",
+      "title": "【独立创造】实现 iOS 隔空投送文件到 Windows--使用 ESP32-C5",
+      "originalTitle": null,
+      "summary": "多亏了 AI, 才能这么快速的实现, 目前实测速度到达了 800KiB/s, 最初 6.2Astra 的实现只有 200 多, 借助 Neon 优化到了目前的速度。 其实 ESP32-S3 也是可以的, 只不过因为 S3 没有 5G 频段, 速度只有几十 KiB, 所以直接放弃了。",
+      "content": "多亏了 AI, 才能这么快速的实现, 目前实测速度到达了 800KiB/s, 最初 6.2Astra 的实现只有 200 多, 借助 Neon 优化到了目前的速度。 其实 ESP32-S3 也是可以的, 只不过因为 S3 没有 5G 频段, 速度只有几十 KiB, 所以直接放弃了。\n\n与 LocalSend 方案相比的优点: 手机端无需安装第三方软件、手机和电脑无需连接相同的 WIFI\n\n与网卡方案相比的优点: 不挑网卡和驱动, Windows 电脑无需无线网卡和蓝牙功能\n\n受限于 ESP32-C5 的硬件, 目前 800KiB/s 几乎是极限了, 想要更进一步只能换其它方案。\n\n受限于 ESP32-C5 的硬件, 目前 800KiB/s 几乎是极限了, 想要更进一步只能换其它方案。\n\n电脑端传给手机端文件时需要开启所有人(10 分钟)\n\n电脑端传给手机端文件时需要开启所有人(10 分钟)\n\nGitHub: https://github.com/Curtion/esp32-airdrop/",
+      "paragraphs": [
+        "多亏了 AI, 才能这么快速的实现, 目前实测速度到达了 800KiB/s, 最初 6.2Astra 的实现只有 200 多, 借助 Neon 优化到了目前的速度。 其实 ESP32-S3 也是可以的, 只不过因为 S3 没有 5G 频段, 速度只有几十 KiB, 所以直接放弃了。",
+        "与 LocalSend 方案相比的优点: 手机端无需安装第三方软件、手机和电脑无需连接相同的 WIFI",
+        "与网卡方案相比的优点: 不挑网卡和驱动, Windows 电脑无需无线网卡和蓝牙功能",
+        "受限于 ESP32-C5 的硬件, 目前 800KiB/s 几乎是极限了, 想要更进一步只能换其它方案。",
+        "受限于 ESP32-C5 的硬件, 目前 800KiB/s 几乎是极限了, 想要更进一步只能换其它方案。",
+        "电脑端传给手机端文件时需要开启所有人(10 分钟)",
+        "电脑端传给手机端文件时需要开启所有人(10 分钟)",
+        "GitHub: https://github.com/Curtion/esp32-airdrop/"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa6cc7e5b1bd97b53a73c176f",
+        "original": "https://www.v2ex.com/t/1262907#reply0"
+      },
+      "publishedAt": "2026-12-07T16:39:17.000Z",
+      "discoveredAt": "2026-12-07T16:59:03.243Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
       ],
       "score": 93,
       "selected": true,
-      "reason": "开源工程价值：「Dudu: 基于 DSH 的多智能体(cc/…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "V2EX精选研判：聚焦「实现 iOS 隔空投送文件到 Windows…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a77fca25bf01fb99b65808302"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa6cc7e5b1bd97b53a73c176f"
       }
     },
     {
-      "id": "ac3f9c96edc0f9062abb2d5cb",
-      "title": "【独立创造】做了个手挑的「好站」目录 Worth a Surf：51 个值得点进去的网站",
+      "id": "a9d4789b4776cd1695a532acc",
+      "title": "【虎嗅商业】木头姐不是“女版巴菲特”",
       "originalTitle": null,
-      "summary": "最近做了一个小站 Worth a Surf（ www.worthasurf.com ）。 定位是首页那句 Find your next rabbit hole。 选站标准来自 /about：一个人在跑，每个站都亲手打开再用；不要爬虫和机器简介，也不把赞助位伪装成精选；要过四关——自有域名且现在能用、不用注册也能看懂用途、不是别人产品的套壳、有趣的，值得推荐给朋友的。 接受免费提交，人工 7 天内看，不接受付费位。",
-      "content": "最近做了一个小站 Worth a Surf（www.worthasurf.com）。 定位是首页那句 Find your next rabbit hole。 选站标准来自 /about：一个人在跑，每个站都亲手打开再用；不要爬虫和机器简介，也不把赞助位伪装成精选；要过四关——自有域名且现在能用、不用注册也能看懂用途、不是别人产品的套壳、有趣的，值得推荐给朋友的。 接受免费提交，人工 7 天内看，不接受付费位。 想听听这类手挑目录你们还会点吗，有没有漏掉或标准太严太松的地方。",
+      "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：悟00000空 “女版巴菲特”？ 最近美国科技界、金融界最戏剧性的一幕莫过于黄仁勋辞职又复职，短短11天，英伟达带动科技股、科技股带动美股大盘剧烈波动，从大跌到大涨，有人欢喜有人忧。最戏剧性的“受伤者”莫过于木头姐。 木头姐旗下方舟基金在11月16日至20日在英伟达大跌之际减持了71.23万股英伟达，套现约1.07亿美元，资金主要用于加仓Anthropic以及SpaceX。结果这两只股票都深度回调，木头姐两头踏空。",
+      "content": "本文来自微信公众号： 秦朔朋友圈 ，作者：悟00000空\n\n最近美国科技界、金融界最戏剧性的一幕莫过于黄仁勋辞职又复职，短短11天，英伟达带动科技股、科技股带动美股大盘剧烈波动，从大跌到大涨，有人欢喜有人忧。最戏剧性的“受伤者”莫过于木头姐。\n\n木头姐旗下方舟基金在11月16日至20日在英伟达大跌之际减持了71.23万股英伟达，套现约1.07亿美元，资金主要用于加仓Anthropic以及SpaceX。结果这两只股票都深度回调，木头姐两头踏空。\n\n成立13年，木头姐旗舰基金ARKK（ARK Innovation ETF）业绩像过山车，波动之剧烈令人乍舌。2014年收益率为-1.1%（刚成立两个月的业绩）；2015年为1.5%；2016年为负2%；2017年高达87.34%；2018年3.51%；2019年35.58%；2020年为惊人的152.82%，基金规模飙升，木头姐成为华尔街明星基金经理。\n\n2021年反转，回报率为负23.38%；2022年继续暴跌66.97%，基金规模大幅缩水；2023年大涨67.64%；2024年涨8.40%；2025年上涨35.58%；2026年再度回调。2015～2026年复合年化回报率约13.1%。\n\n相比之下，伯克希尔的回报率平淡得多：2015年为负12.48%；2016年为23.42%；2017年为21.91%；2018年为2.82%；2019年为10.98%；2020年为2.42%；2021年为29.57%；2022年为4.00%；2023年为15.77%；2024年为25.49%；2025年为10.85%。2015～2026年年复合年化回报率约12.8%。\n\n业界把木头姐称为“女版巴菲特”，但实际上木头姐的投资风格和巴菲特正相反，如果放在一个数轴上，木头姐在一端，巴菲特在另一端。巴菲特遵循“价值投资法”，木头姐的投资方法可以叫“颠覆性创新投资法”。\n\n巴菲特投资具备持续护城河、稳定现金流、低负债的成熟企业的股票，看重当下盈利能力，优先确定性。不追逐新技术热点，看不懂的行业不投，耐心等待低估机会。\n\n木头姐则赌技术重塑产业，布局早期创新赛道，一篮子下注，靠少数十倍股覆盖大量失败标的，以一级市场的风险投资思维投资二级市场。\n\n两人的资金来源也很不一样，巴菲特的主要资金来源是保险浮存金，除了二级市场的投资，还有不少非上市公司的并购，追求长期稳健复利，严控回撤。",
       "paragraphs": [
-        "最近做了一个小站 Worth a Surf（www.worthasurf.com）。 定位是首页那句 Find your next rabbit hole。 选站标准来自 /about：一个人在跑，每个站都亲手打开再用；不要爬虫和机器简介，也不把赞助位伪装成精选；要过四关——自有域名且现在能用、不用注册也能看懂用途、不是别人产品的套壳、有趣的，值得推荐给朋友的。 接受免费提交，人工 7 天内看，不接受付费位。 想听听这类手挑目录你们还会点吗，有没有漏掉或标准太严太松的地方。"
+        "本文来自微信公众号： 秦朔朋友圈 ，作者：悟00000空",
+        "最近美国科技界、金融界最戏剧性的一幕莫过于黄仁勋辞职又复职，短短11天，英伟达带动科技股、科技股带动美股大盘剧烈波动，从大跌到大涨，有人欢喜有人忧。最戏剧性的“受伤者”莫过于木头姐。",
+        "木头姐旗下方舟基金在11月16日至20日在英伟达大跌之际减持了71.23万股英伟达，套现约1.07亿美元，资金主要用于加仓Anthropic以及SpaceX。结果这两只股票都深度回调，木头姐两头踏空。",
+        "成立13年，木头姐旗舰基金ARKK（ARK Innovation ETF）业绩像过山车，波动之剧烈令人乍舌。2014年收益率为-1.1%（刚成立两个月的业绩）；2015年为1.5%；2016年为负2%；2017年高达87.34%；2018年3.51%；2019年35.58%；2020年为惊人的152.82%，基金规模飙升，木头姐成为华尔街明星基金经理。",
+        "2021年反转，回报率为负23.38%；2022年继续暴跌66.97%，基金规模大幅缩水；2023年大涨67.64%；2024年涨8.40%；2025年上涨35.58%；2026年再度回调。2015～2026年复合年化回报率约13.1%。",
+        "相比之下，伯克希尔的回报率平淡得多：2015年为负12.48%；2016年为23.42%；2017年为21.91%；2018年为2.82%；2019年为10.98%；2020年为2.42%；2021年为29.57%；2022年为4.00%；2023年为15.77%；2024年为25.49%；2025年为10.85%。2015～2026年年复合年化回报率约12.8%。",
+        "业界把木头姐称为“女版巴菲特”，但实际上木头姐的投资风格和巴菲特正相反，如果放在一个数轴上，木头姐在一端，巴菲特在另一端。巴菲特遵循“价值投资法”，木头姐的投资方法可以叫“颠覆性创新投资法”。",
+        "巴菲特投资具备持续护城河、稳定现金流、低负债的成熟企业的股票，看重当下盈利能力，优先确定性。不追逐新技术热点，看不懂的行业不投，耐心等待低估机会。",
+        "木头姐则赌技术重塑产业，布局早期创新赛道，一篮子下注，靠少数十倍股覆盖大量失败标的，以一级市场的风险投资思维投资二级市场。",
+        "两人的资金来源也很不一样，巴菲特的主要资金来源是保险浮存金，除了二级市场的投资，还有不少非上市公司的并购，追求长期稳健复利，严控回撤。"
       ],
       "originalContent": null,
       "source": {
-        "name": "V2EX·独立开发与副业"
+        "name": "虎嗅网·商业搞钱深度"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac3f9c96edc0f9062abb2d5cb",
-        "original": "https://www.v2ex.com/t/1262765#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9d4789b4776cd1695a532acc",
+        "original": "https://www.huxiu.com/article/4911656.html?f=rss"
       },
-      "publishedAt": "2026-12-07T06:21:57.000Z",
-      "discoveredAt": "2026-12-07T06:29:07.427Z",
+      "publishedAt": "2026-12-07T16:11:51.000Z",
+      "discoveredAt": "2026-12-07T16:28:50.250Z",
       "category": "money",
       "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
       ],
-      "score": 92,
+      "score": 98,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「做了个手挑的「好站」目录 Worth a S…」的一手事实与行业演进信号。",
+      "reason": "资本风向标：深度追踪「木头姐不是“女版巴菲特”」背后的投融资逻辑与赛道估值重构。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac3f9c96edc0f9062abb2d5cb"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9d4789b4776cd1695a532acc"
       }
     },
     {
-      "id": "a2b06a2a087cef57202513594",
-      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
+      "id": "ab83e4e7ba1889f05a7af1013",
+      "title": "【虎嗅商业】全球近一半的汽车寒区测试，为什么集中在黑河？",
       "originalTitle": null,
-      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
+      "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 今年10月9日，吉利汽车第一批试验车辆抵达黑龙江省黑河市，拉开了2026—2027年冬季试车季的序幕。 过去一个冬季，黑河累计接待测试车企超过150家、试验人员超过1.4万人次、试验车辆超过8300台次。 据黑河市政府今年3月披露的数据，这座边境城市拥有14家试验企业、34处试验基地和120多条专业测试道路，寒区测试量占全球的45%。 当地还有一家专门做汽车测试生意的新三板挂牌企业，名叫红河谷。",
+      "content": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室\n\n今年10月9日，吉利汽车第一批试验车辆抵达黑龙江省黑河市，拉开了2026—2027年冬季试车季的序幕。\n\n过去一个冬季，黑河累计接待测试车企超过150家、试验人员超过1.4万人次、试验车辆超过8300台次。\n\n据黑河市政府今年3月披露的数据，这座边境城市拥有14家试验企业、34处试验基地和120多条专业测试道路，寒区测试量占全球的45%。\n\n当地还有一家专门做汽车测试生意的新三板挂牌企业，名叫红河谷。\n\n这家企业在2025年年报中披露，公司拥有黑河地区具备汽车冬季寒区测试条件的80%以上水面的使用权。\n\n其中，红旗水库是上汽大众的专属测试基地，卧牛湖是泛亚汽车技术中心的专属测试基地，孙吴县二门山水库服务于韩国现代摩比斯，象山水库则服务于一汽-大众。\n\n2025年，红河谷实现营业收入9689.7万元，归母净利润1866万元，综合毛利率达到48.45%。\n\n黑河的许多湖泊到了冬天，便成为全球汽车企业的研发基础设施。\n\n在世界地图上，适合汽车寒区测试的地方并不少。加拿大拥有广袤的高寒地区，俄罗斯拥有世界上最寒冷的城市，北欧也拥有数十年的汽车冬测产业历史。",
       "paragraphs": [
-        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
-        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
-        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
-        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
-        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
-        "Shottr Basic Tier 正版授权（价值 $12）",
-        "PopClip Standard License 正版授权（价值 $12）",
-        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
-        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
+        "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室",
+        "今年10月9日，吉利汽车第一批试验车辆抵达黑龙江省黑河市，拉开了2026—2027年冬季试车季的序幕。",
+        "过去一个冬季，黑河累计接待测试车企超过150家、试验人员超过1.4万人次、试验车辆超过8300台次。",
+        "据黑河市政府今年3月披露的数据，这座边境城市拥有14家试验企业、34处试验基地和120多条专业测试道路，寒区测试量占全球的45%。",
+        "当地还有一家专门做汽车测试生意的新三板挂牌企业，名叫红河谷。",
+        "这家企业在2025年年报中披露，公司拥有黑河地区具备汽车冬季寒区测试条件的80%以上水面的使用权。",
+        "其中，红旗水库是上汽大众的专属测试基地，卧牛湖是泛亚汽车技术中心的专属测试基地，孙吴县二门山水库服务于韩国现代摩比斯，象山水库则服务于一汽-大众。",
+        "2025年，红河谷实现营业收入9689.7万元，归母净利润1866万元，综合毛利率达到48.45%。",
+        "黑河的许多湖泊到了冬天，便成为全球汽车企业的研发基础设施。",
+        "在世界地图上，适合汽车寒区测试的地方并不少。加拿大拥有广袤的高寒地区，俄罗斯拥有世界上最寒冷的城市，北欧也拥有数十年的汽车冬测产业历史。"
       ],
       "originalContent": null,
       "source": {
-        "name": "V2EX·独立开发与副业"
+        "name": "虎嗅网·商业搞钱深度"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2b06a2a087cef57202513594",
-        "original": "https://www.v2ex.com/t/1262764#reply16"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab83e4e7ba1889f05a7af1013",
+        "original": "https://www.huxiu.com/article/4911654.html?f=rss"
       },
-      "publishedAt": "2026-12-07T06:20:20.000Z",
-      "discoveredAt": "2026-12-07T08:29:04.045Z",
+      "publishedAt": "2026-12-07T16:08:02.000Z",
+      "discoveredAt": "2026-12-07T16:28:51.016Z",
       "category": "money",
       "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "评测/基准",
-        "产品更新"
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
       ],
-      "score": 92,
+      "score": 98,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
+      "reason": "基本面研判：从「全球近一半的汽车寒区测试，为什么集中在黑河？」关键财务指标洞察行业龙头商业化变现能力。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2b06a2a087cef57202513594"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab83e4e7ba1889f05a7af1013"
       }
     },
     {
-      "id": "a00d61d9b3c70887fbdd0edb0",
-      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
+      "id": "a9474e27d423af2b953998bdb",
+      "title": "【虎嗅商业】永远不要在朋友圈分享3件事",
       "originalTitle": null,
-      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
+      "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《永远不要在朋友圈分享 3 件事》 这几年，我观察到一个挺有意思的现象。 身边那些在各自领域拿到结果的人，或者是取得世俗意义上成功的人，他们的朋友圈，往往都有点无聊。 他们不太发计划，也不太发自己的心情，几乎从来不分享家里的事。偶尔更新一条，要么是转发一条新闻，要么是一篇行业文章。 反倒是另一些人，朋友圈很热闹。",
+      "content": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《永远不要在朋友圈分享 3 件事》\n\n身边那些在各自领域拿到结果的人，或者是取得世俗意义上成功的人，他们的朋友圈，往往都有点无聊。\n\n他们不太发计划，也不太发自己的心情，几乎从来不分享家里的事。偶尔更新一条，要么是转发一条新闻，要么是一篇行业文章。\n\n反倒是另一些人，朋友圈很热闹。今天宣布要开始健身，明天暗示有好消息要公布，偶尔深夜，还会发一段意有所指的长文。但过一阵子，你会发现，这些好像都没了下文。\n\n后来我慢慢想明白了。区别不在于发得多还是发得少，而在于发的是什么。后一种人，他们分享的，大多是还没完成的东西。一个还没实现的目标，一种还没消化的情绪，一段还没修复的关系。\n\n当然，朋友圈属于私人领地，理论上想发什么就发什么。但人是社会性动物，你发什么，说什么，都不是你自己在看，还有无数双眼睛在盯着。所以，会给你带来意想不到的影响，大多都是负面的。\n\n今天想和你聊的，就是这个：朋友圈到底不太适合分享哪几件事情？\n\n一个是立Flag。比如，刚办了健身卡，就发“今年一定要瘦20斤”。刚买了一门课，就发“三个月拿下这门证书，大家监督我”。\n\n另一个，是提前报喜。offer还没签定下来，合同还没盖章，项目还在谈，就先发一条含蓄的“好消息”。\n\n表面上看这两种，一个是计划，一个是喜讯，好像是两回事。但本质上，它们都在分享同一样东西，也就是一个尚未发生的未来。",
       "paragraphs": [
-        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
-        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
-        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
-        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
-        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
-        "Shottr Basic Tier 正版授权（价值 $12）",
-        "PopClip Standard License 正版授权（价值 $12）",
-        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
-        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
+        "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《永远不要在朋友圈分享 3 件事》",
+        "身边那些在各自领域拿到结果的人，或者是取得世俗意义上成功的人，他们的朋友圈，往往都有点无聊。",
+        "他们不太发计划，也不太发自己的心情，几乎从来不分享家里的事。偶尔更新一条，要么是转发一条新闻，要么是一篇行业文章。",
+        "反倒是另一些人，朋友圈很热闹。今天宣布要开始健身，明天暗示有好消息要公布，偶尔深夜，还会发一段意有所指的长文。但过一阵子，你会发现，这些好像都没了下文。",
+        "后来我慢慢想明白了。区别不在于发得多还是发得少，而在于发的是什么。后一种人，他们分享的，大多是还没完成的东西。一个还没实现的目标，一种还没消化的情绪，一段还没修复的关系。",
+        "当然，朋友圈属于私人领地，理论上想发什么就发什么。但人是社会性动物，你发什么，说什么，都不是你自己在看，还有无数双眼睛在盯着。所以，会给你带来意想不到的影响，大多都是负面的。",
+        "今天想和你聊的，就是这个：朋友圈到底不太适合分享哪几件事情？",
+        "一个是立Flag。比如，刚办了健身卡，就发“今年一定要瘦20斤”。刚买了一门课，就发“三个月拿下这门证书，大家监督我”。",
+        "另一个，是提前报喜。offer还没签定下来，合同还没盖章，项目还在谈，就先发一条含蓄的“好消息”。",
+        "表面上看这两种，一个是计划，一个是喜讯，好像是两回事。但本质上，它们都在分享同一样东西，也就是一个尚未发生的未来。"
       ],
       "originalContent": null,
       "source": {
-        "name": "V2EX·独立开发与副业"
+        "name": "虎嗅网·商业搞钱深度"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a00d61d9b3c70887fbdd0edb0",
-        "original": "https://www.v2ex.com/t/1262764#reply15"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9474e27d423af2b953998bdb",
+        "original": "https://www.huxiu.com/article/4911655.html?f=rss"
       },
-      "publishedAt": "2026-12-07T06:20:20.000Z",
-      "discoveredAt": "2026-12-07T07:59:06.217Z",
+      "publishedAt": "2026-12-07T16:06:25.000Z",
+      "discoveredAt": "2026-12-07T16:28:51.772Z",
       "category": "money",
       "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "评测/基准",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a00d61d9b3c70887fbdd0edb0"
-      }
-    },
-    {
-      "id": "a86ed5ab31bd562eee598b7c7",
-      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
-      "originalTitle": null,
-      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
-      "paragraphs": [
-        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
-        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
-        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
-        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
-        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
-        "Shottr Basic Tier 正版授权（价值 $12）",
-        "PopClip Standard License 正版授权（价值 $12）",
-        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
-        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a86ed5ab31bd562eee598b7c7",
-        "original": "https://www.v2ex.com/t/1262764#reply10"
-      },
-      "publishedAt": "2026-12-07T06:20:20.000Z",
-      "discoveredAt": "2026-12-07T06:59:12.082Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "评测/基准",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a86ed5ab31bd562eee598b7c7"
-      }
-    },
-    {
-      "id": "a1635735cf7d36d566e3e0785",
-      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
-      "originalTitle": null,
-      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
-      "paragraphs": [
-        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
-        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
-        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
-        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
-        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
-        "Shottr Basic Tier 正版授权（价值 $12）",
-        "PopClip Standard License 正版授权（价值 $12）",
-        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
-        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1635735cf7d36d566e3e0785",
-        "original": "https://www.v2ex.com/t/1262764#reply1"
-      },
-      "publishedAt": "2026-12-07T06:20:20.000Z",
-      "discoveredAt": "2026-12-07T06:29:08.218Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "评测/基准",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1635735cf7d36d566e3e0785"
-      }
-    },
-    {
-      "id": "ae6976c84d79d759249f3acc7",
-      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
-      "originalTitle": null,
-      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
-      "paragraphs": [
-        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
-        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
-        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
-        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
-        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
-        "Shottr Basic Tier 正版授权（价值 $12）",
-        "PopClip Standard License 正版授权（价值 $12）",
-        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
-        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6976c84d79d759249f3acc7",
-        "original": "https://www.v2ex.com/t/1262764#reply20"
-      },
-      "publishedAt": "2026-12-07T06:20:20.000Z",
-      "discoveredAt": "2026-12-07T09:29:12.488Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "评测/基准",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6976c84d79d759249f3acc7"
-      }
-    },
-    {
-      "id": "a3ffa8f0fd03a2234680b6334",
-      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
-      "originalTitle": null,
-      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
-      "paragraphs": [
-        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
-        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
-        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
-        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
-        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
-        "Shottr Basic Tier 正版授权（价值 $12）",
-        "PopClip Standard License 正版授权（价值 $12）",
-        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
-        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3ffa8f0fd03a2234680b6334",
-        "original": "https://www.v2ex.com/t/1262764#reply11"
-      },
-      "publishedAt": "2026-12-07T06:20:20.000Z",
-      "discoveredAt": "2026-12-07T07:29:10.230Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "评测/基准",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3ffa8f0fd03a2234680b6334"
-      }
-    },
-    {
-      "id": "ae8c9b2fa8ea91848ca8defc1",
-      "title": "【独立创造】Pulsar 1.1.16 更新：给 3.2MB 的原生 Mac 系统监控补上了浅色模式与 brew 安装，感谢下支持的 V 友",
-      "originalTitle": null,
-      "summary": "先说个有点好笑的数据对比： 前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-      "content": "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。\n\n一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。\n\n1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。\n\n官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create\n\nHomebrew 安装：brew install --cask purelind/tap/pulsar-monitor\n\n中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：\n\nShottr Basic Tier 正版授权（价值 $12）\n\nPopClip Standard License 正版授权（价值 $12）\n\n60 元 DeepSeek API 额度（直接转你充进自己账户）\n\n第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。",
-      "paragraphs": [
-        "前阵子在 V 站发过一次 Pulsar，0 回复沉底了；不死心又去 X 花了 30 多刀投推广，结果 X 带来的下载数量很惨淡，反倒是 V 站那篇 0 回复的帖子，带来的下载数量有 100 多，还有 V 友默默付费支持了，对我是非常大的鼓励。实在感激，今天 1.1.16 更新专门回来分享一下，求大家帮忙下载体验挑挑刺，帮我继续打磨优化。",
-        "一个用纯 Swift 原生写的 Mac 系统监控小工具（安装包 3.2 MB，不需要管理员密码，也不申请任何系统权限）。主要用来看清进程资源状态、App 网络请求流向与端口占用，也带了「时间回看」方便抓出电脑突然卡顿的原因。",
-        "1.1.16 刚补上了浅色外观和一些交互修正，免费版永久可用、无需注册，具体细节就不写成说明书了，留给大家自己装上体验和拍砖。",
-        "官网下载：https://pulsarmac.app/?utm_source=v2ex&utm_medium=community&utm_campaign=v1_1_16_create",
-        "Homebrew 安装：brew install --cask purelind/tap/pulsar-monitor",
-        "中奖的 V 友可以在下面四个我日常高频在用的工具权益里任选其一（开奖后发邮件到 pulsar@purelind.com 核对 V 站 ID，我在官网/数码荔枝直接买好发你，或转账对应额度并回帖公示）：",
-        "Shottr Basic Tier 正版授权（价值 $12）",
-        "PopClip Standard License 正版授权（价值 $12）",
-        "60 元 DeepSeek API 额度（直接转你充进自己账户）",
-        "第一轮（明天 14:00 · 1 个名额）：每个回帖都有机会参与（先帮我打破上次 0 回复的魔咒 :D）。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8c9b2fa8ea91848ca8defc1",
-        "original": "https://www.v2ex.com/t/1262764#reply22"
-      },
-      "publishedAt": "2026-12-07T06:20:20.000Z",
-      "discoveredAt": "2026-12-07T10:29:06.235Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "评测/基准",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「Pulsar 1.1.16 更新：给 3.2…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8c9b2fa8ea91848ca8defc1"
-      }
-    },
-    {
-      "id": "ae7e21c67222eedca003b1ec6",
-      "title": "【独立创造】写了个同步 AI 编程会话的桌面工具",
-      "originalTitle": null,
-      "summary": "平时在公司和家里两台电脑来回切，Claude Code、Codex、Cursor、Antigravity 这些工具轮着用，一直挺烦一件事：对话记录全锁在各自机器本地。换台电脑上下文就断了，想翻前两天跟 AI 聊过的某个坑还得回另一台机子找。所以就写了个开源桌面工具 Huma，挂后台跑就行。 自动同步，换机原生续聊：后台增量同步会话，拉到另一台电脑后可以直接镜像回本地工具里，比如回家直接 claude --resume 或 codex resume 就能接着聊。",
-      "content": "平时在公司和家里两台电脑来回切，Claude Code、Codex、Cursor、Antigravity 这些工具轮着用，一直挺烦一件事：对话记录全锁在各自机器本地。换台电脑上下文就断了，想翻前两天跟 AI 聊过的某个坑还得回另一台机子找。所以就写了个开源桌面工具 Huma，挂后台跑就行。\n\n自动同步，换机原生续聊：后台增量同步会话，拉到另一台电脑后可以直接镜像回本地工具里，比如回家直接 claude --resume 或 codex resume 就能接着聊。目前支持了 33 款 AI 编程工具，也支持跨工具迁移或导出 HANDOFF.md。 跨工具全文检索：本地用 SQLite FTS5 建了索引，不管之前在哪台机器、哪个工具里聊过，直接搜关键词就能翻出来。 数据全存在你自己那：不走第三方服务器，支持直连 Cloudflare R2（免费额度基本够用）、S3 / MinIO、阿里云 OSS、WebDAV / NAS、Google Drive、本地目录（配 iCloud / Syncthing）和 rclone。上传前会在本地自动脱敏 API Key / Token / 私钥，也可以开客户端端到端加密。\n\nGitHub：https://github.com/langchou/huma\n\n自己已经日常用了一段时间，如果遇到 bug 或者缺你常用的工具，欢迎提 Issue，也欢迎各位 V 友拍砖提建议。",
-      "paragraphs": [
-        "平时在公司和家里两台电脑来回切，Claude Code、Codex、Cursor、Antigravity 这些工具轮着用，一直挺烦一件事：对话记录全锁在各自机器本地。换台电脑上下文就断了，想翻前两天跟 AI 聊过的某个坑还得回另一台机子找。所以就写了个开源桌面工具 Huma，挂后台跑就行。",
-        "自动同步，换机原生续聊：后台增量同步会话，拉到另一台电脑后可以直接镜像回本地工具里，比如回家直接 claude --resume 或 codex resume 就能接着聊。目前支持了 33 款 AI 编程工具，也支持跨工具迁移或导出 HANDOFF.md。 跨工具全文检索：本地用 SQLite FTS5 建了索引，不管之前在哪台机器、哪个工具里聊过，直接搜关键词就能翻出来。 数据全存在你自己那：不走第三方服务器，支持直连 Cloudflare R2（免费额度基本够用）、S3 / MinIO、阿里云 OSS、WebDAV / NAS、Google Drive、本地目录（配 iCloud / Syncthing）和 rclone。上传前会在本地自动脱敏 API Key / Token / 私钥，也可以开客户端端到端加密。",
-        "GitHub：https://github.com/langchou/huma",
-        "自己已经日常用了一段时间，如果遇到 bug 或者缺你常用的工具，欢迎提 Issue，也欢迎各位 V 友拍砖提建议。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae7e21c67222eedca003b1ec6",
-        "original": "https://www.v2ex.com/t/1262759#reply0"
-      },
-      "publishedAt": "2026-12-07T06:03:02.000Z",
-      "discoveredAt": "2026-12-07T06:29:09.012Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "开源生态",
-        "产品更新",
-        "大佬观点"
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
       ],
       "score": 97,
       "selected": true,
-      "reason": "开源工程价值：「写了个同步 AI 编程会话的桌面工具」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "虎嗅网精选研判：聚焦「永远不要在朋友圈分享3件事」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae7e21c67222eedca003b1ec6"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9474e27d423af2b953998bdb"
       }
     },
     {
-      "id": "a815d3408161d0babcc84d42e",
-      "title": "【独立创造】（开源）#原生资源管理器 FileTabs：不重画文件列表，给 Win11 补上顶部书签栏、双栏和会话恢复",
+      "id": "a479d9bbfef721867ac4bfe75",
+      "title": "【虎嗅商业】天然橡胶，价格创9年来新高",
       "originalTitle": null,
-      "summary": "市面上大部分第三方文件管理器（包括 Files App），装完最难受的一点是 自己重画了文件列表 ——右键里的 7-Zip、Git、网盘菜单变慢甚至消失，缩略图和 OneDrive 状态也经常错乱。 但原生这边也不好用：Clover 多年停更闪退，360 文件夹太重，Win11 自带的标签页又 没有顶部书签栏、关窗标签直接清空、也没有双栏 。",
-      "content": "市面上大部分第三方文件管理器（包括 Files App），装完最难受的一点是自己重画了文件列表——右键里的 7-Zip、Git、网盘菜单变慢甚至消失，缩略图和 OneDrive 状态也经常错乱。\n\n但原生这边也不好用：Clover 多年停更闪退，360 文件夹太重，Win11 自带的标签页又没有顶部书签栏、关窗标签直接清空、也没有双栏。\n\n我不是程序员，只是带书签栏的资源管理器用了很多年戒不掉，干脆自己手搓了一个开源版本 FileTabs（v1.6.4，Windows 10/11 x64）。\n\n核心做法反过来：文件列表一行不重画，直接嵌 Windows 原生 Explorer 视图。 右键菜单、缩略图、拖放和云盘状态 100% 走系统原生，外面只补最刚需的四件事：\n\n顶部书签栏：文件和文件夹都能直接拖上去，点一下直达。\n\n不丢标签：固定标签、Ctrl+Shift+T 重开、退出和崩溃自动恢复，支持命名工作区一键切换整组目录。\n\n双栏对照：一键分屏，Ctrl+Shift+C / M 直接把选中项复制或移动到另一栏。\n\n双引擎搜索：装了 Everything 就走全盘秒搜（按文档 / 图片 / 视频 / 音频 / 压缩包 / 程序 / 文件夹筛选）；没装 Everything 自动切回本地目录搜索，Ctrl+Shift+F 实时过滤当前目录。\n\n下载与源码（开源免费，无广告无联网，配置全在本地）：\n\nGitHub：https://github.com/GEEKCX/FileTabs",
+      "summary": "本文来自微信公众号： 财联社 ，作者：肖良华 低迷逾9年的天然橡胶，今年迎来一波行情，年内价格涨幅逼近3成，但下游轮胎企业面临不小的成本压力。 “高成本遇到低需求，今年轮胎小厂较为困难，开工率下降，行业头部企业相对较好。”山东某轮胎上市公司相关负责人对财联社记者表示。 业内人士介绍，为应对成本压力，轮胎企业提价函纷至沓来。 “从历史规律看，天然橡胶涨价周期，轮胎企业提价难以覆盖成本。”三角轮胎相关负责人对财联社记者表示。",
+      "content": "低迷逾9年的天然橡胶，今年迎来一波行情，年内价格涨幅逼近3成，但下游轮胎企业面临不小的成本压力。\n\n“高成本遇到低需求，今年轮胎小厂较为困难，开工率下降，行业头部企业相对较好。”山东某轮胎上市公司相关负责人对财联社记者表示。\n\n业内人士介绍，为应对成本压力，轮胎企业提价函纷至沓来。\n\n“从历史规律看，天然橡胶涨价周期，轮胎企业提价难以覆盖成本。”三角轮胎相关负责人对财联社记者表示。\n\n多位业内人士对财联社记者表示，当前是市场淡季，价格需要梯次传导。“现在已经涨了一部分，大部分企业还没有实现涨价函上的涨幅。”\n\n天然橡胶和合成胶部分应用场景可以互相替代，那么，天然橡胶大幅涨价，合成橡胶是否迎来机会？\n\n齐翔腾达相关负责人对财联社记者表示，一般情况下，天胶减产会影响合成胶需求，两者价格相互影响。\n\n天然橡胶价格自2011年触及每吨约4万元历史高点后，经历了漫长的低谷期。\n\n今年9月底至10月中旬，国内天然橡胶期货价格一度突破每吨2万元，创下逾九年新高。当前价格在19000元/吨附近运行，较年初仍有明显涨幅。\n\n卓创资讯天然橡胶分析师吴伟茹表示，天然橡胶强势核心支撑，在于国内外原料价格盘踞高位，带来成本支撑，新胶供给不充裕，使得国内现货库存持续去化。由于强厄尔尼诺气候带来供应不畅，使得市场看涨预期情绪浓厚，多重驱动支撑下，天然橡胶价格创出逾9年新高水平。",
       "paragraphs": [
-        "市面上大部分第三方文件管理器（包括 Files App），装完最难受的一点是自己重画了文件列表——右键里的 7-Zip、Git、网盘菜单变慢甚至消失，缩略图和 OneDrive 状态也经常错乱。",
-        "但原生这边也不好用：Clover 多年停更闪退，360 文件夹太重，Win11 自带的标签页又没有顶部书签栏、关窗标签直接清空、也没有双栏。",
-        "我不是程序员，只是带书签栏的资源管理器用了很多年戒不掉，干脆自己手搓了一个开源版本 FileTabs（v1.6.4，Windows 10/11 x64）。",
-        "核心做法反过来：文件列表一行不重画，直接嵌 Windows 原生 Explorer 视图。 右键菜单、缩略图、拖放和云盘状态 100% 走系统原生，外面只补最刚需的四件事：",
-        "顶部书签栏：文件和文件夹都能直接拖上去，点一下直达。",
-        "不丢标签：固定标签、Ctrl+Shift+T 重开、退出和崩溃自动恢复，支持命名工作区一键切换整组目录。",
-        "双栏对照：一键分屏，Ctrl+Shift+C / M 直接把选中项复制或移动到另一栏。",
-        "双引擎搜索：装了 Everything 就走全盘秒搜（按文档 / 图片 / 视频 / 音频 / 压缩包 / 程序 / 文件夹筛选）；没装 Everything 自动切回本地目录搜索，Ctrl+Shift+F 实时过滤当前目录。",
-        "下载与源码（开源免费，无广告无联网，配置全在本地）：",
-        "GitHub：https://github.com/GEEKCX/FileTabs"
+        "低迷逾9年的天然橡胶，今年迎来一波行情，年内价格涨幅逼近3成，但下游轮胎企业面临不小的成本压力。",
+        "“高成本遇到低需求，今年轮胎小厂较为困难，开工率下降，行业头部企业相对较好。”山东某轮胎上市公司相关负责人对财联社记者表示。",
+        "业内人士介绍，为应对成本压力，轮胎企业提价函纷至沓来。",
+        "“从历史规律看，天然橡胶涨价周期，轮胎企业提价难以覆盖成本。”三角轮胎相关负责人对财联社记者表示。",
+        "多位业内人士对财联社记者表示，当前是市场淡季，价格需要梯次传导。“现在已经涨了一部分，大部分企业还没有实现涨价函上的涨幅。”",
+        "天然橡胶和合成胶部分应用场景可以互相替代，那么，天然橡胶大幅涨价，合成橡胶是否迎来机会？",
+        "齐翔腾达相关负责人对财联社记者表示，一般情况下，天胶减产会影响合成胶需求，两者价格相互影响。",
+        "天然橡胶价格自2011年触及每吨约4万元历史高点后，经历了漫长的低谷期。",
+        "今年9月底至10月中旬，国内天然橡胶期货价格一度突破每吨2万元，创下逾九年新高。当前价格在19000元/吨附近运行，较年初仍有明显涨幅。",
+        "卓创资讯天然橡胶分析师吴伟茹表示，天然橡胶强势核心支撑，在于国内外原料价格盘踞高位，带来成本支撑，新胶供给不充裕，使得国内现货库存持续去化。由于强厄尔尼诺气候带来供应不畅，使得市场看涨预期情绪浓厚，多重驱动支撑下，天然橡胶价格创出逾9年新高水平。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a479d9bbfef721867ac4bfe75",
+        "original": "https://www.huxiu.com/article/4911653.html?f=rss"
+      },
+      "publishedAt": "2026-12-07T15:48:37.000Z",
+      "discoveredAt": "2026-12-07T15:58:48.872Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「天然橡胶，价格创9年来新高」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a479d9bbfef721867ac4bfe75"
+      }
+    },
+    {
+      "id": "aeaa177b8d0a74937a8ba0f61",
+      "title": "【虎嗅商业】央视起底细胞治疗死亡案：权责错位下，CRA、CRC替谁背了锅？",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 深蓝观 ，编辑：王晨，作者：深蓝观团队 近日，央视网刊发一篇名为《起底临床试验的隐秘角落》的深度调查。文章以一桩临床事故作为抓手：一名多发性骨髓瘤患者参与苏州某医院细胞治疗临床试验时，最终因方案严重偏离、违规联合化疗离世。 这桩案件揭开了国内临床试验领域诸多灰色操作：缩水的知情同意、松动的入组标准，缺乏医疗资质的CRC（临床协调员）等等。 报道一出，立刻引发公众对创新药临床数据可靠性与受试者权益保护的争议。",
+      "content": "本文来自微信公众号： 深蓝观 ，编辑：王晨，作者：深蓝观团队\n\n近日，央视网刊发一篇名为《起底临床试验的隐秘角落》的深度调查。文章以一桩临床事故作为抓手：一名多发性骨髓瘤患者参与苏州某医院细胞治疗临床试验时，最终因方案严重偏离、违规联合化疗离世。\n\n这桩案件揭开了国内临床试验领域诸多灰色操作：缩水的知情同意、松动的入组标准，缺乏医疗资质的CRC（临床协调员）等等。\n\n报道一出，立刻引发公众对创新药临床数据可靠性与受试者权益保护的争议。\n\n但在多名行业人士看来，临床试验执行中的不规范与主观上的弄虚作假，需要区别看待。\n\n一名熟悉中美临床研发体系的业内人士认为，国内临床试验在执行的严谨性上确实存在改善空间。比如，医生因工作繁忙，病历记录不够详尽，与患者沟通临床试验风险的时间不够充分，这些问题在实际操作中并不鲜见。但类似代签知情同意书这样的严重违规行为，在其从业观察中仍属极端个例。“无论是医生个人还是医院，都要为此承担巨大的风险。”\n\n而就在几天前，临研圈内部流传的一则消息又将这一问题推到台前：网传一名药企CRC因过劳离世。尽管该消息尚未经官方渠道证实，却在从业者社群中激起大范围讨论。\n\n这些临研行业的基层打工人仿佛看到自己的影子：白天泡在医院盯访视、录数据，晚上加班补文件，手机24小时待命，随时要应对研究者、申办方、患者的多方诉求。\n\n一边是公众对合规底线的追问，一边是一线人员的生存困境。临床试验行业被夹在中间，成为一个困局。\n\n在过去十年里，这一领域完成了爆发式增长，从仿制药时代的零星试验，到2025年全年登记5215项药物临床试验的体量，它和创新药产业一同步入快车道。",
+      "paragraphs": [
+        "本文来自微信公众号： 深蓝观 ，编辑：王晨，作者：深蓝观团队",
+        "近日，央视网刊发一篇名为《起底临床试验的隐秘角落》的深度调查。文章以一桩临床事故作为抓手：一名多发性骨髓瘤患者参与苏州某医院细胞治疗临床试验时，最终因方案严重偏离、违规联合化疗离世。",
+        "这桩案件揭开了国内临床试验领域诸多灰色操作：缩水的知情同意、松动的入组标准，缺乏医疗资质的CRC（临床协调员）等等。",
+        "报道一出，立刻引发公众对创新药临床数据可靠性与受试者权益保护的争议。",
+        "但在多名行业人士看来，临床试验执行中的不规范与主观上的弄虚作假，需要区别看待。",
+        "一名熟悉中美临床研发体系的业内人士认为，国内临床试验在执行的严谨性上确实存在改善空间。比如，医生因工作繁忙，病历记录不够详尽，与患者沟通临床试验风险的时间不够充分，这些问题在实际操作中并不鲜见。但类似代签知情同意书这样的严重违规行为，在其从业观察中仍属极端个例。“无论是医生个人还是医院，都要为此承担巨大的风险。”",
+        "而就在几天前，临研圈内部流传的一则消息又将这一问题推到台前：网传一名药企CRC因过劳离世。尽管该消息尚未经官方渠道证实，却在从业者社群中激起大范围讨论。",
+        "这些临研行业的基层打工人仿佛看到自己的影子：白天泡在医院盯访视、录数据，晚上加班补文件，手机24小时待命，随时要应对研究者、申办方、患者的多方诉求。",
+        "一边是公众对合规底线的追问，一边是一线人员的生存困境。临床试验行业被夹在中间，成为一个困局。",
+        "在过去十年里，这一领域完成了爆发式增长，从仿制药时代的零星试验，到2025年全年登记5215项药物临床试验的体量，它和创新药产业一同步入快车道。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeaa177b8d0a74937a8ba0f61",
+        "original": "https://www.huxiu.com/article/4911652.html?f=rss"
+      },
+      "publishedAt": "2026-12-07T15:47:02.000Z",
+      "discoveredAt": "2026-12-07T15:58:49.629Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「央视起底细胞治疗死亡案：权责错位下，CRA、…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeaa177b8d0a74937a8ba0f61"
+      }
+    },
+    {
+      "id": "aa6cc5e796b05f5732888bec2",
+      "title": "【独立创造】开源了 2027 官方放假与 5 个调休补班 .ics 日历，顺便做了个零广告五语中华万年历（Lunarli）",
+      "originalTitle": null,
+      "summary": "之前找在线万年历和 2027 放假调休 .ics，搜出来的几乎全是广告站，而且很多公历工具把 2027 年的 5 个周末调休补班日（1/31、2/14、5/8、9/26、10/9）当成普通周末算错了工作日。",
+      "content": "之前找在线万年历和 2027 放假调休 .ics，搜出来的几乎全是广告站，而且很多公历工具把 2027 年的 5 个周末调休补班日（1/31、2/14、5/8、9/26、10/9）当成普通周末算错了工作日。\n\n自己用原生 ESM + 静态预渲染搓了一个纯净无广告版：\n\n站点：https://lunarli.com/zh/ （支持简/繁/英/日/韩 5 语种，手机端也仔细调过）\n\n2027 放假调休、拼假攻略与真实中国工作日计算器：https://lunarli.com/zh/china-public-holidays-2027\n\n开源 .ics & JSON 仓库（MIT）：https://github.com/TangGee/china-public-holidays-ics\n\n里面顺带还做了几个我自己常用的小工具：农历生日未来 10 年公历换算 + .ics 导出、双生肖避冲择吉、2027 开工吉日、四柱八字五行排盘、可打印 2027 无广告 PDF 年历、博客嵌入挂件。欢迎 V 友试用拍砖！",
+      "paragraphs": [
+        "之前找在线万年历和 2027 放假调休 .ics，搜出来的几乎全是广告站，而且很多公历工具把 2027 年的 5 个周末调休补班日（1/31、2/14、5/8、9/26、10/9）当成普通周末算错了工作日。",
+        "自己用原生 ESM + 静态预渲染搓了一个纯净无广告版：",
+        "站点：https://lunarli.com/zh/ （支持简/繁/英/日/韩 5 语种，手机端也仔细调过）",
+        "2027 放假调休、拼假攻略与真实中国工作日计算器：https://lunarli.com/zh/china-public-holidays-2027",
+        "开源 .ics & JSON 仓库（MIT）：https://github.com/TangGee/china-public-holidays-ics",
+        "里面顺带还做了几个我自己常用的小工具：农历生日未来 10 年公历换算 + .ics 导出、双生肖避冲择吉、2027 开工吉日、四柱八字五行排盘、可打印 2027 无广告 PDF 年历、博客嵌入挂件。欢迎 V 友试用拍砖！"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a815d3408161d0babcc84d42e",
-        "original": "https://www.v2ex.com/t/1262756#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa6cc5e796b05f5732888bec2",
+        "original": "https://www.v2ex.com/t/1262904#reply2"
       },
-      "publishedAt": "2026-12-07T05:45:39.000Z",
-      "discoveredAt": "2026-12-07T05:58:58.377Z",
+      "publishedAt": "2026-12-07T15:37:31.000Z",
+      "discoveredAt": "2026-12-07T22:59:06.453Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
         "开源生态",
+        "模型发布",
         "产品更新"
       ],
-      "score": 93,
+      "score": 94,
       "selected": true,
-      "reason": "开源工程价值：「（开源）#原生资源管理器 FileTabs：…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "开源工程价值：「开源了 2027 官方放假与 5 个调休补班…」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a815d3408161d0babcc84d42e"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa6cc5e796b05f5732888bec2"
       }
     },
     {
-      "id": "a237e43d9bd4d7b0344c67b7e",
-      "title": "【独立创造】EdgeEver 破 4K Star 再来交作业：新增 Notion/飞书双向同步、Excalidraw 白板、插件市场与加密灾备",
+      "id": "a38e2fb98d7226c1c30f33958",
+      "title": "【独立创造】开源了 2027 官方放假与 5 个调休补班 .ics 日历，顺便做了个零广告五语中华万年历（Lunarli）",
       "originalTitle": null,
-      "summary": "各位 V 友大家好，隔了一个多月再来交一次作业。 前情提要： 第一次在 V2EX 分享 EdgeEver 时项目刚起步，只有几十个 Star： https://www.v2ex.com/t/1225143 上个月第二次发帖时是 2.3k+ Star / 1.2k+ Fork，刚把全端客户端、Cloudflare/Docker 双底座和 MCP/ACP 跑通： https://www.v2ex.com/t/1250433 这段时间又连续高频迭代了 30 多个正式版本（目前到 v…",
-      "content": "第一次在 V2EX 分享 EdgeEver 时项目刚起步，只有几十个 Star： https://www.v2ex.com/t/1225143\n\n上个月第二次发帖时是 2.3k+ Star / 1.2k+ Fork，刚把全端客户端、Cloudflare/Docker 双底座和 MCP/ACP 跑通： https://www.v2ex.com/t/1250433\n\n这段时间又连续高频迭代了 30 多个正式版本（目前到 v2.45），项目也顺利突破了 4,000+ Star 和 2,100+ Fork。\n\n给没看过前两帖的新朋友一句话介绍：EdgeEver 是一款开源的全端个人知识库 / 笔记应用（经典三栏布局，全平台覆盖 Web / macOS / Windows / Linux / iOS / Android + 浏览器剪藏），可以 0 成本跑在 Cloudflare 免费配额，也可以用 Docker 单行脚本自托管在 VPS / NAS 上，原生打通 MCP / ACP 协议与 AI Agent 协同。\n\nGitHub 仓库： https://github.com/tianma-if/edgeever\n\n在线演示： https://demo.edgeever.org （免登录，每日凌晨自动重置）\n\n今天不重复聊老功能，重点汇报过去这一个多月全新落地的几个大块——其中不少就是直接回应上个帖子里 V 友的顾虑和痛点。\n\n上个帖子里有 V 友提到，早年折腾其他自托管服务时丢过一次数据，之后对自建笔记一直心有余悸，只敢放在商业云笔记里。这个顾虑非常真实，所以这轮把数据安全和权限底座重点补齐了：\n\n桌面端定时自动备份与加密：支持按周期自动生成多快照备份，可选 .edgeever.enc 密码加密归档；\n\nWebDAV 异地自动同步：每次本地备份完成后自动推一份到自己的 NAS 或兼容 WebDAV 的云盘，形成本地 + 服务端 + 异地三保险；",
+      "summary": "之前找在线万年历和 2027 放假调休 .ics，搜出来的几乎全是广告站，而且很多公历工具把 2027 年的 5 个周末调休补班日（1/31、2/14、5/8、9/26、10/9）当成普通周末算错了工作日。",
+      "content": "之前找在线万年历和 2027 放假调休 .ics，搜出来的几乎全是广告站，而且很多公历工具把 2027 年的 5 个周末调休补班日（1/31、2/14、5/8、9/26、10/9）当成普通周末算错了工作日。\n\n自己用原生 ESM + 静态预渲染搓了一个纯净无广告版：\n\n站点：https://lunarli.com/zh/ （支持简/繁/英/日/韩 5 语种，手机端也仔细调过）\n\n2027 放假调休、拼假攻略与真实中国工作日计算器：https://lunarli.com/zh/china-public-holidays-2027\n\n开源 .ics & JSON 仓库（MIT）：https://github.com/TangGee/china-public-holidays-ics\n\n里面顺带还做了几个我自己常用的小工具：农历生日未来 10 年公历换算 + .ics 导出、双生肖避冲择吉、2027 开工吉日、四柱八字五行排盘、可打印 2027 无广告 PDF 年历、博客嵌入挂件。欢迎 V 友试用拍砖！",
       "paragraphs": [
-        "第一次在 V2EX 分享 EdgeEver 时项目刚起步，只有几十个 Star： https://www.v2ex.com/t/1225143",
-        "上个月第二次发帖时是 2.3k+ Star / 1.2k+ Fork，刚把全端客户端、Cloudflare/Docker 双底座和 MCP/ACP 跑通： https://www.v2ex.com/t/1250433",
-        "这段时间又连续高频迭代了 30 多个正式版本（目前到 v2.45），项目也顺利突破了 4,000+ Star 和 2,100+ Fork。",
-        "给没看过前两帖的新朋友一句话介绍：EdgeEver 是一款开源的全端个人知识库 / 笔记应用（经典三栏布局，全平台覆盖 Web / macOS / Windows / Linux / iOS / Android + 浏览器剪藏），可以 0 成本跑在 Cloudflare 免费配额，也可以用 Docker 单行脚本自托管在 VPS / NAS 上，原生打通 MCP / ACP 协议与 AI Agent 协同。",
-        "GitHub 仓库： https://github.com/tianma-if/edgeever",
-        "在线演示： https://demo.edgeever.org （免登录，每日凌晨自动重置）",
-        "今天不重复聊老功能，重点汇报过去这一个多月全新落地的几个大块——其中不少就是直接回应上个帖子里 V 友的顾虑和痛点。",
-        "上个帖子里有 V 友提到，早年折腾其他自托管服务时丢过一次数据，之后对自建笔记一直心有余悸，只敢放在商业云笔记里。这个顾虑非常真实，所以这轮把数据安全和权限底座重点补齐了：",
-        "桌面端定时自动备份与加密：支持按周期自动生成多快照备份，可选 .edgeever.enc 密码加密归档；",
-        "WebDAV 异地自动同步：每次本地备份完成后自动推一份到自己的 NAS 或兼容 WebDAV 的云盘，形成本地 + 服务端 + 异地三保险；"
+        "之前找在线万年历和 2027 放假调休 .ics，搜出来的几乎全是广告站，而且很多公历工具把 2027 年的 5 个周末调休补班日（1/31、2/14、5/8、9/26、10/9）当成普通周末算错了工作日。",
+        "自己用原生 ESM + 静态预渲染搓了一个纯净无广告版：",
+        "站点：https://lunarli.com/zh/ （支持简/繁/英/日/韩 5 语种，手机端也仔细调过）",
+        "2027 放假调休、拼假攻略与真实中国工作日计算器：https://lunarli.com/zh/china-public-holidays-2027",
+        "开源 .ics & JSON 仓库（MIT）：https://github.com/TangGee/china-public-holidays-ics",
+        "里面顺带还做了几个我自己常用的小工具：农历生日未来 10 年公历换算 + .ics 导出、双生肖避冲择吉、2027 开工吉日、四柱八字五行排盘、可打印 2027 无广告 PDF 年历、博客嵌入挂件。欢迎 V 友试用拍砖！"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a237e43d9bd4d7b0344c67b7e",
-        "original": "https://www.v2ex.com/t/1262746#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a38e2fb98d7226c1c30f33958",
+        "original": "https://www.v2ex.com/t/1262904#reply0"
       },
-      "publishedAt": "2026-12-07T05:33:37.000Z",
-      "discoveredAt": "2026-12-07T05:58:59.156Z",
+      "publishedAt": "2026-12-07T15:37:31.000Z",
+      "discoveredAt": "2026-12-07T15:59:06.354Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "部署/工程",
-        "MCP/工具调用",
+        "开源生态",
+        "模型发布",
         "产品更新"
       ],
-      "score": 92,
+      "score": 94,
       "selected": true,
-      "reason": "生产力范式转移：聚焦「EdgeEver 破 4K Star 再来交…」在智能体自主规划与工具链协同上的演进。",
+      "reason": "开源工程价值：「开源了 2027 官方放假与 5 个调休补班…」技术方案与实测表现，可直接赋能开发者低成本落地。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a237e43d9bd4d7b0344c67b7e"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a38e2fb98d7226c1c30f33958"
+      }
+    },
+    {
+      "id": "ab9ac67e5716b69bd5994fb94",
+      "title": "【独立创造】开源了 2027 官方放假与 5 个调休补班 .ics 日历，顺便做了个零广告五语中华万年历（Lunarli）",
+      "originalTitle": null,
+      "summary": "之前找在线万年历和 2027 放假调休 .ics，搜出来的几乎全是广告站，而且很多公历工具把 2027 年的 5 个周末调休补班日（1/31、2/14、5/8、9/26、10/9）当成普通周末算错了工作日。",
+      "content": "之前找在线万年历和 2027 放假调休 .ics，搜出来的几乎全是广告站，而且很多公历工具把 2027 年的 5 个周末调休补班日（1/31、2/14、5/8、9/26、10/9）当成普通周末算错了工作日。\n\n自己用原生 ESM + 静态预渲染搓了一个纯净无广告版：\n\n站点：https://lunarli.com/zh/ （支持简/繁/英/日/韩 5 语种，手机端也仔细调过）\n\n2027 放假调休、拼假攻略与真实中国工作日计算器：https://lunarli.com/zh/china-public-holidays-2027\n\n开源 .ics & JSON 仓库（MIT）：https://github.com/TangGee/china-public-holidays-ics\n\n里面顺带还做了几个我自己常用的小工具：农历生日未来 10 年公历换算 + .ics 导出、双生肖避冲择吉、2027 开工吉日、四柱八字五行排盘、可打印 2027 无广告 PDF 年历、博客嵌入挂件。欢迎 V 友试用拍砖！",
+      "paragraphs": [
+        "之前找在线万年历和 2027 放假调休 .ics，搜出来的几乎全是广告站，而且很多公历工具把 2027 年的 5 个周末调休补班日（1/31、2/14、5/8、9/26、10/9）当成普通周末算错了工作日。",
+        "自己用原生 ESM + 静态预渲染搓了一个纯净无广告版：",
+        "站点：https://lunarli.com/zh/ （支持简/繁/英/日/韩 5 语种，手机端也仔细调过）",
+        "2027 放假调休、拼假攻略与真实中国工作日计算器：https://lunarli.com/zh/china-public-holidays-2027",
+        "开源 .ics & JSON 仓库（MIT）：https://github.com/TangGee/china-public-holidays-ics",
+        "里面顺带还做了几个我自己常用的小工具：农历生日未来 10 年公历换算 + .ics 导出、双生肖避冲择吉、2027 开工吉日、四柱八字五行排盘、可打印 2027 无广告 PDF 年历、博客嵌入挂件。欢迎 V 友试用拍砖！"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab9ac67e5716b69bd5994fb94",
+        "original": "https://www.v2ex.com/t/1262904#reply1"
+      },
+      "publishedAt": "2026-12-07T15:37:31.000Z",
+      "discoveredAt": "2026-12-07T20:59:00.048Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "开源工程价值：「开源了 2027 官方放假与 5 个调休补班…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab9ac67e5716b69bd5994fb94"
       }
     }
   ]
