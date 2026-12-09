@@ -997,7 +997,7 @@ async function cleanupAndRepairDatabase() {
     "rss-espn-top"
   ];
   await sql`
-    UPDATE sources SET enabled = false WHERE id = ANY(${legacySportsSources}::text[])
+    UPDATE sources SET enabled = false WHERE enabled = true AND id = ANY(${legacySportsSources}::text[])
   `;
   await sql`
     DELETE FROM publications
@@ -1009,15 +1009,19 @@ async function cleanupAndRepairDatabase() {
   await sql`
     UPDATE publications
     SET category = 'business'
-    WHERE source_id IN ('rss-huxiu', 'rss-tmtpost', 'rss-tc-venture', 'rss-tc-startups', 'rss-cnbc-business')
-       OR (category = 'money' AND title ~* '虎嗅|钛媒|财报|IPO|并购|收购|A轮|B轮|C轮|战略投资|市值|营收|估值' AND title !~* 'Show HN|Product Hunt|独立开发|副业|V2EX')
+    WHERE category IS DISTINCT FROM 'business'
+      AND (
+        source_id IN ('rss-huxiu', 'rss-tmtpost', 'rss-tc-venture', 'rss-tc-startups', 'rss-cnbc-business')
+        OR (category = 'money' AND title ~* '虎嗅|钛媒|财报|IPO|并购|收购|A轮|B轮|C轮|战略投资|市值|营收|估值' AND title !~* 'Show HN|Product Hunt|独立开发|副业|V2EX')
+      )
   `;
 
   // 3. 将少数派 (sspai) 及效率工具文章归位到 culture（文娱榜）
   await sql`
     UPDATE publications
     SET category = 'culture'
-    WHERE source_id IN ('rss-sspai', 'sspai')
+    WHERE category IS DISTINCT FROM 'culture'
+      AND source_id IN ('rss-sspai', 'sspai')
   `;
 
   // 4. 清除国内榜 (domestic) 或全球榜 (global) 中来自国内中文源但与中国及科技商业无关的纯海外通稿
@@ -1063,7 +1067,8 @@ async function cleanupAndRepairDatabase() {
   await sql`
     UPDATE publications
     SET selected = false, seat = false
-    WHERE category = 'tech'
+    WHERE (selected OR seat)
+      AND category = 'tech'
       AND source_id IN ('rss-chinanews-gn', 'rss-chinanews-cj', 'rss-jiemian')
       AND title ~ '黄仁勋|英伟达'
   `;
@@ -1120,7 +1125,7 @@ async function cleanupAndRepairDatabase() {
     ON CONFLICT (article_id, lang) DO NOTHING
   `;
 
-  // 11. 将所有有正文的精选文章 body_mode 设为 'full'，并将中文文章重复的 original_title 置为 NULL（若与中文标题相同）
+  // 11. 将所有有正文的精选文章 body_mode 设为 'full'，并将中文文章重复的 original_title 置为 NULL（仅更新真正需要变更的行，杜绝全表写放大）
   await sql`
     UPDATE publications p
     SET body_mode = 'full',
@@ -1130,10 +1135,16 @@ async function cleanupAndRepairDatabase() {
           THEN NULL
           ELSE p.original_title
         END
-    WHERE p.eligible AND (p.body_mode <> 'full' OR p.original_title IS NOT NULL)
+    WHERE p.eligible AND (
+      p.body_mode IS DISTINCT FROM 'full'
+      OR (
+        p.original_title IS NOT NULL
+        AND (p.original_title = p.title OR p.original_title = regexp_replace(p.title, '^【[^】]+】\s*', ''))
+      )
+    )
   `;
 
-  // 12. 全量回填 publications.search_text 与 pool_search 全文检索索引表（彻底修复全站搜索 0 结果！）
+  // 12. 增量回填 publications.search_text 与 pool_search 全文检索索引表（仅写入缺失或变更行，避免 GIN 索引与 WAL 膨胀）
   await sql`
     UPDATE publications p
     SET search_text = lower(trim(
@@ -1158,10 +1169,18 @@ async function cleanupAndRepairDatabase() {
     FROM publications p
     JOIN articles a ON a.id = p.article_id
     LEFT JOIN translations t ON t.article_id = p.article_id AND t.lang = 'zh'
+    LEFT JOIN pool_search ps ON ps.article_id = p.article_id
     WHERE p.eligible AND p.visibility = 'public'
+      AND (
+        ps.article_id IS NULL
+        OR ps.direct IS DISTINCT FROM p.search_text
+        OR ps.body IS DISTINCT FROM lower(left(coalesce(t.body_text, a.body_text, p.summary, ''), 12000))
+      )
     ON CONFLICT (article_id) DO UPDATE SET
       direct = EXCLUDED.direct,
       body = EXCLUDED.body
+    WHERE pool_search.direct IS DISTINCT FROM EXCLUDED.direct
+       OR pool_search.body IS DISTINCT FROM EXCLUDED.body
   `;
 }
 
@@ -1368,13 +1387,14 @@ async function syncHotStoriesAndRankings() {
         ON CONFLICT (fact_id, article_id) DO UPDATE SET
           role = EXCLUDED.role,
           evidence = EXCLUDED.evidence
+        WHERE fact_articles.role IS DISTINCT FROM EXCLUDED.role
+           OR fact_articles.evidence IS DISTINCT FROM EXCLUDED.evidence
       `;
 
       await sql`
         INSERT INTO story_signals (story_id, article_id, participant_key, source_id, kind, observed_at)
         VALUES (${storyId}, ${rep.article_id}, ${"source:" + rep.source_id}, ${rep.source_id}, 'editorial', ${observedAt})
-        ON CONFLICT (story_id, article_id) DO UPDATE SET
-          observed_at = EXCLUDED.observed_at
+        ON CONFLICT (story_id, article_id) DO NOTHING
       `;
 
       await sql`
@@ -1383,6 +1403,7 @@ async function syncHotStoriesAndRankings() {
             fact_id = ${factId},
             seat = true
         WHERE article_id = ${rep.article_id}
+          AND (story_id IS DISTINCT FROM ${storyId} OR fact_id IS DISTINCT FROM ${factId} OR seat IS DISTINCT FROM true)
       `;
     }
 
@@ -1402,6 +1423,9 @@ async function syncHotStoriesAndRankings() {
           heat = EXCLUDED.heat,
           participants = EXCLUDED.participants,
           complete = true
+        WHERE story_heat_hourly.heat IS DISTINCT FROM EXCLUDED.heat
+           OR story_heat_hourly.participants IS DISTINCT FROM EXCLUDED.participants
+           OR story_heat_hourly.complete IS DISTINCT FROM true
       `;
     }
 
@@ -1612,46 +1636,122 @@ async function syncPeriodicAndDailyReports() {
     await buildDailyReportForDate(dKey, dayPool);
   }
 
-  // 构建最新周报 (2026-W48、2026-W47 及修复 2026-W46)
+  // 动态构建当前 ISO 周报与当前自然月月报（绝不覆盖历史已固化的往期周报/月报，避免反复写入与跨月污染）
+  const [curY, curM, curD] = todayKey.split("-").map(Number);
+  const utcToday = new Date(Date.UTC(curY, curM - 1, curD));
+  const isoDayNum = utcToday.getUTCDay() || 7;
+  const weekMonday = new Date(utcToday.getTime() - (isoDayNum - 1) * 86400_000);
+  const weekSunday = new Date(weekMonday.getTime() + 6 * 86400_000);
+  const weekThursday = new Date(weekMonday.getTime() + 3 * 86400_000);
+  const isoYearStart = new Date(Date.UTC(weekThursday.getUTCFullYear(), 0, 1));
+  const isoWeekNo = Math.ceil(((weekThursday.getTime() - isoYearStart.getTime()) / 86400_000 + 1) / 7);
+  const currentWeekKey = `${weekThursday.getUTCFullYear()}-W${String(isoWeekNo).padStart(2, "0")}`;
+
   await buildPeriodicReport(
     "weekly",
-    "2026-W46",
-    new Date("2026-11-09T00:00:00+08:00"),
-    new Date("2026-11-15T23:59:59+08:00"),
-    recentArticles.slice(40, 140)
-  );
-  await buildPeriodicReport(
-    "weekly",
-    "2026-W47",
-    new Date("2026-11-16T00:00:00+08:00"),
-    new Date("2026-11-22T23:59:59+08:00"),
-    recentArticles.slice(15, 105)
-  );
-  await buildPeriodicReport(
-    "weekly",
-    "2026-W48",
-    new Date("2026-11-23T00:00:00+08:00"),
-    new Date("2026-11-29T23:59:59+08:00"),
+    currentWeekKey,
+    new Date(`${weekMonday.toISOString().slice(0, 10)}T00:00:00+08:00`),
+    new Date(`${weekSunday.toISOString().slice(0, 10)}T23:59:59+08:00`),
     recentArticles.slice(0, 90)
   );
 
-  // 修复 2026-10 月报（只取 10 月文章，若不足则剔除 11 月日期标记）并生成最新 2026-11 月报
-  const octArticles = recentArticles.filter((a) => a.month_key === "2026-10");
+  const currentMonthKey = todayKey.slice(0, 7);
+  const monthLastDay = new Date(Date.UTC(curY, curM, 0)).getUTCDate();
+  const currentMonthArticles = recentArticles.filter((a) => a.month_key === currentMonthKey);
   await buildPeriodicReport(
     "monthly",
-    "2026-10",
-    new Date("2026-10-01T00:00:00+08:00"),
-    new Date("2026-10-31T23:59:59+08:00"),
-    octArticles.length >= 10 ? octArticles : recentArticles.slice(100, 180)
-  );
-  await buildPeriodicReport(
-    "monthly",
-    "2026-11",
-    new Date("2026-11-01T00:00:00+08:00"),
-    new Date("2026-11-30T23:59:59+08:00"),
-    recentArticles.slice(0, 120)
+    currentMonthKey,
+    new Date(`${currentMonthKey}-01T00:00:00+08:00`),
+    new Date(`${currentMonthKey}-${String(monthLastDay).padStart(2, "0")}T23:59:59+08:00`),
+    currentMonthArticles.length >= 6 ? currentMonthArticles.slice(0, 120) : recentArticles.slice(0, 120)
   );
   console.log("  ✅ Daily, Weekly & Monthly reports synchronized cleanly.");
+}
+
+/**
+ * 滚动清理超期数据库缓存与历史流水（默认严格保留 7 天新闻、3 天调用回执、7 天运行流水，永久保留 reports 日报/周报/月报）。
+ */
+async function pruneExpiredDatabaseData() {
+  const parseDays = (envKey, fallback) => {
+    const v = Number(process.env[envKey]);
+    return Number.isFinite(v) && v >= 1 ? Math.floor(v) : fallback;
+  };
+  const articleDays = parseDays("ARTICLE_RETENTION_DAYS", 7);
+  const receiptDays = parseDays("RECEIPT_RETENTION_DAYS", 3);
+  const opsDays = parseDays("OPS_RETENTION_DAYS", 7);
+  const nowMs = Date.now();
+  const articleCutoff = new Date(nowMs - articleDays * 86400_000);
+  const receiptCutoff = new Date(nowMs - receiptDays * 86400_000);
+  const opsCutoff = new Date(nowMs - opsDays * 86400_000);
+  const failedJobCutoff = new Date(nowMs - Math.max(opsDays * 2, 14) * 86400_000);
+
+  console.log(`🧽 [Step 4.5] Pruning expired DB records (articles>${articleDays}d, receipts>${receiptDays}d, ops>${opsDays}d)...`);
+
+  const deleteBatched = async (fn, batchSize = 2000, maxBatches = 10) => {
+    let total = 0;
+    for (let i = 0; i < maxBatches; i += 1) {
+      const removed = await fn(batchSize);
+      total += removed;
+      if (removed < batchSize) break;
+    }
+    return total;
+  };
+
+  const deletedArticles = await deleteBatched(async (limit) => {
+    const res = await sql`
+      WITH doomed AS (
+        SELECT id FROM articles
+        WHERE GREATEST(created_at, COALESCE(discovered_at, created_at)) < ${articleCutoff}
+        LIMIT ${limit}
+      )
+      DELETE FROM articles a USING doomed d WHERE a.id = d.id
+    `;
+    return res.count;
+  });
+
+  const deletedReceipts = await deleteBatched(async (limit) => {
+    const res = await sql`
+      WITH doomed AS (
+        SELECT id FROM receipts
+        WHERE created_at < ${receiptCutoff}
+        LIMIT ${limit}
+      )
+      DELETE FROM receipts r USING doomed d WHERE r.id = d.id
+    `;
+    return res.count;
+  });
+
+  const deletedFetchRuns = await deleteBatched(async (limit) => {
+    const res = await sql`
+      WITH doomed AS (
+        SELECT id FROM fetch_runs
+        WHERE started_at < ${opsCutoff}
+        LIMIT ${limit}
+      )
+      DELETE FROM fetch_runs f USING doomed d WHERE f.id = d.id
+    `;
+    return res.count;
+  });
+
+  const deletedHotRankings = (await sql`
+    DELETE FROM hot_rankings
+    WHERE computed_at < ${opsCutoff}
+      AND id NOT IN (SELECT id FROM hot_rankings ORDER BY computed_at DESC, id DESC LIMIT 20)
+  `).count;
+
+  const deletedStoryHeat = (await sql`
+    DELETE FROM story_heat_hourly WHERE hour < ${opsCutoff}
+  `).count;
+
+  const deletedJobRuns = (await sql`
+    DELETE FROM job_runs
+    WHERE started_at < ${opsCutoff}
+      AND (status IS DISTINCT FROM 'failed' OR started_at < ${failedJobCutoff})
+  `).count;
+
+  console.log(
+    `  ✅ Pruned expired DB records: articles=${deletedArticles}, receipts=${deletedReceipts}, fetch_runs=${deletedFetchRuns}, hot_rankings=${deletedHotRankings}, story_heat=${deletedStoryHeat}, job_runs=${deletedJobRuns}`
+  );
 }
 
 function loadExistingSnapshots() {
@@ -1679,12 +1779,22 @@ function loadExistingSnapshots() {
 
 function writeSnapshotFilesFromMap(allByCat) {
   const categories = ["global", "domestic", "business", "tech", "money", "culture"];
-  const dirs = [
+  const candidateDirs = [
     path.resolve(process.cwd(), "data-v2"),
     path.resolve(process.cwd(), "data")
   ];
-  for (const d of dirs) {
-    try { mkdirSync(d, { recursive: true }); } catch {}
+  const dirs = [];
+  for (const d of candidateDirs) {
+    try {
+      mkdirSync(d, { recursive: true });
+      if (existsSync(d)) dirs.push(d);
+    } catch (err) {
+      console.warn(`  ⚠️ Snapshot dir unavailable (${d}): ${err?.message || err}`);
+    }
+  }
+  if (dirs.length === 0) {
+    console.warn("  ⚠️ No writable snapshot directories available; skipping file export.");
+    return;
   }
 
   for (const cat of categories) {
@@ -2202,6 +2312,8 @@ async function main() {
               ON CONFLICT (article_id) DO UPDATE SET
                 direct = EXCLUDED.direct,
                 body = EXCLUDED.body
+              WHERE pool_search.direct IS DISTINCT FROM EXCLUDED.direct
+                 OR pool_search.body IS DISTINCT FROM EXCLUDED.body
             `;
           } catch (e) {
             console.error(`    DB insert warning for "${rawTitle.slice(0, 20)}":`, e.message);
@@ -2261,6 +2373,7 @@ async function main() {
     try {
       await withDbRetry("syncHotStoriesAndRankings", () => syncHotStoriesAndRankings());
       await withDbRetry("syncPeriodicAndDailyReports", () => syncPeriodicAndDailyReports());
+      await withDbRetry("pruneExpiredDatabaseData", () => pruneExpiredDatabaseData());
       await withDbRetry("exportStaticJsonSnapshots", () => exportStaticJsonSnapshots());
     } catch (err) {
       console.warn(`  ⚠️ DB post-processing failed (${err?.message || err}); exporting merged live snapshots directly.`);

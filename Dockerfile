@@ -27,7 +27,7 @@ ENV NODE_ENV=production
 ENV PORT=8080
 ENV AIHOT_DATA_DIR=/data
 COPY --from=build --chown=node:node /app /app
-RUN mkdir -p /data /app/.data && chown -R node:node /data /app/.data
+RUN mkdir -p /data /app/.data /app/data /app/data-v2 && chown -R node:node /data /app/.data /app/data /app/data-v2
 USER node
 EXPOSE 8080
 CMD ["node", "run-all.mjs"]
