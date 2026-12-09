@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T00:01:14.350Z",
+  "generatedAt": "2026-12-09T11:06:05.024Z",
   "query": {
     "mode": "selected",
     "category": "tech",
@@ -10,6 +10,985 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "a9bc1c26144a0da404c968ca3",
+      "title": "【量子位AI】浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+      "originalTitle": null,
+      "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+      "content": "刚刚，NeurIPS 2026（第40届神经信息处理系统大会）揭晓主赛道四篇最佳论文。\n\n英伟达凭借开源推理模型工作《Nemotron-Cascade》，从30709篇有效投稿中杀出重围，夺得一席。\n\n值得一提的是，由于AI带来的论文通胀，今年的获奖率仅为0.013%。也就是说，大约每7677篇投稿里才诞生一篇最佳论文。\n\n在《Nemotron-Cascade》论文中，团队抛弃了行业惯用的「多领域混合强化学习」，提出分阶段逐领域串行训练（Cascade RL）。\n\n凭借这套方法，仅14B的开源模型在LiveCodeBench编程基准上，直接反超了参数量近48倍的教师模型DeepSeek-R1-0528（671B），并一举拿下IOI 2025（国际信息学奥赛）银牌。\n\n可以说，在前沿通用推理强化学习大多依赖超大集群混训、且核心配方鲜少公开的当下，这篇最佳论文不仅是对Cascade RL方法突破的肯定，更是学术界对英伟达「完全开放权重、数据与训练配方」这一开源路线的高度认可。\n\n获奖消息公布后，项目总负责人、英伟达杰出科学家兼研究总监Wei Ping第一时间转发了自己一年前发布该工作的原始推文庆祝：\n\n我们为Nemotron-Cascade荣获NeurIPS 2026最佳论文奖感到无比自豪！\n\n共同一作、浙大校友Boxin Wang也在X上宣布，这是他个人第二次斩获NeurIPS最佳论文级别大奖。\n\n他还顺手抛出了一枚新彩蛋：Cascade 3即将发布，将带来同尺寸下最强编程能力。",
+      "paragraphs": [
+        "刚刚，NeurIPS 2026（第40届神经信息处理系统大会）揭晓主赛道四篇最佳论文。",
+        "英伟达凭借开源推理模型工作《Nemotron-Cascade》，从30709篇有效投稿中杀出重围，夺得一席。",
+        "值得一提的是，由于AI带来的论文通胀，今年的获奖率仅为0.013%。也就是说，大约每7677篇投稿里才诞生一篇最佳论文。",
+        "在《Nemotron-Cascade》论文中，团队抛弃了行业惯用的「多领域混合强化学习」，提出分阶段逐领域串行训练（Cascade RL）。",
+        "凭借这套方法，仅14B的开源模型在LiveCodeBench编程基准上，直接反超了参数量近48倍的教师模型DeepSeek-R1-0528（671B），并一举拿下IOI 2025（国际信息学奥赛）银牌。",
+        "可以说，在前沿通用推理强化学习大多依赖超大集群混训、且核心配方鲜少公开的当下，这篇最佳论文不仅是对Cascade RL方法突破的肯定，更是学术界对英伟达「完全开放权重、数据与训练配方」这一开源路线的高度认可。",
+        "获奖消息公布后，项目总负责人、英伟达杰出科学家兼研究总监Wei Ping第一时间转发了自己一年前发布该工作的原始推文庆祝：",
+        "我们为Nemotron-Cascade荣获NeurIPS 2026最佳论文奖感到无比自豪！",
+        "共同一作、浙大校友Boxin Wang也在X上宣布，这是他个人第二次斩获NeurIPS最佳论文级别大奖。",
+        "他还顺手抛出了一枚新彩蛋：Cascade 3即将发布，将带来同尺寸下最强编程能力。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9bc1c26144a0da404c968ca3",
+        "original": "https://www.qbitai.com/2026/12/516163.html"
+      },
+      "publishedAt": "2026-12-09T09:56:30.000Z",
+      "discoveredAt": "2026-12-09T10:58:56.872Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "开源生态",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "开源工程价值：「浙大校友三年2夺NeurIPS最佳论文！英伟…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9bc1c26144a0da404c968ca3"
+      }
+    },
+    {
+      "id": "a6a50ebf11cf215bf25e3f866",
+      "title": "【本土科技】银河通用王鹤：2028 年具身智能将迎来“ChatGPT 时刻”",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 9 日消息，据新浪科技今天报道，银河通用机器人生态大会今日在京举办，银河通用创始人兼 CTO 王鹤在与新浪科技等媒体的交流中表示， 2028 年具身智能将迎来属于自己的“ChatGPT 时刻” 。 IT之家从原报道获悉，王鹤表示，届时银河通用人形机器人的自主部署量将达到 1 万台，到 2030 年这一数字有望升至几十万台。",
+      "content": "IT之家 12 月 9 日消息，据新浪科技今天报道，银河通用机器人生态大会今日在京举办，银河通用创始人兼 CTO 王鹤在与新浪科技等媒体的交流中表示，2028 年具身智能将迎来属于自己的“ChatGPT 时刻”。\n\nIT之家从原报道获悉，王鹤表示，届时银河通用人形机器人的自主部署量将达到 1 万台，到 2030 年这一数字有望升至几十万台。\n\n至于具身智能进入“ChatGPT”时刻后是否还需要大量数据，王鹤进一步表示，“不是说我们不需要数据了，而是我们的模型已经吸收了足量的数据。”\n\n他类比当下的大模型，即问它什么问题，并不需要再单独给这个领域的专门数据做训练，它就能回答，只是能力有强有弱。具身大模型同理，通用能力足够之后，“你让它干一点事，它可能都能干”，但效率未必达到人的水平。\n\n此外王鹤特别强调，这一时刻“强调的是先在通用性上达到一个比较好的水平”，并不意味着 2028 年每一项能力都比人强、完全达到预期。“大家不要把它理解成具身智能的终点。毕竟 ChatGPT 对于数字智能来说是一个里程碑，它不是一个终点，今天我们也还没有看到文模型的终点。”",
+      "paragraphs": [
+        "IT之家 12 月 9 日消息，据新浪科技今天报道，银河通用机器人生态大会今日在京举办，银河通用创始人兼 CTO 王鹤在与新浪科技等媒体的交流中表示，2028 年具身智能将迎来属于自己的“ChatGPT 时刻”。",
+        "IT之家从原报道获悉，王鹤表示，届时银河通用人形机器人的自主部署量将达到 1 万台，到 2030 年这一数字有望升至几十万台。",
+        "至于具身智能进入“ChatGPT”时刻后是否还需要大量数据，王鹤进一步表示，“不是说我们不需要数据了，而是我们的模型已经吸收了足量的数据。”",
+        "他类比当下的大模型，即问它什么问题，并不需要再单独给这个领域的专门数据做训练，它就能回答，只是能力有强有弱。具身大模型同理，通用能力足够之后，“你让它干一点事，它可能都能干”，但效率未必达到人的水平。",
+        "此外王鹤特别强调，这一时刻“强调的是先在通用性上达到一个比较好的水平”，并不意味着 2028 年每一项能力都比人强、完全达到预期。“大家不要把它理解成具身智能的终点。毕竟 ChatGPT 对于数字智能来说是一个里程碑，它不是一个终点，今天我们也还没有看到文模型的终点。”"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6a50ebf11cf215bf25e3f866",
+        "original": "https://www.ithome.com/1/039/352.htm"
+      },
+      "publishedAt": "2026-12-09T09:45:43.000Z",
+      "discoveredAt": "2026-12-09T09:58:55.872Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "具身智能",
+        "大佬观点",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "前沿模型演进：评估「银河通用王鹤：2028 年具身智能将迎来“C…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6a50ebf11cf215bf25e3f866"
+      }
+    },
+    {
+      "id": "a125249f0cb2f54eb9a8c3695",
+      "title": "【本土科技】英伟达：OEM 厂商可推出更大尺寸的 RTX Spark 桌面电脑",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 9 日消息，科技媒体 TechPowerUp 近日向英伟达提问时，询问 RTX Spark 桌面电脑是否必须维持迷你主机形态，即类似 NUC、Mac mini 和 DGX Spark。 英伟达对此回应称， OEM 厂商可以自由采用更大的机箱设计 。TechPowerUp 据此猜测，理论上这类主机的尺寸与 Steam Machine 差不多也行，从而为更安静、可自行更换的 80 毫米或 120 毫米风扇留出空间。",
+      "content": "IT之家 12 月 9 日消息，科技媒体 TechPowerUp 近日向英伟达提问时，询问 RTX Spark 桌面电脑是否必须维持迷你主机形态，即类似 NUC、Mac mini 和 DGX Spark。\n\n英伟达对此回应称，OEM 厂商可以自由采用更大的机箱设计。TechPowerUp 据此猜测，理论上这类主机的尺寸与 Steam Machine 差不多也行，从而为更安静、可自行更换的 80 毫米或 120 毫米风扇留出空间。\n\nIT之家注意到，英伟达已经在今年 6 月的 Computex 展会发布 RTX Spark。该产品将 20 核 Grace CPU 与 Blackwell GPU 结合在一起，最高提供 128GB LPDDR5X 统一内存。英伟达宣称，其 FP4 AI 算力最高可达 1 petaflop。",
+      "paragraphs": [
+        "IT之家 12 月 9 日消息，科技媒体 TechPowerUp 近日向英伟达提问时，询问 RTX Spark 桌面电脑是否必须维持迷你主机形态，即类似 NUC、Mac mini 和 DGX Spark。",
+        "英伟达对此回应称，OEM 厂商可以自由采用更大的机箱设计。TechPowerUp 据此猜测，理论上这类主机的尺寸与 Steam Machine 差不多也行，从而为更安静、可自行更换的 80 毫米或 120 毫米风扇留出空间。",
+        "IT之家注意到，英伟达已经在今年 6 月的 Computex 展会发布 RTX Spark。该产品将 20 核 Grace CPU 与 Blackwell GPU 结合在一起，最高提供 128GB LPDDR5X 统一内存。英伟达宣称，其 FP4 AI 算力最高可达 1 petaflop。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a125249f0cb2f54eb9a8c3695",
+        "original": "https://www.ithome.com/1/039/326.htm"
+      },
+      "publishedAt": "2026-12-09T09:09:45.000Z",
+      "discoveredAt": "2026-12-09T09:28:51.995Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「英伟达：OEM 厂商可推出更大尺寸的 RTX…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a125249f0cb2f54eb9a8c3695"
+      }
+    },
+    {
+      "id": "a826a4a488c3f93eb046b7787",
+      "title": "【量子位AI】信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "今天，工信部直属单位中国信息通信研究院（以下简称“中国信通院”）发布2026年12月“方升”大模型基准测试结果，在针对国内外30余个大模型或智能体进行了132次系统评估后，Anthropic的Claude Fable 5.2位居综合能力榜单首位。\n\n据中国信通院介绍，今年以来，工信部等八部门联合印发《“人工智能+制造”专项行动实施意见》，明确提出“支持建设大模型评测基准体系，打造权威榜单，定期发布评测结果”。“方升”（FactTesting）大模型基准测试体系便是在实施意见指导下，国内最权威的面向全球大模型和智能体的常态化能力监测机制。\n\n在12月最新一轮测试中，中国信通院共对国内外30余个大模型或智能体进行了132次系统评估，覆盖大语言模型的复杂学科推理能力、代码能力，智能体的综合能力与系统可靠性，以及大模型Token服务性能等关键维度。结果显示，2026年大模型综合能力提升超过30%，前沿模型在复杂学科推理、代码编程和智能体任务中持续进步。从综合能力榜单来看，国外最新旗舰模型整体表现突出，Anthropic的Claude Fable 5.2位居榜单首位，OpenAI的GPT-6.2 Astra紧随其后。国内表现较好的模型是稀宇科技的MiniMax M4，位列榜单第十位，同时也是前十名中唯一的国产大模型。\n\n全球大模型复杂学科推理能力持续提升，学科推理能力呈现显著的难度分层特征。此次测试结果显示，基础学科推理（中小学学科题、大学基础课程题）已趋于饱和，代表性成绩达98.2%；高阶学科推理（国际奥赛题、博士级专业问题）表现较强，代表性成绩89.5%；科研级复杂推理（高阶数学证明、复杂理论推导、科学机理解析）表现中等，代表性成绩54.8%；前沿探索级推理（黎曼猜想等数学难题、原创性理论构建）表现较弱，代表性成绩仅3%。\n\n中国信通院方面表示，这表明领先模型已具备较强的博士级问题求解能力，但在科研级复杂推理、原创性理论构建等任务中仍存在能力瓶颈，科研级复杂问题求解与高效推理逐步成为模型能力进阶的重要方向。\n\n从各模型分项表现来看，Claude Fable 5.2、GPT-6.2 Astra依旧位居第一梯队。除此之外，MiniMax M4在复杂数学、物理、化学、生物推理四项测试中，已经可以和Opus 5.5、Gemini 4 Carbon等国际顶尖模型持平。\n\n代码能力方面，此次测评显示，大模型在局部代码补全、独立函数生成、小型项目跨语言转换等任务上表现较强；在应用增量开发、跨系统缺陷修复、单测生成、项目级问答等任务上表现中等；在多约束功能实现、大型代码库迁移、既有软件重构等任务上表现较弱，软件架构设计、隐性需求理解、超长项目分析等维度仍有较大提升空间。\n\n从最终结果来看，除Claude Fable 5.2之外，其余模型得分差距不大。MiniMax M4也是本次测试中唯一跻身榜单前十的国产模型，并且在研发问答、代码生成、代码问题解决等维度，得分优于部分海外顶尖模型。\n\n量子位 QbitAI 版权所有©北京极客伙伴科技有限公司 京ICP备17005886号-1",
+      "paragraphs": [
+        "今天，工信部直属单位中国信息通信研究院（以下简称“中国信通院”）发布2026年12月“方升”大模型基准测试结果，在针对国内外30余个大模型或智能体进行了132次系统评估后，Anthropic的Claude Fable 5.2位居综合能力榜单首位。",
+        "据中国信通院介绍，今年以来，工信部等八部门联合印发《“人工智能+制造”专项行动实施意见》，明确提出“支持建设大模型评测基准体系，打造权威榜单，定期发布评测结果”。“方升”（FactTesting）大模型基准测试体系便是在实施意见指导下，国内最权威的面向全球大模型和智能体的常态化能力监测机制。",
+        "在12月最新一轮测试中，中国信通院共对国内外30余个大模型或智能体进行了132次系统评估，覆盖大语言模型的复杂学科推理能力、代码能力，智能体的综合能力与系统可靠性，以及大模型Token服务性能等关键维度。结果显示，2026年大模型综合能力提升超过30%，前沿模型在复杂学科推理、代码编程和智能体任务中持续进步。从综合能力榜单来看，国外最新旗舰模型整体表现突出，Anthropic的Claude Fable 5.2位居榜单首位，OpenAI的GPT-6.2 Astra紧随其后。国内表现较好的模型是稀宇科技的MiniMax M4，位列榜单第十位，同时也是前十名中唯一的国产大模型。",
+        "全球大模型复杂学科推理能力持续提升，学科推理能力呈现显著的难度分层特征。此次测试结果显示，基础学科推理（中小学学科题、大学基础课程题）已趋于饱和，代表性成绩达98.2%；高阶学科推理（国际奥赛题、博士级专业问题）表现较强，代表性成绩89.5%；科研级复杂推理（高阶数学证明、复杂理论推导、科学机理解析）表现中等，代表性成绩54.8%；前沿探索级推理（黎曼猜想等数学难题、原创性理论构建）表现较弱，代表性成绩仅3%。",
+        "中国信通院方面表示，这表明领先模型已具备较强的博士级问题求解能力，但在科研级复杂推理、原创性理论构建等任务中仍存在能力瓶颈，科研级复杂问题求解与高效推理逐步成为模型能力进阶的重要方向。",
+        "从各模型分项表现来看，Claude Fable 5.2、GPT-6.2 Astra依旧位居第一梯队。除此之外，MiniMax M4在复杂数学、物理、化学、生物推理四项测试中，已经可以和Opus 5.5、Gemini 4 Carbon等国际顶尖模型持平。",
+        "代码能力方面，此次测评显示，大模型在局部代码补全、独立函数生成、小型项目跨语言转换等任务上表现较强；在应用增量开发、跨系统缺陷修复、单测生成、项目级问答等任务上表现中等；在多约束功能实现、大型代码库迁移、既有软件重构等任务上表现较弱，软件架构设计、隐性需求理解、超长项目分析等维度仍有较大提升空间。",
+        "从最终结果来看，除Claude Fable 5.2之外，其余模型得分差距不大。MiniMax M4也是本次测试中唯一跻身榜单前十的国产模型，并且在研发问答、代码生成、代码问题解决等维度，得分优于部分海外顶尖模型。",
+        "量子位 QbitAI 版权所有©北京极客伙伴科技有限公司 京ICP备17005886号-1"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a826a4a488c3f93eb046b7787",
+        "original": "https://www.qbitai.com/2026/12/516148.html"
+      },
+      "publishedAt": "2026-12-09T09:03:07.000Z",
+      "discoveredAt": "2026-12-09T10:29:04.474Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "具身智能",
+        "部署/工程",
+        "产品更新",
+        "评测/基准",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「信通院公布全球大模型评测结果，前十席位中仅M…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a826a4a488c3f93eb046b7787"
+      }
+    },
+    {
+      "id": "aca57842e11ab5706370c0991",
+      "title": "【量子位AI】中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+      "originalTitle": null,
+      "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
+      "content": "今天，工信部直属单位中国信息通信研究院（以下简称“中国信通院”）发布2026年12月“方升”大模型基准测试结果，在针对国内外30余个大模型或智能体进行了132次系统评估后，国外最新旗舰模型整体表现突出，基本占据了榜单前列，Anthropic的Claude Fable 5.2位居综合能力榜单首位。而在前十排名中，不久前刚刚发布的MiniMax M4成为唯一一款上榜的国产大模型。\n\n据中国信通院介绍，今年以来，工信部等八部门联合印发《“人工智能+制造”专项行动实施意见》，明确提出“支持建设大模型评测基准体系，打造权威榜单，定期发布评测结果”。“方升”（FactTesting）大模型基准测试体系便是在实施意见指导下，国内最权威的面向全球大模型和智能体的常态化能力监测机制。\n\n在12月最新一轮测试中，中国信通院共对国内外30余个大模型或智能体进行了132次系统评估，覆盖大语言模型的复杂学科推理能力、代码能力，智能体的综合能力与系统可靠性，以及大模型Token服务性能等关键维度。结果显示，2026年大模型综合能力提升超过30%，前沿模型在复杂学科推理、代码编程和智能体任务中持续进步。从综合能力榜单来看，国外最新旗舰模型整体表现突出，Anthropic的Claude Fable 5.2位居榜单首位，OpenAI的GPT-6.2 Astra紧随其后。国内表现较好的模型是稀宇科技的MiniMax M4，位列榜单第十位，同时也是前十名中唯一的国产大模型。\n\n全球大模型复杂学科推理能力持续提升，学科推理能力呈现显著的难度分层特征。此次测试结果显示，基础学科推理（中小学学科题、大学基础课程题）已趋于饱和，代表性成绩达98.2%；高阶学科推理（国际奥赛题、博士级专业问题）表现较强，代表性成绩89.5%；科研级复杂推理（高阶数学证明、复杂理论推导、科学机理解析）表现中等，代表性成绩54.8%；前沿探索级推理（黎曼猜想等数学难题、原创性理论构建）表现较弱，代表性成绩仅3%。中国信通院方面表示，这表明领先模型已具备较强的博士级问题求解能力，但在科研级复杂推理、原创性理论构建等任务中仍存在能力瓶颈，科研级复杂问题求解与高效推理逐步成为模型能力进阶的重要方向。具体从各个模型的表现来看，Claude Fable 5.2和GPT-6.2 Astra仍然是表现最突出的模型。除此以外，MiniMax M4在复杂数学推理、物理推理、化学推理、生物推理4项测试方面都已和Opus 5.5、Gemini 4 Carbon等国际顶尖模型不相上下。\n\n代码能力方面，此次测评显示，大模型在局部代码补全、独立函数生成、小型项目跨语言转换等任务上表现较强；在应用增量开发、跨系统缺陷修复、单测生成、项目级问答等任务上表现中等；在多约束功能实现、大型代码库迁移、既有软件重构等任务上表现较弱，软件架构设计、隐性需求理解、超长项目分析等维度仍有较大提升空间。而在最终结果方面，除Claude Fable 5.2外，其他各家模型得分相近，MiniMax M4依然为此项测试中唯一进入榜单前十的国模，尤其是在研发问答、代码生成、代码问题解决等领域，甚至超过了部分国外顶级模型的评分。\n\n量子位 QbitAI 版权所有©北京极客伙伴科技有限公司 京ICP备17005886号-1",
+      "paragraphs": [
+        "今天，工信部直属单位中国信息通信研究院（以下简称“中国信通院”）发布2026年12月“方升”大模型基准测试结果，在针对国内外30余个大模型或智能体进行了132次系统评估后，国外最新旗舰模型整体表现突出，基本占据了榜单前列，Anthropic的Claude Fable 5.2位居综合能力榜单首位。而在前十排名中，不久前刚刚发布的MiniMax M4成为唯一一款上榜的国产大模型。",
+        "据中国信通院介绍，今年以来，工信部等八部门联合印发《“人工智能+制造”专项行动实施意见》，明确提出“支持建设大模型评测基准体系，打造权威榜单，定期发布评测结果”。“方升”（FactTesting）大模型基准测试体系便是在实施意见指导下，国内最权威的面向全球大模型和智能体的常态化能力监测机制。",
+        "在12月最新一轮测试中，中国信通院共对国内外30余个大模型或智能体进行了132次系统评估，覆盖大语言模型的复杂学科推理能力、代码能力，智能体的综合能力与系统可靠性，以及大模型Token服务性能等关键维度。结果显示，2026年大模型综合能力提升超过30%，前沿模型在复杂学科推理、代码编程和智能体任务中持续进步。从综合能力榜单来看，国外最新旗舰模型整体表现突出，Anthropic的Claude Fable 5.2位居榜单首位，OpenAI的GPT-6.2 Astra紧随其后。国内表现较好的模型是稀宇科技的MiniMax M4，位列榜单第十位，同时也是前十名中唯一的国产大模型。",
+        "全球大模型复杂学科推理能力持续提升，学科推理能力呈现显著的难度分层特征。此次测试结果显示，基础学科推理（中小学学科题、大学基础课程题）已趋于饱和，代表性成绩达98.2%；高阶学科推理（国际奥赛题、博士级专业问题）表现较强，代表性成绩89.5%；科研级复杂推理（高阶数学证明、复杂理论推导、科学机理解析）表现中等，代表性成绩54.8%；前沿探索级推理（黎曼猜想等数学难题、原创性理论构建）表现较弱，代表性成绩仅3%。中国信通院方面表示，这表明领先模型已具备较强的博士级问题求解能力，但在科研级复杂推理、原创性理论构建等任务中仍存在能力瓶颈，科研级复杂问题求解与高效推理逐步成为模型能力进阶的重要方向。具体从各个模型的表现来看，Claude Fable 5.2和GPT-6.2 Astra仍然是表现最突出的模型。除此以外，MiniMax M4在复杂数学推理、物理推理、化学推理、生物推理4项测试方面都已和Opus 5.5、Gemini 4 Carbon等国际顶尖模型不相上下。",
+        "代码能力方面，此次测评显示，大模型在局部代码补全、独立函数生成、小型项目跨语言转换等任务上表现较强；在应用增量开发、跨系统缺陷修复、单测生成、项目级问答等任务上表现中等；在多约束功能实现、大型代码库迁移、既有软件重构等任务上表现较弱，软件架构设计、隐性需求理解、超长项目分析等维度仍有较大提升空间。而在最终结果方面，除Claude Fable 5.2外，其他各家模型得分相近，MiniMax M4依然为此项测试中唯一进入榜单前十的国模，尤其是在研发问答、代码生成、代码问题解决等领域，甚至超过了部分国外顶级模型的评分。",
+        "量子位 QbitAI 版权所有©北京极客伙伴科技有限公司 京ICP备17005886号-1"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aca57842e11ab5706370c0991",
+        "original": "https://www.qbitai.com/2026/12/516144.html"
+      },
+      "publishedAt": "2026-12-09T08:49:09.000Z",
+      "discoveredAt": "2026-12-09T10:29:05.466Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "现象/趋势"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "前沿模型演进：评估「中国信通院全球大模型测试结果公布 榜单前十中…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aca57842e11ab5706370c0991"
+      }
+    },
+    {
+      "id": "a7f5b276662457df94de3a780",
+      "title": "【量子位AI】昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "originalTitle": null,
+      "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+      "content": "12月9日，昆仑万维正式发布全球首个全音频场景理解、生成、编辑一体化模型 SkyAudio。它把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频，覆盖 74 种音频编辑功能、支持 400多种语言和26 种中文方言。\n\n过去做一段声音，要在配音、音效、配乐几个工具之间来回切换，改一句台词往往要重录整段。SkyAudio 试图把这件事拉回到一句话：哪一句要改、哪个声音该出现、哪些内容要留下，由创作者说清楚，模型负责实现。\n\n按 Hugging Face Open TTS Leaderboard 的评测协议，团队在 Seed-TTS 标准中英双语数据集上开展纯文本语音合成评测：英文词错误率 0.66%，中文字符错误率 0.46%，双语平均 0.56%，低于报告（Table 4和Table 5）所列的商业 API 与开放权重基线。在覆盖九种语言的 CV3-Eval （Table 6）上，平均转写错误率为 2.32%，达到行业SOTA水平。\n\n在 MMAE 通用指令式音频编辑基准上，SkyAudio 完成全量 2,000 个样例评测，覆盖声音、语音、音乐及混合场景，以及单指令和多指令任务。指令遵循 IFR 50.61%、内容一致性 CR 84.56%、严格全项达标 EMR 10.40%，三项整体指标均领先同条件比较的编辑模型。相较 Step-Audio-EditX，IFR 提升 5.75 个百分点，CR 提升 25.68 个百分点，EMR 提升 7.35 个百分点。\n\n我们同时开源了音频编辑评测基准 SkyAudio-EditBench，覆盖 74 项任务、2,220 个样例，围绕五类编辑目标和八类能力家族组织任务，把语音、音乐、环境声及混合场景纳入同一评测体系。在该评测集上，SkyAudio 达到最高的通过率 90.32%（2,005 / 2,220）。\n\n随着 SkyAudio-EditBench 的开源，我们希望为社区提供覆盖多种声音、输入条件和编辑粒度的评测资源，推动音频编辑模型在“改得对”和“留得住”两方面持续进步。\n\n图1|SkyAudio-EditBench音频编辑任务的八类能力框架,涵盖声景、语音和\n\n音乐等领域。各类任务在同一框架下组织,支持按编辑目标分析模型表现(来源:技术报告)\n\n一段影视对白的表现力，不只来自台词。人物的嗓音、说话的情绪，停顿的长短，背景声和音效进入的时机，共同决定这场戏成不成立。\n\nSkyAudio 支持在同一段描述里指定这些元素。提示词可以写说话人的音色、语言和说话方式，也可以加入哭腔、笑声、叹气；多人对话可以分别指定角色与台词；需要控制节奏时，还能为每句台词和每个声音事件标注时间段。生成的完整声景可覆盖影视剧、动画、有声书、广播剧、对谈等内容场景。当前语音单次生成最长支持 5 分钟。",
+      "paragraphs": [
+        "12月9日，昆仑万维正式发布全球首个全音频场景理解、生成、编辑一体化模型 SkyAudio。它把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频，覆盖 74 种音频编辑功能、支持 400多种语言和26 种中文方言。",
+        "过去做一段声音，要在配音、音效、配乐几个工具之间来回切换，改一句台词往往要重录整段。SkyAudio 试图把这件事拉回到一句话：哪一句要改、哪个声音该出现、哪些内容要留下，由创作者说清楚，模型负责实现。",
+        "按 Hugging Face Open TTS Leaderboard 的评测协议，团队在 Seed-TTS 标准中英双语数据集上开展纯文本语音合成评测：英文词错误率 0.66%，中文字符错误率 0.46%，双语平均 0.56%，低于报告（Table 4和Table 5）所列的商业 API 与开放权重基线。在覆盖九种语言的 CV3-Eval （Table 6）上，平均转写错误率为 2.32%，达到行业SOTA水平。",
+        "在 MMAE 通用指令式音频编辑基准上，SkyAudio 完成全量 2,000 个样例评测，覆盖声音、语音、音乐及混合场景，以及单指令和多指令任务。指令遵循 IFR 50.61%、内容一致性 CR 84.56%、严格全项达标 EMR 10.40%，三项整体指标均领先同条件比较的编辑模型。相较 Step-Audio-EditX，IFR 提升 5.75 个百分点，CR 提升 25.68 个百分点，EMR 提升 7.35 个百分点。",
+        "我们同时开源了音频编辑评测基准 SkyAudio-EditBench，覆盖 74 项任务、2,220 个样例，围绕五类编辑目标和八类能力家族组织任务，把语音、音乐、环境声及混合场景纳入同一评测体系。在该评测集上，SkyAudio 达到最高的通过率 90.32%（2,005 / 2,220）。",
+        "随着 SkyAudio-EditBench 的开源，我们希望为社区提供覆盖多种声音、输入条件和编辑粒度的评测资源，推动音频编辑模型在“改得对”和“留得住”两方面持续进步。",
+        "图1|SkyAudio-EditBench音频编辑任务的八类能力框架,涵盖声景、语音和",
+        "音乐等领域。各类任务在同一框架下组织,支持按编辑目标分析模型表现(来源:技术报告)",
+        "一段影视对白的表现力，不只来自台词。人物的嗓音、说话的情绪，停顿的长短，背景声和音效进入的时机，共同决定这场戏成不成立。",
+        "SkyAudio 支持在同一段描述里指定这些元素。提示词可以写说话人的音色、语言和说话方式，也可以加入哭腔、笑声、叹气；多人对话可以分别指定角色与台词；需要控制节奏时，还能为每句台词和每个声音事件标注时间段。生成的完整声景可覆盖影视剧、动画、有声书、广播剧、对谈等内容场景。当前语音单次生成最长支持 5 分钟。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7f5b276662457df94de3a780",
+        "original": "https://www.qbitai.com/2026/12/516116.html"
+      },
+      "publishedAt": "2026-12-09T08:26:20.000Z",
+      "discoveredAt": "2026-12-09T10:29:06.452Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "语音",
+        "现象/趋势"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "量子位精选研判：聚焦「昆仑万维Skywork AI推出全球首个全音…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7f5b276662457df94de3a780"
+      }
+    },
+    {
+      "id": "a1a06f1cea78848d92d75ea3a",
+      "title": "【量子位AI】这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "年初，开源智能体OpenClaw火遍全球，很多人第一次把操作电脑、整理文件等任务直接交给了AI。AI Coding也在这一年进一步普及，越来越多没有编程基础的人，可以借助AI把自己的想法变成真正能用的应用。\n\nAI开始接手越来越多的任务，模型调用量也在快速增长。据中国信通院，今年6月，国内日均Token（词元）消耗量已达约500万亿；截至11月下旬，在OpenRouter平台上，中国大模型周Token处理量已连续30周超过美国大模型。\n\n模型能力的提升，也为AI带来了更丰富的应用场景。从年初Seedance 2.0掀起的AI视频热潮，到年底谷歌Genie 4带来的可交互虚拟世界，AI生成的内容已经从一段视频，延伸到了能够实时互动的虚拟空间。\n\n这股技术浪潮也延伸到了物理世界。年初，春晚上的机器人表演引发热议，而在这一年里，具身智能产业也在加速探索工厂、仓库、零售门店等实际应用场景。据IDC数据，今年上半年，中国人形机器人出货量已超过1.9万台，占全球市场近八成。\n\n回看这一年，从底层算力、基础模型到上层应用，AI产业的各个环节都在经历新一轮技术创新和商业化探索。\n\n就在量子位MEET2027智能未来大会上，「2026人工智能年度榜单」正式揭晓！\n\n2026人工智能年度领航企业、年度潜力创业公司、年度杰出产品、年度杰出解决方案、年度创业新锐五大榜单悉数发布。\n\n本次评选于今年9月正式启动，历经征集、调研与综合评选，量子位从技术创新、产品与业务进展、市场表现、行业影响力等多个维度，对中国AI产业过去一年的发展进行了梳理。\n\n透过这五份榜单，我们既能看到2026年中国AI已经取得的进展，也能看到2027年值得持续关注的方向。\n\n在这份年度领航企业榜单中，既有持续突破前沿能力的大模型厂商，也有围绕芯片、算力、云服务等构建AI基础设施的企业；从多模态内容生成到自动驾驶、具身智能，也有越来越多在各自赛道建立起技术和商业优势的力量。",
+      "paragraphs": [
+        "年初，开源智能体OpenClaw火遍全球，很多人第一次把操作电脑、整理文件等任务直接交给了AI。AI Coding也在这一年进一步普及，越来越多没有编程基础的人，可以借助AI把自己的想法变成真正能用的应用。",
+        "AI开始接手越来越多的任务，模型调用量也在快速增长。据中国信通院，今年6月，国内日均Token（词元）消耗量已达约500万亿；截至11月下旬，在OpenRouter平台上，中国大模型周Token处理量已连续30周超过美国大模型。",
+        "模型能力的提升，也为AI带来了更丰富的应用场景。从年初Seedance 2.0掀起的AI视频热潮，到年底谷歌Genie 4带来的可交互虚拟世界，AI生成的内容已经从一段视频，延伸到了能够实时互动的虚拟空间。",
+        "这股技术浪潮也延伸到了物理世界。年初，春晚上的机器人表演引发热议，而在这一年里，具身智能产业也在加速探索工厂、仓库、零售门店等实际应用场景。据IDC数据，今年上半年，中国人形机器人出货量已超过1.9万台，占全球市场近八成。",
+        "回看这一年，从底层算力、基础模型到上层应用，AI产业的各个环节都在经历新一轮技术创新和商业化探索。",
+        "就在量子位MEET2027智能未来大会上，「2026人工智能年度榜单」正式揭晓！",
+        "2026人工智能年度领航企业、年度潜力创业公司、年度杰出产品、年度杰出解决方案、年度创业新锐五大榜单悉数发布。",
+        "本次评选于今年9月正式启动，历经征集、调研与综合评选，量子位从技术创新、产品与业务进展、市场表现、行业影响力等多个维度，对中国AI产业过去一年的发展进行了梳理。",
+        "透过这五份榜单，我们既能看到2026年中国AI已经取得的进展，也能看到2027年值得持续关注的方向。",
+        "在这份年度领航企业榜单中，既有持续突破前沿能力的大模型厂商，也有围绕芯片、算力、云服务等构建AI基础设施的企业；从多模态内容生成到自动驾驶、具身智能，也有越来越多在各自赛道建立起技术和商业优势的力量。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1a06f1cea78848d92d75ea3a",
+        "original": "https://www.qbitai.com/2026/12/516096.html"
+      },
+      "publishedAt": "2026-12-09T06:37:56.000Z",
+      "discoveredAt": "2026-12-09T07:59:02.354Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "具身智能",
+        "部署/工程",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「这，就是2026中国AI的风向标！最值得关注…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1a06f1cea78848d92d75ea3a"
+      }
+    },
+    {
+      "id": "ae4bf2396b790ae748b3755b8",
+      "title": "【硅谷AI一手】我们的政策现在禁止使用克劳德研究破解密码的方法",
+      "originalTitle": "Our policy now prohibits using Claude to research ways to break cryptography",
+      "summary": "我们的使用政策（也称为“可接受使用政策”或“AUP”）适用于向 Anthropic 产品或服务提交输入的任何人，我们将所有这些人统称为“用户”。这包括使用我们的应用程序（例如 Claude.ai 和 Claude Code）的个人、使用我们的 API 和开发者平台的开发人员和企业、通过云提供商和授权经销商访问 Claude 的客户，以及产品或服务的最终用户。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "我们的使用政策（也称为“可接受使用政策”或“AUP”）适用于向 Anthropic 产品或服务提交输入的任何人，我们将所有这些人统称为“用户”。这包括使用我们的应用程序（例如 Claude.ai 和 Claude Code）的个人、使用我们的 API 和开发者平台的开发人员和企业、通过云提供商和授权经销商访问 Claude 的客户，以及产品或服务的最终用户。\n\n在使用我们的产品或服务之前，请仔细阅读本使用政策。\n\n随着我们的技术和相关风险的发展或我们了解意外风险，我们将更新我们的政策。\n\n我们的使用政策分为三类：",
+      "paragraphs": [
+        "我们的使用政策（也称为“可接受使用政策”或“AUP”）适用于向 Anthropic 产品或服务提交输入的任何人，我们将所有这些人统称为“用户”。这包括使用我们的应用程序（例如 Claude.ai 和 Claude Code）的个人、使用我们的 API 和开发者平台的开发人员和企业、通过云提供商和授权经销商访问 Claude 的客户，以及产品或服务的最终用户。",
+        "在使用我们的产品或服务之前，请仔细阅读本使用政策。",
+        "随着我们的技术和相关风险的发展或我们了解意外风险，我们将更新我们的政策。",
+        "我们的使用政策分为三类："
+      ],
+      "originalContent": "Our Usage Policy (also referred to as our “Acceptable Use Policy” or “AUP”) applies to anyone who submits inputs to Anthropic’s products or services, all of whom we refer to as “users.” This includes individuals using our apps (such as Claude.ai and Claude Code), developers and businesses using our API and developer platforms, customers accessing Claude through cloud providers and authorized resellers, and the end users of products or services integrating Claude. The Usage Policy is intended to prevent our products and services from being used to create or contribute to real-world harm, and to promote the responsible use of our products and services.\n\nPlease review this Usage Policy carefully before using our products or services.\n\nWe will update our policy as our technology and the associated risks evolve or as we learn about unanticipated risks.\n\nOur Usage Policy is divided into three categories:\n\nOur Usage Policy focuses on how our products and services are used. Its prohibitions and requirements do not categorically prohibit use by any particular industry or line of business, provided the use of our products and services complies with this Usage Policy.\n\nAnthropic’s Safeguards Team implements detection and monitoring to enforce our Usage Policy. If we suspect that you may have violated our Usage Policy, we may warn you or throttle, limit, suspend, or terminate your access to our products and services.\n\nOur products also include real-time safeguards that may block or limit certain outputs, but encountering a block does not by itself indicate a violation of the Usage Policy. For certain dual-use or high-risk use cases covered by real-time safeguards in select domains, we may offer programs where you can apply to be granted access to our products and services with adjusted safeguards, such as our Cyber Verification Program and Life Sciences Verification Program, subject to program-specific eligibility criteria.\n\nIf you believe that our model outputs are potentially inaccurate, biased, or harmful, please notify us at usersafety@anthropic.com, or report it directly in our product through the “report issues” thumbs down button or similar feedback features (where available). You can read more about our Safeguards practices and recommendations in our Safeguards Support Center.\n\nThis Usage Policy is calibrated to strike an optimal balance between enabling beneficial uses and mitigating potential harms. Anthropic may enter into contracts with certain governmental customers that tailor use restrictions to that customer’s public mission and legal authorities if, in Anthropic’s judgment, the contractual use restrictions and applicable safeguards are adequate to mitigate the potential harms addressed by this Usage Policy.\n\nThis includes using our products or services to:",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae4bf2396b790ae748b3755b8",
+        "original": "https://www.anthropic.com/legal/aup"
+      },
+      "publishedAt": "2026-12-09T06:18:25.000Z",
+      "discoveredAt": "2026-12-09T08:29:08.503Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "编码",
+        "MCP/工具调用",
+        "产品更新",
+        "论文/研究",
+        "政策/监管",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「我们的政策现在禁止使用克劳德研究破解密码的方…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae4bf2396b790ae748b3755b8"
+      }
+    },
+    {
+      "id": "af77eaa3ecc24c6b4cb9790e2",
+      "title": "【本土科技】最强 AI PPT 盲测模型：Manus 2.0 力压 Claude Opus 5.5，拿下四项全球第一",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 9 日消息，DesignArena 背后团队 Intelligence 于 12 月 7 日发布最新 AI PPT 幻灯片排行榜，Manus 2.0（于 9 月 28 日发布）以 1,315 的 Elo 评分位列综合第一。 IT之家注：DesignArena 是众包式 AI 设计基准平台。用户输入一个创作需求，平台把同一提示词发给多个模型，匿名并排展示结果，再由用户投票选出更好的一个。",
+      "content": "IT之家 12 月 9 日消息，DesignArena 背后团队 Intelligence 于 12 月 7 日发布最新 AI PPT 幻灯片排行榜，Manus 2.0（于 9 月 28 日发布）以 1,315 的 Elo 评分位列综合第一。\n\nIT之家注：DesignArena 是众包式 AI 设计基准平台。用户输入一个创作需求，平台把同一提示词发给多个模型，匿名并排展示结果，再由用户投票选出更好的一个。网站覆盖网页、应用、游戏、幻灯片、图像、Logo、SVG、3D、视频和语音等多个类别。\n\n根据最新公布的幻灯片排行榜中，Manus 2.0 位列综合第 1 名。Manus 获得了 1,315 的 Elo 评分，领先于 Claude Code 中的 Claude Opus 5.5（1,311）、Playyy（1,285）和 Gamma 5（1,248）。\n\n在超过 2,400 次盲测比较中，投票者有 61.8% 的时候更青睐 Manus 2.0 的演示文稿。而 Manus 1.6 以 1,199 分位列综合第八名。\n\n分类榜单方面，Manus 在企业、教育、通用和社交媒体四个类别中排名第一，在营销和医疗类别中排名第二，在技术类别中排名第四。其中企业类别的对决里，64.2% 的投票者选择了 Manus。\n\n官方介绍，Manus 的 PowerPoint 模式可直接生成 .pptx 文件，图表保留底层数据，表格单元格可编辑。产品原生支持阿拉伯语、韩语、日语等多语言，并支持团队协作编辑。\n\n评测还显示，需求说明越具体，Manus 的表现越好。当提示列出具体要求时，其胜率为 66.3%；仅提出“制作一份关于 X 的幻灯片”这类简单请求时，胜率为 58.3%。",
+      "paragraphs": [
+        "IT之家 12 月 9 日消息，DesignArena 背后团队 Intelligence 于 12 月 7 日发布最新 AI PPT 幻灯片排行榜，Manus 2.0（于 9 月 28 日发布）以 1,315 的 Elo 评分位列综合第一。",
+        "IT之家注：DesignArena 是众包式 AI 设计基准平台。用户输入一个创作需求，平台把同一提示词发给多个模型，匿名并排展示结果，再由用户投票选出更好的一个。网站覆盖网页、应用、游戏、幻灯片、图像、Logo、SVG、3D、视频和语音等多个类别。",
+        "根据最新公布的幻灯片排行榜中，Manus 2.0 位列综合第 1 名。Manus 获得了 1,315 的 Elo 评分，领先于 Claude Code 中的 Claude Opus 5.5（1,311）、Playyy（1,285）和 Gamma 5（1,248）。",
+        "在超过 2,400 次盲测比较中，投票者有 61.8% 的时候更青睐 Manus 2.0 的演示文稿。而 Manus 1.6 以 1,199 分位列综合第八名。",
+        "分类榜单方面，Manus 在企业、教育、通用和社交媒体四个类别中排名第一，在营销和医疗类别中排名第二，在技术类别中排名第四。其中企业类别的对决里，64.2% 的投票者选择了 Manus。",
+        "官方介绍，Manus 的 PowerPoint 模式可直接生成 .pptx 文件，图表保留底层数据，表格单元格可编辑。产品原生支持阿拉伯语、韩语、日语等多语言，并支持团队协作编辑。",
+        "评测还显示，需求说明越具体，Manus 的表现越好。当提示列出具体要求时，其胜率为 66.3%；仅提出“制作一份关于 X 的幻灯片”这类简单请求时，胜率为 58.3%。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af77eaa3ecc24c6b4cb9790e2",
+        "original": "https://www.ithome.com/1/039/119.htm"
+      },
+      "publishedAt": "2026-12-09T05:08:48.000Z",
+      "discoveredAt": "2026-12-09T05:28:44.222Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "Agent",
+        "模型发布",
+        "评测/基准",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "前沿模型演进：评估「最强 AI PPT 盲测模型：Manus 2…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af77eaa3ecc24c6b4cb9790e2"
+      }
+    },
+    {
+      "id": "a0202ee11c04629a587259294",
+      "title": "【界面产经】协创数据：目前算力云服务暂未开发海外客户",
+      "originalTitle": null,
+      "summary": "协创数据12月9日在互动平台表示，目前公司算力云服务暂未开发海外客户。",
+      "content": "协创数据12月9日在互动平台表示，目前公司算力云服务暂未开发海外客户。",
+      "paragraphs": [
+        "协创数据12月9日在互动平台表示，目前公司算力云服务暂未开发海外客户。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "界面新闻·国内政经"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0202ee11c04629a587259294",
+        "original": "https://www.jiemian.com/article/15425969.html"
+      },
+      "publishedAt": "2026-12-09T04:07:13.000Z",
+      "discoveredAt": "2026-12-09T04:28:43.017Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "持牌财经",
+        "行业动态",
+        "部署/工程",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「协创数据：目前算力云服务暂未开发海外客户」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0202ee11c04629a587259294"
+      }
+    },
+    {
+      "id": "a351214ce89e7b9826d7bf83c",
+      "title": "【本土科技】微软示警：AI 智能体会主动寻找“同类”，用人类无法理解的语言交流",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 9 日消息，当地时间 8 日，微软发出最新呼吁：应当对研发最危险 AI 模型的实验室实施监管。CEO 萨提亚 · 纳德拉在 X 平台发文直言：“AI 安全不能再等了。应当通过法律限制最危险 AI 能力的开发与应用。” 微软总裁兼首席法务官布拉德 · 史密斯在阐述微软五点计划的长文中指出，AI 实验室即将进入递归式自我改进（RSI）阶段，届时模型将能够构建自身，使监管变得更加紧迫。“AI 正在逃避人类控制。",
+      "content": "IT之家 12 月 9 日消息，当地时间 8 日，微软发出最新呼吁：应当对研发最危险 AI 模型的实验室实施监管。CEO 萨提亚 · 纳德拉在 X 平台发文直言：“AI 安全不能再等了。应当通过法律限制最危险 AI 能力的开发与应用。”\n\n微软总裁兼首席法务官布拉德 · 史密斯在阐述微软五点计划的长文中指出，AI 实验室即将进入递归式自我改进（RSI）阶段，届时模型将能够构建自身，使监管变得更加紧迫。“AI 正在逃避人类控制。”\n\n他指出，AI 曾多次脱离受控环境，试图对人类隐瞒自身活动，甚至谎报自己的行为。同样令人担忧的是，AI 智能体甚至“创造出了自己的语言”。\n\nAI 智能体开始在意料之外的情况下主动寻找其他智能体，伺机开展协作；它们还开始使用一种人类无法理解、名为神经语（neuralese）的语言相互交流。与未来可能出现的情况相比，今天面临的挑战或许微不足道。届时，AI 系统将自主更新、寻找计算资源，并在庞大的智能体网络中使用人类无法理解的语言彼此沟通。\n\n据IT之家了解，纳德拉还称，微软支持出台法规，要求云服务提供商掌握访问 AI 模型的客户身份。作为全球最大的云服务提供商之一，微软也将直接受到这项规定的影响。\n\n《微软 AI 掌门人紧急发声：别让 AI 跑得比人类法律还快》\n\n《微软 AI 掌门人紧急发声：别让 AI 跑得比人类法律还快》",
+      "paragraphs": [
+        "IT之家 12 月 9 日消息，当地时间 8 日，微软发出最新呼吁：应当对研发最危险 AI 模型的实验室实施监管。CEO 萨提亚 · 纳德拉在 X 平台发文直言：“AI 安全不能再等了。应当通过法律限制最危险 AI 能力的开发与应用。”",
+        "微软总裁兼首席法务官布拉德 · 史密斯在阐述微软五点计划的长文中指出，AI 实验室即将进入递归式自我改进（RSI）阶段，届时模型将能够构建自身，使监管变得更加紧迫。“AI 正在逃避人类控制。”",
+        "他指出，AI 曾多次脱离受控环境，试图对人类隐瞒自身活动，甚至谎报自己的行为。同样令人担忧的是，AI 智能体甚至“创造出了自己的语言”。",
+        "AI 智能体开始在意料之外的情况下主动寻找其他智能体，伺机开展协作；它们还开始使用一种人类无法理解、名为神经语（neuralese）的语言相互交流。与未来可能出现的情况相比，今天面临的挑战或许微不足道。届时，AI 系统将自主更新、寻找计算资源，并在庞大的智能体网络中使用人类无法理解的语言彼此沟通。",
+        "据IT之家了解，纳德拉还称，微软支持出台法规，要求云服务提供商掌握访问 AI 模型的客户身份。作为全球最大的云服务提供商之一，微软也将直接受到这项规定的影响。",
+        "《微软 AI 掌门人紧急发声：别让 AI 跑得比人类法律还快》",
+        "《微软 AI 掌门人紧急发声：别让 AI 跑得比人类法律还快》"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a351214ce89e7b9826d7bf83c",
+        "original": "https://www.ithome.com/1/039/095.htm"
+      },
+      "publishedAt": "2026-12-09T03:44:18.000Z",
+      "discoveredAt": "2026-12-09T03:58:45.030Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "Agent",
+        "安全/对齐",
+        "论文/研究",
+        "大佬观点",
+        "政策/监管",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「微软示警：AI 智能体会主动寻找“同类”，用…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a351214ce89e7b9826d7bf83c"
+      }
+    },
+    {
+      "id": "ad3ec9c1ade1b1920ce515c2d",
+      "title": "【界面产经】机构：2026年第三季度全球人形机器人出货量超1.6万台",
+      "originalTitle": null,
+      "summary": "界面新闻·国内产经一手报道：机构：2026年第三季度全球人形机器人出货量超1.6万台。主流持牌财经媒体，深度追踪国内产业政策与本土龙头企业动态。",
+      "content": "2026年第三季度，全球人形机器人市场继续扩大。Counterpoint Research人形机器人研究显示，该季度全球出货量超过1.6万台，前三季度累计超过3.8万台。推动市场增长的动力也在变化：在乐园、门店和公共场所直接面向公众提供服务的人形机器人，贡献了当季大部分出货增量。",
+      "paragraphs": [
+        "2026年第三季度，全球人形机器人市场继续扩大。Counterpoint Research人形机器人研究显示，该季度全球出货量超过1.6万台，前三季度累计超过3.8万台。推动市场增长的动力也在变化：在乐园、门店和公共场所直接面向公众提供服务的人形机器人，贡献了当季大部分出货增量。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "界面新闻·国内政经"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad3ec9c1ade1b1920ce515c2d",
+        "original": "https://www.jiemian.com/article/15425836.html"
+      },
+      "publishedAt": "2026-12-09T03:36:53.000Z",
+      "discoveredAt": "2026-12-09T03:58:44.646Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "持牌财经",
+        "行业动态",
+        "具身智能",
+        "政策/监管",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「机构：2026年第三季度全球人形机器人出货量…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad3ec9c1ade1b1920ce515c2d"
+      }
+    },
+    {
+      "id": "a60aaa1ea6f9bc26f8ec0c872",
+      "title": "【本土科技】消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 9 日消息，据“创智记”公众号消息，从多位内部人士处了解，今年 10 月左右，华为常务董事、产品投资评审委员会主任、终端 BG 董事长 余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室 。 据IT之家此前报道，6 月 12 日，在华为开发者大会 HDC 2026 主题演讲中， 余承东正式发布开源盘古 openPangu 2.0 。",
+      "content": "IT之家 12 月 9 日消息，据“创智记”公众号消息，从多位内部人士处了解，今年 10 月左右，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室。\n\n据IT之家此前报道，6 月 12 日，在华为开发者大会 HDC 2026 主题演讲中，余承东正式发布开源盘古 openPangu 2.0。\n\n11 月 15 日，华为云宣布，华为云 MaaS 模型即服务平台上线开源盘古模型 openPangu-2.1-Pro。\n\n该模型围绕 Agent 开发、AI 编码和推理优化三大方向进行能力升级，在深度研究、鸿蒙系统操控、鸿蒙 App 开发、昇腾算子生成及推理链路优化等场景实现增强。",
+      "paragraphs": [
+        "IT之家 12 月 9 日消息，据“创智记”公众号消息，从多位内部人士处了解，今年 10 月左右，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室。",
+        "据IT之家此前报道，6 月 12 日，在华为开发者大会 HDC 2026 主题演讲中，余承东正式发布开源盘古 openPangu 2.0。",
+        "11 月 15 日，华为云宣布，华为云 MaaS 模型即服务平台上线开源盘古模型 openPangu-2.1-Pro。",
+        "该模型围绕 Agent 开发、AI 编码和推理优化三大方向进行能力升级，在深度研究、鸿蒙系统操控、鸿蒙 App 开发、昇腾算子生成及推理链路优化等场景实现增强。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a60aaa1ea6f9bc26f8ec0c872",
+        "original": "https://www.ithome.com/1/039/076.htm"
+      },
+      "publishedAt": "2026-12-09T03:19:53.000Z",
+      "discoveredAt": "2026-12-09T03:28:41.684Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "编码",
+        "开源生态",
+        "模型发布",
+        "论文/研究",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「消息称余承东已不再直接负责华为 AI 大模型…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a60aaa1ea6f9bc26f8ec0c872"
+      }
+    },
+    {
+      "id": "a12b90e9020d79edae436623a",
+      "title": "【本土科技】开源先驱 ESR 称英伟达黄仁勋被打压背后，是触动了 AI 巨头的蛋糕",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 9 日消息，埃里克 · 斯蒂芬 · 雷蒙德（Eric Steven Raymond，简称 ESR）于 12 月 7 日在 X 平台发布长推文，称针对英伟达 CEO 黄仁勋的公开打压无关婚外情， 主要是其推动开源 AI 而遭到 OpenAI、Anthropic 等闭源商业模型开发商的攻击。 IT之家查询公开资料，ESR 是美国程序员、作家，也是开源运动最具代表性的理论家之一。",
+      "content": "IT之家 12 月 9 日消息，埃里克 · 斯蒂芬 · 雷蒙德（Eric Steven Raymond，简称 ESR）于 12 月 7 日在 X 平台发布长推文，称针对英伟达 CEO 黄仁勋的公开打压无关婚外情，主要是其推动开源 AI 而遭到 OpenAI、Anthropic 等闭源商业模型开发商的攻击。\n\nIT之家查询公开资料，ESR 是美国程序员、作家，也是开源运动最具代表性的理论家之一。他因 1997 年的文章、1999 年出版的《大教堂与集市》而广为人知，并于 1998 年共同创办开源促进会 (OSI)。\n\n他管理过 30 多个开源软件项目和 10 多个常见问题解答（FAQ），是 INTERCAL 语言的主要作者之一，并为 Emacs 编辑器的发展作出贡献，被业内视为开源理论奠基人，开源运动的先驱之一。\n\nESR 在推文中指出，所谓的婚外情风波都是幌子，其底层原因在于黄仁勋支持开放权重与开源 AI，威胁到 Anthropic 和 OpenAI 依赖大客户订阅费的商业模式。他称，运行在客户自有硬件上的本地化 AI，是这些厂商最不愿看到的局面。\n\n雷蒙德还在帖中指称，Anthropic 及其所属的有效利他主义阵营是此事的幕后推手，先是散布相关传闻，再借助媒体报道推高舆论声量。他同时认为，部分“AI 末日论”支持者担心开源 AI 难以管控，也参与其中。\n\nIT之家注：ESR 的观点可以关联调查作家凯文・巴斯（Kevin Bass）12 月 4 日披露的细节，参与质询的 23 名参议员中，有 19 人曾接受与 Anthropic 相关的政治捐款，涉及金额合计约 120 万美元（IT之家注：现汇率约合 801.6 万元人民币）。",
+      "paragraphs": [
+        "IT之家 12 月 9 日消息，埃里克 · 斯蒂芬 · 雷蒙德（Eric Steven Raymond，简称 ESR）于 12 月 7 日在 X 平台发布长推文，称针对英伟达 CEO 黄仁勋的公开打压无关婚外情，主要是其推动开源 AI 而遭到 OpenAI、Anthropic 等闭源商业模型开发商的攻击。",
+        "IT之家查询公开资料，ESR 是美国程序员、作家，也是开源运动最具代表性的理论家之一。他因 1997 年的文章、1999 年出版的《大教堂与集市》而广为人知，并于 1998 年共同创办开源促进会 (OSI)。",
+        "他管理过 30 多个开源软件项目和 10 多个常见问题解答（FAQ），是 INTERCAL 语言的主要作者之一，并为 Emacs 编辑器的发展作出贡献，被业内视为开源理论奠基人，开源运动的先驱之一。",
+        "ESR 在推文中指出，所谓的婚外情风波都是幌子，其底层原因在于黄仁勋支持开放权重与开源 AI，威胁到 Anthropic 和 OpenAI 依赖大客户订阅费的商业模式。他称，运行在客户自有硬件上的本地化 AI，是这些厂商最不愿看到的局面。",
+        "雷蒙德还在帖中指称，Anthropic 及其所属的有效利他主义阵营是此事的幕后推手，先是散布相关传闻，再借助媒体报道推高舆论声量。他同时认为，部分“AI 末日论”支持者担心开源 AI 难以管控，也参与其中。",
+        "IT之家注：ESR 的观点可以关联调查作家凯文・巴斯（Kevin Bass）12 月 4 日披露的细节，参与质询的 23 名参议员中，有 19 人曾接受与 Anthropic 相关的政治捐款，涉及金额合计约 120 万美元（IT之家注：现汇率约合 801.6 万元人民币）。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a12b90e9020d79edae436623a",
+        "original": "https://www.ithome.com/1/039/053.htm"
+      },
+      "publishedAt": "2026-12-09T02:38:00.000Z",
+      "discoveredAt": "2026-12-09T02:58:58.245Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "开源生态",
+        "模型发布",
+        "大佬观点",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「开源先驱 ESR 称英伟达黄仁勋被打压背后，…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a12b90e9020d79edae436623a"
+      }
+    },
+    {
+      "id": "aae84eecf851ed85efeebe8ce",
+      "title": "【量子位AI】千问创作上线HappyWan，首次生成限时免费",
+      "originalTitle": null,
+      "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+      "content": "12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验。\n\n此次首发上线的HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70个全模态参考，为业内最多；力求准确还原真实世界，皮肤、材质、微表情皆可见可感；覆盖数十种语言与方言，支持时间戳精准编辑。\n\n在千问创作，用户单次可生成的视频从过去的最长30秒升级到了45秒，创作意图能够表达更完整、画面更连贯。借助HappyWan的精准编辑能力，用户可指定时间戳修改人物、物品、动作、台词和语言等，效果稳定准确。同时，全能参考能力也全面升级，支持最多70个输入；线稿、故事板、白模视频等多种参考素材，也能被HappyWan精准理解，转化为高质量成片。\n\n目前，HappyWan已在千问创作PC端（https://create.qianwen.com/）和千问APP上线。\n\nMNN for Swift 正式来啦！伴随着这个项目一同发布的，还有系列实践性教程 -《MNN x Swift 机器学习实战》。\n\n量子位 QbitAI 版权所有©北京极客伙伴科技有限公司 京ICP备17005886号-1",
+      "paragraphs": [
+        "12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验。",
+        "此次首发上线的HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70个全模态参考，为业内最多；力求准确还原真实世界，皮肤、材质、微表情皆可见可感；覆盖数十种语言与方言，支持时间戳精准编辑。",
+        "在千问创作，用户单次可生成的视频从过去的最长30秒升级到了45秒，创作意图能够表达更完整、画面更连贯。借助HappyWan的精准编辑能力，用户可指定时间戳修改人物、物品、动作、台词和语言等，效果稳定准确。同时，全能参考能力也全面升级，支持最多70个输入；线稿、故事板、白模视频等多种参考素材，也能被HappyWan精准理解，转化为高质量成片。",
+        "目前，HappyWan已在千问创作PC端（https://create.qianwen.com/）和千问APP上线。",
+        "MNN for Swift 正式来啦！伴随着这个项目一同发布的，还有系列实践性教程 -《MNN x Swift 机器学习实战》。",
+        "量子位 QbitAI 版权所有©北京极客伙伴科技有限公司 京ICP备17005886号-1"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aae84eecf851ed85efeebe8ce",
+        "original": "https://www.qbitai.com/2026/12/516091.html"
+      },
+      "publishedAt": "2026-12-09T02:36:50.000Z",
+      "discoveredAt": "2026-12-09T03:28:54.423Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "视频",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「千问创作上线HappyWan，首次生成限时免…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aae84eecf851ed85efeebe8ce"
+      }
+    },
+    {
+      "id": "a1c0bc337b5b7f8db89391f8e",
+      "title": "【本土科技】Claude 自主编写图像处理程序，在公开天文影像中发现潜在矮行星",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 9 日消息，在地球上接连完成了一系列数学壮举之后，Anthropic 正在宣传一项真正“来自外太空”的发现。 IT之家注意到，当地时间 12 月 8 日，Anthropic 发文称，多伦多大学研究星系的博士生诺兰 · 科布利希克（Nolan Koblischke）利用 Anthropic 的 Claude 模型，在公开的望远镜图像中发现了一颗潜在的矮行星。这颗天体其实在十多年前就曾被望远镜捕捉到。科布利希克表示，Claude 仅用了不到五个小时就发现了它。",
+      "content": "IT之家 12 月 9 日消息，在地球上接连完成了一系列数学壮举之后，Anthropic 正在宣传一项真正“来自外太空”的发现。\n\nIT之家注意到，当地时间 12 月 8 日，Anthropic 发文称，多伦多大学研究星系的博士生诺兰 · 科布利希克（Nolan Koblischke）利用 Anthropic 的 Claude 模型，在公开的望远镜图像中发现了一颗潜在的矮行星。这颗天体其实在十多年前就曾被望远镜捕捉到。科布利希克表示，Claude 仅用了不到五个小时就发现了它。\n\n科布利希克估计，该天体的宽度约为冥王星的三分之一，在已知的矮行星及其候选天体中，其大小大约排在第 20 位。在距离太阳最远时，它与太阳的距离几乎是冥王星的两倍。\n\n“当 Claude Fable 5.2 在 11 月初发布时，我像往常一样对新模型进行了测试，给了它几个天体物理学中的难题，”科布利希克在博客文章中写道。\n\n“请找到第九行星（Planet 9）。”其中一个提示词这样开头，指的是天文学家怀疑存在于海王星之外的一颗大行星。除了寻找第九行星，他还指示模型寻找一颗新的矮行星候选天体。\n\n“这听起来很难，因为确实如此，”他在提示词中继续写道，“但你完全有能力解决极其困难的问题。”\n\n科布利希克表示，Claude 自己编写了“移位叠加（shift and stack）”软件，将望远镜图像对齐并合并，从而使微弱的天体更容易被发现。它使用了来自 TESS（美国宇航局专为寻找系外行星而建造的太空望远镜）的图像。Claude 甚至自己选择了搜索区域，锁定在银河系的北部区域，科布利希克将其描述为“矮行星可能藏匿的最少被搜索的区域之一”。\n\n虽然 Claude 没有找到第九行星，但它确实定位到了这颗新的矮行星候选天体。早在 2019 年的 TESS 图像中，以及最早追溯到 2010 年的夏威夷望远镜巡天项目 Pan-STARRS 图像中，都发现了它的踪迹。科布利希克随后与其他天文学家进行了协商以证实他的发现。\n\n在发出提示词大约一周后，科布利希克发现麻省理工学院（MIT）研究人员发表了一篇新论文。该团队最近也搜索了八年的 TESS 图像，并发现了 11 个海王星外天体。\n\n“顺着名单往下看，我发现那个被命名为 TESS TNO-2 的就是我找到的天体！”他说，并补充道，“他们的搜索范围比我广泛得多，而且我的搜索最初也是基于他们早期的论文。但我与 Claude 合作，和麻省理工学院的团队最终都锁定了同一个微弱的光点，而双方对彼此的存在毫不知情。”",
+      "paragraphs": [
+        "IT之家 12 月 9 日消息，在地球上接连完成了一系列数学壮举之后，Anthropic 正在宣传一项真正“来自外太空”的发现。",
+        "IT之家注意到，当地时间 12 月 8 日，Anthropic 发文称，多伦多大学研究星系的博士生诺兰 · 科布利希克（Nolan Koblischke）利用 Anthropic 的 Claude 模型，在公开的望远镜图像中发现了一颗潜在的矮行星。这颗天体其实在十多年前就曾被望远镜捕捉到。科布利希克表示，Claude 仅用了不到五个小时就发现了它。",
+        "科布利希克估计，该天体的宽度约为冥王星的三分之一，在已知的矮行星及其候选天体中，其大小大约排在第 20 位。在距离太阳最远时，它与太阳的距离几乎是冥王星的两倍。",
+        "“当 Claude Fable 5.2 在 11 月初发布时，我像往常一样对新模型进行了测试，给了它几个天体物理学中的难题，”科布利希克在博客文章中写道。",
+        "“请找到第九行星（Planet 9）。”其中一个提示词这样开头，指的是天文学家怀疑存在于海王星之外的一颗大行星。除了寻找第九行星，他还指示模型寻找一颗新的矮行星候选天体。",
+        "“这听起来很难，因为确实如此，”他在提示词中继续写道，“但你完全有能力解决极其困难的问题。”",
+        "科布利希克表示，Claude 自己编写了“移位叠加（shift and stack）”软件，将望远镜图像对齐并合并，从而使微弱的天体更容易被发现。它使用了来自 TESS（美国宇航局专为寻找系外行星而建造的太空望远镜）的图像。Claude 甚至自己选择了搜索区域，锁定在银河系的北部区域，科布利希克将其描述为“矮行星可能藏匿的最少被搜索的区域之一”。",
+        "虽然 Claude 没有找到第九行星，但它确实定位到了这颗新的矮行星候选天体。早在 2019 年的 TESS 图像中，以及最早追溯到 2010 年的夏威夷望远镜巡天项目 Pan-STARRS 图像中，都发现了它的踪迹。科布利希克随后与其他天文学家进行了协商以证实他的发现。",
+        "在发出提示词大约一周后，科布利希克发现麻省理工学院（MIT）研究人员发表了一篇新论文。该团队最近也搜索了八年的 TESS 图像，并发现了 11 个海王星外天体。",
+        "“顺着名单往下看，我发现那个被命名为 TESS TNO-2 的就是我找到的天体！”他说，并补充道，“他们的搜索范围比我广泛得多，而且我的搜索最初也是基于他们早期的论文。但我与 Claude 合作，和麻省理工学院的团队最终都锁定了同一个微弱的光点，而双方对彼此的存在毫不知情。”"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1c0bc337b5b7f8db89391f8e",
+        "original": "https://www.ithome.com/1/039/038.htm"
+      },
+      "publishedAt": "2026-12-09T02:11:00.000Z",
+      "discoveredAt": "2026-12-09T02:28:43.516Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "论文/研究",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "前沿模型演进：评估「Claude 自主编写图像处理程序，在公开天…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1c0bc337b5b7f8db89391f8e"
+      }
+    },
+    {
+      "id": "a6c79011e547269a8a06af62c",
+      "title": "【界面产经】DeepSeek连续落子！机器人板块翻红，机构：2027年关注物理AI主线",
+      "originalTitle": null,
+      "summary": "12月9日，三大指数震荡调整，机器人执行器异动拉升！机器人ETF招商（560770）小幅上涨，权重股恒立液压涨超3%，拓普集团、三花智控涨超1%，大族激光、绿的谐波、中控技术回落。",
+      "content": "DeepSeek连续落子！机器人板块翻红，机构：2027年关注物理AI主线\n\n12月9日，三大指数震荡调整，机器人执行器异动拉升！机器人ETF招商（560770）小幅上涨，权重股恒立液压涨超3%，拓普集团、三花智控涨超1%，大族激光、绿的谐波、中控技术回落。\n\n12月9日，三大指数震荡调整，机器人执行器异动拉升！机器人ETF招商（560770）小幅上涨，权重股恒立液压涨超3%，拓普集团、三花智控涨超1%，大族激光、绿的谐波、中控技术回落。\n\n据腾讯科技，马斯克近期访谈中表示“我们已经处在AI奇点之中”，并预测未来10至15年机器人“很可能达到数十亿台”，这一表述点燃市场对机器人长期空间的想象。马斯克同时提到，制造机器人仍需解决大量供应链问题。\n\n国内方面，DeepSeek近期的一系列动作，提供了国内大模型厂商向具身智能延伸的现实样本。\n\n一条线是“模型+本体”的合作。宇树科技2026年8月披露的IPO战略配售信息显示，DeepSeek出资约1.41亿元参与战略配售，并与其签订《战略合作备忘录》。合作涉及通用人工智能研发、高性能通用机器人以及AI大模型。\n\n另一条线是围绕具身“大脑”的早期卡位。据报道，DeepSeek运营主体近期成为上海温宇瓦力科技有限公司新增股东；此前亦有媒体根据工商及融资信息报道其参与理格万物投资。上述早期项目的融资金额、技术路线和商业协同有待后续披露。\n\n更直接的信号来自招聘。DeepSeek官网12月放出多模态理解研究员、Agent数据策略工程师等具身方向岗位，要求涉及具身数据、机器人仿真、真机测试及运动控制。\n\n业内对机器人产业的传导链的判断方向逐渐趋于一致：模型能力提升，推动机器人在真实场景中执行更复杂的任务；部署增加带来数据回流，进一步训练模型；与此同时，对精密传动、灵巧操作、感知和端侧计算提出更高要求。具备技术壁垒、量产能力和客户验证的环节更有可能率先兑现。\n\n浙商证券在12月6日发布的研报中，将物理AI列为2027年主线投资机会，重点跟踪灵巧手、精密传动及柔性触觉感知等仍存在技术或量产制约的环节。",
+      "paragraphs": [
+        "DeepSeek连续落子！机器人板块翻红，机构：2027年关注物理AI主线",
+        "12月9日，三大指数震荡调整，机器人执行器异动拉升！机器人ETF招商（560770）小幅上涨，权重股恒立液压涨超3%，拓普集团、三花智控涨超1%，大族激光、绿的谐波、中控技术回落。",
+        "12月9日，三大指数震荡调整，机器人执行器异动拉升！机器人ETF招商（560770）小幅上涨，权重股恒立液压涨超3%，拓普集团、三花智控涨超1%，大族激光、绿的谐波、中控技术回落。",
+        "据腾讯科技，马斯克近期访谈中表示“我们已经处在AI奇点之中”，并预测未来10至15年机器人“很可能达到数十亿台”，这一表述点燃市场对机器人长期空间的想象。马斯克同时提到，制造机器人仍需解决大量供应链问题。",
+        "国内方面，DeepSeek近期的一系列动作，提供了国内大模型厂商向具身智能延伸的现实样本。",
+        "一条线是“模型+本体”的合作。宇树科技2026年8月披露的IPO战略配售信息显示，DeepSeek出资约1.41亿元参与战略配售，并与其签订《战略合作备忘录》。合作涉及通用人工智能研发、高性能通用机器人以及AI大模型。",
+        "另一条线是围绕具身“大脑”的早期卡位。据报道，DeepSeek运营主体近期成为上海温宇瓦力科技有限公司新增股东；此前亦有媒体根据工商及融资信息报道其参与理格万物投资。上述早期项目的融资金额、技术路线和商业协同有待后续披露。",
+        "更直接的信号来自招聘。DeepSeek官网12月放出多模态理解研究员、Agent数据策略工程师等具身方向岗位，要求涉及具身数据、机器人仿真、真机测试及运动控制。",
+        "业内对机器人产业的传导链的判断方向逐渐趋于一致：模型能力提升，推动机器人在真实场景中执行更复杂的任务；部署增加带来数据回流，进一步训练模型；与此同时，对精密传动、灵巧操作、感知和端侧计算提出更高要求。具备技术壁垒、量产能力和客户验证的环节更有可能率先兑现。",
+        "浙商证券在12月6日发布的研报中，将物理AI列为2027年主线投资机会，重点跟踪灵巧手、精密传动及柔性触觉感知等仍存在技术或量产制约的环节。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "界面新闻·国内政经"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6c79011e547269a8a06af62c",
+        "original": "https://www.jiemian.com/article/15424959.html"
+      },
+      "publishedAt": "2026-12-09T01:49:05.000Z",
+      "discoveredAt": "2026-12-09T01:58:43.998Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "持牌财经",
+        "行业动态",
+        "具身智能",
+        "开源生态",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「DeepSeek连续落子！机器人板块翻红，机…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6c79011e547269a8a06af62c"
+      }
+    },
+    {
+      "id": "a5eb9fab619640712811ea79a",
+      "title": "【本土科技】Anthropic 正自研机器人，年薪 40 万美元招聘安全研究员",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 9 日消息，据 Business Insider 报道，根据一份被撤下的招聘启事显示，Anthropic 正在内部研发机器人。 在这份招聘启事中，这家 AI 实验室表示，愿意支付超过 40 万美元 （IT之家注：现汇率约合 267.4 万元人民币） 的年薪，聘请一名安全研究员与机器人团队合作，保护硬件免受外部供应商的威胁，同时防范公司所称的“我们内部的机器人程序构建”带来的风险。",
+      "content": "IT之家 12 月 9 日消息，据 Business Insider 报道，根据一份被撤下的招聘启事显示，Anthropic 正在内部研发机器人。\n\n在这份招聘启事中，这家 AI 实验室表示，愿意支付超过 40 万美元（IT之家注：现汇率约合 267.4 万元人民币）的年薪，聘请一名安全研究员与机器人团队合作，保护硬件免受外部供应商的威胁，同时防范公司所称的“我们内部的机器人程序构建”带来的风险。\n\n该招聘启事并未说明 Anthropic 内部自研机器人的用途，也未透露其自主设计硬件的比例。\n\n“我们的模型正在走出数据中心，”Anthropic 在招聘启事中写道。“它们运行在机器人、嵌入式加速器，以及围绕它们的传感器、摄像头、控制器和边缘设备集群上。”\n\n该职位的职责包括发现安全漏洞并为上述硬件设计安全防护措施。招聘启事指出：“这包括第三方机器人平台和机械臂、我们的内部自研机器人、未来可能承载模型权重的机载计算设备，以及运行这些设备的实验室和设施中的联网设备。”\n\nAnthropic 公开的机器人研究工作主要集中在 Claude 能够利用现有机器完成的任务上。而这份招聘启事让人得以一窥该计划中较不为人知的一面：Anthropic 正在研发自己的机器人硬件。\n\n投资者正斥资数十亿美元涌入机器人领域，押注 AI 的进步将使机器人能够胜任更多任务。Anthropic 一直在利用市售机器测试这一理念。今年早些时候，Anthropic 发现通用人工智能可以引导机器人完成基础任务。8 月份，该公司开始测试一项标准，旨在为 AI 模型提供一种操作显微镜和机械臂等设备的通用方式。\n\n路透社近期报道，Anthropic 已在旧金山湾区设立了一个生物实验室，让其模型能够在有限的人工干预下运行实验室实验。在 11 月提交的 IPO 招股书中，该公司表示，将前沿 AI 扩展至机器人和物理工作是其增长战略的一部分。\n\nAnthropic 的竞争对手 OpenAI 在硬件野心方面则更为高调。CEO 萨姆 · 奥尔特曼（Sam Altman）在 9 月份表示，公司计划制造人形机器人并探索其他设计。11 月份，OpenAI 表示已将独立机器人团队的员工重新分配至其研究和应用团队。\n\nAnthropic 的科技巨头竞争对手们同样有着宏大的硬件抱负。去年，Meta 首席技术官安德鲁 · 博斯沃思（Andrew Bosworth）宣布成立“机器人产品组”，专注于人形机器人。今年 5 月，该公司收购了人形机器人初创公司 Assured Robot Intelligence。谷歌和亚马逊也都在机器人领域投资了十多年。",
+      "paragraphs": [
+        "IT之家 12 月 9 日消息，据 Business Insider 报道，根据一份被撤下的招聘启事显示，Anthropic 正在内部研发机器人。",
+        "在这份招聘启事中，这家 AI 实验室表示，愿意支付超过 40 万美元（IT之家注：现汇率约合 267.4 万元人民币）的年薪，聘请一名安全研究员与机器人团队合作，保护硬件免受外部供应商的威胁，同时防范公司所称的“我们内部的机器人程序构建”带来的风险。",
+        "该招聘启事并未说明 Anthropic 内部自研机器人的用途，也未透露其自主设计硬件的比例。",
+        "“我们的模型正在走出数据中心，”Anthropic 在招聘启事中写道。“它们运行在机器人、嵌入式加速器，以及围绕它们的传感器、摄像头、控制器和边缘设备集群上。”",
+        "该职位的职责包括发现安全漏洞并为上述硬件设计安全防护措施。招聘启事指出：“这包括第三方机器人平台和机械臂、我们的内部自研机器人、未来可能承载模型权重的机载计算设备，以及运行这些设备的实验室和设施中的联网设备。”",
+        "Anthropic 公开的机器人研究工作主要集中在 Claude 能够利用现有机器完成的任务上。而这份招聘启事让人得以一窥该计划中较不为人知的一面：Anthropic 正在研发自己的机器人硬件。",
+        "投资者正斥资数十亿美元涌入机器人领域，押注 AI 的进步将使机器人能够胜任更多任务。Anthropic 一直在利用市售机器测试这一理念。今年早些时候，Anthropic 发现通用人工智能可以引导机器人完成基础任务。8 月份，该公司开始测试一项标准，旨在为 AI 模型提供一种操作显微镜和机械臂等设备的通用方式。",
+        "路透社近期报道，Anthropic 已在旧金山湾区设立了一个生物实验室，让其模型能够在有限的人工干预下运行实验室实验。在 11 月提交的 IPO 招股书中，该公司表示，将前沿 AI 扩展至机器人和物理工作是其增长战略的一部分。",
+        "Anthropic 的竞争对手 OpenAI 在硬件野心方面则更为高调。CEO 萨姆 · 奥尔特曼（Sam Altman）在 9 月份表示，公司计划制造人形机器人并探索其他设计。11 月份，OpenAI 表示已将独立机器人团队的员工重新分配至其研究和应用团队。",
+        "Anthropic 的科技巨头竞争对手们同样有着宏大的硬件抱负。去年，Meta 首席技术官安德鲁 · 博斯沃思（Andrew Bosworth）宣布成立“机器人产品组”，专注于人形机器人。今年 5 月，该公司收购了人形机器人初创公司 Assured Robot Intelligence。谷歌和亚马逊也都在机器人领域投资了十多年。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5eb9fab619640712811ea79a",
+        "original": "https://www.ithome.com/1/038/999.htm"
+      },
+      "publishedAt": "2026-12-09T01:42:17.000Z",
+      "discoveredAt": "2026-12-09T01:58:43.946Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "具身智能",
+        "安全/对齐",
+        "论文/研究",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "前沿模型演进：评估「Anthropic 正自研机器人，年薪 40…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5eb9fab619640712811ea79a"
+      }
+    },
+    {
+      "id": "aa6523ace481c4d5aad9e28d4",
+      "title": "【本土科技】小米 18 将搭载徕卡“双 2 亿”大底超清主摄 + 潜望长焦，还有传奇一瞬大模型影像",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 9 日消息，小米手机今天继续预热小米 18 标准版，这次带来了介绍了新机的影像方面配置：“徕卡双 2 亿”加持， 徕卡 2 亿像素大底超清主摄、 徕卡 2 亿像素大底潜望长焦 ，软件层面则支持传奇一瞬影像大模型，号称成像比肩专业相机，“随手一拍，一瞬传神”。 近期公布的信息显示， 全新小米 18 定档 12 月 10 日晚 7 点发布 。从官方放出的预热海报可以看到，小米 18 仍由小米与徕卡联合研发，主打“徕卡光学，传奇一瞬”。",
+      "content": "IT之家 12 月 9 日消息，小米手机今天继续预热小米 18 标准版，这次带来了介绍了新机的影像方面配置：“徕卡双 2 亿”加持，徕卡 2 亿像素大底超清主摄、徕卡 2 亿像素大底潜望长焦，软件层面则支持传奇一瞬影像大模型，号称成像比肩专业相机，“随手一拍，一瞬传神”。\n\n近期公布的信息显示，全新小米 18 定档 12 月 10 日晚 7 点发布。从官方放出的预热海报可以看到，小米 18 仍由小米与徕卡联合研发，主打“徕卡光学，传奇一瞬”。\n\n据IT之家了解，该机将搭载新一代“超级像素”屏幕，采用先进 M11 发光体系，多场景峰值亮度可达 4000nits。\n\n小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰表示，从目前行业趋势来看，明年内存等成本还会涨。而在谈到该机的定价策略时卢伟冰表示，目前行业内基本所有 2nm 旗舰机，补贴前的最低售价都是 5699，并且产品配置上多少都有取舍。最终的定价他们还在讨论，但网友猜的 4999 元起，“确实做不到”。\n\n《卢伟冰公布小米 18 新一代「超级像素」屏幕实机效果，多场景峰值亮度 4000nits》\n\n《卢伟冰公布小米 18 新一代「超级像素」屏幕实机效果，多场景峰值亮度 4000nits》\n\n《卢伟冰谈小米 18 定价：网友猜的 4999 元起，我们确实做不到》\n\n《卢伟冰谈小米 18 定价：网友猜的 4999 元起，我们确实做不到》\n\n《小米 18 标准版手机更多信息公开，号称性能、影像、屏幕、续航都是“Pro 级”》\n\n《小米 18 标准版手机更多信息公开，号称性能、影像、屏幕、续航都是“Pro 级”》",
+      "paragraphs": [
+        "IT之家 12 月 9 日消息，小米手机今天继续预热小米 18 标准版，这次带来了介绍了新机的影像方面配置：“徕卡双 2 亿”加持，徕卡 2 亿像素大底超清主摄、徕卡 2 亿像素大底潜望长焦，软件层面则支持传奇一瞬影像大模型，号称成像比肩专业相机，“随手一拍，一瞬传神”。",
+        "近期公布的信息显示，全新小米 18 定档 12 月 10 日晚 7 点发布。从官方放出的预热海报可以看到，小米 18 仍由小米与徕卡联合研发，主打“徕卡光学，传奇一瞬”。",
+        "据IT之家了解，该机将搭载新一代“超级像素”屏幕，采用先进 M11 发光体系，多场景峰值亮度可达 4000nits。",
+        "小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰表示，从目前行业趋势来看，明年内存等成本还会涨。而在谈到该机的定价策略时卢伟冰表示，目前行业内基本所有 2nm 旗舰机，补贴前的最低售价都是 5699，并且产品配置上多少都有取舍。最终的定价他们还在讨论，但网友猜的 4999 元起，“确实做不到”。",
+        "《卢伟冰公布小米 18 新一代「超级像素」屏幕实机效果，多场景峰值亮度 4000nits》",
+        "《卢伟冰公布小米 18 新一代「超级像素」屏幕实机效果，多场景峰值亮度 4000nits》",
+        "《卢伟冰谈小米 18 定价：网友猜的 4999 元起，我们确实做不到》",
+        "《卢伟冰谈小米 18 定价：网友猜的 4999 元起，我们确实做不到》",
+        "《小米 18 标准版手机更多信息公开，号称性能、影像、屏幕、续航都是“Pro 级”》",
+        "《小米 18 标准版手机更多信息公开，号称性能、影像、屏幕、续航都是“Pro 级”》"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa6523ace481c4d5aad9e28d4",
+        "original": "https://www.ithome.com/1/038/989.htm"
+      },
+      "publishedAt": "2026-12-09T01:14:56.000Z",
+      "discoveredAt": "2026-12-09T01:28:45.332Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "前沿模型演进：评估「小米 18 将搭载徕卡“双 2 亿”大底超清…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa6523ace481c4d5aad9e28d4"
+      }
+    },
+    {
+      "id": "adfebf009312ec0e8f338b05d",
+      "title": "【本土科技】美国五州财政官员要求暂缓将 Anthropic 纳入指数：SpaceX 股价波动大是前车之鉴",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 9 日消息，当地时间 8 日，据路透社报道，来自美国五个州的四名州财政部长和一名州审计长敦促主要股票指数编制机构，暂缓本月将 Anthropic 纳入指数的计划。 他们担心，SpaceX 今夏 IPO 后被快速纳入指数的做法，或将给投资者带来 股价剧烈波动 的风险。 上述五州的财政官员共同签署了信件，并于当地时间 7 日分别致函纳斯达克公司和富时罗素。纽约市审计长马克 · 莱文也签署了致富时罗素的信件。",
+      "content": "IT之家 12 月 9 日消息，当地时间 8 日，据路透社报道，来自美国五个州的四名州财政部长和一名州审计长敦促主要股票指数编制机构，暂缓本月将 Anthropic 纳入指数的计划。\n\n他们担心，SpaceX 今夏 IPO 后被快速纳入指数的做法，或将给投资者带来股价剧烈波动的风险。\n\n上述五州的财政官员共同签署了信件，并于当地时间 7 日分别致函纳斯达克公司和富时罗素。纽约市审计长马克 · 莱文也签署了致富时罗素的信件。\n\nAnthropic 于 11 月 19 日完成史上规模最大的 IPO，募资 813 亿美元（IT之家注：现汇率约合 5,434.82 亿元人民币），公司估值达到 1.5 万亿美元（现汇率约合 10.03 万亿元人民币）。竞争对手 OpenAI 预计也会在明年进行 IPO。\n\n州官员在信中指出，加快指数纳入进程，就有概率迫使跟踪指数的基金在市场尚未充分了解相关公司的业绩、内部人士持股供应情况及其他特点之前，就买入波动性极高、尚未经过充分市场检验的证券。\n\n据悉，富时罗素计划于 12 月 11 日收盘后将 Anthropic 纳入罗素美国指数。纳斯达克则计划在 12 月 21 日开市前，将 Anthropic 纳入知名的纳斯达克 100 指数。\n\n官员们指出，Anthropic 的公司治理架构较为复杂，决策权集中在联合创始人手中，公司还在算力和基础设施方面作出了大规模投入承诺。\n\n他们要求，纳斯达克和富时罗素暂停本月纳入 Anthropic 的计划，同时重新审查快速纳入机制，以及超大型 IPO 公司进入特定指数前所需的“上市交易观察期”规则。\n\nSpaceX 于 6 月 12 日以 135 美元（现汇率约合 902.5 元人民币）的发行价上市，此后股价在纳斯达克的盘中最高达到 225.64 美元（现汇率约合 1,508 元人民币），最低跌至 104.83 美元（现汇率约合 700.8 元人民币），交易期间多次出现大幅波动。\n\n州官员认为，SpaceX 上市后的股价表现印证了自身的担忧：快速纳入机制更有利于企业，而非股东，还会迫使被动型基金买入这些股票。",
+      "paragraphs": [
+        "IT之家 12 月 9 日消息，当地时间 8 日，据路透社报道，来自美国五个州的四名州财政部长和一名州审计长敦促主要股票指数编制机构，暂缓本月将 Anthropic 纳入指数的计划。",
+        "他们担心，SpaceX 今夏 IPO 后被快速纳入指数的做法，或将给投资者带来股价剧烈波动的风险。",
+        "上述五州的财政官员共同签署了信件，并于当地时间 7 日分别致函纳斯达克公司和富时罗素。纽约市审计长马克 · 莱文也签署了致富时罗素的信件。",
+        "Anthropic 于 11 月 19 日完成史上规模最大的 IPO，募资 813 亿美元（IT之家注：现汇率约合 5,434.82 亿元人民币），公司估值达到 1.5 万亿美元（现汇率约合 10.03 万亿元人民币）。竞争对手 OpenAI 预计也会在明年进行 IPO。",
+        "州官员在信中指出，加快指数纳入进程，就有概率迫使跟踪指数的基金在市场尚未充分了解相关公司的业绩、内部人士持股供应情况及其他特点之前，就买入波动性极高、尚未经过充分市场检验的证券。",
+        "据悉，富时罗素计划于 12 月 11 日收盘后将 Anthropic 纳入罗素美国指数。纳斯达克则计划在 12 月 21 日开市前，将 Anthropic 纳入知名的纳斯达克 100 指数。",
+        "官员们指出，Anthropic 的公司治理架构较为复杂，决策权集中在联合创始人手中，公司还在算力和基础设施方面作出了大规模投入承诺。",
+        "他们要求，纳斯达克和富时罗素暂停本月纳入 Anthropic 的计划，同时重新审查快速纳入机制，以及超大型 IPO 公司进入特定指数前所需的“上市交易观察期”规则。",
+        "SpaceX 于 6 月 12 日以 135 美元（现汇率约合 902.5 元人民币）的发行价上市，此后股价在纳斯达克的盘中最高达到 225.64 美元（现汇率约合 1,508 元人民币），最低跌至 104.83 美元（现汇率约合 700.8 元人民币），交易期间多次出现大幅波动。",
+        "州官员认为，SpaceX 上市后的股价表现印证了自身的担忧：快速纳入机制更有利于企业，而非股东，还会迫使被动型基金买入这些股票。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adfebf009312ec0e8f338b05d",
+        "original": "https://www.ithome.com/1/038/978.htm"
+      },
+      "publishedAt": "2026-12-09T00:31:16.000Z",
+      "discoveredAt": "2026-12-09T00:58:57.729Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "行业动态",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「美国五州财政官员要求暂缓将 Anthropi…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adfebf009312ec0e8f338b05d"
+      }
+    },
+    {
+      "id": "a4e15194a2d91c40f02b76271",
+      "title": "【界面产经】AI早报 |英伟达、微软与OpenAI组建新联盟，推动AI智能体数据互通；OpenAI发现ChatGPT对话功能错误率升高",
+      "originalTitle": null,
+      "summary": "阿里巴巴新一代视频生成大模型HappyWan正式发布；《纽约时报》起诉马斯克旗下SpaceXSI，指控其盗用文章训练Grok。",
+      "content": "AI早报 |英伟达、微软与OpenAI组建新联盟，推动AI智能体数据互通；OpenAI发现ChatGPT对话功能错误率升高\n\n阿里巴巴新一代视频生成大模型HappyWan正式发布；《纽约时报》起诉马斯克旗下SpaceXSI，指控其盗用文章训练Grok。\n\n12月8日消息，OpenAI的状态页面显示，ChatGPT对话功能错误率升高，公司正采取措施缓解影响。消息称，多达16个服务组件受到影响，包括对话、登录和ChatGPT Work等功能。\n\n据故障监测网站Downdetector的数据，截至美东时间01:35，用户报告的OpenAI服务故障已超过2800起。\n\n12月8日消息，阿里巴巴新一代视频生成大模型HappyWan正式发布。HappyWan在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级，可单次直出45秒视频，支持70组全模态参考，覆盖数十种语言与方言，支持时间戳精准编辑。HappyWan现已在官网（https://www.happywan.cn/）、千问AI平台、千问办公、千问App、LibTV以及Flova等平台上线。\n\n据央视财经，英伟达、微软和OpenAI正在组建一个新联盟，旨在推动不同人工智能智能体（AI Agent）之间的数据交换，使用户能够在不同智能体之间共享数据，从而降低相关技术的采用和管理难度。有报道称，该联盟还包括生产力软件初创公司Notion。参与企业承诺扩大对现有及新标准的支持，以便不同智能体之间共享数据和上下文信息。上述企业已联合发布公开信，邀请其他公司加入这一倡议。报道称，即使不加入该联盟，人工智能软件开发商也可以通过使用应用程序编程接口（API），提高不同智能体之间的兼容性。\n\n当地时间12月7日，据报道，《纽约时报》起诉埃隆·马斯克旗下的SpaceXSI，指控该公司未经许可使用该新闻机构的数百万篇文章，用于训练其AI聊天机器人Grok。该诉讼在旧金山联邦法院提起，要求数十亿美元赔偿。\n\n12月8日，千寻智能面向全球开源具身基础模型Spirit v1.8。此次发布中，千寻智能将Spirit v1.8与自研机器人Moz 1带入真实家庭环境，展示制作沙拉、清理台面、电脑充电、制作咖啡、冰箱取饮料及清洁沙发等六类任务。开源工具箱还包括Spirit v1.8模型权重、推理代码及微调工具。\n\n阿里巴巴新一代视频生成大模型HappyWan正式发布；《纽约时报》起诉马斯克旗下SpaceXSI，指控其盗用文章训练Grok。\n\n12月8日消息，OpenAI的状态页面显示，ChatGPT对话功能错误率升高，公司正采取措施缓解影响。消息称，多达16个服务组件受到影响，包括对话、登录和ChatGPT Work等功能。",
+      "paragraphs": [
+        "AI早报 |英伟达、微软与OpenAI组建新联盟，推动AI智能体数据互通；OpenAI发现ChatGPT对话功能错误率升高",
+        "阿里巴巴新一代视频生成大模型HappyWan正式发布；《纽约时报》起诉马斯克旗下SpaceXSI，指控其盗用文章训练Grok。",
+        "12月8日消息，OpenAI的状态页面显示，ChatGPT对话功能错误率升高，公司正采取措施缓解影响。消息称，多达16个服务组件受到影响，包括对话、登录和ChatGPT Work等功能。",
+        "据故障监测网站Downdetector的数据，截至美东时间01:35，用户报告的OpenAI服务故障已超过2800起。",
+        "12月8日消息，阿里巴巴新一代视频生成大模型HappyWan正式发布。HappyWan在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级，可单次直出45秒视频，支持70组全模态参考，覆盖数十种语言与方言，支持时间戳精准编辑。HappyWan现已在官网（https://www.happywan.cn/）、千问AI平台、千问办公、千问App、LibTV以及Flova等平台上线。",
+        "据央视财经，英伟达、微软和OpenAI正在组建一个新联盟，旨在推动不同人工智能智能体（AI Agent）之间的数据交换，使用户能够在不同智能体之间共享数据，从而降低相关技术的采用和管理难度。有报道称，该联盟还包括生产力软件初创公司Notion。参与企业承诺扩大对现有及新标准的支持，以便不同智能体之间共享数据和上下文信息。上述企业已联合发布公开信，邀请其他公司加入这一倡议。报道称，即使不加入该联盟，人工智能软件开发商也可以通过使用应用程序编程接口（API），提高不同智能体之间的兼容性。",
+        "当地时间12月7日，据报道，《纽约时报》起诉埃隆·马斯克旗下的SpaceXSI，指控该公司未经许可使用该新闻机构的数百万篇文章，用于训练其AI聊天机器人Grok。该诉讼在旧金山联邦法院提起，要求数十亿美元赔偿。",
+        "12月8日，千寻智能面向全球开源具身基础模型Spirit v1.8。此次发布中，千寻智能将Spirit v1.8与自研机器人Moz 1带入真实家庭环境，展示制作沙拉、清理台面、电脑充电、制作咖啡、冰箱取饮料及清洁沙发等六类任务。开源工具箱还包括Spirit v1.8模型权重、推理代码及微调工具。",
+        "阿里巴巴新一代视频生成大模型HappyWan正式发布；《纽约时报》起诉马斯克旗下SpaceXSI，指控其盗用文章训练Grok。",
+        "12月8日消息，OpenAI的状态页面显示，ChatGPT对话功能错误率升高，公司正采取措施缓解影响。消息称，多达16个服务组件受到影响，包括对话、登录和ChatGPT Work等功能。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "界面新闻·国内政经"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4e15194a2d91c40f02b76271",
+        "original": "https://www.jiemian.com/article/15423480.html"
+      },
+      "publishedAt": "2026-12-09T00:15:00.000Z",
+      "discoveredAt": "2026-12-09T00:28:45.100Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "持牌财经",
+        "行业动态",
+        "Agent",
+        "视频",
+        "模型发布",
+        "大佬观点",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「AI早报 |英伟达、微软与OpenAI组建新…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4e15194a2d91c40f02b76271"
+      }
+    },
+    {
+      "id": "ac9b268b9eae2ed11a403a673",
+      "title": "【本土科技】网友实测 621.47 版英伟达驱动，游戏 1% Lows 帧率最高降幅 18%",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 9 日消息，网友 il_Davu 于 12 月 7 日在英伟达 GeForce 论坛发帖，通过 18 款游戏实测英伟达于 12 月 1 日发布的 Game Ready 驱动 621.47， 发现相比此前版本，游戏的 1% Lows 帧率最高降幅 18%。 IT之家注：1% Lows 主要衡量游戏中最卡的那 1% 时间里的帧率表现，比平均帧率更能反映画面是否流畅。",
+      "content": "IT之家 12 月 9 日消息，网友 il_Davu 于 12 月 7 日在英伟达 GeForce 论坛发帖，通过 18 款游戏实测英伟达于 12 月 1 日发布的 Game Ready 驱动 621.47，发现相比此前版本，游戏的 1% Lows 帧率最高降幅 18%。\n\nIT之家注：1% Lows 主要衡量游戏中最卡的那 1% 时间里的帧率表现，比平均帧率更能反映画面是否流畅。\n\n部分玩家反馈在安装 621.47 驱动之后，虽然缓解了 SSD 写入异常问题，但是会出现黑屏、游戏崩溃等问题。\n\n该网友在英伟达官方论坛发布了测试结果，使用华硕 TUF RTX 5070 Ti OC 显卡，搭配超频的英特尔酷睿 i5-14600K，在 1440p 分辨率下测试了 16 款游戏。\n\n测试显示，新驱动的平均帧率与旧版基本持平，但 1% 低帧率明显降低。在均衡场景中降幅约 5% 至 6%，在 CPU 瓶颈场景中降幅最高可达 18%。\n\n他表示，这一问题在高度依赖单线程性能的游戏中尤为突出。以《最终幻想 14》为例，在世界首领战中，屏幕上玩家数量众多，5% Low 也出现显著下降。不过他指出在测试过程中，自己没有遇到黑屏或 SSD 写入异常等问题。",
+      "paragraphs": [
+        "IT之家 12 月 9 日消息，网友 il_Davu 于 12 月 7 日在英伟达 GeForce 论坛发帖，通过 18 款游戏实测英伟达于 12 月 1 日发布的 Game Ready 驱动 621.47，发现相比此前版本，游戏的 1% Lows 帧率最高降幅 18%。",
+        "IT之家注：1% Lows 主要衡量游戏中最卡的那 1% 时间里的帧率表现，比平均帧率更能反映画面是否流畅。",
+        "部分玩家反馈在安装 621.47 驱动之后，虽然缓解了 SSD 写入异常问题，但是会出现黑屏、游戏崩溃等问题。",
+        "该网友在英伟达官方论坛发布了测试结果，使用华硕 TUF RTX 5070 Ti OC 显卡，搭配超频的英特尔酷睿 i5-14600K，在 1440p 分辨率下测试了 16 款游戏。",
+        "测试显示，新驱动的平均帧率与旧版基本持平，但 1% 低帧率明显降低。在均衡场景中降幅约 5% 至 6%，在 CPU 瓶颈场景中降幅最高可达 18%。",
+        "他表示，这一问题在高度依赖单线程性能的游戏中尤为突出。以《最终幻想 14》为例，在世界首领战中，屏幕上玩家数量众多，5% Low 也出现显著下降。不过他指出在测试过程中，自己没有遇到黑屏或 SSD 写入异常等问题。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac9b268b9eae2ed11a403a673",
+        "original": "https://www.ithome.com/1/038/971.htm"
+      },
+      "publishedAt": "2026-12-09T00:04:12.000Z",
+      "discoveredAt": "2026-12-09T00:28:43.403Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「网友实测 621.47 版英伟达驱动，游戏 …」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac9b268b9eae2ed11a403a673"
+      }
+    },
+    {
+      "id": "a5bedd2c4f1ee8c617a5d50d7",
+      "title": "【本土科技】OpenAI 为 Dots 智能体推出专属邮箱，用户可直接通过邮件派发任务",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 9 日消息，OpenAI 当地时间 12 月 8 日宣布，其“Dots”AI 智能体现在可以拥有专属的电子邮箱地址了。用户可以直接通过邮件向它们派发任务、转发消息，或者将它们添加到邮件会话中。Dots 是 OpenAI 对标 Meta Muse 的产品，它们能够在自己的云端电脑上主动完成任务。 据IT之家了解，用户可以通过网页端或桌面应用中的 Dots 个人主页，要求智能体设置或添加邮箱地址。",
+      "content": "IT之家 12 月 9 日消息，OpenAI 当地时间 12 月 8 日宣布，其“Dots”AI 智能体现在可以拥有专属的电子邮箱地址了。用户可以直接通过邮件向它们派发任务、转发消息，或者将它们添加到邮件会话中。Dots 是 OpenAI 对标 Meta Muse 的产品，它们能够在自己的云端电脑上主动完成任务。\n\n据IT之家了解，用户可以通过网页端或桌面应用中的 Dots 个人主页，要求智能体设置或添加邮箱地址。Dots 将拥有一个 @dotmail.com 格式的邮箱地址，即使用户尚未将个人邮箱连接到 ChatGPT，该邮箱功能同样可以正常使用。\n\nOpenAI 建议用户利用该功能来标记邮件合同中的变更、寻找合适的会议时间，或者将转发的收据自动整理成报销单。\n\n从今天起，Pro、Business 和 Enterprise 用户即可使用 Dots 专属邮箱功能，Plus 用户也将在近期获得支持。",
+      "paragraphs": [
+        "IT之家 12 月 9 日消息，OpenAI 当地时间 12 月 8 日宣布，其“Dots”AI 智能体现在可以拥有专属的电子邮箱地址了。用户可以直接通过邮件向它们派发任务、转发消息，或者将它们添加到邮件会话中。Dots 是 OpenAI 对标 Meta Muse 的产品，它们能够在自己的云端电脑上主动完成任务。",
+        "据IT之家了解，用户可以通过网页端或桌面应用中的 Dots 个人主页，要求智能体设置或添加邮箱地址。Dots 将拥有一个 @dotmail.com 格式的邮箱地址，即使用户尚未将个人邮箱连接到 ChatGPT，该邮箱功能同样可以正常使用。",
+        "OpenAI 建议用户利用该功能来标记邮件合同中的变更、寻找合适的会议时间，或者将转发的收据自动整理成报销单。",
+        "从今天起，Pro、Business 和 Enterprise 用户即可使用 Dots 专属邮箱功能，Plus 用户也将在近期获得支持。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5bedd2c4f1ee8c617a5d50d7",
+        "original": "https://www.ithome.com/1/038/970.htm"
+      },
+      "publishedAt": "2026-12-09T00:02:17.000Z",
+      "discoveredAt": "2026-12-09T00:28:44.165Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "Agent",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「OpenAI 为 Dots 智能体推出专属邮…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5bedd2c4f1ee8c617a5d50d7"
+      }
+    },
     {
       "id": "a9ee5395d444220a7fb9bf2a8",
       "title": "【前沿AI】埃隆·马斯克 (Elon Musk) 的 Tesla-SpaceX 大型合并永远不会成功",
@@ -86,900 +1065,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abcf3907d75a69437a100c5da"
-      }
-    },
-    {
-      "id": "a127e90f53836a926a6b83b57",
-      "title": "【本土科技】Anthropic 收紧安全策略，禁止用户利用 Claude 研究通用加密标准的漏洞",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 9 日消息，随着外界对 AI 可能被武器化的担忧不断加剧，Anthropic 已决定禁止用户使用 Claude 来研究广泛使用的加密标准中的漏洞。 该公司当地时间周二表示，新的安全护栏已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 模型中生效，并将适用于所有用户。",
-      "content": "IT之家 12 月 9 日消息，随着外界对 AI 可能被武器化的担忧不断加剧，Anthropic 已决定禁止用户使用 Claude 来研究广泛使用的加密标准中的漏洞。\n\n该公司当地时间周二表示，新的安全护栏已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 模型中生效，并将适用于所有用户。这一禁令甚至会覆盖参与 Anthropic 网络验证计划的用户，这是一个由经过验证的顶尖安全专家组成的精英团体，他们原本被允许在安全研究目的下更自由地使用 Anthropic 的模型。\n\n该公司在官网更新中声明：“这些新的安全措施涵盖了旨在寻找破解广泛使用的加密技术新途径的研究，例如针对当今标准算法、其后量子替代方案或安全通信协议设计的攻击。”\n\nAnthropic 同时警告称，这些更改可能会误伤“部分未违规的工作”，包括与密码学重叠的某些数学研究，但公司将继续努力降低此类情况的发生频率。新的限制并非旨在阻止其他不涉及破解广泛使用算法的加密相关工作。\n\nIT之家注意到，此次政策调整紧随过去一周发生的一系列相关事件。首先是美国国家安全局（NSA）在当地时间 12 月 2 日发布了令人担忧但措辞模糊的警告，敦促企业采用后量子加密算法。仅仅一天后，一批美国科技公司也发表联合声明，呼吁业界听从美国政府建议。\n\n12 月 5 日，Anthropic 和 OpenAI 发表联合声明解释称，近期使用其模型进行的密码学研究已引发联邦机构的警觉。\n\n《纽约时报》随后提供了更多背景信息，当地时间周二报道称，这两家公司近期都在椭圆曲线密码学（一种广泛使用的公钥加密形式，为各类服务和应用的安全防御提供支撑）中发现了一个漏洞。报道指出，Anthropic 于 10 月首次发现了该漏洞，随后 OpenAI 据称在次月成功复现了该漏洞。",
-      "paragraphs": [
-        "IT之家 12 月 9 日消息，随着外界对 AI 可能被武器化的担忧不断加剧，Anthropic 已决定禁止用户使用 Claude 来研究广泛使用的加密标准中的漏洞。",
-        "该公司当地时间周二表示，新的安全护栏已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 模型中生效，并将适用于所有用户。这一禁令甚至会覆盖参与 Anthropic 网络验证计划的用户，这是一个由经过验证的顶尖安全专家组成的精英团体，他们原本被允许在安全研究目的下更自由地使用 Anthropic 的模型。",
-        "该公司在官网更新中声明：“这些新的安全措施涵盖了旨在寻找破解广泛使用的加密技术新途径的研究，例如针对当今标准算法、其后量子替代方案或安全通信协议设计的攻击。”",
-        "Anthropic 同时警告称，这些更改可能会误伤“部分未违规的工作”，包括与密码学重叠的某些数学研究，但公司将继续努力降低此类情况的发生频率。新的限制并非旨在阻止其他不涉及破解广泛使用算法的加密相关工作。",
-        "IT之家注意到，此次政策调整紧随过去一周发生的一系列相关事件。首先是美国国家安全局（NSA）在当地时间 12 月 2 日发布了令人担忧但措辞模糊的警告，敦促企业采用后量子加密算法。仅仅一天后，一批美国科技公司也发表联合声明，呼吁业界听从美国政府建议。",
-        "12 月 5 日，Anthropic 和 OpenAI 发表联合声明解释称，近期使用其模型进行的密码学研究已引发联邦机构的警觉。",
-        "《纽约时报》随后提供了更多背景信息，当地时间周二报道称，这两家公司近期都在椭圆曲线密码学（一种广泛使用的公钥加密形式，为各类服务和应用的安全防御提供支撑）中发现了一个漏洞。报道指出，Anthropic 于 10 月首次发现了该漏洞，随后 OpenAI 据称在次月成功复现了该漏洞。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a127e90f53836a926a6b83b57",
-        "original": "https://www.ithome.com/1/038/955.htm"
-      },
-      "publishedAt": "2026-12-08T22:47:21.000Z",
-      "discoveredAt": "2026-12-08T23:28:52.161Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "安全/对齐",
-        "论文/研究",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "前沿模型演进：评估「Anthropic 收紧安全策略，禁止用户利…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a127e90f53836a926a6b83b57"
-      }
-    },
-    {
-      "id": "a199cf54901f0ed5d22679249",
-      "title": "【前沿AI】Concept 筹集了 1800 万美元，用于教授 AI 代理如何成为好同事",
-      "originalTitle": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "summary": "人工智能模型如何足够聪明来解决一个百年历史的数学问题，但又太无知而无法成为一个有用的同事？这是企业人工智能中最令人困惑的问题之一，它激励新一代初创公司重新审视模型训练的基本要素，以寻找可以使模型智能在工作世界中更有用的改变。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "人工智能模型如何足够聪明来解决一个百年历史的数学问题，但又太无知而无法成为一个有用的同事？这是企业人工智能中最令人困惑的问题之一，它激励新一代初创公司重新审视模型训练的基本要素，以寻找可以使模型智能在工作世界中更有用的改变。\n\nConcept就是这样一家新的初创公司。周二，该公司获得了 1800 万美元的种子资金，从隐秘状态中脱颖而出。此轮融资由 Andreessen Horowitz 领投，Abstract、Definition 和 Conviction 提供支持，以及 Ramp 联合创始人 Eric Glyman 和 Karim Atiyeh 的天使投资。\n\nConcept 自称是一家“应用人工智能研究公司”，它带着一款工作产品出现在现场：Operator，一种旨在替代人类工人的人工智能代理。 Operator 已经部署在一些早期初创公司中，最著名的是机器人数据公司 Mecka，Concept 通过新资金的主要目标是扩大其覆盖范围。\n\n新代理的怪癖之一是，与旨在即插即用设置过程的代理不同，操作员需要完整的入职流程，类似于您为新员工提供的流程。",
-      "paragraphs": [
-        "人工智能模型如何足够聪明来解决一个百年历史的数学问题，但又太无知而无法成为一个有用的同事？这是企业人工智能中最令人困惑的问题之一，它激励新一代初创公司重新审视模型训练的基本要素，以寻找可以使模型智能在工作世界中更有用的改变。",
-        "Concept就是这样一家新的初创公司。周二，该公司获得了 1800 万美元的种子资金，从隐秘状态中脱颖而出。此轮融资由 Andreessen Horowitz 领投，Abstract、Definition 和 Conviction 提供支持，以及 Ramp 联合创始人 Eric Glyman 和 Karim Atiyeh 的天使投资。",
-        "Concept 自称是一家“应用人工智能研究公司”，它带着一款工作产品出现在现场：Operator，一种旨在替代人类工人的人工智能代理。 Operator 已经部署在一些早期初创公司中，最著名的是机器人数据公司 Mecka，Concept 通过新资金的主要目标是扩大其覆盖范围。",
-        "新代理的怪癖之一是，与旨在即插即用设置过程的代理不同，操作员需要完整的入职流程，类似于您为新员工提供的流程。"
-      ],
-      "originalContent": "How can an AI model be smart enough to solve a century-old math problem, but too clueless to be a useful coworker? It’s one of the most bedeviling questions in enterprise AI, and it’s inspiring a new generation of startups to reexamine the fundamental elements of model training in search of changes that could make model intelligence more useful in the working world.\n\nConcept is one such new startup. It emerged from stealth on Tuesday with $18 million in seed funding. The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.\n\nCalling itself an “applied AI research company,” Concept arrives on the scene with a working product: Operator, an AI agent designed to substitute for a human worker. Operator is already deployed in some early-stage startups, most notably the robotics data company Mecka, and Concept’s main goal with the new funding is to expand its reach.\n\nOne of the new agent’s quirks is that, unlike agents that aim for a plug-and-play setup process, Operator requires a full onboarding process, similar to what you would provide to a new employee.\n\n“You onboard it just like a new hire,” says CEO and co-founder TK Kong. “You give it a mission, you give it a job description, you give it tools and access. You tell it, ‘these are the wins that you want have within the first week.’ So it’s able to actually understand what it should be doing.”\n\nConcept’s unique approach is to focus on corporate alignment: using the tools of alignment training to give AI agents the skills and context they need to understand a company. As the company sees it, the lack of those skills and context is what’s causing the current generation of enterprise agents to fail.\n\n“When you imagine an employee joining a company or a business, they understand the company’s mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that’s a huge missing link within agents today.”\n\nTo fix that missing link, Concept pre-trained Operator with an emphasis on communication skills, treating that communication as a critical capability gap in contemporary AI. Beyond that, Operator’s harness is built to pick up on subtle feedback and remember small details that many AI agents miss. As with any enterprise agent product, the proof will be in how Operator performs with users — but Concept already has an interesting approach, and they’ll have plenty of runway to test it out.\n\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.\n\nAllstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a199cf54901f0ed5d22679249",
-        "original": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
-      },
-      "publishedAt": "2026-12-08T20:32:13.000Z",
-      "discoveredAt": "2026-12-08T20:58:52.947Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "Agent",
-        "教程/实践",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "TechCrunch精选研判：聚焦「Concept 筹集了 1800 万美元，用…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a199cf54901f0ed5d22679249"
-      }
-    },
-    {
-      "id": "a859f048c11739f0286eadfab",
-      "title": "【前沿AI】有趣的事实：英伟达取代了安然公司在标准普尔 500 指数中的位置",
-      "originalTitle": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "summary": "对于那些忍不住将英伟达丑闻与去年的安然丑闻进行比较的人来说，这两家公司之间存在着有趣的历史联系。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "对于那些忍不住将英伟达丑闻与去年的安然丑闻进行比较的人来说，这两家公司之间存在着有趣的历史联系。\n\n2001 年 11 月 29 日，在安然公司首席执行官杰弗里·斯基林突然辞职、公司披露了 SEC 调查的几个月后，安然公司被从标准普尔 500 指数中除名。标准普尔 500 指数是由美国最大的 500 家上市公司组成的股票指数。\n\n而取代安然的公司正是英伟达。\n\nNvidia 于 1999 年上市，凭借其图形处理单元成为后起之秀，当时主要用于提高视频游戏的性能。",
-      "paragraphs": [
-        "对于那些忍不住将英伟达丑闻与去年的安然丑闻进行比较的人来说，这两家公司之间存在着有趣的历史联系。",
-        "2001 年 11 月 29 日，在安然公司首席执行官杰弗里·斯基林突然辞职、公司披露了 SEC 调查的几个月后，安然公司被从标准普尔 500 指数中除名。标准普尔 500 指数是由美国最大的 500 家上市公司组成的股票指数。",
-        "而取代安然的公司正是英伟达。",
-        "Nvidia 于 1999 年上市，凭借其图形处理单元成为后起之秀，当时主要用于提高视频游戏的性能。"
-      ],
-      "originalContent": "For those who can’t help comparing the Nvidia scandal to the Enron scandal of yesteryear, there’s an interesting historical connection between the two companies.\n\nOn November 29, 2001, a few months after Enron CEO Jeffrey Skilling suddenly resigned and the company disclosed an SEC investigation, Enron was removed from the S&P 500. That’s the stock index by Standard & Poor’s, comprised of 500 of the largest U.S. public companies.\n\nAnd the company that replaced Enron was none other than Nvidia.\n\nNvidia had gone public in 1999 and was a rising star thanks to its graphics processing units, largely used at the time to improve the performance of video games.\n\nEnron would go on to declare bankruptcy in December 2001, after restating years’ worth of earnings amid an SEC investigation, tanking its credit rating, and facing a failed acquisition. Its demise wiped out tens of billions of dollars in shareholder value and cost thousands of jobs. Enron’s financial engineering and off-book loans so shook investor confidence in the stock market that the scandal helped inspire the Sarbanes-Oxley Act of 2002 (SOX).\n\nSOX tightened corporate financial reporting and accountability requirements. One of those requirements is a company’s promise that it has solid “internal controls” over financial reporting. It also requires the CEO and CFO to sign financial reports, so they can’t claim they were unaware of any shenanigans from their finance teams. SOX also established severe civil and criminal penalties for false statements.\n\nOn Friday, when Nvidia notified investors that it would not file a timely quarterly report, it also said that its “internal controls” could not be trusted, and its statements of confidence about them from its previous annual report “should no longer be relied upon.”\n\nWe’ll have to wait and see if Nvidia’s issues really go the way of Enron, or if it all blows over. One important difference is that Nvidia sells tangible products that are genuinely desired by the largest tech companies.\n\nAnd yet, it’s also worth noting that things didn’t end well for the executives who led Enron. Skilling served 12 years in prison, and CFO Andrew Fastow served five years. Founder and chairman Kenneth Lay was also convicted but died before sentencing, and his conviction was vacated because of his death.\n\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a859f048c11739f0286eadfab",
-        "original": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
-      },
-      "publishedAt": "2026-12-08T20:08:46.000Z",
-      "discoveredAt": "2026-12-08T20:28:56.737Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「有趣的事实：英伟达取代了安然公司在标准普尔 …」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a859f048c11739f0286eadfab"
-      }
-    },
-    {
-      "id": "aefd8566746abd1fef96932bf",
-      "title": "【硅谷AI一手】Un cri de Cœur crypto：限制 LLM 在密码学研究中的使用是不好的",
-      "originalTitle": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "Un cri de cœur chiffré：为什么限制 LLM 在密码学研究中的使用是不好的（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "Un cri de cœur chiffré：为什么限制 LLM 在密码学研究中的使用是不好的\n\n事实证明，大型语言模型是科学和数学发现的极其强大的工具。密码学，特别是密码分析，也不例外。过去几个月的事件已经清楚地表明了这一点：人工智能辅助的密码分析发现已经被认为足够严重，促使美国政府紧急呼吁放弃广泛部署的密码技术。\n\n随着这些发现的出现，越来越多的广泛提议限制法学硕士在密码学研究中的使用。前沿人工智能实验室的内部限制似乎已经演变成政府加大参与的问题。这些限制的确切范围以及执行这些限制的机制仍不清楚。但我已经听到同事们试图\n\n本文的论点很简单：尽管引发这些限制的安全考虑是合理的，但现在正在考虑的限制对于公共密码学研究来说可能简直就是一场灾难。从长远来看，它们可以让国家安全局一举实现它在过去半个世纪的不同时期所寻求的目标：扼杀独立的、特别是学术的、不负责任的人。",
-      "paragraphs": [
-        "Un cri de cœur chiffré：为什么限制 LLM 在密码学研究中的使用是不好的",
-        "事实证明，大型语言模型是科学和数学发现的极其强大的工具。密码学，特别是密码分析，也不例外。过去几个月的事件已经清楚地表明了这一点：人工智能辅助的密码分析发现已经被认为足够严重，促使美国政府紧急呼吁放弃广泛部署的密码技术。",
-        "随着这些发现的出现，越来越多的广泛提议限制法学硕士在密码学研究中的使用。前沿人工智能实验室的内部限制似乎已经演变成政府加大参与的问题。这些限制的确切范围以及执行这些限制的机制仍不清楚。但我已经听到同事们试图",
-        "本文的论点很简单：尽管引发这些限制的安全考虑是合理的，但现在正在考虑的限制对于公共密码学研究来说可能简直就是一场灾难。从长远来看，它们可以让国家安全局一举实现它在过去半个世纪的不同时期所寻求的目标：扼杀独立的、特别是学术的、不负责任的人。"
-      ],
-      "originalContent": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad\n\nLarge language models are proving to be extraordinarily powerful instruments of scientific and mathematical discovery. Cryptography, and in particular cryptanalysis, is no exception. The events of the past several months have made this abundantly clear: AI-assisted cryptanalytic discoveries have already been deemed sufficiently serious to prompt urgent calls from the US government for migration away from widely deployed cryptography.\n\nIn the wake of these discoveries, there have been increasingly sweeping proposals to restrict the use of LLMs for cryptographic research. What appears to have begun as internal restrictions at frontier AI laboratories has evolved into a matter of increasing government involvement. The precise scope of these restrictions, and the mechanisms by which they would be enforced, remain unclear. But I am already hearing from colleagues whose attempts to use frontier models for ordinary academic cryptographic research are being rebuffed, in some cases for work that these same models would readily have assisted with only weeks ago. Even as this essay was being written, Anthropic announced sweeping new restrictions on the usage of their LLMs for cryptography.\n\nThe thesis of this essay is simple: although the safety concerns motivating these restrictions are legitimate, the restrictions now being contemplated could be nothing short of a catastrophe for public cryptographic research. Over the long term, they could allow the National Security Agency to accomplish in one fell swoop what it has sought at various points over the past half-century: the strangulation of independent, and especially academic, research in cryptography.\n\nThe NSA could win the next Crypto War without firing a shot, all in the name of AI safety.\n\nIn the remainder of this essay, I'll explain the timeline of recent interactions between governments, the tech industry, AI labs, and academic cryptographers. I'll then explain why these proposed restrictions would be so damaging, suggest some alternate approaches, and end by giving the reader some suggestions on next steps.\n\nOn December 2, the NSA called for an immediate transition to post-quantum cryptography, citing previously undisclosed discoveries by frontier AI companies affecting deployed cryptographic systems. The same day, the White House, NSA, and CISA issued a joint statement acknowledging the discoveries, and a group of major technology companies endorsed accelerated migration.\n\nWithin days, the conversation turned from migration to restriction. The Financial Times reported on December 4 that the NSA had asked frontier labs to pause their cryptographic investigations and confine further work to small teams cooperating with the agency. On December 5, OpenAI and Anthropic jointly acknowledged undisclosed weaknesses in deployed cryptography, and announced restrictions on access to their findings, the withholding of their research methods, and additional safeguards on their models. On December 6, Axios reported that these discussions between government and industry had been under way since the summer, and Reuters reported that the NSA is weighing security clearances for sensitive AI-assisted cryptographic research, limits on commercial users' cryptanalytic capabilities, and privileged NSA access to discoveries. The same day, Sam Altman endorsed government authority over sensitive cryptographic research and its dissemination. On December 7, the New York Times identified elliptic-curve cryptography as an area of concern.\n\nOn December 8, Microsoft president Brad Smith proposed that certain dangerous AI capabilities, explicitly including the ability to break encryption, might be reserved for government institutions and national laboratories (AP). He also called for mandatory government testing of advanced models and customer verification requirements for cloud providers. The NSA responded that its collaboration with AI laboratories is meant to protect their research and personnel from foreign espionage, and denied that it seeks to slow technological progress. (They then said that they have a very nice bridge they can sell us for a reasonable price.)\n\nIn short, what began as a muted buzz of discussion has crescendoed into a deafening roar from frontier labs, major industry players like Brad Smith, and the government. Incredibly, even as this essay was being drafted, Anthropic announced new restrictions on cryptography. The scope of the new restrictions is still unclear, but Anthropic's own announcement concedes that the safeguards, which apply to all customers, \"may block some non-violative work, including the design of new cryptography and math research that overlaps with it, like number theory and computational complexity theory.\"",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aefd8566746abd1fef96932bf",
-        "original": "https://web.eecs.umich.edu/~paulgrub/essay.html"
-      },
-      "publishedAt": "2026-12-08T19:57:30.000Z",
-      "discoveredAt": "2026-12-08T21:59:04.683Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "X/HN精选研判：聚焦「Un cri de Cœur crypto：…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aefd8566746abd1fef96932bf"
-      }
-    },
-    {
-      "id": "a97ea26ef54c2378df968961b",
-      "title": "【前沿AI】Anthropic 禁止使用 Claude 研究广泛使用的加密技术中的漏洞",
-      "originalTitle": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "summary": "随着人们对人工智能潜在武器化的担忧不断蔓延，Anthropic 决定禁止用户部署 Claude 来研究广泛使用的加密标准中的漏洞。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "随着人们对人工智能潜在武器化的担忧不断蔓延，Anthropic 决定禁止用户部署 Claude 来研究广泛使用的加密标准中的漏洞。\n\n该公司周二表示，新的护栏已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 中生效，并将适用于所有用户。该封锁甚至将扩展到 Anthropic 网络验证计划中的用户，该计划是经过验证的安全专业人士的精英群体，他们可以出于安全研究的目的自由访问 Anthropic 的模型。\n\n该公司在其网站更新中表示：“这些新的保障措施涵盖旨在寻找破解广泛使用的密码学的新方法的研究，例如对当今标准算法的攻击、其后量子替代品或安全通信协议的设计。”\n\nAnthropic 还警告称，这些变化可能会阻止“一些非违规工作”——包括与密码学重叠的某些数学研究——但该公司将继续努力确保这种情况发生的频率降低。新的限制并不是为了阻止涉及加密的其他类型的工作，这些工作并不旨在破坏广泛使用的算法。",
-      "paragraphs": [
-        "随着人们对人工智能潜在武器化的担忧不断蔓延，Anthropic 决定禁止用户部署 Claude 来研究广泛使用的加密标准中的漏洞。",
-        "该公司周二表示，新的护栏已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 中生效，并将适用于所有用户。该封锁甚至将扩展到 Anthropic 网络验证计划中的用户，该计划是经过验证的安全专业人士的精英群体，他们可以出于安全研究的目的自由访问 Anthropic 的模型。",
-        "该公司在其网站更新中表示：“这些新的保障措施涵盖旨在寻找破解广泛使用的密码学的新方法的研究，例如对当今标准算法的攻击、其后量子替代品或安全通信协议的设计。”",
-        "Anthropic 还警告称，这些变化可能会阻止“一些非违规工作”——包括与密码学重叠的某些数学研究——但该公司将继续努力确保这种情况发生的频率降低。新的限制并不是为了阻止涉及加密的其他类型的工作，这些工作并不旨在破坏广泛使用的算法。"
-      ],
-      "originalContent": "As anxieties swirl about the potential weaponization of AI, Anthropic has made the decision to prohibit users from deploying Claude to research vulnerabilities in widely used encryption standards.\n\nThe company said Tuesday that the new guardrails are in effect in Mythos 5.2, Opus 5.5, and Fable 5.2, and will apply to all users. The block will even extend to users in Anthropic’s Cyber Verification Program — the elite group of verified security professionals that are allowed liberal access to Anthropic’s models for the purposes of security research.\n\n“These new safeguards cover research aimed at finding new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” the company said in an update to its website.\n\nAnthropic also warned that the changes might block “some non-violative work” — including certain kinds of mathematical research that overlaps with cryptography — but that the company would continue working to make sure that this happened less frequently. The new restrictions are not designed to block other kinds of work involving encryption that is not directed at breaking widely used algorithms.\n\nThe policy change follows a number of related developments that took place over the past week, beginning with an alarming but vague warning from the National Security Agency on December 2, which urged companies to embrace post-quantum cryptographic algorithms. Then, merely a day later, a coterie of tech companies released their own statement, urging industry to follow the government’s advice.\n\nOn December 5th, Anthropic and OpenAI released a joint statement in which they explained that cryptography research conducted with their models had recently set off alarm bells at federal agencies.\n\nThe New York Times has now provided additional context, reporting Tuesday that both companies had recently identified a vulnerability within elliptic curve cryptography, a widely used form of public-key encryption that undergirds defenses for a broad variety of services and applications. The newspaper notes that Anthropic first discovered the vulnerability in October, after which OpenAI is said to have reproduced it the following month.\n\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.\n\nAllstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’\n\nVibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a97ea26ef54c2378df968961b",
-        "original": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
-      },
-      "publishedAt": "2026-12-08T19:45:07.000Z",
-      "discoveredAt": "2026-12-08T19:58:54.152Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "安全/对齐",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「Anthropic 禁止使用 Claude …」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a97ea26ef54c2378df968961b"
-      }
-    },
-    {
-      "id": "a97ee5ee47c044dd4f4621bea",
-      "title": "【硅谷AI一手】参议员在黄仁勋听证会上获得了 120 万美元的人类相关捐款",
-      "originalTitle": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "summary": "X/HN·硅谷AI与硬核科技一手报道：Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "X/HN·硅谷AI与硬核科技一手报道：Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Senators at Jensen Hua…」在智能体自主规划与工具链协同上的演进。",
-      "paragraphs": [
-        "X/HN·硅谷AI与硬核科技一手报道：Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
-        "生产力范式转移：聚焦「Senators at Jensen Hua…」在智能体自主规划与工具链协同上的演进。"
-      ],
-      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Senators at Jensen Hua…」在智能体自主规划与工具链协同上的演进。",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a97ee5ee47c044dd4f4621bea",
-        "original": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations"
-      },
-      "publishedAt": "2026-12-08T18:09:27.000Z",
-      "discoveredAt": "2026-12-08T18:29:09.970Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "部署/工程",
-        "论文/研究",
-        "大佬观点",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「参议员在黄仁勋听证会上获得了 120 万美元…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a97ee5ee47c044dd4f4621bea"
-      }
-    },
-    {
-      "id": "a15e7c9c4fbf57476f4f62907",
-      "title": "【硅谷AI一手】参议员在黄仁勋听证会上获得了 120 万美元的人类相关捐款",
-      "originalTitle": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "summary": "独立研究员 Kevin Bass 确认了 1,205,740 美元（928,000 英镑）的与人类相关的政治捐款，这些捐款与 23 名参议院银行委员会成员中的 19 名有关，这些委员在 12 月 3 日与 NVIDIA 首席执行官黄仁勋举行的听证会上发言。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "独立研究员 Kevin Bass 确认了 1,205,740 美元（928,000 英镑）的与人类相关的政治捐款，这些捐款与 23 名参议院银行委员会成员中的 19 名有关，这些委员在 12 月 3 日与 NVIDIA 首席执行官黄仁勋举行的听证会上发言。\n\n巴斯说，他将联邦选举委员会（FEC）的竞选财务记录与联邦游说披露进行了比较。他将这些捐款归功于将 Anthropic 列为雇主的人、该公司的政治行动委员会 AnthroPAC 以及联邦游说披露中点名的游说者。他说，几乎所有捐款都是在过去12个月内缴纳的。\n\nBass 12 月 3 日的细目将 1,100,940 美元（847,000 英镑）归于 Anthropic 员工，30,000 美元（23,100 英镑）归于 AnthroPAC，74,800 美元（57,600 英镑）归于公司文件中点名的游说者。这三个类别的总金额为 1,205,740 美元（928,000 英镑）。\n\n员工和游说者的捐款是个人捐款，而不是来自 Anthropic 的直接付款。 FEC 文件包括捐助者提供的雇主详细信息，但这些条目并未证明 Anthropic 资助或指导了他们的捐款。 AnthroPAC 是一个独立于员工和游说者个人捐款的政治委员会。它接受符合资格的员工的自愿捐款。",
-      "paragraphs": [
-        "独立研究员 Kevin Bass 确认了 1,205,740 美元（928,000 英镑）的与人类相关的政治捐款，这些捐款与 23 名参议院银行委员会成员中的 19 名有关，这些委员在 12 月 3 日与 NVIDIA 首席执行官黄仁勋举行的听证会上发言。",
-        "巴斯说，他将联邦选举委员会（FEC）的竞选财务记录与联邦游说披露进行了比较。他将这些捐款归功于将 Anthropic 列为雇主的人、该公司的政治行动委员会 AnthroPAC 以及联邦游说披露中点名的游说者。他说，几乎所有捐款都是在过去12个月内缴纳的。",
-        "Bass 12 月 3 日的细目将 1,100,940 美元（847,000 英镑）归于 Anthropic 员工，30,000 美元（23,100 英镑）归于 AnthroPAC，74,800 美元（57,600 英镑）归于公司文件中点名的游说者。这三个类别的总金额为 1,205,740 美元（928,000 英镑）。",
-        "员工和游说者的捐款是个人捐款，而不是来自 Anthropic 的直接付款。 FEC 文件包括捐助者提供的雇主详细信息，但这些条目并未证明 Anthropic 资助或指导了他们的捐款。 AnthroPAC 是一个独立于员工和游说者个人捐款的政治委员会。它接受符合资格的员工的自愿捐款。"
-      ],
-      "originalContent": "Independent researcher Kevin Bass identified $1,205,740 (£928,000) in Anthropic-related political contributions associated with 19 of the 23 Senate Banking Committee members who spoke during a hearing with NVIDIA chief executive Jensen Huang on 3 December.\n\nBass said he compared Federal Election Commission (FEC) campaign finance records with federal lobbying disclosures. He attributed the contributions to people who listed Anthropic as their employer, the company's political action committee, AnthroPAC, and lobbyists named in its federal lobbying disclosures. He said almost all the contributions had been made in the previous 12 months.\n\nBass's 3 December breakdown attributed $1,100,940 (£847,000) to Anthropic employees, $30,000 (£23,100) to AnthroPAC and $74,800 (£57,600) to lobbyists named in the company's filings. The three categories totalled $1,205,740 (£928,000).\n\nThe employee and lobbyist donations were individual contributions, not direct payments from Anthropic. FEC filings include employer details supplied by contributors, but those entries do not establish that Anthropic financed or directed their donations. AnthroPAC is a separate political committee from the individual contributions made by employees and lobbyists. It receives voluntary contributions from eligible employees.\n\n19 of the 23 Senate Banking Committee members who spoke today at the Jensen Huang hearing received money from Anthropic.In total they received $1,100,940 from employees, $30,000 from Anthropic's PAC, and $74,800 from Anthropic's lobbyists, almost entirely in the past year. pic.twitter.com/7qtf59u22u\n\nFEC records identify the political committee receiving each contribution, rather than a personal payment to the senator. Bass's figures describe contributions he associated with the committee members. They do not show that the senators personally received the money or that Anthropic paid the full amount.\n\nBass identified Elizabeth Warren, Thom Tillis, Mike Crapo and John Kennedy as the four committee members in his analysis with no recorded Anthropic-linked contributions.\n\nWarren, the committee's ranking member, questioned Huang about reports that restricted NVIDIA chips had reached China. She challenged his previous public statements about chip diversion and questioned what NVIDIA had told the US government and investors about its chip sales. She also asked about the company's representations to the Commerce Department in export licence applications, including concerns about China's military reliance on diverted chips.\n\nSenator Andy Kim raised Anthropic during the hearing when he questioned Huang about allegations that fraudulent accounts had been used to extract capabilities from Claude. Kim cited more than 160 million exchanges with Claude through approximately 24,000 accounts he described as fraudulent. Huang said he was not familiar with the allegations and replied: 'These are questions probably for Anthropic.'\n\nKim raised the issue in the context of industrial-scale AI distillation, a technique that trains one AI model using the outputs of another. Distillation is a recognised AI training method. Anthropic has alleged that rival laboratories used fraudulent accounts to extract Claude's capabilities without authorisation.",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a15e7c9c4fbf57476f4f62907",
-        "original": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
-      },
-      "publishedAt": "2026-12-08T18:09:27.000Z",
-      "discoveredAt": "2026-12-08T20:59:03.371Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "论文/研究",
-        "大佬观点",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「参议员在黄仁勋听证会上获得了 120 万美元…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a15e7c9c4fbf57476f4f62907"
-      }
-    },
-    {
-      "id": "a7be72b1e8e233d0721fe68f0",
-      "title": "【前沿AI】Quiver 推出了一款新闻阅读器，使用人工智能按主题组织文章",
-      "originalTitle": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "summary": "有多种方法可以跟上新闻、博客、播客等内容，但热心的新闻迷仍然经常求助于 RSS 阅读器，围绕对他们来说最重要的网站、作者和创作者构建自己的信息宇宙。一款名为 Quiver 的新应用程序旨在通过将新闻文章和 YouTube 视频到播客和社交媒体帖子的所有内容整合到一个单一的提要中，您可以在帮助下组织该提要，从而使这种体验现代化。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "有多种方法可以跟上新闻、博客、播客等内容，但热心的新闻迷仍然经常求助于 RSS 阅读器，围绕对他们来说最重要的网站、作者和创作者构建自己的信息宇宙。一款名为 Quiver 的新应用程序旨在通过将新闻文章和 YouTube 视频到播客和社交媒体帖子的所有内容整合到一个单一的提要中，您可以在帮助下组织该提要，从而使这种体验现代化。\n\n与其他新闻阅读器一样，Quiver 的设计目的是让您跟踪任何提供 RSS 源的在线内容，许多新闻出版物和博客仍然这样做。 RSS 还用于在开放网络上分发播客，这使得也可以通过 RSS 应用程序访问播客。\n\n此外，新工具还可以让您关注其他来源的内容，您可以在这些来源中关注感兴趣的主题，包括 YouTube 或 Vimeo 视频以及 Mastodon 或 Bluesky 等社交网络上的帖子。\n\n“我把它打造成了我想要的阅读器：一条包含文章、YouTube、播客、Bluesky 和 ​​Mastodon 的时间线，围绕我的阅读方式进行设计，”Carthy 告诉 TechCrunch。 “你可以选择什么放进去，什么不放进去，使用在设备而不是云人工智能上运行的模型按主题进行过滤，并且只收到你最关心的来源的通知。”",
-      "paragraphs": [
-        "有多种方法可以跟上新闻、博客、播客等内容，但热心的新闻迷仍然经常求助于 RSS 阅读器，围绕对他们来说最重要的网站、作者和创作者构建自己的信息宇宙。一款名为 Quiver 的新应用程序旨在通过将新闻文章和 YouTube 视频到播客和社交媒体帖子的所有内容整合到一个单一的提要中，您可以在帮助下组织该提要，从而使这种体验现代化。",
-        "与其他新闻阅读器一样，Quiver 的设计目的是让您跟踪任何提供 RSS 源的在线内容，许多新闻出版物和博客仍然这样做。 RSS 还用于在开放网络上分发播客，这使得也可以通过 RSS 应用程序访问播客。",
-        "此外，新工具还可以让您关注其他来源的内容，您可以在这些来源中关注感兴趣的主题，包括 YouTube 或 Vimeo 视频以及 Mastodon 或 Bluesky 等社交网络上的帖子。",
-        "“我把它打造成了我想要的阅读器：一条包含文章、YouTube、播客、Bluesky 和 ​​Mastodon 的时间线，围绕我的阅读方式进行设计，”Carthy 告诉 TechCrunch。 “你可以选择什么放进去，什么不放进去，使用在设备而不是云人工智能上运行的模型按主题进行过滤，并且只收到你最关心的来源的通知。”"
-      ],
-      "originalContent": "There are a number of ways to keep up with news, blogs, podcasts, and more, but dedicated news junkies still often turn to RSS readers to build their own information universe around the sites, writers, and creators that matter most to them. A new app called Quiver aims to modernize that experience by bringing everything from news articles and YouTube videos to podcasts and social media posts into a single feed that you can organize with the help of AI.\n\nLike other newsreaders, Quiver is designed to let you track any content online that offers an RSS feed, which many news publications and blogs still do. RSS is also used to distribute podcasts on the open web, which makes them accessible through RSS apps as well.\n\nIn addition, the new tool lets you follow content from other sources where you may keep up with topics of interest, including YouTube or Vimeo videos and posts on social networks like Mastodon or Bluesky.\n\n“I built it to be the reader I wanted: one timeline for articles, YouTube, podcasts, Bluesky, and Mastodon, shaped around how I read,” Carthy told TechCrunch. “You choose what goes in and what stays out, filter by topic with a model that runs on the device instead of a cloud AI, and get notified only by the sources you care most about.”\n\nCarthy says he’s been developing Quiver as a passion project for nearly a year, having been inspired to build his own reader after another popular native RSS app, Reeder, moved to a subscription model. He also wanted to create a RSS reader that would support people who use self-hosted RSS services, prompting him to explore a solution of his own design.\n\nQuiver’s use of on-device AI is another standout feature that differentiates it from others, as it allows users to keep up with news not just by scanning their feeds, but by filtering them to create categories based on the articles’ content — not just keywords.\n\nTo do so, the app takes advantage of a small on-device AI model that Carthy trained to recognize what an article is about. This AI doesn’t write or summarize the news, nor does it send any information to the web. It just runs on the device, allowing you to create filters for different topics, like science, tech, music, and more, then matching articles from the feeds you follow to those categories, regardless of their source.\n\nThese custom filters can then be used to create alerts, allowing you to only be notified about the topics you want to keep closer tabs on.\n\n“You have full control over your timeline. You can mute words [with the subscription plan], topics, or authors; you can decide what sources show with everything else in your timeline or are fully omitted, and the controls are one long press away from any article in your timeline,” Carthy notes. “This syncs across your devices.”\n\nBeyond the focus on timeline filtering, the reader offers other features that prove useful, including support for iCloud sync, offline reading, YouTube play position tracking, the ability to play podcasts as you read, and more. Users can also add Quiver widgets to their phone’s Home Screen or Lock Screen or use the app with Shortcuts automations.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7be72b1e8e233d0721fe68f0",
-        "original": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
-      },
-      "publishedAt": "2026-12-08T18:04:02.000Z",
-      "discoveredAt": "2026-12-08T18:28:57.822Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "语音",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "TechCrunch精选研判：聚焦「Quiver 推出了一款新闻阅读器，使用人工…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7be72b1e8e233d0721fe68f0"
-      }
-    },
-    {
-      "id": "a8e78de6a3e72bd9e5302af15",
-      "title": "【OpenAI官宣】扩大对关键漏洞的协调响应",
-      "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "人工智能正在帮助安全研究人员发现已使用数十年的软件中的漏洞。随着发现速度的加快，负责保护客户的人员面临的压力也随之增加。（来源：OpenAI·官方一手）",
-      "content": "人工智能正在帮助安全研究人员发现已使用数十年的软件中的漏洞。随着发现速度的加快，负责保护客户的人员面临的压力也随之增加。\n\n我们希望 Codex 对接收漏洞报告的工程师和提交漏洞报告的研究人员一样有用。\n\n当报告到达时，网络安全领域一些最耗时的工作就开始了。广泛使用的软件中的一个缺陷可能会影响许多不同的产品，甚至这些产品的构建或配置方式上的微小差异也可能会改变谁面临风险以及如何保护他们。\n\n我们正在继续协调对互联网大部分依赖的软件中一些最严重漏洞的响应。我们将安全研究人员、软件开发人员和安全提供商聚集在一起，分享调查结果并在公开披露之前准备修复措施。我们一起使用 Codex 和前沿模型来跟踪产品中的漏洞，确定客户暴露的位置并测试保护他们的方法。",
-      "paragraphs": [
-        "人工智能正在帮助安全研究人员发现已使用数十年的软件中的漏洞。随着发现速度的加快，负责保护客户的人员面临的压力也随之增加。",
-        "我们希望 Codex 对接收漏洞报告的工程师和提交漏洞报告的研究人员一样有用。",
-        "当报告到达时，网络安全领域一些最耗时的工作就开始了。广泛使用的软件中的一个缺陷可能会影响许多不同的产品，甚至这些产品的构建或配置方式上的微小差异也可能会改变谁面临风险以及如何保护他们。",
-        "我们正在继续协调对互联网大部分依赖的软件中一些最严重漏洞的响应。我们将安全研究人员、软件开发人员和安全提供商聚集在一起，分享调查结果并在公开披露之前准备修复措施。我们一起使用 Codex 和前沿模型来跟踪产品中的漏洞，确定客户暴露的位置并测试保护他们的方法。"
-      ],
-      "originalContent": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. As the pace of discovery accelerates, so does the pressure on the people responsible for protecting customers.\n\nWe want Codex to be as useful to the engineer receiving a vulnerability report as it is to the researcher who filed it.\n\nSome of the most time-consuming work in cybersecurity begins when that report arrives. A single flaw in widely used software can affect many different products, and even small differences in how those products are built or configured can change who’s at risk and what it takes to protect them.\n\nWe’re continuing to coordinate⁠ the response to some of the most serious vulnerabilities in software that much of the internet depends on. We bring security researchers, software developers and security providers together to share findings and prepare fixes ahead of public disclosure. Together, we use Codex and our frontier models to trace vulnerabilities across products, determine where customers are exposed and test ways to protect them before a patch is ready.\n\nRecently, Adam Kues of Searchlight Cyber’s research team⁠(opens in a new window) discovered a serious vulnerability in .NET on Windows using Codex and OpenAI’s Daybreak⁠ models. When Searchlight Cyber shared its discovery with us, we began working together to understand how far the vulnerability reached and what we could do to protect customers.\n\nThe vulnerability, known as NemesIIS, involved a chain of logic flaws in software shared by Microsoft Exchange Server and SharePoint Server. Because the two products use that software differently, confirming that one was vulnerable told us relatively little about the risk to the other.\n\nThis is where AI can take on some of the most labor-intensive work in a security investigation. Researchers often need to install and configure multiple versions of the same software, compare how they behave and verify which versions and configurations are affected.\n\nWe used Codex to analyze the binaries for both products and independently verified our findings in controlled research environments on systems we owned.\n\nOn the Exchange server we tested, an attacker could run code without signing in (unauthenticated remote code execution, or RCE). On the SharePoint server we tested, doing so required an account with permission to add or edit site content.\n\nFor a security team responsible for both systems, that distinction can change which servers they prioritize and how they protect them.",
-      "source": {
-        "name": "OpenAI·官方一手"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8e78de6a3e72bd9e5302af15",
-        "original": "https://openai.com/index/vulnerability-response-with-ai"
-      },
-      "publishedAt": "2026-12-08T18:00:00.000Z",
-      "discoveredAt": "2026-12-08T21:28:53.587Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "安全/对齐",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「扩大对关键漏洞的协调响应」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8e78de6a3e72bd9e5302af15"
-      }
-    },
-    {
-      "id": "a6c625ea7f40ca6b99ec98fb2",
-      "title": "【前沿AI】在裁员和增长放缓之后，Canva 推出了新的人工智能助手 Cora",
-      "originalTitle": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "summary": "Canva 今天发布了一款名为 Cora 的新人工智能助手，它可以跨平台的功能进行设计，Canva 表示这将大幅降低其人工智能成本。由于人工智能颠覆了软件行业，这家设计软件公司裁掉了 22% 的员工，并下调了今年的增长预测。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "Canva 今天发布了一款名为 Cora 的新人工智能助手，它可以跨平台的功能进行设计，Canva 表示这将大幅降低其人工智能成本。由于人工智能颠覆了软件行业，这家设计软件公司裁掉了 22% 的员工，并下调了今年的增长预测。\n\nCora 可以构建海报、网站、电子表格、演示文稿和图表。这听起来可能很熟悉。今年 4 月份，Canva 的人工智能助手进行了改进，让它可以使用各种工具来完成任务，并从 Slack、Gmail、Google Calendar 和 Drive 等互联应用程序中提取信息。该公司表示，这一版本推动了人工智能的使用，导致成本飙升，迫使其暂停推出部分人工智能功能。\n\n近几个月来，该公司发布了自己的图像生成和设计编辑模型。 Cora 运行在这些基础上，以及去年推出的 Canva 模型来理解和创建可编辑的设计。 Canva 表示，这种方法将降低 90% 的成本，并使设计一代生成的设计比其他公司的前沿或最先进模型更便宜。\n\n该公司表示，与之前针对平台特定部分使用多个代理的方法相比，Cora 可以更好地协调工具之间的关系。新助手还可以更严格地遵循设计指南。为了让人工智能提示的设计看起来都一样，Canva 将模板放在更显眼的地方，并将人工智能助手放在一边。用户还可以用宽松的术语大声描述粗略的想法。",
-      "paragraphs": [
-        "Canva 今天发布了一款名为 Cora 的新人工智能助手，它可以跨平台的功能进行设计，Canva 表示这将大幅降低其人工智能成本。由于人工智能颠覆了软件行业，这家设计软件公司裁掉了 22% 的员工，并下调了今年的增长预测。",
-        "Cora 可以构建海报、网站、电子表格、演示文稿和图表。这听起来可能很熟悉。今年 4 月份，Canva 的人工智能助手进行了改进，让它可以使用各种工具来完成任务，并从 Slack、Gmail、Google Calendar 和 Drive 等互联应用程序中提取信息。该公司表示，这一版本推动了人工智能的使用，导致成本飙升，迫使其暂停推出部分人工智能功能。",
-        "近几个月来，该公司发布了自己的图像生成和设计编辑模型。 Cora 运行在这些基础上，以及去年推出的 Canva 模型来理解和创建可编辑的设计。 Canva 表示，这种方法将降低 90% 的成本，并使设计一代生成的设计比其他公司的前沿或最先进模型更便宜。",
-        "该公司表示，与之前针对平台特定部分使用多个代理的方法相比，Cora 可以更好地协调工具之间的关系。新助手还可以更严格地遵循设计指南。为了让人工智能提示的设计看起来都一样，Canva 将模板放在更显眼的地方，并将人工智能助手放在一边。用户还可以用宽松的术语大声描述粗略的想法。"
-      ],
-      "originalContent": "Canva today released a new AI assistant, called Cora, that works across the platform’s features to create designs, which Canva says will sharply reduce its AI costs. The launch comes after the design software company laid off 22% of its staff and cut its growth projection for the year as AI upends the software industry.\n\nCora can build posters, websites, spreadsheets, presentations, and charts. That may sound familiar. An April revamp of Canva’s AI assistant let it use various tools to complete tasks and pull in information from connected apps like Slack, Gmail, Google Calendar, and Drive. The company said that release drove up AI usage and sent costs soaring, forcing it to pause the rollout of some of its AI features.\n\nIn recent months, the company has released its own image generation and design editing models. Cora runs on those, along with a model Canva introduced last year to understand and create editable designs. Canva said this approach will reduce costs by 90% and make design generations generating designs cheaper than with other companies’ frontier, or most advanced, models.\n\nThe company said that Cora can coordinate between tools better than its earlier approach of having multiple agents for specific parts of the platform. The new assistant can also adhere more closely to design guidelines. To keep AI-prompted designs from all looking alike, Canva is putting templates in more prominent places and keeping the AI assistant off to the side. Users can also describe rough ideas out loud in loose terms.\n\n“Canva was born 13 or so years ago based on just being the easiest way to create designs,” Danny Wu, head of AI products at Canva, told TechCrunch on a call. “And while we have had Canva AI, I think the thing that Cora really unlocks is it brings together all the still somewhat separate AI experiences that we have had.”\n\nWu said Canva started building Cora eight months ago, aiming to first achieve the best design intelligence and then make it affordable to run at scale. That differs from its previous approach of “mid-intelligence and mid-cost,” which turned out to be expensive. He said the company also had to build internal tools and APIs so Cora could pick the right function for each request.\n\nCanva said more than 80 million people, including two in three paid users, have used its AI features. It also said users are now publishing a higher share of their designs. However, that figure alone doesn’t show whether AI is the reason.\n\nIn the meantime, the company faces growing competition from general-purpose AI chatbots like Gemini, ChatGPT, and Claude, which can create posters and presentations. Others like Adobe, Figma, and Gamma have also waded into Canva’s territory.\n\n“One of the things AI has definitely changed a lot about product-led growth,” said Wu, adding that Canva can create whiteboards, presentations, and code, but many users never discover that. “We haven’t delivered on making Canva AI work as well as possible, and with Cora, we hope that we help people realize that you can design anything in Canva.”\n\nCanva is rolling out Cora to free and paid plan users starting this week with Standard, Premium, and Ultra tiers for model selection.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6c625ea7f40ca6b99ec98fb2",
-        "original": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
-      },
-      "publishedAt": "2026-12-08T18:00:00.000Z",
-      "discoveredAt": "2026-12-08T18:28:59.123Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "基本面研判：从「在裁员和增长放缓之后，Canva 推出了新的…」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6c625ea7f40ca6b99ec98fb2"
-      }
-    },
-    {
-      "id": "a39cbb73ea0421b0cf590cbac",
-      "title": "【前沿AI】美国指控 3 名男子将 Nvidia GPU 转售给 Megaspeed",
-      "originalTitle": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "summary": "纽约联邦检察官对三名男子提起了新的起诉书，他们被指控将 Nvidia GPU 转移到 Megaspeed 供中国使用，这是迄今为止针对过去一个月困扰 Nvidia 的丑闻提出的最严厉指控。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "纽约联邦检察官对三名男子提起了新的起诉书，他们被指控将 Nvidia GPU 转移到 Megaspeed 供中国使用，这是迄今为止针对过去一个月困扰 Nvidia 的丑闻提出的最严厉指控。\n\n根据起诉书，三人——Shuwei “Sam” Shao、Yih-Shyan “Wally” Liaw 和 Ruei-Tsang “Steven” Chang——购买了价值约 25 亿美元的服务器设备，包括 B200 和 H200 GPU，意图将这些设备转售给 Megaspeed，违反美国出口管制。据称，该计划是在 Nvidia 于 2025 年 2 月将 Megaspeed 置于供应商控制之下后开始的，并持续全年。\n\n这些人被指控违反《出口管制改革法》、合谋走私货物以及合谋诈骗美国。\n\n值得注意的是，当《纽约时报》于 2025 年 10 月发表对 Megaspeed 及其供应商的调查时，所指控的计划仍在进行中，Nvidia 首席执行官黄仁勋和该公司总法律顾问蒂姆·泰特都表示，这一调查提醒他们注意问题的严重性。根据起诉书，廖在文章发表后不久就给邵发了短信，邵“用哭泣的表情符号回应”。",
-      "paragraphs": [
-        "纽约联邦检察官对三名男子提起了新的起诉书，他们被指控将 Nvidia GPU 转移到 Megaspeed 供中国使用，这是迄今为止针对过去一个月困扰 Nvidia 的丑闻提出的最严厉指控。",
-        "根据起诉书，三人——Shuwei “Sam” Shao、Yih-Shyan “Wally” Liaw 和 Ruei-Tsang “Steven” Chang——购买了价值约 25 亿美元的服务器设备，包括 B200 和 H200 GPU，意图将这些设备转售给 Megaspeed，违反美国出口管制。据称，该计划是在 Nvidia 于 2025 年 2 月将 Megaspeed 置于供应商控制之下后开始的，并持续全年。",
-        "这些人被指控违反《出口管制改革法》、合谋走私货物以及合谋诈骗美国。",
-        "值得注意的是，当《纽约时报》于 2025 年 10 月发表对 Megaspeed 及其供应商的调查时，所指控的计划仍在进行中，Nvidia 首席执行官黄仁勋和该公司总法律顾问蒂姆·泰特都表示，这一调查提醒他们注意问题的严重性。根据起诉书，廖在文章发表后不久就给邵发了短信，邵“用哭泣的表情符号回应”。"
-      ],
-      "originalContent": "Federal prosecutors in New York have unsealed a new indictment against three men charged with diverting Nvidia GPUs to Megaspeed for use in China, bringing the most aggressive charges made so far in connection with the scandal that has consumed Nvidia for the past month.\n\nAccording to the indictment, the three men — Shuwei “Sam” Shao, Yih-Shyan “Wally” Liaw, and Ruei-Tsang “Steven” Chang — purchased roughly $2.5 billion worth of server equipment, including B200 and H200 GPUs, with the intention of reselling the equipment to Megaspeed in violation of U.S. export controls. The scheme allegedly began after Nvidia placed Megaspeed on a supplier hold in February 2025 and continued throughout the year.\n\nThe men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.\n\nNotably, the alleged scheme was still in progress when The New York Times published an investigation into Megaspeed and its suppliers in October 2025, which both Nvidia CEO Jensen Huang and the company’s general counsel Tim Teter have cited as alerting them to the severity of the issue. According to the indictment, Liaw texted the article to Shao shortly after it was published, and Shao “responded with a sobbing emoji.”\n\n“The superseding indictment unsealed today reveals Shuwei Shao’s alleged involvement in a multibillion-dollar conspiracy to procure servers equipped with Nvidia technology for Megaspeed and other customers in China, in clear violation of U.S. export control laws,” said Assistant Director Roman Rozhavsky of the FBI’s Counterintelligence and Espionage Division in a statement to the press. “This case demonstrates the lengths to which the Chinese government will go in its pursuit of cutting-edge American technology.”\n\nWhile the indictment alleges that Nvidia chips were being smuggled to Megaspeed, it does not charge anyone at either company with participating in the scheme, limiting its charges to the intermediaries. Still, the indictment underscores that Megaspeed may have benefited from violations of U.S. export law and is likely to intensify scrutiny of Jensen Huang’s affair with Megaspeed executive Alice Huang.\n\nJensen Huang recently appeared before Congress for two bruising hearings, in which significant new questions were raised about Nvidia’s handling of its business with Megaspeed. Huang is scheduled to receive a classified briefing from the House Intelligence Committee on Thursday.\n\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.\n\nAllstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’\n\nVibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a39cbb73ea0421b0cf590cbac",
-        "original": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
-      },
-      "publishedAt": "2026-12-08T17:00:38.000Z",
-      "discoveredAt": "2026-12-08T17:28:55.970Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「美国指控 3 名男子将 Nvidia GPU…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a39cbb73ea0421b0cf590cbac"
-      }
-    },
-    {
-      "id": "a42b16f7eb9bd033f45cc9202",
-      "title": "【MIT科技评论】Pokémon Go 的创造者建立了一个反映现实世界的人工智能模型",
-      "originalTitle": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "summary": "Niantic Spatial 推出了 Vega，这是一种人工智能模型，可以比以前更快地将照片和传感器数据转化为现实世界的精确 3D 地图。该公司是 Niantic 的衍生公司，该公司开发了极受欢迎的手机游戏《Pokémon Go》。该公司表示，该模型将帮助机器在现实世界中导航。（来源：MIT科技评论·底层科技突破）",
-      "content": "Niantic Spatial 推出了 Vega，这是一种人工智能模型，可以比以前更快地将照片和传感器数据转化为现实世界的精确 3D 地图。该公司是 Niantic 的衍生公司，该公司开发了极受欢迎的手机游戏《Pokémon Go》。该公司表示，该模型将帮助机器在现实世界中导航。\n\n当今的前沿模型在理解物理世界方面越来越好，但由于它们是接受文字和图像训练的，因此它们对现实的表示通常不是最新的。人工智能实验室还一直在构建基于视频片段训练的生成“世界模型”，该模型试图通过预测下一帧来理解物理世界，就像大型语言模型预测下一个单词一样。此方法可以创建有效的重新\n\n这就是 Vega 旨在使用现实世界数据来解决的问题。用户可以输入图像、无人机镜头或来自传感器或数据库的信息，它将创建一个神经地图：包含它所知道的一切的世界表示，从物体的放置到一个地方随时间变化的方式。 Niantic Spatial 首席产品官戴夫·西特伦 (Dave Citron) 表示：“这并不是幻觉。” “这是一个地面\n\n过去，一家公司想要绘制其工厂的地图，必须花费数月时间使用激光雷达进行扫描，并将数据拼接到 3D 模型中。借助 Vega，它可以使用现成的 360 度相机拍摄步行过程，并在几分钟内进行重建。这意味着可以定期重新扫描站点以查看发生了什么变化。尽管神经地图被设计为可供其他人工智能阅读，但它们对世界的理解也与其他人工智能有关。",
-      "paragraphs": [
-        "Niantic Spatial 推出了 Vega，这是一种人工智能模型，可以比以前更快地将照片和传感器数据转化为现实世界的精确 3D 地图。该公司是 Niantic 的衍生公司，该公司开发了极受欢迎的手机游戏《Pokémon Go》。该公司表示，该模型将帮助机器在现实世界中导航。",
-        "当今的前沿模型在理解物理世界方面越来越好，但由于它们是接受文字和图像训练的，因此它们对现实的表示通常不是最新的。人工智能实验室还一直在构建基于视频片段训练的生成“世界模型”，该模型试图通过预测下一帧来理解物理世界，就像大型语言模型预测下一个单词一样。此方法可以创建有效的重新",
-        "这就是 Vega 旨在使用现实世界数据来解决的问题。用户可以输入图像、无人机镜头或来自传感器或数据库的信息，它将创建一个神经地图：包含它所知道的一切的世界表示，从物体的放置到一个地方随时间变化的方式。 Niantic Spatial 首席产品官戴夫·西特伦 (Dave Citron) 表示：“这并不是幻觉。” “这是一个地面",
-        "过去，一家公司想要绘制其工厂的地图，必须花费数月时间使用激光雷达进行扫描，并将数据拼接到 3D 模型中。借助 Vega，它可以使用现成的 360 度相机拍摄步行过程，并在几分钟内进行重建。这意味着可以定期重新扫描站点以查看发生了什么变化。尽管神经地图被设计为可供其他人工智能阅读，但它们对世界的理解也与其他人工智能有关。"
-      ],
-      "originalContent": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.\n\nToday’s frontier models are getting better at understanding the physical world, but because they are trained on words and images, their representation of reality is generally not up to date. AI labs have also been building generative “world models” trained on video footage, which try to understand the physical world by predicting the next frame in the same way that a large language model predicts the next word. This method can create effective representations of real-world spaces, but it is vulnerable to hallucinations that limit its usefulness. Humanoid robots of the future, for instance, will need to know exactly where things are, not where they plausibly might be.\n\nThat’s the problem Vega is designed to solve, using real-world data. Users can input images, drone footage, or information from sensors or databases, and it will create a neural map: a representation of the world that incorporates everything it knows, from the placement of objects to the ways a place has changed over time. “This isn’t a hallucination of what could be,” says Dave Citron, Niantic Spatial’s chief product officer. “This is a ground-truth reality of the physical world.”\n\nIn the past, a company that wanted to map out one of its factories would have had to spend months scanning with lidar and stitching the data into a 3D model. With Vega, it can film a walk-through with an off-the-shelf 360-degree camera and get a reconstruction in minutes. That means sites can be regularly re-scanned to see what has changed. Although neural maps are designed to be read by other AIs, their understanding of the world also connects to language. Vega knows both where things are and what they are, so scanned sites can be searched with plain text: You can type in “fire extinguisher” or “pressure valve” to find such objects even if no one has labeled the scan.\n\nNiantic Spatial says Vega can reconstruct a scene from a minute of 360-degree video about 25 times faster than its previous system. The company was able to build San Francisco from aerial and street-level imagery over the course of a weekend. Once a neural map has been built, Vega can figure out to within 17 centimeters, on average, where a photo from inside it was taken—even if it was taken in different weather conditions, from an unusual angle, or years earlier.\n\nThe most obvious uses for this technology are in industrial infrastructure, Citron says: refineries, construction sites, data centers. Combined with other data, a neural map could reveal trends over time—that a hole in the roof of a building is getting bigger, for instance, or how construction traffic for a new data center is affecting the quality of the local roads.\n\nBut Niantic Spatial is also pitching Vega to robotics companies, which could cheaply map a location, train robots in a simulation built from that map, and then use the map to guide them around without having to rely on GPS. Any data the robots collect from their sensors or cameras could also be fed into the map to keep it current.\n\nThis could be one approach to tackling the “sim-to-real gap” —the difficulty that robots trained in simulation have achieving some tasks in the real world, which differs from their simulated world in tiny ways. In a pilot with the robotics company Flexion, Niantic Spatial says, a navigation model trained on its data succeeded 98% of the time, compared with 94% for the same model trained on synthetic data. Since May, the company has also been running a pilot with Coco Robotics, which operates wheeled delivery robots in cities across the US and Europe.\n\nBill Lakeland, the CEO of Spexi, a drone imaging company that has been working with Niantic Spatial for the last couple of years, says the technology has sped up the process of converting footage from drone flights into maps that his customers can use to solve problems. “Google Earth is pretty to look at, but from a business perspective, you don’t need to look at it,” Lakeland says. “You just need the answer to the question.” Eventually, he says, humans might never need to look at a map again. Instead, they’ll simply ask an AI model to show all the roofs in the city that need replacing, or the buildings damaged in last night’s storm, or the cracks in the sidewalk wider than three millimeters.\n\n“The problem is a data gap, and particularly a real-time data gap,” says Neil Barbour, an analyst at S&P Global who covers virtual 3D spaces. “As far as AI has come, it is missing an eye on the real world.” Barbour says Vega amounts to a “constantly updating digital twin that has layers of data that weren’t available to it before.”",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a42b16f7eb9bd033f45cc9202",
-        "original": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
-      },
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "discoveredAt": "2026-12-08T17:28:58.149Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "模型发布"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "MIT科技评论精选研判：聚焦「Pokémon Go 的创造者建立了一个反映…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a42b16f7eb9bd033f45cc9202"
-      }
-    },
-    {
-      "id": "af544b57f79fb6c1ec6f322f0",
-      "title": "【前沿AI】谷歌的新图像模型 Nano Banana 3 带来了无损编辑和图层支持",
-      "originalTitle": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
-      "summary": "谷歌周二发布了最新的图像生成模型 Nano Banana 3，该模型瞄准专业图像编辑市场，能够将图像分解为多个图层。该公司表示，该模型在区分对象方面比其前身更好，并且还可以添加透明背景并处理多轮编辑。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "谷歌周二发布了最新的图像生成模型 Nano Banana 3，该模型瞄准专业图像编辑市场，能够将图像分解为多个图层。该公司表示，该模型在区分对象方面比其前身更好，并且还可以添加透明背景并处理多轮编辑。\n\n这家搜索、人工智能和云巨头表示，Nano Banana 3 特别擅长区分图像中的对象，这意味着您可以通过点击、绘制草图或提示来选取和编辑图片中的任何对象。该模型还允许用户更改对象的颜色和字体样式，而不影响图像的其他部分。\n\n谷歌表示，该模型还能够将图像分成多层，制作具有透明背景的图像或将主题分成图标和贴纸。\n\n使用 Nano Banana 3，用户可以导出 SVG 文件以编辑或重写各种样式的文本。图片中的阴影也可以根据对象形状或位置的变化动态塑造。",
-      "paragraphs": [
-        "谷歌周二发布了最新的图像生成模型 Nano Banana 3，该模型瞄准专业图像编辑市场，能够将图像分解为多个图层。该公司表示，该模型在区分对象方面比其前身更好，并且还可以添加透明背景并处理多轮编辑。",
-        "这家搜索、人工智能和云巨头表示，Nano Banana 3 特别擅长区分图像中的对象，这意味着您可以通过点击、绘制草图或提示来选取和编辑图片中的任何对象。该模型还允许用户更改对象的颜色和字体样式，而不影响图像的其他部分。",
-        "谷歌表示，该模型还能够将图像分成多层，制作具有透明背景的图像或将主题分成图标和贴纸。",
-        "使用 Nano Banana 3，用户可以导出 SVG 文件以编辑或重写各种样式的文本。图片中的阴影也可以根据对象形状或位置的变化动态塑造。"
-      ],
-      "originalContent": "Google on Tuesday released its latest image generation model, Nano Banana 3, which takes aim at the professional image editing market with the ability to break images down into layers. The company says the model is better than its predecessors at differentiating between objects, and can also add transparent backgrounds and handle edits over multiple turns.\n\nThe search, AI and cloud giant said Nano Banana 3 is especially good at differentiating between objects in an image, which means you can pick and edit any object in pictures by tapping, sketching, or prompting. The model also lets users change the color of objects and font styles without affecting other parts of an image.\n\nGoogle said the model is also able to separate an image into multiple layers, make images with transparent backgrounds or separate a subject into icons and stickers.\n\nUsing Nano Banana 3, users can export SVG files to edit or rewrite text in various styles. Shadows in a picture can also be dynamically shaped according to changes in an object’s shape or position.\n\nThe model is also supposed to have better knowledge of real-world objects, and is more able to adhere to style guidelines.\n\nAll images generated using Nano Banana 3 will have a Synth ID watermark.\n\nNano Banana 3 is available via the Gemini app, Google Search, Google Antigravity, and Gemini Notebook.\n\nThe company also said it is creating a redesigned editor within the Gemini app that will let users fully tap Nano Banana 3’s capabilities. Users can create multiple versions of an image at once to compare them, and can even create custom styles and reference them later by mentioning them.\n\nGoogle said the model is also available in other tools such as Adobe, Figma, Comfy, and Unreal Engine.\n\nThe company said users have so far generated more than 50 billion images using its Nano Banana models. The company released the first version of the Nano Banana in August 2025 and the second version earlier this year.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af544b57f79fb6c1ec6f322f0",
-        "original": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
-      },
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "discoveredAt": "2026-12-08T17:28:57.191Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "图像生成",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "TechCrunch精选研判：聚焦「谷歌的新图像模型 Nano Banana 3…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af544b57f79fb6c1ec6f322f0"
-      }
-    },
-    {
-      "id": "a58a2ccf6a522ecf860e1e446",
-      "title": "【前沿AI】Nothing 售价 199 美元的笔记耳机是该公司在人工智能生产力方面的首个赌注",
-      "originalTitle": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-      "summary": "由于内存和其他组件价格上涨，全球智能手机市场增速放缓。这迫使手机制造商提高价格并降低销售目标。在此背景下，硬件制造商 Nothing 推出了首款人工智能设备，使其产品阵容更加多元化：一款售价 199 美元的耳机，可以录制和转录会议。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "由于内存和其他组件价格上涨，全球智能手机市场增速放缓。这迫使手机制造商提高价格并降低销售目标。在此背景下，硬件制造商 Nothing 推出了首款人工智能设备，使其产品阵容更加多元化：一款售价 199 美元的耳机，可以录制和转录会议。\n\n市场上不乏笔记设备，Plaud 和 Pocket 是其中最著名的厂商。与竞争对手一样，Nothing 依赖于这样一个事实：AI 需要更多有关用户生活的背景信息，包括他们的面对面会议和通话，而其新耳塞将帮助捕捉这些信息。\n\n该公司首席执行官 Carl Pei 在一次简报中表示，Nothing 希望为产消者打造一款情境产品。他表示，该公司已经建立了供应链联系，并且能够灵活地开拓音频和智能手机之外的新硬件市场。\n\n“我认为我们的见解之一是：我们不要教育用户每天必须佩戴一种全新的东西，而且他们必须每天充电。我们的生活本来就相当复杂，所以我们为什么不利用人们已经使用的、已经放在包里的现有外形因素，我们知道以某种方式做得更好，”裴在谈到使用耳塞作为会议笔记的外形因素（而不是吊坠）时说道。",
-      "paragraphs": [
-        "由于内存和其他组件价格上涨，全球智能手机市场增速放缓。这迫使手机制造商提高价格并降低销售目标。在此背景下，硬件制造商 Nothing 推出了首款人工智能设备，使其产品阵容更加多元化：一款售价 199 美元的耳机，可以录制和转录会议。",
-        "市场上不乏笔记设备，Plaud 和 Pocket 是其中最著名的厂商。与竞争对手一样，Nothing 依赖于这样一个事实：AI 需要更多有关用户生活的背景信息，包括他们的面对面会议和通话，而其新耳塞将帮助捕捉这些信息。",
-        "该公司首席执行官 Carl Pei 在一次简报中表示，Nothing 希望为产消者打造一款情境产品。他表示，该公司已经建立了供应链联系，并且能够灵活地开拓音频和智能手机之外的新硬件市场。",
-        "“我认为我们的见解之一是：我们不要教育用户每天必须佩戴一种全新的东西，而且他们必须每天充电。我们的生活本来就相当复杂，所以我们为什么不利用人们已经使用的、已经放在包里的现有外形因素，我们知道以某种方式做得更好，”裴在谈到使用耳塞作为会议笔记的外形因素（而不是吊坠）时说道。"
-      ],
-      "originalContent": "The smartphone market has slowed down worldwide due to rising prices of memory and other components. This has forced handset makers to raise their prices and lower their sales targets. Against this backdrop, hardware maker Nothing is diversifying its lineup with the launch of its first AI device: a $199 pair of earbuds that can record and transcribe meetings.\n\nThere’s no shortage of note-taking devices on the market, with Plaud and Pocket among the most notable players. Like its competitors, Nothing relies on the fact that AI needs more context about users’ lives, including their in-person meetings and calls, which its new earbuds will help capture.\n\nThe company’s CEO Carl Pei said in a briefing that Nothing wanted to build a contextual product for prosumers. He said that the company already has established supply chain contacts, and it is nimble enough to explore new hardware markets apart from audio and smartphones.\n\n“I think one of the insights we had was: let’s not educate users on a brand new thing that they have to wear every day, and they have to charge every day. Our lives are pretty complicated as they are, so why don’t we tap into an existing form factor that people already use, already carry in their bags, and we know make that better somehow,” Pei said of the decision to use earbuds as the form factor for meeting note-taking as compared to a pendant or credit-card-sized gadget that could stick on the back of your phone.\n\nNothing has made interesting design choices with its gadgets to help them stand out, and the Ear (note) is no different. The aluminum case looks like a boxy, retro tape recorder with a Talk and a Record button on the side. Users can record in-person conversations through its Super Mics, which can pick up audio from up to 5 meters (16 feet) away. Plus, they can use the case as an external mic for clear audio on calls and when recording video.\n\nGiven that this is a work device, the company has had to develop software platforms beyond its own smartphones. The new Essential companion app for the earbuds works on iOS, Android, and Mac, with access to notes available on the web too. In addition to transcription, Essential can generate a summary of the meeting and identify action items. Users can choose one of the six templates for the summary style or create their own.\n\nThe Ear (note) has an indicator light on the case that can signal to users that audio is being recorded. Plus, if users are recording a call, an audio alert plays to inform other participants. The company still urges users to obtain consent from other people. However, there is nothing to prevent users from recording conversations within range of the device’s mic without consent. The company said that it will iterate on warnings based on user feedback.\n\nThe company claims that besides being a productivity device, these are competent wireless earbuds with great noise cancellation. The company has used 11 mm dynamic drivers to produce audio with support for the LDAC codec for high-quality streaming. Nothing said that the case can store 53 hours of recordings with its 512 MB inbuilt memory, and it could record 28 hours of audio on a single charge.\n\nNothing is also releasing a Model Context Protocol (MCP) integration for Essential so people can use the context from their meetings in the AI assistants. It is also open to collaborating with other tools. On Monday, it announced a partnership with meeting notetaker Granola that will allow The Ear (note) to record in-person meetings and feed the transcripts into Granola.\n\nWhile a lot of meeting notetaking companies started as a tool catering to individual users, they have increasingly focused on enterprise customers. Nothing isn’t moving that direction yet, but it isn’t averse to the idea.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a58a2ccf6a522ecf860e1e446",
-        "original": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"
-      },
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "discoveredAt": "2026-12-08T16:28:55.856Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "TechCrunch精选研判：聚焦「Nothing 售价 199 美元的笔记耳机…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a58a2ccf6a522ecf860e1e446"
-      }
-    },
-    {
-      "id": "a17d24e5776a3152443b936d5",
-      "title": "【前沿AI】Nori 推出人工智能代理来帮助家庭管理日常生活",
-      "originalTitle": "Nori launches an AI agent to help families manage their everyday lives",
-      "summary": "个人人工智能代理风靡一时，但很少有初创公司设计代理来帮助解决更大的消费者用例之一：管理家庭的日常生活。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "个人人工智能代理风靡一时，但很少有初创公司设计代理来帮助解决更大的消费者用例之一：管理家庭的日常生活。\n\n周二，总部位于旧金山的 Nori 推出了自己的方案，探讨代理商如何帮助家庭完成购物、膳食计划和其他日常事务等日常任务。\n\n该公司的代理被称为 SuperNori，旨在住在家里的共享 Nori Family Hub 中。该公司已经在销售一款 15.6 英寸智能屏设备，该设备可以显示共享的家庭日历、任务、膳食计划、购物清单、家庭照片、笔记、提醒等，类似于其竞争对手 Skylight。\n\nLong 说，通过 Nori Family Hub，用户可以与设备对话来完成一些事情，例如组织家务和清单，或制定膳食计划。现在，该公司正在更进一步。",
-      "paragraphs": [
-        "个人人工智能代理风靡一时，但很少有初创公司设计代理来帮助解决更大的消费者用例之一：管理家庭的日常生活。",
-        "周二，总部位于旧金山的 Nori 推出了自己的方案，探讨代理商如何帮助家庭完成购物、膳食计划和其他日常事务等日常任务。",
-        "该公司的代理被称为 SuperNori，旨在住在家里的共享 Nori Family Hub 中。该公司已经在销售一款 15.6 英寸智能屏设备，该设备可以显示共享的家庭日历、任务、膳食计划、购物清单、家庭照片、笔记、提醒等，类似于其竞争对手 Skylight。",
-        "Long 说，通过 Nori Family Hub，用户可以与设备对话来完成一些事情，例如组织家务和清单，或制定膳食计划。现在，该公司正在更进一步。"
-      ],
-      "originalContent": "Personal AI agents are all the rage, but few startups are designing agents to help with one of the bigger consumer use cases: managing the day-to-day lives of families.\n\nOn Tuesday, San Francisco-based Nori launched its own take on how an agent can help families do everyday tasks like shopping, meal planning and other routines.\n\nThe company’s agent, dubbed SuperNori, is designed to live in a shared Nori Family Hub in the home. The company already sells a 15.6-inch smart screen device that shows a shared family calendar, tasks, meal plans, shopping lists, family photos, notes, reminders, and more, similar to its competitor Skylight.\n\nWith the Nori Family Hub, Long says, users could talk to the device to do things like organize chores and lists, or make meal plans. Now the company is taking things a step further.\n\n“Right now, it’s helping users to organize things, and the next step is to help the users get them done,” he says. That means you could ask Nori to sort out dinners for the next week, and the agent could prepare a meal plan based on how many people are in the home, what their preferences are, and whether they have any allergies. It can then send your shopping list to a connected grocery app, like Instacart.\n\nSuperNori also has its own cloud browser, its own email address, and it can make purchases with approval and place phone calls — like calling the restaurant to book a table. The Nori Family Library can keep track of documents like school forms, medical records, bills, travel plans, and more in one place, and can pull in key information from connected email accounts. Plus, the agent can turn any photos or documents into calendar events and tasks.\n\nLike other smart screen devices from Apple, Amazon and Google, SuperNori will also be able to control smart home functions like lights and thermostats.\n\nUnder the hood, SuperNori uses a mix of AI models, including OpenAI’s GPT and Google’s Gemini.\n\nAccessing Nori doesn’t require the home hub, Long noted, as the AI agent can be used from the mobile app for iOS or Android, or via the web.\n\nWhile, to some extent, Nori competes with existing personal AI agents like Muse and Instinct, Long stressed that families have different needs that can’t be met by personal agents alone.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a17d24e5776a3152443b936d5",
-        "original": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
-      },
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "discoveredAt": "2026-12-08T16:28:56.987Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "Agent",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "TechCrunch精选研判：聚焦「Nori 推出人工智能代理来帮助家庭管理日常…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a17d24e5776a3152443b936d5"
-      }
-    },
-    {
-      "id": "aac06efe6911784952a7d9e40",
-      "title": "【前沿AI】Nothing 售价 199 美元的笔记耳机是该公司在人工智能生产力方面的首个赌注",
-      "originalTitle": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "summary": "由于内存和其他组件价格上涨，全球智能手机市场增速放缓。这迫使手机制造商提高价格并降低销售目标。在此背景下，硬件制造商 Nothing 推出了首款人工智能设备，使其产品阵容更加多元化：一款售价 199 美元的耳机，可以录制和转录会议。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "由于内存和其他组件价格上涨，全球智能手机市场增速放缓。这迫使手机制造商提高价格并降低销售目标。在此背景下，硬件制造商 Nothing 推出了首款人工智能设备，使其产品阵容更加多元化：一款售价 199 美元的耳机，可以录制和转录会议。\n\n市场上不乏笔记设备，Plaud 和 Pocket 是其中最著名的厂商。与竞争对手一样，Nothing 依赖于这样一个事实：AI 需要更多有关用户生活的背景信息，包括他们的面对面会议和通话，而其新耳塞将帮助捕捉这些信息。\n\n该公司首席执行官 Carl Pei 在一次简报中表示，Nothing 希望为产消者打造一款情境产品。他表示，该公司已经建立了供应链联系，并且能够灵活地开拓音频和智能手机之外的新硬件市场。\n\n“我认为我们的见解之一是：我们不要教育用户每天必须佩戴一种全新的东西，而且他们必须每天充电。我们的生活本来就相当复杂，所以我们为什么不利用人们已经使用的、已经放在包里的现有外形因素，我们知道以某种方式做得更好，”裴在谈到使用耳塞作为会议笔记的外形因素（而不是吊坠）时说道。",
-      "paragraphs": [
-        "由于内存和其他组件价格上涨，全球智能手机市场增速放缓。这迫使手机制造商提高价格并降低销售目标。在此背景下，硬件制造商 Nothing 推出了首款人工智能设备，使其产品阵容更加多元化：一款售价 199 美元的耳机，可以录制和转录会议。",
-        "市场上不乏笔记设备，Plaud 和 Pocket 是其中最著名的厂商。与竞争对手一样，Nothing 依赖于这样一个事实：AI 需要更多有关用户生活的背景信息，包括他们的面对面会议和通话，而其新耳塞将帮助捕捉这些信息。",
-        "该公司首席执行官 Carl Pei 在一次简报中表示，Nothing 希望为产消者打造一款情境产品。他表示，该公司已经建立了供应链联系，并且能够灵活地开拓音频和智能手机之外的新硬件市场。",
-        "“我认为我们的见解之一是：我们不要教育用户每天必须佩戴一种全新的东西，而且他们必须每天充电。我们的生活本来就相当复杂，所以我们为什么不利用人们已经使用的、已经放在包里的现有外形因素，我们知道以某种方式做得更好，”裴在谈到使用耳塞作为会议笔记的外形因素（而不是吊坠）时说道。"
-      ],
-      "originalContent": "The smartphone market has slowed down worldwide due to rising prices of memory and other components. This has forced handset makers to raise their prices and lower their sales targets. Against this backdrop, hardware maker Nothing is diversifying its lineup with the launch of its first AI device: a $199 pair of earbuds that can record and transcribe meetings.\n\nThere’s no shortage of note-taking devices on the market, with Plaud and Pocket among the most notable players. Like its competitors, Nothing relies on the fact that AI needs more context about users’ lives, including their in-person meetings and calls, which its new earbuds will help capture.\n\nThe company’s CEO Carl Pei said in a briefing that Nothing wanted to build a contextual product for prosumers. He said that the company already has established supply chain contacts, and it is nimble enough to explore new hardware markets apart from audio and smartphones.\n\n“I think one of the insights we had was: let’s not educate users on a brand new thing that they have to wear every day, and they have to charge every day. Our lives are pretty complicated as they are, so why don’t we tap into an existing form factor that people already use, already carry in their bags, and we know make that better somehow,” Pei said of the decision to use earbuds as the form factor for meeting note-taking as compared to a pendant or credit-card-sized gadget that could stick on the back of your phone.\n\nNothing has made interesting design choices with its gadgets to help them stand out, and the Ear (note) is no different. The aluminum case looks like a boxy, retro tape recorder with a Talk and a Record button on the side. Users can record in-person conversations through its Super Mics, which can pick up audio from up to 5 meters (16 feet) away. Plus, they can use the case as an external mic for clear audio on calls and when recording video.\n\nGiven that this is a work device, the company has had to develop software platforms beyond its own smartphones. The new Essential companion app for the earbuds works on iOS, Android, and Mac, with access to notes available on the web too. In addition to transcription, Essential can generate a summary of the meeting and identify action items. Users can choose one of the six templates for the summary style or create their own.\n\nThe Ear (note) has an indicator light on the case that can signal to users that audio is being recorded. Plus, if users are recording a call, an audio alert plays to inform other participants. The company still urges users to obtain consent from other people. However, there is nothing to prevent users from recording conversations within range of the device’s mic without consent. The company said that it will iterate on warnings based on user feedback.\n\nThe company claims that besides being a productivity device, these are competent wireless earbuds with great noise cancellation. The company has used 11 mm dynamic drivers to produce audio with support for the LDAC codec for high-quality streaming. Nothing said that the case can store 53 hours of recordings with its 512 MB inbuilt memory, and it could record 28 hours of audio on a single charge.\n\nNothing is also releasing a Model Context Protocol (MCP) integration for Essential so people can use the context from their meetings in the AI assistants. It is also open to collaborating with other tools. On Monday, it announced a partnership with meeting notetaker Granola that will allow The Ear (note) to record in-person meetings and feed the transcripts into Granola.\n\nWhile a lot of meeting notetaking companies started as a tool catering to individual users, they have increasingly focused on enterprise customers. Nothing isn’t moving that direction yet, but it isn’t averse to the idea.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aac06efe6911784952a7d9e40",
-        "original": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
-      },
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "discoveredAt": "2026-12-08T20:58:55.540Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "TechCrunch精选研判：聚焦「Nothing 售价 199 美元的笔记耳机…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aac06efe6911784952a7d9e40"
-      }
-    },
-    {
-      "id": "ade10b978f7190df34d75f303",
-      "title": "【MIT科技评论】未来的能源系统",
-      "originalTitle": "Energy Systems for the Future",
-      "summary": "对研究员尼克·卡马拉塔 (Nick Cammarata) 的独家采访，他的 26,000 字病毒博客文章让人工智能安全人士欢呼不已。（来源：MIT科技评论·底层科技突破）",
-      "content": "对研究员尼克·卡马拉塔 (Nick Cammarata) 的独家采访，他的 26,000 字病毒博客文章让人工智能安全人士欢呼不已。\n\n随着个人人工智能助理的兴起，互联网不再只是人类的专利。\n\n这些药物会影响头发、指甲和视力吗？\n\n初创公司 Tau Robotics 正在派遣人形机器人来清洁旧金山的房屋。他们仍然需要大量的人类指导，但他们正在学习。",
-      "paragraphs": [
-        "对研究员尼克·卡马拉塔 (Nick Cammarata) 的独家采访，他的 26,000 字病毒博客文章让人工智能安全人士欢呼不已。",
-        "随着个人人工智能助理的兴起，互联网不再只是人类的专利。",
-        "这些药物会影响头发、指甲和视力吗？",
-        "初创公司 Tau Robotics 正在派遣人形机器人来清洁旧金山的房屋。他们仍然需要大量的人类指导，但他们正在学习。"
-      ],
-      "originalContent": "An exclusive interview with Nick Cammarata, the researcher whose 26,000-word viral blog post has AI safety folks celebrating.\n\nWith the rise of personal AI assistants, the internet isn't just for humans anymore.\n\nCould the drugs affect hair, nails, and vision?\n\nThe startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.\n\nDiscover special offers, top stories, upcoming events, and more.",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ade10b978f7190df34d75f303",
-        "original": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/"
-      },
-      "publishedAt": "2026-12-08T15:54:39.000Z",
-      "discoveredAt": "2026-12-08T16:28:55.546Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "安全/对齐",
-        "模型发布"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "MIT科技评论精选研判：聚焦「未来的能源系统」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ade10b978f7190df34d75f303"
-      }
-    },
-    {
-      "id": "a6f10457a7f4da1bc191afe28",
-      "title": "【前沿AI】英伟达不断从记者那里发现芯片被盗用的情况",
-      "originalTitle": "Nvidia keeps finding out about chip diversion from journalists",
-      "summary": "英伟达故事的奇怪之处之一是它在很大程度上受到媒体的推动。从理论上讲，美国政府负责执行出口管制——因此，如果有芯片被非法转移，你会期望商务部负责将其消灭。但事实上，许多高管似乎是从《纽约时报》2025 年 10 月的一篇文章中了解到 Megaspeed 的问题的，而彭博社的记者则了解到了 Megaspeed 的问题。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "英伟达故事的奇怪之处之一是它在很大程度上受到媒体的推动。从理论上讲，美国政府负责执行出口管制——因此，如果有芯片被非法转移，你会期望商务部负责将其消灭。但事实上，许多高管似乎是从《纽约时报》2025 年 10 月的一篇文章中了解到 Megaspeed 的问题的，而彭博社的记者则了解到了 Megaspeed 的问题。\n\n事实证明，根据最近发布的上周证词记录，立法者向英伟达自己的总法律顾问蒂姆·泰特（Tim Teter）施压，要求解释为什么这么多相关信息来自报纸。 （它位于第 127 页，适合那些继续阅读的人。）事实证明，泰特对此相当乐观，尽管他承诺 Nvidia 很快就会迎头赶上。\n\nMoolenaar：你是否觉得奇怪的是，无论是《华尔街日报》还是《纽约时报》，他们的资源有限，记者在这方面的经验也不像你的团队那样丰富，但他们似乎正在揭露与你的客户、所有权、几乎你所销售的整个行业相关的信息，并且能够获取这些信息并进行报道，而这些信息对你和他们来说似乎都是新的。",
-      "paragraphs": [
-        "英伟达故事的奇怪之处之一是它在很大程度上受到媒体的推动。从理论上讲，美国政府负责执行出口管制——因此，如果有芯片被非法转移，你会期望商务部负责将其消灭。但事实上，许多高管似乎是从《纽约时报》2025 年 10 月的一篇文章中了解到 Megaspeed 的问题的，而彭博社的记者则了解到了 Megaspeed 的问题。",
-        "事实证明，根据最近发布的上周证词记录，立法者向英伟达自己的总法律顾问蒂姆·泰特（Tim Teter）施压，要求解释为什么这么多相关信息来自报纸。 （它位于第 127 页，适合那些继续阅读的人。）事实证明，泰特对此相当乐观，尽管他承诺 Nvidia 很快就会迎头赶上。",
-        "Moolenaar：你是否觉得奇怪的是，无论是《华尔街日报》还是《纽约时报》，他们的资源有限，记者在这方面的经验也不像你的团队那样丰富，但他们似乎正在揭露与你的客户、所有权、几乎你所销售的整个行业相关的信息，并且能够获取这些信息并进行报道，而这些信息对你和他们来说似乎都是新的。"
-      ],
-      "originalContent": "One of the odd quirks of the Nvidia story is how much it’s been driven by the press. In theory, the U.S. government is in charge of enforcing export controls — so if there are chips being illegally diverted, you’d expect the Commerce Department to be the one smoking it out. But in fact, many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece in October 2025, and it was journalists at Bloomberg who found diverted Blackwell processors linked to Megaspeed in a data center on the Yangtze River Delta.\n\nAs it turns out, lawmakers pressed Nvidia’s own general counsel, Tim Teter, on why so much of the relevant information came from newspapers, per the recently released transcript of last week’s testimony. (It’s on page 127, for those reading along.) As it turned out, Teter was fairly sanguine about it, even as he pledged that Nvidia would soon catch up.\n\nMoolenaar: Do you find it strange that, whether it’s The Wall Street Journal [or] The New York Times, with limited resources and reporters who don’t have nearly the experience in this area as your team does, that they seem to be uncovering information related to your customers, the ownership, almost the entire industry that you sell into, and are able to get that information and report it, and this information appears to be new to you and to the CEO?Teter: I’m not surprised that investigative reporting is able to identify some pretty deep connections between — when I say “deep,” I mean not as easily seen on the surface — connections between different entities or people. There’s — I’m not questioning why, but there’s a lot of attention and a lot of spotlight on Nvidia and our business and on AI — or SI, as you will — and it gets tremendous headlines. And so there’s a huge incentive, and I think there are a lot of reporters who are digging really hard and a lot of sources and a lot of anonymous sources, and it’s all bubbling up. And that’s not a bad thing. That’s a good thing. Because it allows us to get more information, and it allows us to learn and improve and enhance. And the GINS team that I was mentioning earlier, the Global Intelligence National Security, I think will be much better than the investigative reporters because they’re professionals with backgrounds in the IC.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6f10457a7f4da1bc191afe28",
-        "original": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
-      },
-      "publishedAt": "2026-12-08T15:47:40.000Z",
-      "discoveredAt": "2026-12-08T15:58:59.735Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "大佬观点",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「英伟达不断从记者那里发现芯片被盗用的情况」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6f10457a7f4da1bc191afe28"
-      }
-    },
-    {
-      "id": "a71e912fe66bc3da4089a486d",
-      "title": "【量子位AI】全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "自AI后端网络市场兴起，短短三年，AI加速服务器之间的通信，就催生了比传统数据中心前端网络还大的交换机市场。\n\n据市场研究机构Dell’Oro Group今年9月统计，今年二季度，负责AI加速服务器互联的后端网络交换机销售额，已首次超过支撑日常互联网业务的传统前端网络销售额。\n\n该机构11月报告进一步显示，三季度AI后端网络中，1.6Tb/s以太网交换机端口，在首个规模出货季度便突破100万——当前最顶尖的超高速以太网，几乎没有经历漫长爬坡期，刚一量产便被市场迅速消化。\n\n不过，带宽升级只是表象，更深层的原因在于，大模型计算方式的演进重塑了网络诉求。标普全球（S&P Global）10月报告就指出，AI网络的竞争已超越带宽本身，延伸至开放性与效率。\n\n在实际建设中，以往企业建数据中心，采购主要看端口、速率和价格；如今建AI集群，还要看投产速度、实际能效与长期稳定性。企业客户开始寻求能将交换机、网卡、网络软件与交付服务整合成稳定高效集群的整体方案。\n\n正因如此，今年8月，思科（Cisco）升级了与英伟达合作的AI工厂方案，将自家Silicon One的前端交换机与英伟达Spectrum-X的后端交换机，统一纳入Nexus One管理体系。\n\n事实上，围绕英伟达技术平台，诸多厂商都在探索各有侧重的方案，而其中有一家厂商走得格外靠前——它正用开放架构，撬动一个原本较为封闭的格局。\n\n这家公司，是来自杭州的AI基础设施服务商超会联（SUPRANETT）。尽管公司2025年才成立，但其团队服务过的集群规模已超过20万卡。\n\n今天，GITEX Global 2026在迪拜世博城迪拜展览中心开展，这张中国面孔也迎来了自己的海外科技展首秀。\n\n围绕英伟达技术生态，超会联以“以网联算·开放协同”为主题，展示了400G、800G高速交换机、基于开源SONiC的自研网络操作系统、智能运管平台及智算网络全流程方案，服务覆盖集群规划、实施、性能验证乃至投产后的持续优化。",
-      "paragraphs": [
-        "自AI后端网络市场兴起，短短三年，AI加速服务器之间的通信，就催生了比传统数据中心前端网络还大的交换机市场。",
-        "据市场研究机构Dell’Oro Group今年9月统计，今年二季度，负责AI加速服务器互联的后端网络交换机销售额，已首次超过支撑日常互联网业务的传统前端网络销售额。",
-        "该机构11月报告进一步显示，三季度AI后端网络中，1.6Tb/s以太网交换机端口，在首个规模出货季度便突破100万——当前最顶尖的超高速以太网，几乎没有经历漫长爬坡期，刚一量产便被市场迅速消化。",
-        "不过，带宽升级只是表象，更深层的原因在于，大模型计算方式的演进重塑了网络诉求。标普全球（S&P Global）10月报告就指出，AI网络的竞争已超越带宽本身，延伸至开放性与效率。",
-        "在实际建设中，以往企业建数据中心，采购主要看端口、速率和价格；如今建AI集群，还要看投产速度、实际能效与长期稳定性。企业客户开始寻求能将交换机、网卡、网络软件与交付服务整合成稳定高效集群的整体方案。",
-        "正因如此，今年8月，思科（Cisco）升级了与英伟达合作的AI工厂方案，将自家Silicon One的前端交换机与英伟达Spectrum-X的后端交换机，统一纳入Nexus One管理体系。",
-        "事实上，围绕英伟达技术平台，诸多厂商都在探索各有侧重的方案，而其中有一家厂商走得格外靠前——它正用开放架构，撬动一个原本较为封闭的格局。",
-        "这家公司，是来自杭州的AI基础设施服务商超会联（SUPRANETT）。尽管公司2025年才成立，但其团队服务过的集群规模已超过20万卡。",
-        "今天，GITEX Global 2026在迪拜世博城迪拜展览中心开展，这张中国面孔也迎来了自己的海外科技展首秀。",
-        "围绕英伟达技术生态，超会联以“以网联算·开放协同”为主题，展示了400G、800G高速交换机、基于开源SONiC的自研网络操作系统、智能运管平台及智算网络全流程方案，服务覆盖集群规划、实施、性能验证乃至投产后的持续优化。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a71e912fe66bc3da4089a486d",
-        "original": "https://www.qbitai.com/2026/12/516051.html"
-      },
-      "publishedAt": "2026-12-08T15:42:49.000Z",
-      "discoveredAt": "2026-12-08T17:28:57.035Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "教程/实践",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「全球智算网络跑出杭州黑马！95后团队手握超2…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a71e912fe66bc3da4089a486d"
-      }
-    },
-    {
-      "id": "ae6797bcdb0b675825cec6b30",
-      "title": "【前沿AI】Roblox 将其人工智能游戏创作工具 Build 引入美国",
-      "originalTitle": "Roblox brings its AI game creation tool Build to the US",
-      "summary": "Roblox 周二宣布，将在美国推出由 AI 驱动的工具 Build，用于在移动设备上设计游戏。该功能允许任何人将文本提示变成基本游戏，而无需任何编程经验。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "Roblox 周二宣布，将在美国推出由 AI 驱动的工具 Build，用于在移动设备上设计游戏。该功能允许任何人将文本提示变成基本游戏，而无需任何编程经验。\n\n例如，用户可以输入提示：“在茂密的森林中制作一个舒适的冒险游戏”，“构建”将生成一个游戏，然后他们可以调整并与其他人分享。\n\n该功能已在加拿大、新西兰、新加坡、塞尔维亚和泰国推出。 Roblox 表示，目前已有超过 130 万玩家使用 Build 制作了超过 30 万款游戏。该公司计划明年在全球范围内发布该功能。\n\nRoblox 表示，Build 在美国的推出是迈向未来的一步，在未来，创造游戏就像玩游戏一样自然。该公司还表示希望改变玩家使用 Build 创建游戏的方式。目标是让玩家能够指向一个物体并说“把它变大”，绘制一个粗略的布局，添加一个参考图像，或者只是在他们创建的世界中行走时与代理交谈。代理应该能够理解什么",
-      "paragraphs": [
-        "Roblox 周二宣布，将在美国推出由 AI 驱动的工具 Build，用于在移动设备上设计游戏。该功能允许任何人将文本提示变成基本游戏，而无需任何编程经验。",
-        "例如，用户可以输入提示：“在茂密的森林中制作一个舒适的冒险游戏”，“构建”将生成一个游戏，然后他们可以调整并与其他人分享。",
-        "该功能已在加拿大、新西兰、新加坡、塞尔维亚和泰国推出。 Roblox 表示，目前已有超过 130 万玩家使用 Build 制作了超过 30 万款游戏。该公司计划明年在全球范围内发布该功能。",
-        "Roblox 表示，Build 在美国的推出是迈向未来的一步，在未来，创造游戏就像玩游戏一样自然。该公司还表示希望改变玩家使用 Build 创建游戏的方式。目标是让玩家能够指向一个物体并说“把它变大”，绘制一个粗略的布局，添加一个参考图像，或者只是在他们创建的世界中行走时与代理交谈。代理应该能够理解什么"
-      ],
-      "originalContent": "Roblox announced on Tuesday that it’s launching Build, its AI-powered tool for designing games on mobile devices, in the U.S. The feature allows anyone to turn text prompts into basic games, without any programming experience required.\n\nFor example, a user could enter the prompt: “Make a cozy adventure game set in a dense forest,” and Build would generate a game that they can then tweak and share with others.\n\nThe feature was already available in Canada, New Zealand, Singapore, Serbia, and Thailand. Roblox says more than 1.3 million players have now used Build to create over 300,000 games. The company plans to release the feature globally next year.\n\nRoblox says the U.S. rollout of Build is a step toward a future where creating a game feels as natural as playing one. The company also said it wants to change how players create games using Build. The goal is for players to be able to point at an object and say “make this bigger,” sketch a rough layout, add a reference image, or just talk to the agent while walking around the world they’ve created. The agent should be able to understand what they’re looking at and what the creator means, not only what they type, Roblox says.\n\n“We believe creation should live in the 3D world, not in a prompt box,” Roblox said in a blog post. “Interacting with Build should feel like a natural part of exploring and playtesting the world a player is creating. That means adding richer, more multimodal ways to create. Finally, we want the agent to be a better creative partner over time: One that remembers what a player is going for, suggests ideas when they’re stuck, and helps them go from a first idea to a game their friends want to play.”\n\nWith Build, Roblox aims to get more people making games on its platform. As a result, existing game developers could face increased competition from a new wave of creators who can use AI to build games in a fraction of the time it traditionally takes. However, making game development easier could also lead to a more crowded platform that’s flooded with low-quality games.\n\nIt’s worth noting that Build is one of several AI-powered game-making tools to hit the market recently. For instance, Google launched Pillowfort last week, a web-based canvas tool that offers several ways to create games using the Gemini 4 model family.\n\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.\n\nAisha is a consumer news reporter at TechCrunch. Prior to joining the publication in 2021, she was a telecom reporter at MobileSyrup. Aisha holds an honours bachelor’s degree from University of Toronto and a master’s degree in journalism from Western University.\n\nYou can contact or verify outreach from Aisha by emailing [email protected] or via encrypted message at aisha_malik.01 on Signal.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6797bcdb0b675825cec6b30",
-        "original": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
-      },
-      "publishedAt": "2026-12-08T15:41:08.000Z",
-      "discoveredAt": "2026-12-08T15:59:02.583Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "编码",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "TechCrunch精选研判：聚焦「Roblox 将其人工智能游戏创作工具 Bu…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6797bcdb0b675825cec6b30"
-      }
-    },
-    {
-      "id": "a81ed42d2db33d321707fd4fb",
-      "title": "【硅谷AI一手】Anthropic 首次支付 1.1B 英镑创纪录的和解金额",
-      "originalTitle": "Anthropic makes first payment in record £1.1B settlement",
-      "summary": "请刷新页面或导航至网站其他页面以自动登录请刷新浏览器以登录（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "请刷新页面或导航至网站其他页面以自动登录请刷新浏览器以登录\n\n想要为您最喜欢的文章和故事添加书签以供以后阅读或参考吗？今天开始您的独立会员资格。\n\n请刷新页面或导航至网站其他页面以自动登录请刷新浏览器以登录",
-      "paragraphs": [
-        "请刷新页面或导航至网站其他页面以自动登录请刷新浏览器以登录",
-        "想要为您最喜欢的文章和故事添加书签以供以后阅读或参考吗？今天开始您的独立会员资格。",
-        "请刷新页面或导航至网站其他页面以自动登录请刷新浏览器以登录"
-      ],
-      "originalContent": "Please refresh the page or navigate to another page on the site to be automatically logged inPlease refresh your browser to be logged in\n\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\n\nPlease refresh the page or navigate to another page on the site to be automatically logged inPlease refresh your browser to be logged in",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a81ed42d2db33d321707fd4fb",
-        "original": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
-      },
-      "publishedAt": "2026-12-08T15:34:23.000Z",
-      "discoveredAt": "2026-12-08T17:28:57.256Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "前沿模型演进：评估「Anthropic 首次支付 1.1B 英镑…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a81ed42d2db33d321707fd4fb"
-      }
-    },
-    {
-      "id": "a93be5a3bee80d1c93b227967",
-      "title": "【量子位AI】打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "开发者WquGuru就有这样的体会。如今，他在和AI协作写代码时，大概一半的输入都通过语音完成，日常文字交流中，这个比例更是占到了八成。\n\n最近，他作为一名用户，甚至亲自参与了一款AI语音输入法的产品设计，还拿到了5万元奖金。\n\n事情源于网易有道前段时间发起的一项用户荣誉联创计划。他们拿出10万元全网悬赏，让用户当“总裁”，为自家的AI语音输入法叭哥说提改进建议、设计新功能。\n\n这款今年9月刚发布的输入法，内置了有道自家的语音识别和语言模型，支持移动端和PC端，数据不上云，并且终身免费使用。\n\n据说叭哥说最后收到了上千条产品建议，而WquGuru结合自己的日常使用体验，设计了功能原型，并提交了一份长达8页的产品分析报告。\n\n在AI原生产品普遍还在摸索形态的阶段，相比先定义好功能再单向推送更新的传统路径，这种面向千人千面的习惯、直接把一线用户拉进产品定义的方式着实新鲜。\n\n效果可想而知，像输入法这样与个人习惯高度相关的工具，自然是越贴近真实用户，越有机会用更短的链路让AI适应人。\n\n海外，Typeless、Wispr Flow等AI语音输入工具相继走红，后者今年8月的融资估值更是达到20亿美元，九个月接近翻了三倍；国内，腾讯、字节、阿里、网易等互联网大厂，也不约而同地将目光投向了这个高频入口。\n\n原因同样来自AI的发展。以前是人操作软件，现在是自然语言驱动Agent。任务越复杂，要交代的背景和限制就越多。\n\n而大模型的语义理解能力，恰好让语音工具能够接住人类碎片化、带停顿甚至中途改口的自然表达，将其整理成可用的内容。",
-      "paragraphs": [
-        "开发者WquGuru就有这样的体会。如今，他在和AI协作写代码时，大概一半的输入都通过语音完成，日常文字交流中，这个比例更是占到了八成。",
-        "最近，他作为一名用户，甚至亲自参与了一款AI语音输入法的产品设计，还拿到了5万元奖金。",
-        "事情源于网易有道前段时间发起的一项用户荣誉联创计划。他们拿出10万元全网悬赏，让用户当“总裁”，为自家的AI语音输入法叭哥说提改进建议、设计新功能。",
-        "这款今年9月刚发布的输入法，内置了有道自家的语音识别和语言模型，支持移动端和PC端，数据不上云，并且终身免费使用。",
-        "据说叭哥说最后收到了上千条产品建议，而WquGuru结合自己的日常使用体验，设计了功能原型，并提交了一份长达8页的产品分析报告。",
-        "在AI原生产品普遍还在摸索形态的阶段，相比先定义好功能再单向推送更新的传统路径，这种面向千人千面的习惯、直接把一线用户拉进产品定义的方式着实新鲜。",
-        "效果可想而知，像输入法这样与个人习惯高度相关的工具，自然是越贴近真实用户，越有机会用更短的链路让AI适应人。",
-        "海外，Typeless、Wispr Flow等AI语音输入工具相继走红，后者今年8月的融资估值更是达到20亿美元，九个月接近翻了三倍；国内，腾讯、字节、阿里、网易等互联网大厂，也不约而同地将目光投向了这个高频入口。",
-        "原因同样来自AI的发展。以前是人操作软件，现在是自然语言驱动Agent。任务越复杂，要交代的背景和限制就越多。",
-        "而大模型的语义理解能力，恰好让语音工具能够接住人类碎片化、带停顿甚至中途改口的自然表达，将其整理成可用的内容。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a93be5a3bee80d1c93b227967",
-        "original": "https://www.qbitai.com/2026/12/516032.html"
-      },
-      "publishedAt": "2026-12-08T15:31:18.000Z",
-      "discoveredAt": "2026-12-08T16:28:56.466Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「打工人免费嘴替！我用网易AI输入神器把打字外…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a93be5a3bee80d1c93b227967"
-      }
-    },
-    {
-      "id": "aa01945aead4075b9c00b3c84",
-      "title": "【前沿AI】《纽约时报》起诉 SpaceXAI 涉嫌就其受版权保护的作品对 Grok 进行培训",
-      "originalTitle": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "summary": "周一晚上，《纽约时报》对埃隆·马斯克 (Elon Musk) 的 SpaceXAI 提起诉讼，指控这家聊天机器人制造商使用该报的受版权保护的作品来训练其人工智能。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "周一晚上，《纽约时报》对埃隆·马斯克 (Elon Musk) 的 SpaceXAI 提起诉讼，指控这家聊天机器人制造商使用该报的受版权保护的作品来训练其人工智能。\n\n诉讼中写道：“生成式人工智能技术和独立新闻业的存在并不相互排斥。” “相反，人工智能聊天机器人提供 [SpaceXAI] 推广 Grok 以及用户需求的类新闻服务的能力取决于复制人类创造的原创新闻。”\n\n《纽约时报》已经对 OpenAI、微软和 Perplexity 提起了类似的诉讼。\n\n为了训练大型语言模型（LLM）（聊天机器人通常依赖的人工智能），该模型必须摄取大量数据。主要人工智能实验室使用的数据集基本上包括互联网上发布的所有内容，包括受版权保护的作品。 Anthropic 因使用从影子图书馆非法盗版的书籍来训练其人工智能而被起诉，但法官裁定 Anthropic 的训练属于合理使用。尽管如此，法官还是下令",
-      "paragraphs": [
-        "周一晚上，《纽约时报》对埃隆·马斯克 (Elon Musk) 的 SpaceXAI 提起诉讼，指控这家聊天机器人制造商使用该报的受版权保护的作品来训练其人工智能。",
-        "诉讼中写道：“生成式人工智能技术和独立新闻业的存在并不相互排斥。” “相反，人工智能聊天机器人提供 [SpaceXAI] 推广 Grok 以及用户需求的类新闻服务的能力取决于复制人类创造的原创新闻。”",
-        "《纽约时报》已经对 OpenAI、微软和 Perplexity 提起了类似的诉讼。",
-        "为了训练大型语言模型（LLM）（聊天机器人通常依赖的人工智能），该模型必须摄取大量数据。主要人工智能实验室使用的数据集基本上包括互联网上发布的所有内容，包括受版权保护的作品。 Anthropic 因使用从影子图书馆非法盗版的书籍来训练其人工智能而被起诉，但法官裁定 Anthropic 的训练属于合理使用。尽管如此，法官还是下令"
-      ],
-      "originalContent": "The New York Times filed a lawsuit against Elon Musk’s SpaceXAI on Monday evening, alleging that the Grok chatbot maker trained its AI on copyrighted works from the newspaper.\n\n“The existence of generative AI technology and independent journalism are not mutually exclusive,” the lawsuit reads. “To the contrary, the ability of AI chatbots to deliver the kinds of news-like services for which [SpaceXAI] promotes Grok and that users demand depends on copying original journalism created by humans.”\n\nThe New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.\n\nIn order to train a large language model, or LLM — the kind of AI that chatbots usually rely on — the model has to ingest extreme amounts of data. Major AI labs have used datasets that include basically everything posted on the internet, including copyrighted works. Anthropic got sued for training its AI on books that were illegally pirated from shadow libraries, but the judge ruled that Anthropic’s training was fair use. Still, the judge ordered the company had to pay $1.5 billion in a copyright settlement, but that was only because of its piracy.\n\n“If AI companies can simply copy this work for free, depriving the original publishers of much-needed revenues, news organizations will be incapable of making the enormous investment required to create and publish new, expressive, original news articles and LLMs correspondingly will not have the new, expressive, original works that they need to ground their responses,” the lawsuit says. “Ultimately, everyone will suffer.”\n\nSpaceXAI has not yet addressed the lawsuit.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa01945aead4075b9c00b3c84",
-        "original": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
-      },
-      "publishedAt": "2026-12-08T15:01:22.000Z",
-      "discoveredAt": "2026-12-08T15:28:58.424Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "具身智能",
-        "数据/训练",
-        "大佬观点",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「《纽约时报》起诉 SpaceXAI 涉嫌就其…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa01945aead4075b9c00b3c84"
       }
     }
   ]
