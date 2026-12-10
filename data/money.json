@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T02:43:39.387Z",
+  "generatedAt": "2026-12-10T17:54:04.065Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -11,738 +11,203 @@
   },
   "items": [
     {
-      "id": "ac353aa230986a5a0170b9195",
-      "title": "【独立创造】黑方糖・好戏不设限｜全链路影视客户端",
+      "id": "a26d58a8a27e2da1b0aa6d417",
+      "title": "【独立创造】开源引擎抽出来的 5 个纯本地网页小工具：Markdown 转真 Word / PDF / HTML / XMind 思维导图，零上传免注册",
       "originalTitle": null,
-      "summary": "大家好，我算是半个影迷。过去看电影或剧集时，总会遇到几个糟糕的体验：想看的时候不知道看什么，收藏了一堆想看的，又要在各大平台和网盘之间来回翻找；终于看完了，又要专门跑去别的网页记录今天看了什么。 于是最近独立开发了这款全链路影视客户端——黑方糖 blackcubee，核心解决三个问题： 看之前的找片：热门新片、专题策展、高分榜单、获奖片单等； 看时候的播放器：直连网盘和本地文件，内嵌 mpv 引擎硬件解码播放； 看完后的记录：看完片子会自动沉淀「观影日历」海报墙。",
-      "content": "大家好，我算是半个影迷。过去看电影或剧集时，总会遇到几个糟糕的体验：想看的时候不知道看什么，收藏了一堆想看的，又要在各大平台和网盘之间来回翻找；终于看完了，又要专门跑去别的网页记录今天看了什么。\n\n于是最近独立开发了这款全链路影视客户端——黑方糖 blackcubee，核心解决三个问题：\n\n看之前的找片：热门新片、专题策展、高分榜单、获奖片单等；\n\n看之前的找片：热门新片、专题策展、高分榜单、获奖片单等；\n\n看时候的播放器：直连网盘和本地文件，内嵌 mpv 引擎硬件解码播放；\n\n看时候的播放器：直连网盘和本地文件，内嵌 mpv 引擎硬件解码播放；\n\n看完后的记录：看完片子会自动沉淀「观影日历」海报墙。\n\n看完后的记录：看完片子会自动沉淀「观影日历」海报墙。\n\n目前基于 Tauri 完成了 macOS 版本并做了苹果公证。\n\n黑方糖 blackcubee 地址：https://blackcubee.com",
+      "summary": "做 Chrome 插件「网页存一下（Save Any Page）」的时候，为了不上传用户的网页内容，我自己手写了一套约 40KB、零第三方依赖的纯前端转换引擎（直接浏览器本地拼 OpenXML .docx 和 .xmind 的 store-only ZIP 容器）。",
+      "content": "做 Chrome 插件「网页存一下（Save Any Page）」的时候，为了不上传用户的网页内容，我自己手写了一套约 40KB、零第三方依赖的纯前端转换引擎（直接浏览器本地拼 OpenXML .docx 和 .xmind 的 store-only ZIP 容器）。\n\n最近干脆把这套引擎单独抽出来，做成了 5 个免费、免安装、100% 浏览器本地运行的在线小工具，断网都能照常转换：\n\n👉 工具箱入口：https://saveany.page/zh/tools/\n\nMarkdown → Word (.docx)：https://saveany.page/zh/tools/markdown-to-word/ 不是糊弄人的 HTML 改后缀，而是真 OpenXML 标题 1–3 与 TableGrid 表格样式，内置 Clean / Business / Academic 三套排版主题，打开就能在 Word / WPS / 飞书 / Google Docs 里一键改样式。\n\n不是糊弄人的 HTML 改后缀，而是真 OpenXML 标题 1–3 与 TableGrid 表格样式，内置 Clean / Business / Academic 三套排版主题，打开就能在 Word / WPS / 飞书 / Google Docs 里一键改样式。\n\nMarkdown → PDF：https://saveany.page/zh/tools/markdown-to-pdf/ 支持 A4 / Letter 纸张、三档页边距与三套排版主题实时纸张预览，直接输出文字可选中、无多余页眉页脚的干净 PDF。\n\n支持 A4 / Letter 纸张、三档页边距与三套排版主题实时纸张预览，直接输出文字可选中、无多余页眉页脚的干净 PDF。\n\nHTML / 网页富文本 → Markdown：https://saveany.page/zh/tools/html-to-markdown/ 直接在网页里 Cmd/Ctrl+C 复制内容粘贴进来，自动读取剪贴板 text/html 清洗掉导航和广告输出标准 GFM，还支持一键接力转成 Word / PDF / 思维导图（登录态和内网文章也能转）。\n\n直接在网页里 Cmd/Ctrl+C 复制内容粘贴进来，自动读取剪贴板 text/html 清洗掉导航和广告输出标准 GFM，还支持一键接力转成 Word / PDF / 思维导图（登录态和内网文章也能转）。\n\nMarkdown → HTML：https://saveany.page/zh/tools/markdown-to-html/ 支持「干净语义片段（方便贴 CMS/博客）」和「完整独立带样式文档」双模式切换。",
       "paragraphs": [
-        "大家好，我算是半个影迷。过去看电影或剧集时，总会遇到几个糟糕的体验：想看的时候不知道看什么，收藏了一堆想看的，又要在各大平台和网盘之间来回翻找；终于看完了，又要专门跑去别的网页记录今天看了什么。",
-        "于是最近独立开发了这款全链路影视客户端——黑方糖 blackcubee，核心解决三个问题：",
-        "看之前的找片：热门新片、专题策展、高分榜单、获奖片单等；",
-        "看之前的找片：热门新片、专题策展、高分榜单、获奖片单等；",
-        "看时候的播放器：直连网盘和本地文件，内嵌 mpv 引擎硬件解码播放；",
-        "看时候的播放器：直连网盘和本地文件，内嵌 mpv 引擎硬件解码播放；",
-        "看完后的记录：看完片子会自动沉淀「观影日历」海报墙。",
-        "看完后的记录：看完片子会自动沉淀「观影日历」海报墙。",
-        "目前基于 Tauri 完成了 macOS 版本并做了苹果公证。",
-        "黑方糖 blackcubee 地址：https://blackcubee.com"
+        "做 Chrome 插件「网页存一下（Save Any Page）」的时候，为了不上传用户的网页内容，我自己手写了一套约 40KB、零第三方依赖的纯前端转换引擎（直接浏览器本地拼 OpenXML .docx 和 .xmind 的 store-only ZIP 容器）。",
+        "最近干脆把这套引擎单独抽出来，做成了 5 个免费、免安装、100% 浏览器本地运行的在线小工具，断网都能照常转换：",
+        "👉 工具箱入口：https://saveany.page/zh/tools/",
+        "Markdown → Word (.docx)：https://saveany.page/zh/tools/markdown-to-word/ 不是糊弄人的 HTML 改后缀，而是真 OpenXML 标题 1–3 与 TableGrid 表格样式，内置 Clean / Business / Academic 三套排版主题，打开就能在 Word / WPS / 飞书 / Google Docs 里一键改样式。",
+        "不是糊弄人的 HTML 改后缀，而是真 OpenXML 标题 1–3 与 TableGrid 表格样式，内置 Clean / Business / Academic 三套排版主题，打开就能在 Word / WPS / 飞书 / Google Docs 里一键改样式。",
+        "Markdown → PDF：https://saveany.page/zh/tools/markdown-to-pdf/ 支持 A4 / Letter 纸张、三档页边距与三套排版主题实时纸张预览，直接输出文字可选中、无多余页眉页脚的干净 PDF。",
+        "支持 A4 / Letter 纸张、三档页边距与三套排版主题实时纸张预览，直接输出文字可选中、无多余页眉页脚的干净 PDF。",
+        "HTML / 网页富文本 → Markdown：https://saveany.page/zh/tools/html-to-markdown/ 直接在网页里 Cmd/Ctrl+C 复制内容粘贴进来，自动读取剪贴板 text/html 清洗掉导航和广告输出标准 GFM，还支持一键接力转成 Word / PDF / 思维导图（登录态和内网文章也能转）。",
+        "直接在网页里 Cmd/Ctrl+C 复制内容粘贴进来，自动读取剪贴板 text/html 清洗掉导航和广告输出标准 GFM，还支持一键接力转成 Word / PDF / 思维导图（登录态和内网文章也能转）。",
+        "Markdown → HTML：https://saveany.page/zh/tools/markdown-to-html/ 支持「干净语义片段（方便贴 CMS/博客）」和「完整独立带样式文档」双模式切换。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac353aa230986a5a0170b9195",
-        "original": "https://www.v2ex.com/t/1263535#reply1"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a26d58a8a27e2da1b0aa6d417",
+        "original": "https://www.v2ex.com/t/1263756#reply0"
       },
-      "publishedAt": "2026-12-10T02:37:13.000Z",
-      "discoveredAt": "2026-12-10T02:42:57.336Z",
+      "publishedAt": "2026-12-10T16:48:47.000Z",
+      "discoveredAt": "2026-12-10T17:06:32.590Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "视频",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「黑方糖・好戏不设限｜全链路影视客户端」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac353aa230986a5a0170b9195"
-      }
-    },
-    {
-      "id": "aaa0f65f107aa08dac205bf97",
-      "title": "【独立创造】最近借用自己的策略撸了个每日大 A 盘后推荐的网站 希望大家提提意见",
-      "originalTitle": null,
-      "summary": "https://wealth.welights.net/",
-      "content": "随缘送几个兑换码 月度会员 JS-M-BCD011D1-620FCABB-C04BCC1C-4A4FE5F2 月度会员 JS-M-EE70C21E-32A8260C-9F964CB6-79B1523F 月度会员 JS-M-21D160DE-1133918F-94B5A29B-CB538612 月度会员 JS-M-6481571B-797B886E-95374296-8B8A4725 月度会员 JS-M-DEB1E6F8-7F4F45DD-42348392-2C53AE44\n\n感谢分享，已使用 JS-M-21D160DE-1133918F-94B5A29B-CB538612，后续会回到这给评价。祝大发展。",
-      "paragraphs": [
-        "随缘送几个兑换码 月度会员 JS-M-BCD011D1-620FCABB-C04BCC1C-4A4FE5F2 月度会员 JS-M-EE70C21E-32A8260C-9F964CB6-79B1523F 月度会员 JS-M-21D160DE-1133918F-94B5A29B-CB538612 月度会员 JS-M-6481571B-797B886E-95374296-8B8A4725 月度会员 JS-M-DEB1E6F8-7F4F45DD-42348392-2C53AE44",
-        "感谢分享，已使用 JS-M-21D160DE-1133918F-94B5A29B-CB538612，后续会回到这给评价。祝大发展。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aaa0f65f107aa08dac205bf97",
-        "original": "https://www.v2ex.com/t/1263533#reply3"
-      },
-      "publishedAt": "2026-12-10T02:30:57.000Z",
-      "discoveredAt": "2026-12-10T02:36:17.961Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 90,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「最近借用自己的策略撸了个每日大 A 盘后推荐…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aaa0f65f107aa08dac205bf97"
-      }
-    },
-    {
-      "id": "a4135a07bb5c0b51e0609deae",
-      "title": "【独立创造】最近借用自己的策略撸了个每日大 A 盘后推荐的网站 希望大家提提意见",
-      "originalTitle": null,
-      "summary": "https://wealth.welights.net/",
-      "content": "随缘送几个兑换码 月度会员 JS-M-BCD011D1-620FCABB-C04BCC1C-4A4FE5F2 月度会员 JS-M-EE70C21E-32A8260C-9F964CB6-79B1523F 月度会员 JS-M-21D160DE-1133918F-94B5A29B-CB538612 月度会员 JS-M-6481571B-797B886E-95374296-8B8A4725 月度会员 JS-M-DEB1E6F8-7F4F45DD-42348392-2C53AE44\n\n感谢分享，已使用 JS-M-21D160DE-1133918F-94B5A29B-CB538612，后续会回到这给评价。祝大发展。",
-      "paragraphs": [
-        "随缘送几个兑换码 月度会员 JS-M-BCD011D1-620FCABB-C04BCC1C-4A4FE5F2 月度会员 JS-M-EE70C21E-32A8260C-9F964CB6-79B1523F 月度会员 JS-M-21D160DE-1133918F-94B5A29B-CB538612 月度会员 JS-M-6481571B-797B886E-95374296-8B8A4725 月度会员 JS-M-DEB1E6F8-7F4F45DD-42348392-2C53AE44",
-        "感谢分享，已使用 JS-M-21D160DE-1133918F-94B5A29B-CB538612，后续会回到这给评价。祝大发展。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4135a07bb5c0b51e0609deae",
-        "original": "https://www.v2ex.com/t/1263533#reply4"
-      },
-      "publishedAt": "2026-12-10T02:30:57.000Z",
-      "discoveredAt": "2026-12-10T02:42:57.652Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 90,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「最近借用自己的策略撸了个每日大 A 盘后推荐…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4135a07bb5c0b51e0609deae"
-      }
-    },
-    {
-      "id": "ad2df66263a468a25f9384c82",
-      "title": "【独立创造】开源我的 800 个设计素材",
-      "originalTitle": null,
-      "summary": "开源我的设计仓库，一句话给 Agent 装上审美，还有 800 个案例附有提示词供人学习。 我每天都在收集好看的设计，到现在已经攒了近 800 个。这是我开发产品的灵感源泉，也是让我的 Agent 具备审美和判断力的关键。 我把这 800 个设计案例（含动效、APP 界面、网站、品牌和 3D 等等）、以及 Skill、设计工具，全部整理进了一个开源仓库。 特别感谢设计师的优秀作品，让非设计师的我也能做出好看的产品。",
-      "content": "开源我的设计仓库，一句话给 Agent 装上审美，还有 800 个案例附有提示词供人学习。\n\n我每天都在收集好看的设计，到现在已经攒了近 800 个。这是我开发产品的灵感源泉，也是让我的 Agent 具备审美和判断力的关键。\n\n我把这 800 个设计案例（含动效、APP 界面、网站、品牌和 3D 等等）、以及 Skill、设计工具，全部整理进了一个开源仓库。\n\n特别感谢设计师的优秀作品，让非设计师的我也能做出好看的产品。\n\n一句话接入 1000 个素材到本地 Agent： \"帮我 clone https://github.com/SpaceZephyr/awesome-design-for-agents 并读一下里面的 AGENTS.md，以后做界面先从这里找参考\n\nGitHub 地址：https://github.com/SpaceZephyr/awesome-design-for-agents\n\n每天更新优秀设计，欢迎持续关注。也可以到我的产品里看这些设计：http://spacedesign.art/",
-      "paragraphs": [
-        "开源我的设计仓库，一句话给 Agent 装上审美，还有 800 个案例附有提示词供人学习。",
-        "我每天都在收集好看的设计，到现在已经攒了近 800 个。这是我开发产品的灵感源泉，也是让我的 Agent 具备审美和判断力的关键。",
-        "我把这 800 个设计案例（含动效、APP 界面、网站、品牌和 3D 等等）、以及 Skill、设计工具，全部整理进了一个开源仓库。",
-        "特别感谢设计师的优秀作品，让非设计师的我也能做出好看的产品。",
-        "一句话接入 1000 个素材到本地 Agent： \"帮我 clone https://github.com/SpaceZephyr/awesome-design-for-agents 并读一下里面的 AGENTS.md，以后做界面先从这里找参考",
-        "GitHub 地址：https://github.com/SpaceZephyr/awesome-design-for-agents",
-        "每天更新优秀设计，欢迎持续关注。也可以到我的产品里看这些设计：http://spacedesign.art/"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad2df66263a468a25f9384c82",
-        "original": "https://www.v2ex.com/t/1263519#reply0"
-      },
-      "publishedAt": "2026-12-10T02:08:20.000Z",
-      "discoveredAt": "2026-12-10T02:36:18.704Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "开源工程价值：「开源我的 800 个设计素材」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad2df66263a468a25f9384c82"
-      }
-    },
-    {
-      "id": "a8dd084d959ecca10f766b232",
-      "title": "【独立创造】一个分享，收藏，整理，融合 AI 提示词的网站，大家有需求吗？",
-      "originalTitle": null,
-      "summary": "先说说我的想法，我平时用 AI 比较多，有大量的提示词交互，而且有大量雷同的项目，所以我想精炼一些常用的片段，然后 AI 融合，生成母语+英语的提示词。 这样的目的是减少敲键盘，顺便也可以分享或者私有提示词，收藏提示词。",
-      "content": "先说说我的想法，我平时用 AI 比较多，有大量的提示词交互，而且有大量雷同的项目，所以我想精炼一些常用的片段，然后 AI 融合，生成母语+英语的提示词。\n\n这样的目的是减少敲键盘，顺便也可以分享或者私有提示词，收藏提示词。AI 融合暂时用的 chatgpt，\n\n网址是 https://www.prthub.com 开源地址是：https://github.com/eqio/prthub.com\n\n没有搞复杂的登录系统，暂时就纯账户注册登录，支持粘贴板功能，2 个地方登录，一遍粘贴，另一边复制，甚至后面项支持文件； 海外电脑，国内用硬件向日葵，复制内容太麻烦。。\n\n欢迎大家提意见，也可以共享代码（感觉都不需要，现在思路比代码更重要，反正都是 AI）！",
-      "paragraphs": [
-        "先说说我的想法，我平时用 AI 比较多，有大量的提示词交互，而且有大量雷同的项目，所以我想精炼一些常用的片段，然后 AI 融合，生成母语+英语的提示词。",
-        "这样的目的是减少敲键盘，顺便也可以分享或者私有提示词，收藏提示词。AI 融合暂时用的 chatgpt，",
-        "网址是 https://www.prthub.com 开源地址是：https://github.com/eqio/prthub.com",
-        "没有搞复杂的登录系统，暂时就纯账户注册登录，支持粘贴板功能，2 个地方登录，一遍粘贴，另一边复制，甚至后面项支持文件； 海外电脑，国内用硬件向日葵，复制内容太麻烦。。",
-        "欢迎大家提意见，也可以共享代码（感觉都不需要，现在思路比代码更重要，反正都是 AI）！"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8dd084d959ecca10f766b232",
-        "original": "https://www.v2ex.com/t/1263516#reply0"
-      },
-      "publishedAt": "2026-12-10T02:08:05.000Z",
-      "discoveredAt": "2026-12-10T02:36:19.444Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「一个分享，收藏，整理，融合 AI 提示词的网…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8dd084d959ecca10f766b232"
-      }
-    },
-    {
-      "id": "ac336594c79e0e1c4aa3d9f27",
-      "title": "【独立创造】免费开源的 V2EX 客户端上架了",
-      "originalTitle": null,
-      "summary": "知道这里的客户端没有一万也有八千了，但各有各的特色： 好看又好用的要收费 个性化带上小组件的要收费 免费的还不开源 又开源又免费的不咋更新了或者被上架拦住了 那么我蹬一个，已经上架 appstore（不包含国区） github 地址： https://github.com/lusfern/v2pal appstore 地址: https://apps.apple.com/us/app/v2pal/id6843578318 或搜索: v2pal",
-      "content": "知道这里的客户端没有一万也有八千了，但各有各的特色：\n\n那么我蹬一个，已经上架 appstore（不包含国区）\n\ngithub 地址：https://github.com/lusfern/v2pal appstore 地址: https://apps.apple.com/us/app/v2pal/id6843578318 或搜索: v2pal",
-      "paragraphs": [
-        "知道这里的客户端没有一万也有八千了，但各有各的特色：",
-        "那么我蹬一个，已经上架 appstore（不包含国区）",
-        "github 地址：https://github.com/lusfern/v2pal appstore 地址: https://apps.apple.com/us/app/v2pal/id6843578318 或搜索: v2pal"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac336594c79e0e1c4aa3d9f27",
-        "original": "https://www.v2ex.com/t/1263510#reply4"
-      },
-      "publishedAt": "2026-12-10T01:51:16.000Z",
-      "discoveredAt": "2026-12-10T02:42:58.057Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "开源工程价值：「免费开源的 V2EX 客户端上架了」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac336594c79e0e1c4aa3d9f27"
-      }
-    },
-    {
-      "id": "aa2bf9b9f85b1f8409b8e3018",
-      "title": "【独立创造】免费开源的 V2EX 客户端上架了",
-      "originalTitle": null,
-      "summary": "知道这里的客户端没有一万也有八千了，但各有各的特色： 好看又好用的要收费 个性化带上小组件的要收费 免费的还不开源 又开源又免费的不咋更新了或者被上架拦住了 那么我蹬一个，已经上架 appstore（不包含国区） github 地址： https://github.com/lusfern/v2pal appstore 地址: https://apps.apple.com/us/app/v2pal/id6843578318 或搜索: v2pal",
-      "content": "知道这里的客户端没有一万也有八千了，但各有各的特色：\n\n那么我蹬一个，已经上架 appstore（不包含国区）\n\ngithub 地址：https://github.com/lusfern/v2pal appstore 地址: https://apps.apple.com/us/app/v2pal/id6843578318 或搜索: v2pal",
-      "paragraphs": [
-        "知道这里的客户端没有一万也有八千了，但各有各的特色：",
-        "那么我蹬一个，已经上架 appstore（不包含国区）",
-        "github 地址：https://github.com/lusfern/v2pal appstore 地址: https://apps.apple.com/us/app/v2pal/id6843578318 或搜索: v2pal"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa2bf9b9f85b1f8409b8e3018",
-        "original": "https://www.v2ex.com/t/1263510#reply1"
-      },
-      "publishedAt": "2026-12-10T01:51:16.000Z",
-      "discoveredAt": "2026-12-10T02:06:27.070Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "开源工程价值：「免费开源的 V2EX 客户端上架了」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa2bf9b9f85b1f8409b8e3018"
-      }
-    },
-    {
-      "id": "a73e8b1111b96028c03832dd5",
-      "title": "【独立创造】免费开源的 V2EX 客户端上架了",
-      "originalTitle": null,
-      "summary": "知道这里的客户端没有一万也有八千了，但各有各的特色： 好看又好用的要收费 个性化带上小组件的要收费 免费的还不开源 又开源又免费的不咋更新了或者被上架拦住了 那么我蹬一个，已经上架 appstore（不包含国区） github 地址： https://github.com/lusfern/v2pal appstore 地址: https://apps.apple.com/us/app/v2pal/id6843578318 或搜索: v2pal",
-      "content": "知道这里的客户端没有一万也有八千了，但各有各的特色：\n\n那么我蹬一个，已经上架 appstore（不包含国区）\n\ngithub 地址：https://github.com/lusfern/v2pal appstore 地址: https://apps.apple.com/us/app/v2pal/id6843578318 或搜索: v2pal",
-      "paragraphs": [
-        "知道这里的客户端没有一万也有八千了，但各有各的特色：",
-        "那么我蹬一个，已经上架 appstore（不包含国区）",
-        "github 地址：https://github.com/lusfern/v2pal appstore 地址: https://apps.apple.com/us/app/v2pal/id6843578318 或搜索: v2pal"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a73e8b1111b96028c03832dd5",
-        "original": "https://www.v2ex.com/t/1263510#reply3"
-      },
-      "publishedAt": "2026-12-10T01:51:16.000Z",
-      "discoveredAt": "2026-12-10T02:36:20.183Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "开源工程价值：「免费开源的 V2EX 客户端上架了」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a73e8b1111b96028c03832dd5"
-      }
-    },
-    {
-      "id": "a43dbb60f16ee092a28af0abb",
-      "title": "【独立创造】paper-bro 把 arxiv 论文变成免费互动课程，实验终于适配手机，subq 重写了 133 个",
-      "originalTitle": null,
-      "summary": "我做了一个把 arxiv 论文变成免费互动课程的开源工具 paper-bro，每门课有几节短课、能动手玩的小实验和一个小测验 这些小实验是 ai 照着论文写的小网页，按电脑上 700 像素左右的宽度排版，手机只给它 260 到 340 像素，这周分三步把站上所有课都修好了 第一步改所有实验共用的工具包，窄屏上控件分行排，触屏上按钮放大到手指好点，图例放不下就换行，390 像素宽的屏幕上，有东西跑出边框的实验从 485 个里的 137 个降到 13 个，实验代码一行没动 第二步…",
-      "content": "我做了一个把 arxiv 论文变成免费互动课程的开源工具 paper-bro，每门课有几节短课、能动手玩的小实验和一个小测验\n\n这些小实验是 ai 照着论文写的小网页，按电脑上 700 像素左右的宽度排版，手机只给它 260 到 340 像素，这周分三步把站上所有课都修好了\n\n第一步改所有实验共用的工具包，窄屏上控件分行排，触屏上按钮放大到手指好点，图例放不下就换行，390 像素宽的屏幕上，有东西跑出边框的实验从 485 个里的 137 个降到 13 个，实验代码一行没动\n\n第二步补盲区，之前只量了网页元素，画在 canvas 上的字根本量不到，现在测试会按手机宽度把每个实验再跑一遍，记下 canvas 上每段出界或叠在一起的字，工具包也会把稍微出界的字压窄画进去\n\n第三步让 ai 重写，57 门课里还有 135 个实验被标出来，我把每个实验连同论文和测试记录交给 subq savant 1.4，只重写实验，课文一字不改，写完按手机宽度再测，出问题的字比原来少才换上，最多两轮，然后重新发布\n\n结果换掉了 133 个，全部在手机上干干净净，测试记录从 157 条降到 3 条，12 次重写被拦下，修不好的 2 个保留原样，一门一门跑了 4 个小时左右，subq 还在免费预览，一分钱没花\n\n中间还有个插曲，两个无头 chrome 各吃掉一个多 cpu 核，跑了两个半小时，先怀疑新写的 canvas 记录脚本死循环，在调试器里暂停一看，根本没有 javascript 在跑，原来是 ai 写的测试脚本中途被杀，没来得及关浏览器，一共留下 12 个，现在 agent 每次测试完都会检查有没有残留的浏览器\n\n老规矩，免费，不用注册，在任何 arxiv 论文页面把地址栏里的 arxiv.org 换成 aero.oops.wtf/paper-bro 就能跳到这篇论文的课\n\nhttps://aero.oops.wtf/paper-bro https://github.com/aeroxy/paper-bro https://t.me/arxiv_courses",
-      "paragraphs": [
-        "我做了一个把 arxiv 论文变成免费互动课程的开源工具 paper-bro，每门课有几节短课、能动手玩的小实验和一个小测验",
-        "这些小实验是 ai 照着论文写的小网页，按电脑上 700 像素左右的宽度排版，手机只给它 260 到 340 像素，这周分三步把站上所有课都修好了",
-        "第一步改所有实验共用的工具包，窄屏上控件分行排，触屏上按钮放大到手指好点，图例放不下就换行，390 像素宽的屏幕上，有东西跑出边框的实验从 485 个里的 137 个降到 13 个，实验代码一行没动",
-        "第二步补盲区，之前只量了网页元素，画在 canvas 上的字根本量不到，现在测试会按手机宽度把每个实验再跑一遍，记下 canvas 上每段出界或叠在一起的字，工具包也会把稍微出界的字压窄画进去",
-        "第三步让 ai 重写，57 门课里还有 135 个实验被标出来，我把每个实验连同论文和测试记录交给 subq savant 1.4，只重写实验，课文一字不改，写完按手机宽度再测，出问题的字比原来少才换上，最多两轮，然后重新发布",
-        "结果换掉了 133 个，全部在手机上干干净净，测试记录从 157 条降到 3 条，12 次重写被拦下，修不好的 2 个保留原样，一门一门跑了 4 个小时左右，subq 还在免费预览，一分钱没花",
-        "中间还有个插曲，两个无头 chrome 各吃掉一个多 cpu 核，跑了两个半小时，先怀疑新写的 canvas 记录脚本死循环，在调试器里暂停一看，根本没有 javascript 在跑，原来是 ai 写的测试脚本中途被杀，没来得及关浏览器，一共留下 12 个，现在 agent 每次测试完都会检查有没有残留的浏览器",
-        "老规矩，免费，不用注册，在任何 arxiv 论文页面把地址栏里的 arxiv.org 换成 aero.oops.wtf/paper-bro 就能跳到这篇论文的课",
-        "https://aero.oops.wtf/paper-bro https://github.com/aeroxy/paper-bro https://t.me/arxiv_courses"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a43dbb60f16ee092a28af0abb",
-        "original": "https://www.v2ex.com/t/1263492#reply0"
-      },
-      "publishedAt": "2026-12-10T01:06:09.000Z",
-      "discoveredAt": "2026-12-10T01:36:24.397Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "产品更新",
-        "论文/研究"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "开源工程价值：「paper-bro 把 arxiv 论文变成…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a43dbb60f16ee092a28af0abb"
-      }
-    },
-    {
-      "id": "a0e9e67b786a19a319f4c9f87",
-      "title": "【独立创造】开源了一个海外接码实时比价站 + BYOK 自动换号控制台 + 3 工具原子化 MCP（支持 Cursor / Claude / Playwright）",
-      "originalTitle": null,
-      "summary": "平时做海外 AI 工具测试、Playwright 自动化注册或者写 Agent 工作流，用接码平台经常遇到几个痛点： 官网加载慢，想看某个服务（OpenAI / Claude / Discord / Polymarket 等）当前哪个国家最便宜有货很麻烦； 收不到码时要手动点取消、重选国家、重新买； 官方给的 MCP 只是裸接口翻译，大模型得自己记国家 ID、自己死循环轮询，非常费上下文还容易忘记超时退款。",
-      "content": "平时做海外 AI 工具测试、Playwright 自动化注册或者写 Agent 工作流，用接码平台经常遇到几个痛点：\n\n官网加载慢，想看某个服务（OpenAI / Claude / Discord / Polymarket 等）当前哪个国家最便宜有货很麻烦；\n\n官方给的 MCP 只是裸接口翻译，大模型得自己记国家 ID、自己死循环轮询，非常费上下文还容易忘记超时退款。\n\n抽空撸了一个全栈开源小工具 OTP-Radar，包含三个部分：\n\n实时行情比价站：覆盖 50+ 海外高频 AI / 云服务 / 开发者服务（严格屏蔽国内号段及实名服务，仅面向海外 QA 测试与开发调试），每 15 分钟刷新真实库存和最低价，支持中英切换。\n\n零信任 BYOK 极速控制台（/console）：填你自己的 Grizzly SMS API Key（仅存本地浏览器 localStorage，服务端零落盘不打日志），自动查余额、一键选当前最便宜有货国家、支持超时（60s–120s）自动取消退款并顺位换国（单任务最多 3 次防封保护），出码后响铃 + 桌面通知 + 验证码放大一键复制。\n\n原子化聚合 MCP（npx -y otp-router-mcp）：只向大模型暴露 3 个工具（check_otp_prices / acquire_otp_number / wait_for_otp_code），把轮询、正则提取验证码、完结与超时退款全封装在 Node.js 里，网站 /mcp 页支持一键生成 Cursor / Claude Desktop / OpenClaw 配置。\n\n透明说明：项目完全开源免费、零资金托管，仅通过官方合作伙伴 ref_id / 推广链接获取平台返佣，不向用户多收一分钱。\n\n在线体验：https://otp-radar.vercel.app\n\n开源仓库：https://github.com/good1uck/otp-radar",
-      "paragraphs": [
-        "平时做海外 AI 工具测试、Playwright 自动化注册或者写 Agent 工作流，用接码平台经常遇到几个痛点：",
-        "官网加载慢，想看某个服务（OpenAI / Claude / Discord / Polymarket 等）当前哪个国家最便宜有货很麻烦；",
-        "官方给的 MCP 只是裸接口翻译，大模型得自己记国家 ID、自己死循环轮询，非常费上下文还容易忘记超时退款。",
-        "抽空撸了一个全栈开源小工具 OTP-Radar，包含三个部分：",
-        "实时行情比价站：覆盖 50+ 海外高频 AI / 云服务 / 开发者服务（严格屏蔽国内号段及实名服务，仅面向海外 QA 测试与开发调试），每 15 分钟刷新真实库存和最低价，支持中英切换。",
-        "零信任 BYOK 极速控制台（/console）：填你自己的 Grizzly SMS API Key（仅存本地浏览器 localStorage，服务端零落盘不打日志），自动查余额、一键选当前最便宜有货国家、支持超时（60s–120s）自动取消退款并顺位换国（单任务最多 3 次防封保护），出码后响铃 + 桌面通知 + 验证码放大一键复制。",
-        "原子化聚合 MCP（npx -y otp-router-mcp）：只向大模型暴露 3 个工具（check_otp_prices / acquire_otp_number / wait_for_otp_code），把轮询、正则提取验证码、完结与超时退款全封装在 Node.js 里，网站 /mcp 页支持一键生成 Cursor / Claude Desktop / OpenClaw 配置。",
-        "透明说明：项目完全开源免费、零资金托管，仅通过官方合作伙伴 ref_id / 推广链接获取平台返佣，不向用户多收一分钱。",
-        "在线体验：https://otp-radar.vercel.app",
-        "开源仓库：https://github.com/good1uck/otp-radar"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0e9e67b786a19a319f4c9f87",
-        "original": "https://www.v2ex.com/t/1263476#reply0"
-      },
-      "publishedAt": "2026-12-09T22:10:35.000Z",
-      "discoveredAt": "2026-12-09T22:36:20.619Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
         "开源生态",
         "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "开源工程价值：「开源引擎抽出来的 5 个纯本地网页小工具：M…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a26d58a8a27e2da1b0aa6d417"
+      }
+    },
+    {
+      "id": "accefd3125a5f05f4c5f4d2af",
+      "title": "【独立创造】陀山鹦鹉：在 App Store 上架一款救火小游戏（限免两周）",
+      "originalTitle": null,
+      "summary": "一个故事 上高中的时候，我在董桥的一篇散文中读到了陀山鹦鹉的故事：“昔有鹦鹉飞集陀山，乃山中大火，鹦鹉遥见，入水濡羽，飞而洒之。天神言：尔虽有志意，何足云哉？对曰：常侨居是山，不忍见耳！天神嘉感，即为灭火”，从此念念不忘——在我看来，举重若轻的“不忍见耳”比愚公移山的故事要动人得多。",
+      "content": "上高中的时候，我在董桥的一篇散文中读到了陀山鹦鹉的故事：“昔有鹦鹉飞集陀山，乃山中大火，鹦鹉遥见，入水濡羽，飞而洒之。天神言：尔虽有志意，何足云哉？对曰：常侨居是山，不忍见耳！天神嘉感，即为灭火”，从此念念不忘——在我看来，举重若轻的“不忍见耳”比愚公移山的故事要动人得多。\n\n那只鹦鹉时常在我心头盘旋——我曾用 Three.js 做过一个简单的动画，当时感觉尚可，现在看来则不免粗糙（ https://tuoshan.shoremagic.design/ ），若诸君偶有闲情，倒也不妨一观——上周三临睡前，我嘴里叼着牙刷，那只鹦鹉又来了：入水濡羽就是 reload 子弹，飞而洒之就是霰弹射击，为什么不做成游戏呢？\n\n第一版我真的做成了像 1945 那样的竖版射击游戏，我给水滴定义了射击范围，这个设定让游戏的体验迅速下降，可是如果完全比照竖版射击游戏的规则，那不过就是一架披着鹦鹉皮囊的飞机。\n\n计算规则：接触潭水补全羽水，滑翔不消耗羽水，俯冲也不消耗羽水，振翅一次消耗一滴羽水（可以用于灭火，也可以用于提升高度），身体碰触障碍物消耗一点体力，漏火三次也消耗一点体力。\n\n这是改版后的第一个版本，不难看，但有一种难以言说的 AI 味，你可以说这是水墨山水风，也可以说它是矢量剪影风——我想，所谓 AI 味，就是这种没有风格的暧昧属性。\n\n横屏的握持拖累了操作简单的优点，你还是不得不双手握持，并且很容易让老板据此判断你在摸鱼，这个得改，哪怕破坏了徐徐展开的卷轴感。\n\n当我无法取舍时，只能借“小孩子才做选择题，成年人两个都要”来壮胆。没错，这是一款可以选择风格的游戏，做戏做全套，我甚至设计了不同的天神。\n\n如果给每一个小关增加一个四字标题的话，最后难免陷入堆砌的泥沼。于是我用章回的方式。第一章，濡水初试，下设三回，主要用于熟悉游戏。第二章，火海志意，下设六回，增加额外的通关条件（比如零漏火）。第三章，长风无尽，听名字就知道这是一个无限飞行模式，弥补关卡不足的缺陷，增加游戏停留时间。第二、三章需要 3.99 美金解锁。\n\n既然有无尽模式，为什么不做一个排行榜呢？真实的原因是：有了排行榜就得上服务器，还得额外写防作弊代码，一个纯粹的单机游戏变得不那么单机了。装逼一点的说法是：有了排行就有了“我执”，修行只关乎自身。\n\n我把这个故事讲给 Gemini，它生成的主题曲令我相当满意。写代码时我只需告诉 AI：引导页循环播放主题曲，主界面则从第 35 秒开始截取作为背景音乐。至于音效，只有三种：划水、灭火和鹿鸣。",
+      "paragraphs": [
+        "上高中的时候，我在董桥的一篇散文中读到了陀山鹦鹉的故事：“昔有鹦鹉飞集陀山，乃山中大火，鹦鹉遥见，入水濡羽，飞而洒之。天神言：尔虽有志意，何足云哉？对曰：常侨居是山，不忍见耳！天神嘉感，即为灭火”，从此念念不忘——在我看来，举重若轻的“不忍见耳”比愚公移山的故事要动人得多。",
+        "那只鹦鹉时常在我心头盘旋——我曾用 Three.js 做过一个简单的动画，当时感觉尚可，现在看来则不免粗糙（ https://tuoshan.shoremagic.design/ ），若诸君偶有闲情，倒也不妨一观——上周三临睡前，我嘴里叼着牙刷，那只鹦鹉又来了：入水濡羽就是 reload 子弹，飞而洒之就是霰弹射击，为什么不做成游戏呢？",
+        "第一版我真的做成了像 1945 那样的竖版射击游戏，我给水滴定义了射击范围，这个设定让游戏的体验迅速下降，可是如果完全比照竖版射击游戏的规则，那不过就是一架披着鹦鹉皮囊的飞机。",
+        "计算规则：接触潭水补全羽水，滑翔不消耗羽水，俯冲也不消耗羽水，振翅一次消耗一滴羽水（可以用于灭火，也可以用于提升高度），身体碰触障碍物消耗一点体力，漏火三次也消耗一点体力。",
+        "这是改版后的第一个版本，不难看，但有一种难以言说的 AI 味，你可以说这是水墨山水风，也可以说它是矢量剪影风——我想，所谓 AI 味，就是这种没有风格的暧昧属性。",
+        "横屏的握持拖累了操作简单的优点，你还是不得不双手握持，并且很容易让老板据此判断你在摸鱼，这个得改，哪怕破坏了徐徐展开的卷轴感。",
+        "当我无法取舍时，只能借“小孩子才做选择题，成年人两个都要”来壮胆。没错，这是一款可以选择风格的游戏，做戏做全套，我甚至设计了不同的天神。",
+        "如果给每一个小关增加一个四字标题的话，最后难免陷入堆砌的泥沼。于是我用章回的方式。第一章，濡水初试，下设三回，主要用于熟悉游戏。第二章，火海志意，下设六回，增加额外的通关条件（比如零漏火）。第三章，长风无尽，听名字就知道这是一个无限飞行模式，弥补关卡不足的缺陷，增加游戏停留时间。第二、三章需要 3.99 美金解锁。",
+        "既然有无尽模式，为什么不做一个排行榜呢？真实的原因是：有了排行榜就得上服务器，还得额外写防作弊代码，一个纯粹的单机游戏变得不那么单机了。装逼一点的说法是：有了排行就有了“我执”，修行只关乎自身。",
+        "我把这个故事讲给 Gemini，它生成的主题曲令我相当满意。写代码时我只需告诉 AI：引导页循环播放主题曲，主界面则从第 35 秒开始截取作为背景音乐。至于音效，只有三种：划水、灭火和鹿鸣。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/accefd3125a5f05f4c5f4d2af",
+        "original": "https://www.v2ex.com/t/1263751#reply0"
+      },
+      "publishedAt": "2026-12-10T15:30:24.000Z",
+      "discoveredAt": "2026-12-10T15:36:29.289Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「陀山鹦鹉：在 App Store 上架一款救…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/accefd3125a5f05f4c5f4d2af"
+      }
+    },
+    {
+      "id": "a830ebd444896b5bac156a3d1",
+      "title": "【独立创造】陀山鹦鹉：在 App Store 上架一款救火小游戏（限免两周）",
+      "originalTitle": null,
+      "summary": "一个故事 上高中的时候，我在董桥的一篇散文中读到了陀山鹦鹉的故事：“昔有鹦鹉飞集陀山，乃山中大火，鹦鹉遥见，入水濡羽，飞而洒之。天神言：尔虽有志意，何足云哉？对曰：常侨居是山，不忍见耳！天神嘉感，即为灭火”，从此念念不忘——在我看来，举重若轻的“不忍见耳”比愚公移山的故事要动人得多。",
+      "content": "上高中的时候，我在董桥的一篇散文中读到了陀山鹦鹉的故事：“昔有鹦鹉飞集陀山，乃山中大火，鹦鹉遥见，入水濡羽，飞而洒之。天神言：尔虽有志意，何足云哉？对曰：常侨居是山，不忍见耳！天神嘉感，即为灭火”，从此念念不忘——在我看来，举重若轻的“不忍见耳”比愚公移山的故事要动人得多。\n\n那只鹦鹉时常在我心头盘旋——我曾用 Three.js 做过一个简单的动画，当时感觉尚可，现在看来则不免粗糙（ https://tuoshan.shoremagic.design/ ），若诸君偶有闲情，倒也不妨一观——上周三临睡前，我嘴里叼着牙刷，那只鹦鹉又来了：入水濡羽就是 reload 子弹，飞而洒之就是霰弹射击，为什么不做成游戏呢？\n\n第一版我真的做成了像 1945 那样的竖版射击游戏，我给水滴定义了射击范围，这个设定让游戏的体验迅速下降，可是如果完全比照竖版射击游戏的规则，那不过就是一架披着鹦鹉皮囊的飞机。\n\n计算规则：接触潭水补全羽水，滑翔不消耗羽水，俯冲也不消耗羽水，振翅一次消耗一滴羽水（可以用于灭火，也可以用于提升高度），身体碰触障碍物消耗一点体力，漏火三次也消耗一点体力。\n\n这是改版后的第一个版本，不难看，但有一种难以言说的 AI 味，你可以说这是水墨山水风，也可以说它是矢量剪影风——我想，所谓 AI 味，就是这种没有风格的暧昧属性。\n\n横屏的握持拖累了操作简单的优点，你还是不得不双手握持，并且很容易让老板据此判断你在摸鱼，这个得改，哪怕破坏了徐徐展开的卷轴感。\n\n当我无法取舍时，只能借“小孩子才做选择题，成年人两个都要”来壮胆。没错，这是一款可以选择风格的游戏，做戏做全套，我甚至设计了不同的天神。\n\n如果给每一个小关增加一个四字标题的话，最后难免陷入堆砌的泥沼。于是我用章回的方式。第一章，濡水初试，下设三回，主要用于熟悉游戏。第二章，火海志意，下设六回，增加额外的通关条件（比如零漏火）。第三章，长风无尽，听名字就知道这是一个无限飞行模式，弥补关卡不足的缺陷，增加游戏停留时间。第二、三章需要 3.99 美金解锁。\n\n既然有无尽模式，为什么不做一个排行榜呢？真实的原因是：有了排行榜就得上服务器，还得额外写防作弊代码，一个纯粹的单机游戏变得不那么单机了。装逼一点的说法是：有了排行就有了“我执”，修行只关乎自身。\n\n我把这个故事讲给 Gemini，它生成的主题曲令我相当满意。写代码时我只需告诉 AI：引导页循环播放主题曲，主界面则从第 35 秒开始截取作为背景音乐。至于音效，只有三种：划水、灭火和鹿鸣。",
+      "paragraphs": [
+        "上高中的时候，我在董桥的一篇散文中读到了陀山鹦鹉的故事：“昔有鹦鹉飞集陀山，乃山中大火，鹦鹉遥见，入水濡羽，飞而洒之。天神言：尔虽有志意，何足云哉？对曰：常侨居是山，不忍见耳！天神嘉感，即为灭火”，从此念念不忘——在我看来，举重若轻的“不忍见耳”比愚公移山的故事要动人得多。",
+        "那只鹦鹉时常在我心头盘旋——我曾用 Three.js 做过一个简单的动画，当时感觉尚可，现在看来则不免粗糙（ https://tuoshan.shoremagic.design/ ），若诸君偶有闲情，倒也不妨一观——上周三临睡前，我嘴里叼着牙刷，那只鹦鹉又来了：入水濡羽就是 reload 子弹，飞而洒之就是霰弹射击，为什么不做成游戏呢？",
+        "第一版我真的做成了像 1945 那样的竖版射击游戏，我给水滴定义了射击范围，这个设定让游戏的体验迅速下降，可是如果完全比照竖版射击游戏的规则，那不过就是一架披着鹦鹉皮囊的飞机。",
+        "计算规则：接触潭水补全羽水，滑翔不消耗羽水，俯冲也不消耗羽水，振翅一次消耗一滴羽水（可以用于灭火，也可以用于提升高度），身体碰触障碍物消耗一点体力，漏火三次也消耗一点体力。",
+        "这是改版后的第一个版本，不难看，但有一种难以言说的 AI 味，你可以说这是水墨山水风，也可以说它是矢量剪影风——我想，所谓 AI 味，就是这种没有风格的暧昧属性。",
+        "横屏的握持拖累了操作简单的优点，你还是不得不双手握持，并且很容易让老板据此判断你在摸鱼，这个得改，哪怕破坏了徐徐展开的卷轴感。",
+        "当我无法取舍时，只能借“小孩子才做选择题，成年人两个都要”来壮胆。没错，这是一款可以选择风格的游戏，做戏做全套，我甚至设计了不同的天神。",
+        "如果给每一个小关增加一个四字标题的话，最后难免陷入堆砌的泥沼。于是我用章回的方式。第一章，濡水初试，下设三回，主要用于熟悉游戏。第二章，火海志意，下设六回，增加额外的通关条件（比如零漏火）。第三章，长风无尽，听名字就知道这是一个无限飞行模式，弥补关卡不足的缺陷，增加游戏停留时间。第二、三章需要 3.99 美金解锁。",
+        "既然有无尽模式，为什么不做一个排行榜呢？真实的原因是：有了排行榜就得上服务器，还得额外写防作弊代码，一个纯粹的单机游戏变得不那么单机了。装逼一点的说法是：有了排行就有了“我执”，修行只关乎自身。",
+        "我把这个故事讲给 Gemini，它生成的主题曲令我相当满意。写代码时我只需告诉 AI：引导页循环播放主题曲，主界面则从第 35 秒开始截取作为背景音乐。至于音效，只有三种：划水、灭火和鹿鸣。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a830ebd444896b5bac156a3d1",
+        "original": "https://www.v2ex.com/t/1263751#reply1"
+      },
+      "publishedAt": "2026-12-10T15:30:24.000Z",
+      "discoveredAt": "2026-12-10T16:06:21.447Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「陀山鹦鹉：在 App Store 上架一款救…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a830ebd444896b5bac156a3d1"
+      }
+    },
+    {
+      "id": "a32e7a8cb3cb3c92318f00b53",
+      "title": "【独立创造】我的出海小产品无限画布升级了",
+      "originalTitle": null,
+      "summary": "上次分享的出海小产品 https://ezimg.app 一个纯前端的在线图片无限画布,这段时间重新改造了下 增加了不少的图片小工具和其他功能，ui 也小小的优化了下 趁着 banana3 发布热点内置了 ai 生图的功能哈哈，小小蹭下流量 同样希望有大佬能锐评下每天进步一小点，一年后再看！！！",
+      "content": "上次分享的出海小产品 https://ezimg.app\n\n一个纯前端的在线图片无限画布,这段时间重新改造了下\n\n增加了不少的图片小工具和其他功能，ui 也小小的优化了下\n\n趁着 banana3 发布热点内置了 ai 生图的功能哈哈，小小蹭下流量\n\n同样希望有大佬能锐评下每天进步一小点，一年后再看！！！",
+      "paragraphs": [
+        "上次分享的出海小产品 https://ezimg.app",
+        "一个纯前端的在线图片无限画布,这段时间重新改造了下",
+        "增加了不少的图片小工具和其他功能，ui 也小小的优化了下",
+        "趁着 banana3 发布热点内置了 ai 生图的功能哈哈，小小蹭下流量",
+        "同样希望有大佬能锐评下每天进步一小点，一年后再看！！！"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a32e7a8cb3cb3c92318f00b53",
+        "original": "https://www.v2ex.com/t/1263749#reply0"
+      },
+      "publishedAt": "2026-12-10T15:04:51.000Z",
+      "discoveredAt": "2026-12-10T15:06:25.624Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "图像生成",
         "模型发布",
         "产品更新"
       ],
       "score": 97,
       "selected": true,
-      "reason": "开源工程价值：「开源了一个海外接码实时比价站 + BYOK …」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "reason": "搞钱实战参考：拆解「我的出海小产品无限画布升级了」的产品定位、冷启动获客与商业变现闭环。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0e9e67b786a19a319f4c9f87"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a32e7a8cb3cb3c92318f00b53"
       }
     },
     {
-      "id": "abde4a26a67d0b4b5a58720f3",
-      "title": "【独立变现】Show HN：NearAuth – 您的手机靠近笔记本电脑是第二个因素",
-      "originalTitle": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
-      "summary": "登录可以证明谁进来了。持续身份验证会不断检查他们是否仍然在那里。 NearAuth.ai 使用每个员工都携带的东西来做到这一点：他们自己的手机，放在自己的电脑旁边，由我们的服务器全天检查。无需输入任何内容，无需批准任何内容，也无需进行分析。（来源：Show HN·独立开发者变现榜）",
-      "content": "登录可以证明谁进来了。持续身份验证会不断检查他们是否仍然在那里。 NearAuth.ai 使用每个员工都携带的东西来做到这一点：他们自己的手机，放在自己的电脑旁边，由我们的服务器全天检查。无需输入任何内容，无需批准任何内容，也无需进行分析。\n\n大多数登录（包括 MFA）都是在门口进行一次检查。一旦通过，会话就会受到信任，直到超时，通常持续数小时或数天。连续身份验证会在会话期间不断进行检查，因此信任会在其原因结束时结束。\n\n行为生物识别技术可以在已经解锁的键盘上捕捉到不同的人，而仅凭存在则无法做到这一点。我们选择在线状态是因为它不需要任何人的个人资料，并且我们在下面添加了一些有针对性的检查，以应对在线状态未涵盖的情况。\n\n可与 iPhone、Android、Mac 和 Windows 上的 Google Workspace、Microsoft 365 和 Entra ID 以及 SAML 和 OpenID Connect 应用配合使用。了解它与 MFA 的比较，或者它如何检查远程员工是否真的在使用笔记本电脑。",
-      "paragraphs": [
-        "登录可以证明谁进来了。持续身份验证会不断检查他们是否仍然在那里。 NearAuth.ai 使用每个员工都携带的东西来做到这一点：他们自己的手机，放在自己的电脑旁边，由我们的服务器全天检查。无需输入任何内容，无需批准任何内容，也无需进行分析。",
-        "大多数登录（包括 MFA）都是在门口进行一次检查。一旦通过，会话就会受到信任，直到超时，通常持续数小时或数天。连续身份验证会在会话期间不断进行检查，因此信任会在其原因结束时结束。",
-        "行为生物识别技术可以在已经解锁的键盘上捕捉到不同的人，而仅凭存在则无法做到这一点。我们选择在线状态是因为它不需要任何人的个人资料，并且我们在下面添加了一些有针对性的检查，以应对在线状态未涵盖的情况。",
-        "可与 iPhone、Android、Mac 和 Windows 上的 Google Workspace、Microsoft 365 和 Entra ID 以及 SAML 和 OpenID Connect 应用配合使用。了解它与 MFA 的比较，或者它如何检查远程员工是否真的在使用笔记本电脑。"
-      ],
-      "originalContent": "Sign-in proves who walked in. Continuous authentication keeps checking that they're still there. NearAuth.ai does it with something every employee already carries: their own phone, next to their own computer, checked by our server all day. There's nothing to type, nothing to approve, and nothing to profile.\n\nMost sign-in, MFA included, is a single check at the door. Once it passes, the session is trusted until it times out, often for hours or days. Continuous authentication keeps checking during the session, so trust ends when the reason for it ends.\n\nBehavioral biometrics can catch a different person at a keyboard that's already unlocked, which presence alone can't. We chose presence because it needs no profile of anyone, and we add a few targeted checks, below, for the cases presence doesn't cover.\n\nWorks with Google Workspace, Microsoft 365 and Entra ID, and SAML and OpenID Connect apps, on iPhone, Android, Mac and Windows. See how it compares with MFA, or how it checks that a remote hire is really at the laptop.\n\nNearAuth.ai needs its app on each employee's phone and computer, with Bluetooth on. Presence shows that the employee's phone is beside their computer, not who is typing; that's why we add the checks above. And if someone is talked into signing in at their own desk with their own phone, no second factor can tell that apart from them doing it on purpose.\n\nNo passwords, keystrokes, screenshots, GPS tracking or biometric data. Locations come from the computer's IP address only. Fingerprint and face checks stay on the phone. See exactly what we collect and our security page.\n\nContinuous authentication keeps checking that the right person is at the device for the whole session, not only at sign-in. Traditional sign-in, MFA included, checks once and then trusts the session until it times out, even if the person has walked away.\n\nMFA adds a second check at sign-in, usually a code or a push approval. Continuous authentication is about what happens after sign-in. NearAuth.ai does both without prompts: the employee's own phone being next to their own computer is the second factor, and it keeps being checked all day.\n\nNo. Behavioral biometrics is one way to do it, by profiling how a person types or moves the mouse. NearAuth.ai doesn't do that. It checks that the employee's registered phone is physically next to their computer, which needs no profile of the person and records no keystrokes.\n\nNearAuth.ai learns whether an employee's phone is near their computer, and the computer's public IP address. It never collects keystrokes, screenshots, GPS location, passwords or biometric data, and Face ID or fingerprint checks stay on the phone.",
-      "source": {
-        "name": "Show HN·独立变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abde4a26a67d0b4b5a58720f3",
-        "original": "https://nearauth.ai/continuous-authentication"
-      },
-      "publishedAt": "2026-12-09T21:57:34.000Z",
-      "discoveredAt": "2026-12-10T01:36:27.603Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "部署/工程",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：NearAuth – 您的手…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abde4a26a67d0b4b5a58720f3"
-      }
-    },
-    {
-      "id": "a14d76d8f412740011c884548",
-      "title": "【独立创造】个人体感下的当前版本模型选择，到底是 opus5.5，还是 carbon，还是 astra？",
+      "id": "a338eff8a60b114056f9ac0e5",
+      "title": "【独立创造】做了个澳门全境 0.25m 八向绘本立体地图，支持 45° 旋转和 22 处地标漫游",
       "originalTitle": null,
-      "summary": "用了一段时间的哈基米和 codex，也尝试了 t4 orca 等工具 整体来说，多模型编排确实有用，各家的能力侧重点不一样 这个表格我感觉是很中肯，框架找 opus5.5，执行方案找 6 Astra，起草方案和测试计划用 Carbon，干活用 6.1 sol",
-      "content": "用了一段时间的哈基米和 codex，也尝试了 t4 orca 等工具 整体来说，多模型编排确实有用，各家的能力侧重点不一样\n\n这个表格我感觉是很中肯，框架找 opus5.5，执行方案找 6 Astra，起草方案和测试计划用 Carbon，干活用 6.1 sol",
+      "summary": "最近折腾了一个澳门全境的斜等轴绘本立体地图，刚把纸墨风界面和 2.5D 视差漫游页也一起推上线了，分享给 V 友们玩玩，顺便求一波体验反馈： 在线地图： https://macau.427795.xyz/ 2.5D 绘本视差漫游页： https://macau.427795.xyz/story/ 宣传短片（B 站）： https://www.bilibili.com/video/BV1qgCizWEw6 宣传短片（YouTube）： 主要特点 全境 0.25m/px 八向斜等…",
+      "content": "最近折腾了一个澳门全境的斜等轴绘本立体地图，刚把纸墨风界面和 2.5D 视差漫游页也一起推上线了，分享给 V 友们玩玩，顺便求一波体验反馈：\n\n在线地图：https://macau.427795.xyz/\n\n2.5D 绘本视差漫游页：https://macau.427795.xyz/story/\n\n宣传短片（B 站）：https://www.bilibili.com/video/BV1qgCizWEw6\n\n全境 0.25m/px 八向斜等轴绘本重绘：覆盖澳门半岛、氹仔、路氹城、路环，按 35° 俯仰角、每 45° 一个视角生成 8 个完整方向（0°–315°）的清线绘本（Ligne Claire）风格瓦片。\n\n锁定地标锚点的无漂移旋转：给大三巴牌坊、东望洋灯塔、新葡京、威尼斯人、港珠澳大桥口岸等 22 处地标做了 3D 坐标与高度校准；切换方向时会自动以当前居中地标为旋转中心，尽量减少视角漂移。\n\n键盘 + 触屏操作：电脑端支持 WASD 平移、←/→ 或 Q/E 左右旋转 45°、数字键 1–8 直切 8 个方向、0 回全澳概览；手机端做了响应式布局与双指缩放适配。\n\n前端轻量部署：整套 8 向瓦片做完混合 WebP 压缩后约 988 MB（3.5 万+ 瓦片），OpenSeadragon 渲染，部署在一台台湾小鸡上走 Cloudflare Tunnel。\n\n刚把 HUD 重设计成了暖象牙纸墨风，也在右上角加了个 5 幕三层景深的 /story/ 绘本视差页。欢迎大家试玩，如果遇到加载慢、地标偏移或者手机端排版问题，欢迎在评论区直接指出来！",
       "paragraphs": [
-        "用了一段时间的哈基米和 codex，也尝试了 t4 orca 等工具 整体来说，多模型编排确实有用，各家的能力侧重点不一样",
-        "这个表格我感觉是很中肯，框架找 opus5.5，执行方案找 6 Astra，起草方案和测试计划用 Carbon，干活用 6.1 sol"
+        "最近折腾了一个澳门全境的斜等轴绘本立体地图，刚把纸墨风界面和 2.5D 视差漫游页也一起推上线了，分享给 V 友们玩玩，顺便求一波体验反馈：",
+        "在线地图：https://macau.427795.xyz/",
+        "2.5D 绘本视差漫游页：https://macau.427795.xyz/story/",
+        "宣传短片（B 站）：https://www.bilibili.com/video/BV1qgCizWEw6",
+        "全境 0.25m/px 八向斜等轴绘本重绘：覆盖澳门半岛、氹仔、路氹城、路环，按 35° 俯仰角、每 45° 一个视角生成 8 个完整方向（0°–315°）的清线绘本（Ligne Claire）风格瓦片。",
+        "锁定地标锚点的无漂移旋转：给大三巴牌坊、东望洋灯塔、新葡京、威尼斯人、港珠澳大桥口岸等 22 处地标做了 3D 坐标与高度校准；切换方向时会自动以当前居中地标为旋转中心，尽量减少视角漂移。",
+        "键盘 + 触屏操作：电脑端支持 WASD 平移、←/→ 或 Q/E 左右旋转 45°、数字键 1–8 直切 8 个方向、0 回全澳概览；手机端做了响应式布局与双指缩放适配。",
+        "前端轻量部署：整套 8 向瓦片做完混合 WebP 压缩后约 988 MB（3.5 万+ 瓦片），OpenSeadragon 渲染，部署在一台台湾小鸡上走 Cloudflare Tunnel。",
+        "刚把 HUD 重设计成了暖象牙纸墨风，也在右上角加了个 5 幕三层景深的 /story/ 绘本视差页。欢迎大家试玩，如果遇到加载慢、地标偏移或者手机端排版问题，欢迎在评论区直接指出来！"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a14d76d8f412740011c884548",
-        "original": "https://www.v2ex.com/t/1263463#reply4"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a338eff8a60b114056f9ac0e5",
+        "original": "https://www.v2ex.com/t/1263736#reply1"
       },
-      "publishedAt": "2026-12-09T15:51:49.000Z",
-      "discoveredAt": "2026-12-10T01:36:25.137Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「个人体感下的当前版本模型选择，到底是 opu…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a14d76d8f412740011c884548"
-      }
-    },
-    {
-      "id": "ab1037f92c63df633523121fb",
-      "title": "【独立创造】个人体感下的当前版本模型选择，到底是 opus5.5，还是 carbon，还是 astra？",
-      "originalTitle": null,
-      "summary": "用了一段时间的哈基米和 codex，也尝试了 t4 orca 等工具 整体来说，多模型编排确实有用，各家的能力侧重点不一样 这个表格我感觉是很中肯，框架找 opus5.5，执行方案找 6 Astra，起草方案和测试计划用 Carbon，干活用 6.1 sol",
-      "content": "用了一段时间的哈基米和 codex，也尝试了 t4 orca 等工具 整体来说，多模型编排确实有用，各家的能力侧重点不一样\n\n这个表格我感觉是很中肯，框架找 opus5.5，执行方案找 6 Astra，起草方案和测试计划用 Carbon，干活用 6.1 sol",
-      "paragraphs": [
-        "用了一段时间的哈基米和 codex，也尝试了 t4 orca 等工具 整体来说，多模型编排确实有用，各家的能力侧重点不一样",
-        "这个表格我感觉是很中肯，框架找 opus5.5，执行方案找 6 Astra，起草方案和测试计划用 Carbon，干活用 6.1 sol"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab1037f92c63df633523121fb",
-        "original": "https://www.v2ex.com/t/1263463#reply0"
-      },
-      "publishedAt": "2026-12-09T15:51:49.000Z",
-      "discoveredAt": "2026-12-09T16:06:18.788Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「个人体感下的当前版本模型选择，到底是 opu…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab1037f92c63df633523121fb"
-      }
-    },
-    {
-      "id": "a7e1017851783011a1378be1f",
-      "title": "【独立创造】个人体感下的当前版本模型选择，到底是 opus5.5，还是 carbon，还是 astra？",
-      "originalTitle": null,
-      "summary": "用了一段时间的哈基米和 codex，也尝试了 t4 orca 等工具 整体来说，多模型编排确实有用，各家的能力侧重点不一样 这个表格我感觉是很中肯，框架找 opus5.5，执行方案找 6 Astra，起草方案和测试计划用 Carbon，干活用 6.1 sol",
-      "content": "用了一段时间的哈基米和 codex，也尝试了 t4 orca 等工具 整体来说，多模型编排确实有用，各家的能力侧重点不一样\n\n这个表格我感觉是很中肯，框架找 opus5.5，执行方案找 6 Astra，起草方案和测试计划用 Carbon，干活用 6.1 sol",
-      "paragraphs": [
-        "用了一段时间的哈基米和 codex，也尝试了 t4 orca 等工具 整体来说，多模型编排确实有用，各家的能力侧重点不一样",
-        "这个表格我感觉是很中肯，框架找 opus5.5，执行方案找 6 Astra，起草方案和测试计划用 Carbon，干活用 6.1 sol"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7e1017851783011a1378be1f",
-        "original": "https://www.v2ex.com/t/1263463#reply1"
-      },
-      "publishedAt": "2026-12-09T15:51:49.000Z",
-      "discoveredAt": "2026-12-09T18:06:21.097Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「个人体感下的当前版本模型选择，到底是 opu…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7e1017851783011a1378be1f"
-      }
-    },
-    {
-      "id": "a871913b1434d594ce25566ba",
-      "title": "【独立创造】Casdoor v4.35.0：令牌可以用 ML-DSA 抗量子签名了，附实测的令牌大小",
-      "originalTitle": null,
-      "summary": "Casdoor 是我们社区在做的开源 IAM / SSO（Go + React，Apache 2.0）。11 月底的帖子讲了迁移和 MCP，这次只讲一件事：v4.35.0 起，令牌可以用抗量子签名了。 为什么现在就要管 单点登录系统里最值钱的是签名密钥，access token、ID token 都靠它。今天这把密钥基本都是 RSA 或 ES256，量子计算机上的 Shor 算法能从公钥反推私钥，而公钥本来就挂在 /.well-known/jwks 上，谁都能拿。",
-      "content": "Casdoor 是我们社区在做的开源 IAM / SSO（Go + React，Apache 2.0）。11 月底的帖子讲了迁移和 MCP，这次只讲一件事：v4.35.0 起，令牌可以用抗量子签名了。\n\n单点登录系统里最值钱的是签名密钥，access token、ID token 都靠它。今天这把密钥基本都是 RSA 或 ES256，量子计算机上的 Shor 算法能从公钥反推私钥，而公钥本来就挂在 /.well-known/jwks 上，谁都能拿。\n\nNIST IR 8547 已经定了：RSA-2048 和 256 位曲线 2030 年后不推荐，2035 年后 RSA、ECDSA 签名一律不允许；\n\nIdP 的签名密钥寿命很长。Casdoor 新装时自动生成的 cert-built-in 有效期 20 年，很多人接上以后就再没换过。\n\n1. ML-DSA 签名（FIPS 204，开源版）\n\n证书可以选 ML-DSA-44 / 65 / 87，应用的令牌签名算法选同一个就行。JWKS 按 RFC 9964 以 AKP 类型发布公钥，证书按 RFC 9881，私钥存成 32 字节种子，可以直接上传 openssl genpkey -algorithm ML-DSA-65 生成的密钥（OpenSSL 3.5+）。\n\nML-DSA 是 2024 年才定稿的，算法和各家实现都还年轻。所以另外支持 RFC 10073 的五种复合签名：ML-DSA 配 ECDSA P-256 / P-384 或 Ed25519，两个签名都对令牌才算有效，只要有一个没被攻破就伪造不了。从 RSA 迁过来推荐 ML-DSA-65-ES256。\n\n控制台“身份认证 &gt; 密码资产清单”，把一个组织的签名密钥、各应用的令牌签名算法、口令哈希列在一起，按风险排：高是现在就有问题的（2048 位以下 RSA、过期证书、明文或 MD5 一类快速哈希），中是 RSA-2048 和 256 位曲线，每一行标出是否抗量子、是否符合 CNSA 2.0。\n\n4. 一键迁移（商业版）和 CNSA 2.0 策略（企业版）\n\n清单里经典密钥旁有“迁移”按钮，先看计划，确认后一个事务里换新密钥对和新 kid，旧公钥留在 JWKS 里，旧令牌过期前照常能验，用户不用重新登录，用这个证书的应用一起切过去。企业版可以给组织设 CNSA 2.0 策略，只允许 ML-DSA-87 这类算法。",
-      "paragraphs": [
-        "Casdoor 是我们社区在做的开源 IAM / SSO（Go + React，Apache 2.0）。11 月底的帖子讲了迁移和 MCP，这次只讲一件事：v4.35.0 起，令牌可以用抗量子签名了。",
-        "单点登录系统里最值钱的是签名密钥，access token、ID token 都靠它。今天这把密钥基本都是 RSA 或 ES256，量子计算机上的 Shor 算法能从公钥反推私钥，而公钥本来就挂在 /.well-known/jwks 上，谁都能拿。",
-        "NIST IR 8547 已经定了：RSA-2048 和 256 位曲线 2030 年后不推荐，2035 年后 RSA、ECDSA 签名一律不允许；",
-        "IdP 的签名密钥寿命很长。Casdoor 新装时自动生成的 cert-built-in 有效期 20 年，很多人接上以后就再没换过。",
-        "1. ML-DSA 签名（FIPS 204，开源版）",
-        "证书可以选 ML-DSA-44 / 65 / 87，应用的令牌签名算法选同一个就行。JWKS 按 RFC 9964 以 AKP 类型发布公钥，证书按 RFC 9881，私钥存成 32 字节种子，可以直接上传 openssl genpkey -algorithm ML-DSA-65 生成的密钥（OpenSSL 3.5+）。",
-        "ML-DSA 是 2024 年才定稿的，算法和各家实现都还年轻。所以另外支持 RFC 10073 的五种复合签名：ML-DSA 配 ECDSA P-256 / P-384 或 Ed25519，两个签名都对令牌才算有效，只要有一个没被攻破就伪造不了。从 RSA 迁过来推荐 ML-DSA-65-ES256。",
-        "控制台“身份认证 &gt; 密码资产清单”，把一个组织的签名密钥、各应用的令牌签名算法、口令哈希列在一起，按风险排：高是现在就有问题的（2048 位以下 RSA、过期证书、明文或 MD5 一类快速哈希），中是 RSA-2048 和 256 位曲线，每一行标出是否抗量子、是否符合 CNSA 2.0。",
-        "4. 一键迁移（商业版）和 CNSA 2.0 策略（企业版）",
-        "清单里经典密钥旁有“迁移”按钮，先看计划，确认后一个事务里换新密钥对和新 kid，旧公钥留在 JWKS 里，旧令牌过期前照常能验，用户不用重新登录，用这个证书的应用一起切过去。企业版可以给组织设 CNSA 2.0 策略，只允许 ML-DSA-87 这类算法。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a871913b1434d594ce25566ba",
-        "original": "https://www.v2ex.com/t/1263461#reply0"
-      },
-      "publishedAt": "2026-12-09T15:38:54.000Z",
-      "discoveredAt": "2026-12-09T16:06:19.530Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "MCP/工具调用",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "开源工程价值：「Casdoor v4.35.0：令牌可以用 …」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a871913b1434d594ce25566ba"
-      }
-    },
-    {
-      "id": "afc7733d2408629b114b78908",
-      "title": "【独立创造】分享一个自己做的小众工具：把照片转成能直接进热敏打印机的纹身转印稿",
-      "originalTitle": null,
-      "summary": "前阵子在找小众工具方向的时候，翻了不少纹身相关的讨论，发现一个挺有意思的断层：网上挂着“AI Tattoo Generator”名头的网站一抓一大把，但绝大部分生成的都是带光影、带颜色、甚至已经贴在模特胳膊上的“效果图”。纹身师其实没法直接用——还得进 PS 去色、抠背景、抽线稿、手动镜像，遇到大臂或满背这种大图，还得自己算物理厘米数、切片拼成几张 A4 纸，再过热敏机打到转印纸上。",
-      "content": "前阵子在找小众工具方向的时候，翻了不少纹身相关的讨论，发现一个挺有意思的断层：网上挂着“AI Tattoo Generator”名头的网站一抓一大把，但绝大部分生成的都是带光影、带颜色、甚至已经贴在模特胳膊上的“效果图”。纹身师其实没法直接用——还得进 PS 去色、抠背景、抽线稿、手动镜像，遇到大臂或满背这种大图，还得自己算物理厘米数、切片拼成几张 A4 纸，再过热敏机打到转印纸上。\n\n所以顺着这个实际的工作流，做了个 Web 小工具：Design Tattoo Stencil（ https://designtattoostencil.com ）。\n\n整体没搞太复杂，主要围绕“从参考图到能直接打印的转印纸”这几步，做了几个我觉得比较实用的细节：\n\n如果原图本身比较干净，直接选 Instant Local Outline 就能在本地跑完边缘提取。可以实时调阈值（Line Threshold）和线宽，也能切到 Spirit Purple 模式预览印在紫色转印碳纸上的大致效果——导出和打印的时候会自动保持纯黑白高对比度，不影响热敏机识别。\n\n纯前端算法有个绕不过去的坑：遇到带毛发、皮肤反光或者背景很杂的照片，边缘检测出来的全是噪点。这块加了云端 AI 提线（Photo to Stencil / Text to Stencil），按写实阴影定位（Realism Map）、细线（Fine Line）、传统粗线等几种风格把背景和杂色剥掉，只留能下针的线稿。\n\n这个是花心思比较多的一块。转印纸贴皮肤是左右反的，加了一键水平镜像；尺寸直接按真实 cm / inch 设（内置了手腕、小臂、大臂、满背几个常见参考尺寸）。如果图超出一张 A4 或 US Letter，预览区会自动拆成网格分页（标好 R1-C1、R1-C2 序号），边缘带 10mm 重叠区和十字对位线，导出 PDF 后打印选 100% 实际大小就能对齐拼起来。\n\n/studio：出完线稿如果还有零星杂线或者断线，可以在网页里直接擦一下、补几笔（顺带接了压感），也能简单做个曲面变形，看看贴在身体照片上的大概比例。\n\n/tattoo-font-generator：整理了 60 款免费商用的纹身字体，做了弧形排字、罗马数字日期转换，还试着写了个模拟 5 年后皮肤晕色效果的预览（刚入坑的人容易把细线字母选得太密，几年后容易糊成一团）。\n\n关于免费和收费： 本地离线提线、镜像、紫纸预览、1:1 分页打印、修图和字体工具这些，全是前端本地算的，免登录、无限制免费用。只有调云端 AI 提线会扣积分（有接口成本），用 Google 登录会送 4 积分（能试 2 张），也有每日签到领积分，纯好奇体验的话完全不用花钱。页面里放了三张示例图，不想翻相册也可以直接点开试。\n\n目前界面和交互肯定还有不少粗糙的地方，特别是我自己并不是职业纹身师，很多细节都是看教程和社区讨论揣摩出来的。如果 V 站正好有纹身师、折腾热敏打印的朋友，或者从前端/产品视角觉得哪块交互反直觉、拼页打印有坑，欢迎直接拍砖，每一条建议都会看。",
-      "paragraphs": [
-        "前阵子在找小众工具方向的时候，翻了不少纹身相关的讨论，发现一个挺有意思的断层：网上挂着“AI Tattoo Generator”名头的网站一抓一大把，但绝大部分生成的都是带光影、带颜色、甚至已经贴在模特胳膊上的“效果图”。纹身师其实没法直接用——还得进 PS 去色、抠背景、抽线稿、手动镜像，遇到大臂或满背这种大图，还得自己算物理厘米数、切片拼成几张 A4 纸，再过热敏机打到转印纸上。",
-        "所以顺着这个实际的工作流，做了个 Web 小工具：Design Tattoo Stencil（ https://designtattoostencil.com ）。",
-        "整体没搞太复杂，主要围绕“从参考图到能直接打印的转印纸”这几步，做了几个我觉得比较实用的细节：",
-        "如果原图本身比较干净，直接选 Instant Local Outline 就能在本地跑完边缘提取。可以实时调阈值（Line Threshold）和线宽，也能切到 Spirit Purple 模式预览印在紫色转印碳纸上的大致效果——导出和打印的时候会自动保持纯黑白高对比度，不影响热敏机识别。",
-        "纯前端算法有个绕不过去的坑：遇到带毛发、皮肤反光或者背景很杂的照片，边缘检测出来的全是噪点。这块加了云端 AI 提线（Photo to Stencil / Text to Stencil），按写实阴影定位（Realism Map）、细线（Fine Line）、传统粗线等几种风格把背景和杂色剥掉，只留能下针的线稿。",
-        "这个是花心思比较多的一块。转印纸贴皮肤是左右反的，加了一键水平镜像；尺寸直接按真实 cm / inch 设（内置了手腕、小臂、大臂、满背几个常见参考尺寸）。如果图超出一张 A4 或 US Letter，预览区会自动拆成网格分页（标好 R1-C1、R1-C2 序号），边缘带 10mm 重叠区和十字对位线，导出 PDF 后打印选 100% 实际大小就能对齐拼起来。",
-        "/studio：出完线稿如果还有零星杂线或者断线，可以在网页里直接擦一下、补几笔（顺带接了压感），也能简单做个曲面变形，看看贴在身体照片上的大概比例。",
-        "/tattoo-font-generator：整理了 60 款免费商用的纹身字体，做了弧形排字、罗马数字日期转换，还试着写了个模拟 5 年后皮肤晕色效果的预览（刚入坑的人容易把细线字母选得太密，几年后容易糊成一团）。",
-        "关于免费和收费： 本地离线提线、镜像、紫纸预览、1:1 分页打印、修图和字体工具这些，全是前端本地算的，免登录、无限制免费用。只有调云端 AI 提线会扣积分（有接口成本），用 Google 登录会送 4 积分（能试 2 张），也有每日签到领积分，纯好奇体验的话完全不用花钱。页面里放了三张示例图，不想翻相册也可以直接点开试。",
-        "目前界面和交互肯定还有不少粗糙的地方，特别是我自己并不是职业纹身师，很多细节都是看教程和社区讨论揣摩出来的。如果 V 站正好有纹身师、折腾热敏打印的朋友，或者从前端/产品视角觉得哪块交互反直觉、拼页打印有坑，欢迎直接拍砖，每一条建议都会看。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afc7733d2408629b114b78908",
-        "original": "https://www.v2ex.com/t/1263458#reply0"
-      },
-      "publishedAt": "2026-12-09T15:18:06.000Z",
-      "discoveredAt": "2026-12-09T15:36:33.161Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「分享一个自己做的小众工具：把照片转成能直接进…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afc7733d2408629b114b78908"
-      }
-    },
-    {
-      "id": "ad9763cf50257f69ededc41f8",
-      "title": "【独立变现】Show HN：贴纸厨房 – 将一张照片变成有趣的实体乙烯基贴纸",
-      "originalTitle": "Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers",
-      "summary": "嗨，HN！在过去的几个月里，我和我的妻子一直在开发 The Sticker Kitchen，这是一项微服务，您可以在其中上传图像，然后就会收到邮寄给您的 6 张高品质可用洗碗机清洗的乙烯基贴纸。（来源：Show HN·独立开发者变现榜）",
-      "content": "嗨，HN！在过去的几个月里，我和我的妻子一直在开发 The Sticker Kitchen，这是一项微服务，您可以在其中上传图像，然后就会收到邮寄给您的 6 张高品质可用洗碗机清洗的乙烯基贴纸。\n\n我们刚刚收到了来自打印机的第一批样品，我们很惊讶我们有多喜欢它们！人们一直在评论它们并询问如何才能获得它们。他们确实给我们的房子增添了一些乐趣。\n\n欢迎对体验的任何部分提供反馈！我们希望这是一次有趣、有益健康且轻松的体验。到目前为止，我们遇到的主要问题是摄影风格的相似性（我们提供了 4 种不同的风格，并正在考虑删除摄影，但当它正确时，效果会很好）。我们有一个流程可以添加人物的额外照片以提高相似度，但效果有限。如果有人有我会很高兴\n\n目前仅限美国。我们无法保证纸张会在圣诞节前送达，但我们的印刷合作伙伴提供 5-8 天的交货时间，我们的目标是 &lt; 12 小时的周转时间。",
-      "paragraphs": [
-        "嗨，HN！在过去的几个月里，我和我的妻子一直在开发 The Sticker Kitchen，这是一项微服务，您可以在其中上传图像，然后就会收到邮寄给您的 6 张高品质可用洗碗机清洗的乙烯基贴纸。",
-        "我们刚刚收到了来自打印机的第一批样品，我们很惊讶我们有多喜欢它们！人们一直在评论它们并询问如何才能获得它们。他们确实给我们的房子增添了一些乐趣。",
-        "欢迎对体验的任何部分提供反馈！我们希望这是一次有趣、有益健康且轻松的体验。到目前为止，我们遇到的主要问题是摄影风格的相似性（我们提供了 4 种不同的风格，并正在考虑删除摄影，但当它正确时，效果会很好）。我们有一个流程可以添加人物的额外照片以提高相似度，但效果有限。如果有人有我会很高兴",
-        "目前仅限美国。我们无法保证纸张会在圣诞节前送达，但我们的印刷合作伙伴提供 5-8 天的交货时间，我们的目标是 &lt; 12 小时的周转时间。"
-      ],
-      "originalContent": "Hi HN! Me and my wife have been working on The Sticker Kitchen for the last few months, a microservice where you upload an image and get 6 high-quality dishwasher-safe vinyl stickers mailed to you.\n\nWe've just received our first sample batches from the printer and we were surprised how much we loved them!! People have been commenting on them and asking how they can get them too. They definitely add some fun to our house.\n\nFeedback on any part of the experience will be so welcome! We want this to be a fun, wholesome and easy experience. The main problem we have so far is likeness on the photographic style (we provide 4 distinct styles, and were considering removing photographic but when it gets it right it works very well). We have a flow for adding extra photos of the person to improve the likeness but it's limited in how well it works. Would love if someone had ideas on this.\n\nUS only for now. We can't guarantee that the sheets will come before Christmas, but our printing partner gives 5-8 days for delivery and we aim to have a &lt; 12h turnaround time.\n\nThis is related to what I built last year (custom coloring books - https://news.ycombinator.com/item?id=43791992), except I've made it way leaner and better. People only now have to upload one photo, it's much much cheaper, and it's much easier to mail. I also think it's more fun.\n\nThanks for taking a look!",
-      "source": {
-        "name": "Show HN·独立变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad9763cf50257f69ededc41f8",
-        "original": "https://thestickerkitchen.com"
-      },
-      "publishedAt": "2026-12-09T14:30:26.000Z",
-      "discoveredAt": "2026-12-10T01:36:30.300Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：贴纸厨房 – 将一张照片变成…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad9763cf50257f69ededc41f8"
-      }
-    },
-    {
-      "id": "a433a70836cc051d5051ce582",
-      "title": "【独立变现】显示 HN：AI 代理的实体 MCP – 架构、UI 和 RLS/FLS，而不是原始 SQL",
-      "originalTitle": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
-      "summary": "为 AI 编码代理（Claude Code、Cursor、OpenAI Codex CLI、JetBrains AI Assistant）提供结构化后端，其中包含内置可视化架构设计器、数据网格 UI、自动生成的 REST API 和行/字段级安全性（RLS 和 FLS）。（来源：Show HN·独立开发者变现榜）",
-      "content": "为 AI 编码代理（Claude Code、Cursor、OpenAI Codex CLI、JetBrains AI Assistant）提供结构化后端，其中包含内置可视化架构设计器、数据网格 UI、自动生成的 REST API 和行/字段级安全性（RLS 和 FLS）。\n\n大多数数据库 MCP 服务器为 LLM 提供对数据库的原始 SQL 访问权限，这可能会带来破坏性架构更改、泄漏受限列的风险，并且无法让您通过 UI 来检查或管理数据。\n\nYourAppSpace Core 通过将 AI 就绪的实体 MCP 与可视化数据平台配对来解决这个问题：\n\n托管远程 MCP（零安装） — 即将推出：在 YourAppSpace Core 的下一个版本中，您将能够直接从工作区 URL 直接连接到托管远程 MCP 端点（可流式 HTTP） — 需要零本地安装，无需 Node.js，也无需本地进程。在那之前（对于本地 Docker/气隙本地部署），请使用这个轻量级开源 STDIO 连接器。",
-      "paragraphs": [
-        "为 AI 编码代理（Claude Code、Cursor、OpenAI Codex CLI、JetBrains AI Assistant）提供结构化后端，其中包含内置可视化架构设计器、数据网格 UI、自动生成的 REST API 和行/字段级安全性（RLS 和 FLS）。",
-        "大多数数据库 MCP 服务器为 LLM 提供对数据库的原始 SQL 访问权限，这可能会带来破坏性架构更改、泄漏受限列的风险，并且无法让您通过 UI 来检查或管理数据。",
-        "YourAppSpace Core 通过将 AI 就绪的实体 MCP 与可视化数据平台配对来解决这个问题：",
-        "托管远程 MCP（零安装） — 即将推出：在 YourAppSpace Core 的下一个版本中，您将能够直接从工作区 URL 直接连接到托管远程 MCP 端点（可流式 HTTP） — 需要零本地安装，无需 Node.js，也无需本地进程。在那之前（对于本地 Docker/气隙本地部署），请使用这个轻量级开源 STDIO 连接器。"
-      ],
-      "originalContent": "Give AI coding agents (Claude Code, Cursor, OpenAI Codex CLI, JetBrains AI Assistant) a structured backend with a built-in Visual Schema Designer, Data Grid UI, auto-generated REST APIs, and Row/Field-Level Security (RLS & FLS).\n\nMost database MCP servers give an LLM raw SQL access to a database—risking destructive schema changes, leaking restricted columns, and leaving you with no UI to inspect or manage the data.\n\nYourAppSpace Core solves this by pairing an AI-ready Entity MCP with a Visual Data Platform:\n\nHosted Remote MCP (Zero-Install) — Coming Soon: In the next release of YourAppSpace Core, you will be able to connect directly to a Hosted Remote MCP endpoint (Streamable HTTP) straight from your workspace URL—requiring zero local installation, no Node.js, and no local processes. Until then (and for local Docker / air-gapped on-premise deployments), use this lightweight open-source STDIO connector.\n\nOr configure the MCP server directly via npx in JSON without cloning the repository:\n\nReplace with your full ip_api_key_... value. MCP_ENTITY_BASE_URL defaults to https://core.yourappspace.com and only needs to be added for self-hosted/Docker instances. (If running from a cloned repo instead of npx, set \"command\": \"node\" and \"args\": [\" /server.js\"].)\n\nCreate or update .mcp.json in your project root:\n\nVerify active tools inside Claude Code by running /mcp.\n\nAdd to .cursor/mcp.json in your project or global ~/.cursor/mcp.json:\n\nThis repository includes BASE_PROMPT.md, which gives AI agents full knowledge of YourAppSpace core data types, field widgets (combobox, lookup, etc.), and schema conventions:",
-      "source": {
-        "name": "Show HN·独立变现榜"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a433a70836cc051d5051ce582",
-        "original": "https://github.com/yourappspace/yourappspace-mcp"
-      },
-      "publishedAt": "2026-12-09T14:05:34.000Z",
-      "discoveredAt": "2026-12-09T20:06:37.637Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "产品更新",
-        "编码",
-        "Agent",
-        "部署/工程",
-        "安全/对齐",
-        "MCP/工具调用",
-        "教程/实践"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「显示 HN：AI 代理的实体 MCP – 架…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a433a70836cc051d5051ce582"
-      }
-    },
-    {
-      "id": "aeb8d761039a49ac8107ad96f",
-      "title": "【独立创造】香港全境像素志大更新：新增中环/尖沙咀全屏 3D 实景、120 条行山径 3D 地形与实时爬升飞越仪表盘",
-      "originalTitle": null,
-      "summary": "接着上次在 V 站分享的 香港全境像素志 v2 ，这几天又把「城区 3D 实景」和「全港行山 3D 体系」彻底补齐上线了，全部在浏览器里直接运行，免登录、免下载： 线上体验： https://hk.427795.xyz/ 本次核心新功能 中环 & 尖沙咀全屏 3D 实景漫游 基于香港地政总署开放实景模型做了 Draco 分块流式加载，内置 Three.js 实时渲染；",
-      "content": "接着上次在 V 站分享的香港全境像素志 v2，这几天又把「城区 3D 实景」和「全港行山 3D 体系」彻底补齐上线了，全部在浏览器里直接运行，免登录、免下载：\n\n线上体验： https://hk.427795.xyz/\n\n中环 & 尖沙咀全屏 3D 实景漫游 基于香港地政总署开放实景模型做了 Draco 分块流式加载，内置 Three.js 实时渲染； 支持白昼 / 日落 / 维港夜景实时光影切换，街面与维港上有动态天星小轮、双层巴士和红的，并带 3D 地标标签与街景漫步模式。 直达中环 3D： https://hk.427795.xyz/?district=central-walk\n\n基于香港地政总署开放实景模型做了 Draco 分块流式加载，内置 Three.js 实时渲染；\n\n支持白昼 / 日落 / 维港夜景实时光影切换，街面与维港上有动态天星小轮、双层巴士和红的，并带 3D 地标标签与街景漫步模式。\n\n直达中环 3D： https://hk.427795.xyz/?district=central-walk\n\n120 条官方行山径 3D 体系重整 完整收拢麦理浩径 1–10 段、港岛径 1–8 段、凤凰径 1–12 段、卫奕信径 1–10 段以及 80 条人气山径，按路线家族分组展开，路书精简直观； 全线 120 条路线均覆盖 5m 真实高程 DTM + 正射航拍 3D 地形，另外还有 5 条完整地政实景 3D 走廊（大东山、龙脊、麦理浩径 2 段、港岛径 1 段、卫奕信径 1 段）。\n\n完整收拢麦理浩径 1–10 段、港岛径 1–8 段、凤凰径 1–12 段、卫奕信径 1–10 段以及 80 条人气山径，按路线家族分组展开，路书精简直观；\n\n全线 120 条路线均覆盖 5m 真实高程 DTM + 正射航拍 3D 地形，另外还有 5 条完整地政实景 3D 走廊（大东山、龙脊、麦理浩径 2 段、港岛径 1 段、卫奕信径 1 段）。\n\n地形自适应 3D 沿途飞越 + 实时难度仪表盘 点击「沿途飞越」后，3D 镜头会沿山脊自动调整俯仰角（上坡自动仰视、下坡自动俯视，带防穿模贴地保护），金色信标沿路线实时推进； 左下角新增实时仪表盘：动态显示当前海拔、坡度（陡坡急升 / 缓坡爬升 / 平缓巡航 / 陡降俯冲）、官方难度、进度与累计爬升/下降，以及可点击任意位置实时跳转的 SVG 海拔剖面图。 直达大东山 3D 体验飞越： https://hk.427795.xyz/?spot=lt-s2-full-3d",
-      "paragraphs": [
-        "接着上次在 V 站分享的香港全境像素志 v2，这几天又把「城区 3D 实景」和「全港行山 3D 体系」彻底补齐上线了，全部在浏览器里直接运行，免登录、免下载：",
-        "线上体验： https://hk.427795.xyz/",
-        "中环 & 尖沙咀全屏 3D 实景漫游 基于香港地政总署开放实景模型做了 Draco 分块流式加载，内置 Three.js 实时渲染； 支持白昼 / 日落 / 维港夜景实时光影切换，街面与维港上有动态天星小轮、双层巴士和红的，并带 3D 地标标签与街景漫步模式。 直达中环 3D： https://hk.427795.xyz/?district=central-walk",
-        "基于香港地政总署开放实景模型做了 Draco 分块流式加载，内置 Three.js 实时渲染；",
-        "支持白昼 / 日落 / 维港夜景实时光影切换，街面与维港上有动态天星小轮、双层巴士和红的，并带 3D 地标标签与街景漫步模式。",
-        "直达中环 3D： https://hk.427795.xyz/?district=central-walk",
-        "120 条官方行山径 3D 体系重整 完整收拢麦理浩径 1–10 段、港岛径 1–8 段、凤凰径 1–12 段、卫奕信径 1–10 段以及 80 条人气山径，按路线家族分组展开，路书精简直观； 全线 120 条路线均覆盖 5m 真实高程 DTM + 正射航拍 3D 地形，另外还有 5 条完整地政实景 3D 走廊（大东山、龙脊、麦理浩径 2 段、港岛径 1 段、卫奕信径 1 段）。",
-        "完整收拢麦理浩径 1–10 段、港岛径 1–8 段、凤凰径 1–12 段、卫奕信径 1–10 段以及 80 条人气山径，按路线家族分组展开，路书精简直观；",
-        "全线 120 条路线均覆盖 5m 真实高程 DTM + 正射航拍 3D 地形，另外还有 5 条完整地政实景 3D 走廊（大东山、龙脊、麦理浩径 2 段、港岛径 1 段、卫奕信径 1 段）。",
-        "地形自适应 3D 沿途飞越 + 实时难度仪表盘 点击「沿途飞越」后，3D 镜头会沿山脊自动调整俯仰角（上坡自动仰视、下坡自动俯视，带防穿模贴地保护），金色信标沿路线实时推进； 左下角新增实时仪表盘：动态显示当前海拔、坡度（陡坡急升 / 缓坡爬升 / 平缓巡航 / 陡降俯冲）、官方难度、进度与累计爬升/下降，以及可点击任意位置实时跳转的 SVG 海拔剖面图。 直达大东山 3D 体验飞越： https://hk.427795.xyz/?spot=lt-s2-full-3d"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeb8d761039a49ac8107ad96f",
-        "original": "https://www.v2ex.com/t/1263451#reply1"
-      },
-      "publishedAt": "2026-12-09T13:54:26.000Z",
-      "discoveredAt": "2026-12-10T02:06:27.812Z",
+      "publishedAt": "2026-12-10T12:58:10.000Z",
+      "discoveredAt": "2026-12-10T15:36:30.032Z",
       "category": "money",
       "tags": [
         "搞钱变现",
@@ -753,40 +218,39 @@
       ],
       "score": 92,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「香港全境像素志大更新：新增中环/尖沙咀全屏 …」的一手事实与行业演进信号。",
+      "reason": "V2EX精选研判：聚焦「做了个澳门全境 0.25m 八向绘本立体地图…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeb8d761039a49ac8107ad96f"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a338eff8a60b114056f9ac0e5"
       }
     },
     {
-      "id": "a3da39dca0c17bea7bc45ded0",
-      "title": "【独立创造】香港全境像素志大更新：新增中环/尖沙咀全屏 3D 实景、120 条行山径 3D 地形与实时爬升飞越仪表盘",
+      "id": "a4d26edace79b8e9daee35353",
+      "title": "【独立创造】做了个澳门全境 0.25m 八向绘本立体地图，支持 45° 旋转和 22 处地标漫游",
       "originalTitle": null,
-      "summary": "接着上次在 V 站分享的 香港全境像素志 v2 ，这几天又把「城区 3D 实景」和「全港行山 3D 体系」彻底补齐上线了，全部在浏览器里直接运行，免登录、免下载： 线上体验： https://hk.427795.xyz/ 本次核心新功能 中环 & 尖沙咀全屏 3D 实景漫游 基于香港地政总署开放实景模型做了 Draco 分块流式加载，内置 Three.js 实时渲染；",
-      "content": "接着上次在 V 站分享的香港全境像素志 v2，这几天又把「城区 3D 实景」和「全港行山 3D 体系」彻底补齐上线了，全部在浏览器里直接运行，免登录、免下载：\n\n线上体验： https://hk.427795.xyz/\n\n中环 & 尖沙咀全屏 3D 实景漫游 基于香港地政总署开放实景模型做了 Draco 分块流式加载，内置 Three.js 实时渲染； 支持白昼 / 日落 / 维港夜景实时光影切换，街面与维港上有动态天星小轮、双层巴士和红的，并带 3D 地标标签与街景漫步模式。 直达中环 3D： https://hk.427795.xyz/?district=central-walk\n\n基于香港地政总署开放实景模型做了 Draco 分块流式加载，内置 Three.js 实时渲染；\n\n支持白昼 / 日落 / 维港夜景实时光影切换，街面与维港上有动态天星小轮、双层巴士和红的，并带 3D 地标标签与街景漫步模式。\n\n直达中环 3D： https://hk.427795.xyz/?district=central-walk\n\n120 条官方行山径 3D 体系重整 完整收拢麦理浩径 1–10 段、港岛径 1–8 段、凤凰径 1–12 段、卫奕信径 1–10 段以及 80 条人气山径，按路线家族分组展开，路书精简直观； 全线 120 条路线均覆盖 5m 真实高程 DTM + 正射航拍 3D 地形，另外还有 5 条完整地政实景 3D 走廊（大东山、龙脊、麦理浩径 2 段、港岛径 1 段、卫奕信径 1 段）。\n\n完整收拢麦理浩径 1–10 段、港岛径 1–8 段、凤凰径 1–12 段、卫奕信径 1–10 段以及 80 条人气山径，按路线家族分组展开，路书精简直观；\n\n全线 120 条路线均覆盖 5m 真实高程 DTM + 正射航拍 3D 地形，另外还有 5 条完整地政实景 3D 走廊（大东山、龙脊、麦理浩径 2 段、港岛径 1 段、卫奕信径 1 段）。\n\n地形自适应 3D 沿途飞越 + 实时难度仪表盘 点击「沿途飞越」后，3D 镜头会沿山脊自动调整俯仰角（上坡自动仰视、下坡自动俯视，带防穿模贴地保护），金色信标沿路线实时推进； 左下角新增实时仪表盘：动态显示当前海拔、坡度（陡坡急升 / 缓坡爬升 / 平缓巡航 / 陡降俯冲）、官方难度、进度与累计爬升/下降，以及可点击任意位置实时跳转的 SVG 海拔剖面图。 直达大东山 3D 体验飞越： https://hk.427795.xyz/?spot=lt-s2-full-3d",
+      "summary": "最近折腾了一个澳门全境的斜等轴绘本立体地图，刚把纸墨风界面和 2.5D 视差漫游页也一起推上线了，分享给 V 友们玩玩，顺便求一波体验反馈： 在线地图： https://macau.427795.xyz/ 2.5D 绘本视差漫游页： https://macau.427795.xyz/story/ 宣传短片（B 站）： https://www.bilibili.com/video/BV1qgCizWEw6 宣传短片（YouTube）： 主要特点 全境 0.25m/px 八向斜等…",
+      "content": "最近折腾了一个澳门全境的斜等轴绘本立体地图，刚把纸墨风界面和 2.5D 视差漫游页也一起推上线了，分享给 V 友们玩玩，顺便求一波体验反馈：\n\n在线地图：https://macau.427795.xyz/\n\n2.5D 绘本视差漫游页：https://macau.427795.xyz/story/\n\n宣传短片（B 站）：https://www.bilibili.com/video/BV1qgCizWEw6\n\n全境 0.25m/px 八向斜等轴绘本重绘：覆盖澳门半岛、氹仔、路氹城、路环，按 35° 俯仰角、每 45° 一个视角生成 8 个完整方向（0°–315°）的清线绘本（Ligne Claire）风格瓦片。\n\n锁定地标锚点的无漂移旋转：给大三巴牌坊、东望洋灯塔、新葡京、威尼斯人、港珠澳大桥口岸等 22 处地标做了 3D 坐标与高度校准；切换方向时会自动以当前居中地标为旋转中心，尽量减少视角漂移。\n\n键盘 + 触屏操作：电脑端支持 WASD 平移、←/→ 或 Q/E 左右旋转 45°、数字键 1–8 直切 8 个方向、0 回全澳概览；手机端做了响应式布局与双指缩放适配。\n\n前端轻量部署：整套 8 向瓦片做完混合 WebP 压缩后约 988 MB（3.5 万+ 瓦片），OpenSeadragon 渲染，部署在一台台湾小鸡上走 Cloudflare Tunnel。\n\n刚把 HUD 重设计成了暖象牙纸墨风，也在右上角加了个 5 幕三层景深的 /story/ 绘本视差页。欢迎大家试玩，如果遇到加载慢、地标偏移或者手机端排版问题，欢迎在评论区直接指出来！",
       "paragraphs": [
-        "接着上次在 V 站分享的香港全境像素志 v2，这几天又把「城区 3D 实景」和「全港行山 3D 体系」彻底补齐上线了，全部在浏览器里直接运行，免登录、免下载：",
-        "线上体验： https://hk.427795.xyz/",
-        "中环 & 尖沙咀全屏 3D 实景漫游 基于香港地政总署开放实景模型做了 Draco 分块流式加载，内置 Three.js 实时渲染； 支持白昼 / 日落 / 维港夜景实时光影切换，街面与维港上有动态天星小轮、双层巴士和红的，并带 3D 地标标签与街景漫步模式。 直达中环 3D： https://hk.427795.xyz/?district=central-walk",
-        "基于香港地政总署开放实景模型做了 Draco 分块流式加载，内置 Three.js 实时渲染；",
-        "支持白昼 / 日落 / 维港夜景实时光影切换，街面与维港上有动态天星小轮、双层巴士和红的，并带 3D 地标标签与街景漫步模式。",
-        "直达中环 3D： https://hk.427795.xyz/?district=central-walk",
-        "120 条官方行山径 3D 体系重整 完整收拢麦理浩径 1–10 段、港岛径 1–8 段、凤凰径 1–12 段、卫奕信径 1–10 段以及 80 条人气山径，按路线家族分组展开，路书精简直观； 全线 120 条路线均覆盖 5m 真实高程 DTM + 正射航拍 3D 地形，另外还有 5 条完整地政实景 3D 走廊（大东山、龙脊、麦理浩径 2 段、港岛径 1 段、卫奕信径 1 段）。",
-        "完整收拢麦理浩径 1–10 段、港岛径 1–8 段、凤凰径 1–12 段、卫奕信径 1–10 段以及 80 条人气山径，按路线家族分组展开，路书精简直观；",
-        "全线 120 条路线均覆盖 5m 真实高程 DTM + 正射航拍 3D 地形，另外还有 5 条完整地政实景 3D 走廊（大东山、龙脊、麦理浩径 2 段、港岛径 1 段、卫奕信径 1 段）。",
-        "地形自适应 3D 沿途飞越 + 实时难度仪表盘 点击「沿途飞越」后，3D 镜头会沿山脊自动调整俯仰角（上坡自动仰视、下坡自动俯视，带防穿模贴地保护），金色信标沿路线实时推进； 左下角新增实时仪表盘：动态显示当前海拔、坡度（陡坡急升 / 缓坡爬升 / 平缓巡航 / 陡降俯冲）、官方难度、进度与累计爬升/下降，以及可点击任意位置实时跳转的 SVG 海拔剖面图。 直达大东山 3D 体验飞越： https://hk.427795.xyz/?spot=lt-s2-full-3d"
+        "最近折腾了一个澳门全境的斜等轴绘本立体地图，刚把纸墨风界面和 2.5D 视差漫游页也一起推上线了，分享给 V 友们玩玩，顺便求一波体验反馈：",
+        "在线地图：https://macau.427795.xyz/",
+        "2.5D 绘本视差漫游页：https://macau.427795.xyz/story/",
+        "宣传短片（B 站）：https://www.bilibili.com/video/BV1qgCizWEw6",
+        "全境 0.25m/px 八向斜等轴绘本重绘：覆盖澳门半岛、氹仔、路氹城、路环，按 35° 俯仰角、每 45° 一个视角生成 8 个完整方向（0°–315°）的清线绘本（Ligne Claire）风格瓦片。",
+        "锁定地标锚点的无漂移旋转：给大三巴牌坊、东望洋灯塔、新葡京、威尼斯人、港珠澳大桥口岸等 22 处地标做了 3D 坐标与高度校准；切换方向时会自动以当前居中地标为旋转中心，尽量减少视角漂移。",
+        "键盘 + 触屏操作：电脑端支持 WASD 平移、←/→ 或 Q/E 左右旋转 45°、数字键 1–8 直切 8 个方向、0 回全澳概览；手机端做了响应式布局与双指缩放适配。",
+        "前端轻量部署：整套 8 向瓦片做完混合 WebP 压缩后约 988 MB（3.5 万+ 瓦片），OpenSeadragon 渲染，部署在一台台湾小鸡上走 Cloudflare Tunnel。",
+        "刚把 HUD 重设计成了暖象牙纸墨风，也在右上角加了个 5 幕三层景深的 /story/ 绘本视差页。欢迎大家试玩，如果遇到加载慢、地标偏移或者手机端排版问题，欢迎在评论区直接指出来！"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3da39dca0c17bea7bc45ded0",
-        "original": "https://www.v2ex.com/t/1263451#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4d26edace79b8e9daee35353",
+        "original": "https://www.v2ex.com/t/1263736#reply0"
       },
-      "publishedAt": "2026-12-09T13:54:26.000Z",
-      "discoveredAt": "2026-12-09T14:06:36.779Z",
+      "publishedAt": "2026-12-10T12:58:10.000Z",
+      "discoveredAt": "2026-12-10T13:06:19.590Z",
       "category": "money",
       "tags": [
         "搞钱变现",
@@ -797,232 +261,825 @@
       ],
       "score": 92,
       "selected": true,
-      "reason": "V2EX精选研判：聚焦「香港全境像素志大更新：新增中环/尖沙咀全屏 …」的一手事实与行业演进信号。",
+      "reason": "V2EX精选研判：聚焦「做了个澳门全境 0.25m 八向绘本立体地图…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3da39dca0c17bea7bc45ded0"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4d26edace79b8e9daee35353"
       }
     },
     {
-      "id": "a67d8c2c7b5fccabbefb6a78c",
-      "title": "【独立创造】做了 6 个免登录、纯浏览器本地运行的阅读与 MCP 小工具（Kindle/微信读书清洗、MCP 配置生成、挖空自测、卡片图）",
+      "id": "a01f2b0304280ed28abbda27d",
+      "title": "【独立创造】做了两个免安装的免费网页小工具 + 开源 6 大行业评论区问价词库（小红书 / 抖音运营避坑）",
       "originalTitle": null,
-      "summary": "做卡片笔记产品 reminds 的过程中，顺手把平时自己高频用的几个小需求抽出来，做成了一组 完全免费、免登录、纯浏览器本地运行 的小工具，没有任何数据上传服务器，直接打开就能用： 合集入口： https://reminds-app.com/tools 目前一共 6 个工具，挑 4 个新做的简单介绍一下： MCP 客户端配置生成器 （ https://reminds-app.com/tools/mcp-config ） 平时给 Claude Code、Claude Deskt…",
-      "content": "做卡片笔记产品 reminds 的过程中，顺手把平时自己高频用的几个小需求抽出来，做成了一组完全免费、免登录、纯浏览器本地运行的小工具，没有任何数据上传服务器，直接打开就能用：\n\n合集入口：https://reminds-app.com/tools\n\n目前一共 6 个工具，挑 4 个新做的简单介绍一下：\n\nMCP 客户端配置生成器（https://reminds-app.com/tools/mcp-config ） 平时给 Claude Code、Claude Desktop、Codex、Antigravity 配 MCP，JSON / TOML 格式和各家配置文件路径总是记混，手敲还容易漏逗号。 支持 stdio / 远程 HTTP / OAuth 三种方式，自动生成对应的 JSON、Codex TOML 和 claude mcp add CLI 命令，顺带列出 macOS / Windows 配置文件路径。内置了 reminds-mcp 预设，也支持任意自定义 MCP Server，API Key 全程只在浏览器内存里拼装。\n\nMCP 客户端配置生成器（https://reminds-app.com/tools/mcp-config ）\n\n平时给 Claude Code、Claude Desktop、Codex、Antigravity 配 MCP，JSON / TOML 格式和各家配置文件路径总是记混，手敲还容易漏逗号。\n\n支持 stdio / 远程 HTTP / OAuth 三种方式，自动生成对应的 JSON、Codex TOML 和 claude mcp add CLI 命令，顺带列出 macOS / Windows 配置文件路径。内置了 reminds-mcp 预设，也支持任意自定义 MCP Server，API Key 全程只在浏览器内存里拼装。\n\nKindle My Clippings.txt 清洗与转 Markdown（https://reminds-app.com/tools/kindle-formatter ） 拖入 Kindle 里的 My Clippings.txt 即可自动去重（解决反复划同一句产生多条脏数据的问题）、支持中英文版 Kindle、按书分组、一键导出干净的 .md 文件。\n\nKindle My Clippings.txt 清洗与转 Markdown（https://reminds-app.com/tools/kindle-formatter ）\n\n拖入 Kindle 里的 My Clippings.txt 即可自动去重（解决反复划同一句产生多条脏数据的问题）、支持中英文版 Kindle、按书分组、一键导出干净的 .md 文件。",
+      "summary": "平时在做小红书和抖音的桌面运营工具，发现很多做本地门店、家装、摄影和 B2B 的朋友，一上来并不是缺工具，而是根本不知道「评论区包含词 / 排除词」该怎么配——最常见的翻车就是把“多少钱”单独设成包含词，结果筛出一堆“这也太贵了多少钱啊”的吐槽评论。",
+      "content": "平时在做小红书和抖音的桌面运营工具，发现很多做本地门店、家装、摄影和 B2B 的朋友，一上来并不是缺工具，而是根本不知道「评论区包含词 / 排除词」该怎么配——最常见的翻车就是把“多少钱”单独设成包含词，结果筛出一堆“这也太贵了多少钱啊”的吐槽评论。\n\n为了方便大家不用装任何东西就能先测规则，顺手把平时积累的词表和几个轻量网页工具整理出来免费开放了：\n\n开源 6 大行业评论区意向词库（MIT 协议，CSV 格式）： https://github.com/gzamon/social-intent-keywords-kit 包含家装、摄影、本地生活、教育、消费品电商、B2B 六个行业的「搜索词 / 问价包含词 / 防误抓排除词 / 低打扰跟进思路」，欢迎 PR 补充其他细分行业。\n\n开源 6 大行业评论区意向词库（MIT 协议，CSV 格式）： https://github.com/gzamon/social-intent-keywords-kit 包含家装、摄影、本地生活、教育、消费品电商、B2B 六个行业的「搜索词 / 问价包含词 / 防误抓排除词 / 低打扰跟进思路」，欢迎 PR 补充其他细分行业。\n\n小红书版（意向规则预检 / 关键词规划 / 话术模板 / ROI 计算）：https://rpaapp.online/tools/\n\n抖音版（评论意向预检 / 关键词规划 / 话术 / ROI）：https://dyauto.rpaapp.online/tools/\n\n坦诚交代背景：这两个工具箱背后是我们维护的桌面浏览器扩展「自动薯 AutoShu（v1.8.46）」和「自动抖 AutoDouyin（v1.3.30）」（非官方工具，主打关键词初筛 + 评论意向识别 + 人工复核后再发私信，不走全自动暴力群发路线，新用户有 45 分钟免费体验）。\n\n如果只用开源 CSV 和上面两个网页工具箱，完全免费无限制。欢迎 V 友试用拍砖，尤其是规则预检逻辑和行业排除词还有哪些容易误判的边界，随时反馈，我继续迭代。",
       "paragraphs": [
-        "做卡片笔记产品 reminds 的过程中，顺手把平时自己高频用的几个小需求抽出来，做成了一组完全免费、免登录、纯浏览器本地运行的小工具，没有任何数据上传服务器，直接打开就能用：",
-        "合集入口：https://reminds-app.com/tools",
-        "目前一共 6 个工具，挑 4 个新做的简单介绍一下：",
-        "MCP 客户端配置生成器（https://reminds-app.com/tools/mcp-config ） 平时给 Claude Code、Claude Desktop、Codex、Antigravity 配 MCP，JSON / TOML 格式和各家配置文件路径总是记混，手敲还容易漏逗号。 支持 stdio / 远程 HTTP / OAuth 三种方式，自动生成对应的 JSON、Codex TOML 和 claude mcp add CLI 命令，顺带列出 macOS / Windows 配置文件路径。内置了 reminds-mcp 预设，也支持任意自定义 MCP Server，API Key 全程只在浏览器内存里拼装。",
-        "MCP 客户端配置生成器（https://reminds-app.com/tools/mcp-config ）",
-        "平时给 Claude Code、Claude Desktop、Codex、Antigravity 配 MCP，JSON / TOML 格式和各家配置文件路径总是记混，手敲还容易漏逗号。",
-        "支持 stdio / 远程 HTTP / OAuth 三种方式，自动生成对应的 JSON、Codex TOML 和 claude mcp add CLI 命令，顺带列出 macOS / Windows 配置文件路径。内置了 reminds-mcp 预设，也支持任意自定义 MCP Server，API Key 全程只在浏览器内存里拼装。",
-        "Kindle My Clippings.txt 清洗与转 Markdown（https://reminds-app.com/tools/kindle-formatter ） 拖入 Kindle 里的 My Clippings.txt 即可自动去重（解决反复划同一句产生多条脏数据的问题）、支持中英文版 Kindle、按书分组、一键导出干净的 .md 文件。",
-        "Kindle My Clippings.txt 清洗与转 Markdown（https://reminds-app.com/tools/kindle-formatter ）",
-        "拖入 Kindle 里的 My Clippings.txt 即可自动去重（解决反复划同一句产生多条脏数据的问题）、支持中英文版 Kindle、按书分组、一键导出干净的 .md 文件。"
+        "平时在做小红书和抖音的桌面运营工具，发现很多做本地门店、家装、摄影和 B2B 的朋友，一上来并不是缺工具，而是根本不知道「评论区包含词 / 排除词」该怎么配——最常见的翻车就是把“多少钱”单独设成包含词，结果筛出一堆“这也太贵了多少钱啊”的吐槽评论。",
+        "为了方便大家不用装任何东西就能先测规则，顺手把平时积累的词表和几个轻量网页工具整理出来免费开放了：",
+        "开源 6 大行业评论区意向词库（MIT 协议，CSV 格式）： https://github.com/gzamon/social-intent-keywords-kit 包含家装、摄影、本地生活、教育、消费品电商、B2B 六个行业的「搜索词 / 问价包含词 / 防误抓排除词 / 低打扰跟进思路」，欢迎 PR 补充其他细分行业。",
+        "开源 6 大行业评论区意向词库（MIT 协议，CSV 格式）： https://github.com/gzamon/social-intent-keywords-kit 包含家装、摄影、本地生活、教育、消费品电商、B2B 六个行业的「搜索词 / 问价包含词 / 防误抓排除词 / 低打扰跟进思路」，欢迎 PR 补充其他细分行业。",
+        "小红书版（意向规则预检 / 关键词规划 / 话术模板 / ROI 计算）：https://rpaapp.online/tools/",
+        "抖音版（评论意向预检 / 关键词规划 / 话术 / ROI）：https://dyauto.rpaapp.online/tools/",
+        "坦诚交代背景：这两个工具箱背后是我们维护的桌面浏览器扩展「自动薯 AutoShu（v1.8.46）」和「自动抖 AutoDouyin（v1.3.30）」（非官方工具，主打关键词初筛 + 评论意向识别 + 人工复核后再发私信，不走全自动暴力群发路线，新用户有 45 分钟免费体验）。",
+        "如果只用开源 CSV 和上面两个网页工具箱，完全免费无限制。欢迎 V 友试用拍砖，尤其是规则预检逻辑和行业排除词还有哪些容易误判的边界，随时反馈，我继续迭代。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a67d8c2c7b5fccabbefb6a78c",
-        "original": "https://www.v2ex.com/t/1263450#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a01f2b0304280ed28abbda27d",
+        "original": "https://www.v2ex.com/t/1263730#reply0"
       },
-      "publishedAt": "2026-12-09T13:54:18.000Z",
-      "discoveredAt": "2026-12-09T14:06:37.520Z",
+      "publishedAt": "2026-12-10T12:30:07.000Z",
+      "discoveredAt": "2026-12-10T12:36:29.876Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "Agent",
-        "部署/工程",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "开源工程价值：「做了两个免安装的免费网页小工具 + 开源 6…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a01f2b0304280ed28abbda27d"
+      }
+    },
+    {
+      "id": "a17441a39f623d131017efe90",
+      "title": "【独立创造】分享我自己制作的舒压小游戏，适合摸鱼的时候玩",
+      "originalTitle": null,
+      "summary": "做了个网页小游戏《 Emoji 融合小厨房 》，放在我自己的网站“ 绘文字星空 ”上，手机和电脑点开就能直接玩。玩法有点像《愤怒的小鸟》加《合成大西瓜》，但又不太一样：按住右边的食材往后拉，松手发射，食材撞墙会反弹，配方里的食材碰到一起就会合成，比如第一关要做柳丁鸡外卖盒，先用橙子🍊和炸鸡块碰出柳丁鸡，再撞进空外卖盒🥡就能出餐。",
+      "content": "做了个网页小游戏《Emoji 融合小厨房》，放在我自己的网站“绘文字星空”上，手机和电脑点开就能直接玩。玩法有点像《愤怒的小鸟》加《合成大西瓜》，但又不太一样：按住右边的食材往后拉，松手发射，食材撞墙会反弹，配方里的食材碰到一起就会合成，比如第一关要做柳丁鸡外卖盒，先用橙子🍊和炸鸡块碰出柳丁鸡，再撞进空外卖盒🥡就能出餐。每一关的目标美食都是我自己原创的，而且越来越高端，像玫瑰冰美式、招牌拉面🍜、巧克力淋面蛋糕这些都有，吃货属性拉满～\n\n这个游戏比较独特的地方，在于我把不同游戏的长处揉进了一套原创机制里，而且做得足够直观、简单。现在的很多网页小游戏，包括以前在平板上玩过的一些游戏，实在太烧脑了，我觉得它们肯定有拉高用户留存度的考虑，但我想反其道而行之，完全不在乎什么留存率指标，一心只想把游戏体验做好。我说说它为什么解压，游戏里模拟了真实的物理碰撞，食材撞到一起会弹开，有时还会把旁边的食材也撞出去。本来只瞄准了一组，结果好几组食材同时合成了，经常能碰上这种没料到的场面，看着挺过瘾，就挺解压的，所以我就干脆把它定位成了舒压小游戏。\n\n再就是这游戏玩起来够简单，不费脑子，哪怕上了一天班或者学累了，打开也能直接玩。每关的食物、通关文案和小彩蛋也都是花了心思重新设计的，玩到后面不会觉得重复。虽然有过关奖励，但我没做那些催人一直玩下去的机制，就是随玩随走。\n\n再说说我自己折腾的独创部分。美术素材方面，我用了一部分 Twemoji，又在这个基础上做了扩展和二次创作。比如 Twemoji 原版只有一片西瓜🍉，我就自己画了一整颗西瓜，游戏里可以用好几片西瓜去合成。音乐则是全部原创的，先是我在 MIDI 键盘上摸出一段自己觉得不错的旋律，再用一个叫 BeepBox 的网页小工具给它加节奏，每一小段循环都搭配了不同的音色，既有音乐盒也有合成器。前前后后反复折腾了半天，最后听着确实很有那种解压音乐的感觉。\n\n欢迎大家摸鱼时点开玩两把，如果觉得哪关角度太刁钻或者手感哪里怪，直接回复反馈就行。",
+      "paragraphs": [
+        "做了个网页小游戏《Emoji 融合小厨房》，放在我自己的网站“绘文字星空”上，手机和电脑点开就能直接玩。玩法有点像《愤怒的小鸟》加《合成大西瓜》，但又不太一样：按住右边的食材往后拉，松手发射，食材撞墙会反弹，配方里的食材碰到一起就会合成，比如第一关要做柳丁鸡外卖盒，先用橙子🍊和炸鸡块碰出柳丁鸡，再撞进空外卖盒🥡就能出餐。每一关的目标美食都是我自己原创的，而且越来越高端，像玫瑰冰美式、招牌拉面🍜、巧克力淋面蛋糕这些都有，吃货属性拉满～",
+        "这个游戏比较独特的地方，在于我把不同游戏的长处揉进了一套原创机制里，而且做得足够直观、简单。现在的很多网页小游戏，包括以前在平板上玩过的一些游戏，实在太烧脑了，我觉得它们肯定有拉高用户留存度的考虑，但我想反其道而行之，完全不在乎什么留存率指标，一心只想把游戏体验做好。我说说它为什么解压，游戏里模拟了真实的物理碰撞，食材撞到一起会弹开，有时还会把旁边的食材也撞出去。本来只瞄准了一组，结果好几组食材同时合成了，经常能碰上这种没料到的场面，看着挺过瘾，就挺解压的，所以我就干脆把它定位成了舒压小游戏。",
+        "再就是这游戏玩起来够简单，不费脑子，哪怕上了一天班或者学累了，打开也能直接玩。每关的食物、通关文案和小彩蛋也都是花了心思重新设计的，玩到后面不会觉得重复。虽然有过关奖励，但我没做那些催人一直玩下去的机制，就是随玩随走。",
+        "再说说我自己折腾的独创部分。美术素材方面，我用了一部分 Twemoji，又在这个基础上做了扩展和二次创作。比如 Twemoji 原版只有一片西瓜🍉，我就自己画了一整颗西瓜，游戏里可以用好几片西瓜去合成。音乐则是全部原创的，先是我在 MIDI 键盘上摸出一段自己觉得不错的旋律，再用一个叫 BeepBox 的网页小工具给它加节奏，每一小段循环都搭配了不同的音色，既有音乐盒也有合成器。前前后后反复折腾了半天，最后听着确实很有那种解压音乐的感觉。",
+        "欢迎大家摸鱼时点开玩两把，如果觉得哪关角度太刁钻或者手感哪里怪，直接回复反馈就行。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a17441a39f623d131017efe90",
+        "original": "https://www.v2ex.com/t/1263727#reply0"
+      },
+      "publishedAt": "2026-12-10T12:20:15.000Z",
+      "discoveredAt": "2026-12-10T12:36:30.618Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「分享我自己制作的舒压小游戏，适合摸鱼的时候玩」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a17441a39f623d131017efe90"
+      }
+    },
+    {
+      "id": "a7087024e71b1dc2c703a7390",
+      "title": "【独立创造】自己写代码老被各家 AI 套餐价格绕晕，干脆做了个实时查价站 + 零 Key MCP（LLMWorth）",
+      "originalTitle": null,
+      "summary": "平时写代码高频用 DeepSeek V4.1 Flash、GLM 和 Claude，经常想比一下 OpenCode、Command Code、DeepInfra 和官方 API 到底哪家划算，结果一搜全是几个月前的旧博客或者满屏返佣，直接问大模型它也只会靠旧记忆瞎报一个 $20/月。",
+      "content": "平时写代码高频用 DeepSeek V4.1 Flash、GLM 和 Claude，经常想比一下 OpenCode、Command Code、DeepInfra 和官方 API 到底哪家划算，结果一搜全是几个月前的旧博客或者满屏返佣，直接问大模型它也只会靠旧记忆瞎报一个 $20/月。\n\n干脆自己撸了个查价小站 LLMWorth（不用登录、目前没挂返佣链接，数据按 CC BY 4.0 公开）：\n\n中文页：https://llmworth.com/zh\n\nDeepSeek V4.1 Flash 各渠道对比：https://llmworth.com/models/deepseek-v41-flash\n\n开源 MCP & CLI：https://github.com/loofare/llmworth-mcp\n\n做的时候给自己定了两条死规矩： 每条价格都挂官方出处和核验日期，官网没公开或者跳转失效的（比如之前实测 cursor.com/pricing 308 跳去了 grok.com/pricing ，Z.ai 文档给了周额度但 Pro/Max 美元价藏在 JS 里），直接老实标“未公开”，绝不靠记忆瞎填。 另外把包月订阅、按量 API、限时免费和本地 Ollama 拆开列——拿 DeepSeek V4.1 Flash 来说，写代码性价比最高的是 OpenCode（限时免费 / $10 Go 含 $100 月额度）和 Command Code（$1 Go / $10 GOAT / $10 MOAT 6 折）；纯按量 API 按 60M/12M 算 DeepInfra $9.41/月、DeepSeek 官方谷时 $16.20 / 峰值 $32.40；本地 Ollama 满血 671B 要 404GB，笔记本跑的其实是 14B/32B 蒸馏版。\n\n目前收了 72 个套餐、25 个官方活动，每天定时跑脚本核对官网。今天跑 OpenRouter 接口还抓到一个乐子：它定价页写着 25+ 免费模型，实际 /api/v1/models 474 个里双零定价只有 14 个。\n\n平时用 Claude Code / Cursor / 终端的话，也可以零 Key 直接接进去查价： claude mcp add --transport http llmworth https://mcp.llmworth.com/mcp 或者终端一行：npx -y llmworth-mcp route deepseek\n\n刚搭起来不久，欢迎 V 友体验挑刺，要是有你常用但我漏掉的合规中转或订阅站，直接回帖告诉我，我核完加上去。",
+      "paragraphs": [
+        "平时写代码高频用 DeepSeek V4.1 Flash、GLM 和 Claude，经常想比一下 OpenCode、Command Code、DeepInfra 和官方 API 到底哪家划算，结果一搜全是几个月前的旧博客或者满屏返佣，直接问大模型它也只会靠旧记忆瞎报一个 $20/月。",
+        "干脆自己撸了个查价小站 LLMWorth（不用登录、目前没挂返佣链接，数据按 CC BY 4.0 公开）：",
+        "中文页：https://llmworth.com/zh",
+        "DeepSeek V4.1 Flash 各渠道对比：https://llmworth.com/models/deepseek-v41-flash",
+        "开源 MCP & CLI：https://github.com/loofare/llmworth-mcp",
+        "做的时候给自己定了两条死规矩： 每条价格都挂官方出处和核验日期，官网没公开或者跳转失效的（比如之前实测 cursor.com/pricing 308 跳去了 grok.com/pricing ，Z.ai 文档给了周额度但 Pro/Max 美元价藏在 JS 里），直接老实标“未公开”，绝不靠记忆瞎填。 另外把包月订阅、按量 API、限时免费和本地 Ollama 拆开列——拿 DeepSeek V4.1 Flash 来说，写代码性价比最高的是 OpenCode（限时免费 / $10 Go 含 $100 月额度）和 Command Code（$1 Go / $10 GOAT / $10 MOAT 6 折）；纯按量 API 按 60M/12M 算 DeepInfra $9.41/月、DeepSeek 官方谷时 $16.20 / 峰值 $32.40；本地 Ollama 满血 671B 要 404GB，笔记本跑的其实是 14B/32B 蒸馏版。",
+        "目前收了 72 个套餐、25 个官方活动，每天定时跑脚本核对官网。今天跑 OpenRouter 接口还抓到一个乐子：它定价页写着 25+ 免费模型，实际 /api/v1/models 474 个里双零定价只有 14 个。",
+        "平时用 Claude Code / Cursor / 终端的话，也可以零 Key 直接接进去查价： claude mcp add --transport http llmworth https://mcp.llmworth.com/mcp 或者终端一行：npx -y llmworth-mcp route deepseek",
+        "刚搭起来不久，欢迎 V 友体验挑刺，要是有你常用但我漏掉的合规中转或订阅站，直接回帖告诉我，我核完加上去。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7087024e71b1dc2c703a7390",
+        "original": "https://www.v2ex.com/t/1263722#reply0"
+      },
+      "publishedAt": "2026-12-10T11:39:10.000Z",
+      "discoveredAt": "2026-12-10T12:06:24.131Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
         "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「自己写代码老被各家 AI 套餐价格绕晕，干脆…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7087024e71b1dc2c703a7390"
+      }
+    },
+    {
+      "id": "a68b29a04a0f2adda1e96d6ad",
+      "title": "【独立创造】3D 地理科普沙盘 cn.explorewith.dad 升级 v1.7：新增纽约/巴西利亚、上线故宫/天坛/卢沟桥互动实验与 16 级缩放",
+      "originalTitle": null,
+      "summary": "距离上次发帖才过去 4 天，但这几天状态不错，集中把几个一直想做的硬骨头啃下来了。目前网站已经正式升级到 v1.7 版本 ，来 V 站同步一下这次的更新内容。 直达地址： https://cn.explorewith.dad 🛰️ 1. 新增「天宫空间站」& 手机寻找天宫功能 这次给太空视图加入了一个重磅新成员—— 天宫空间站 。 除了可以在 3D 地球轨道上直接看到天宫运行之外，还专门做了一个 通过手机寻找天宫 的功能。",
+      "content": "距离上次发帖才过去 4 天，但这几天状态不错，集中把几个一直想做的硬骨头啃下来了。目前网站已经正式升级到 v1.7 版本，来 V 站同步一下这次的更新内容。\n\n直达地址：https://cn.explorewith.dad\n\n这次给太空视图加入了一个重磅新成员——天宫空间站。\n\n除了可以在 3D 地球轨道上直接看到天宫运行之外，还专门做了一个通过手机寻找天宫的功能。\n\n掏出手机打开网页，就可以结合手机端体验来定位和寻找天宫空间站的方位，把屏幕里的 3D 太空和头顶的真实夜空联动起来，带娃或者自己抬头看天都挺有意思的。\n\n之前有朋友觉得地球拉近之后还不够清楚，这次把地球的缩放上限提升到了 16 级。现在从外太空一路俯冲下来，海岸线、地形纹理和城市轮廓的清晰度都上了一个台阶，从全球视角切入城市沙盘的过渡也更连贯了。\n\n美国 · 纽约：经典的国际化大都市，高密度的城市天际线和地标群，在 3D 沙盘里逛起来非常有层次感。\n\n巴西 · 巴西利亚：专门挑了这座极具地理和建筑特色的首都。整座城市是按飞机造型规划出来的，从高空俯瞰沙盘的视觉效果很特别，非常适合用来做城市规划和地理科普。\n\n之前的版本以“看模型 + 听科普导览”为主，v1.7 开始尝试往可交互科普迈进一步。这次先给北京的天坛、故宫、卢沟桥三个地标加上了专属的互动实验，不再只是静态浏览，可以动手操作去理解背后的建筑或科学原理。\n\n设备提示：因为互动实验涉及较多的操作和画面细节，手机小屏幕体验不太好，所以目前主要针对电脑浏览器和 iPad 做了适配，建议用大屏设备打开体验。",
+      "paragraphs": [
+        "距离上次发帖才过去 4 天，但这几天状态不错，集中把几个一直想做的硬骨头啃下来了。目前网站已经正式升级到 v1.7 版本，来 V 站同步一下这次的更新内容。",
+        "直达地址：https://cn.explorewith.dad",
+        "这次给太空视图加入了一个重磅新成员——天宫空间站。",
+        "除了可以在 3D 地球轨道上直接看到天宫运行之外，还专门做了一个通过手机寻找天宫的功能。",
+        "掏出手机打开网页，就可以结合手机端体验来定位和寻找天宫空间站的方位，把屏幕里的 3D 太空和头顶的真实夜空联动起来，带娃或者自己抬头看天都挺有意思的。",
+        "之前有朋友觉得地球拉近之后还不够清楚，这次把地球的缩放上限提升到了 16 级。现在从外太空一路俯冲下来，海岸线、地形纹理和城市轮廓的清晰度都上了一个台阶，从全球视角切入城市沙盘的过渡也更连贯了。",
+        "美国 · 纽约：经典的国际化大都市，高密度的城市天际线和地标群，在 3D 沙盘里逛起来非常有层次感。",
+        "巴西 · 巴西利亚：专门挑了这座极具地理和建筑特色的首都。整座城市是按飞机造型规划出来的，从高空俯瞰沙盘的视觉效果很特别，非常适合用来做城市规划和地理科普。",
+        "之前的版本以“看模型 + 听科普导览”为主，v1.7 开始尝试往可交互科普迈进一步。这次先给北京的天坛、故宫、卢沟桥三个地标加上了专属的互动实验，不再只是静态浏览，可以动手操作去理解背后的建筑或科学原理。",
+        "设备提示：因为互动实验涉及较多的操作和画面细节，手机小屏幕体验不太好，所以目前主要针对电脑浏览器和 iPad 做了适配，建议用大屏设备打开体验。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a68b29a04a0f2adda1e96d6ad",
+        "original": "https://www.v2ex.com/t/1263715#reply0"
+      },
+      "publishedAt": "2026-12-10T10:51:16.000Z",
+      "discoveredAt": "2026-12-10T11:06:25.658Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「3D 地理科普沙盘 cn.explorewi…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a68b29a04a0f2adda1e96d6ad"
+      }
+    },
+    {
+      "id": "a47a494a3db6abb8915bbf72d",
+      "title": "【独立创造】3D 地理科普沙盘 cn.explorewith.dad 升级 v1.7：新增纽约/巴西利亚、上线故宫/天坛/卢沟桥互动实验与 16 级缩放",
+      "originalTitle": null,
+      "summary": "距离上次发帖才过去 4 天，但这几天状态不错，集中把几个一直想做的硬骨头啃下来了。目前网站已经正式升级到 v1.7 版本 ，来 V 站同步一下这次的更新内容。 直达地址： https://cn.explorewith.dad 🛰️ 1. 新增「天宫空间站」& 手机寻找天宫功能 这次给太空视图加入了一个重磅新成员—— 天宫空间站 。 除了可以在 3D 地球轨道上直接看到天宫运行之外，还专门做了一个 通过手机寻找天宫 的功能。",
+      "content": "距离上次发帖才过去 4 天，但这几天状态不错，集中把几个一直想做的硬骨头啃下来了。目前网站已经正式升级到 v1.7 版本，来 V 站同步一下这次的更新内容。\n\n直达地址：https://cn.explorewith.dad\n\n这次给太空视图加入了一个重磅新成员——天宫空间站。\n\n除了可以在 3D 地球轨道上直接看到天宫运行之外，还专门做了一个通过手机寻找天宫的功能。\n\n掏出手机打开网页，就可以结合手机端体验来定位和寻找天宫空间站的方位，把屏幕里的 3D 太空和头顶的真实夜空联动起来，带娃或者自己抬头看天都挺有意思的。\n\n之前有朋友觉得地球拉近之后还不够清楚，这次把地球的缩放上限提升到了 16 级。现在从外太空一路俯冲下来，海岸线、地形纹理和城市轮廓的清晰度都上了一个台阶，从全球视角切入城市沙盘的过渡也更连贯了。\n\n美国 · 纽约：经典的国际化大都市，高密度的城市天际线和地标群，在 3D 沙盘里逛起来非常有层次感。\n\n巴西 · 巴西利亚：专门挑了这座极具地理和建筑特色的首都。整座城市是按飞机造型规划出来的，从高空俯瞰沙盘的视觉效果很特别，非常适合用来做城市规划和地理科普。\n\n之前的版本以“看模型 + 听科普导览”为主，v1.7 开始尝试往可交互科普迈进一步。这次先给北京的天坛、故宫、卢沟桥三个地标加上了专属的互动实验，不再只是静态浏览，可以动手操作去理解背后的建筑或科学原理。\n\n设备提示：因为互动实验涉及较多的操作和画面细节，手机小屏幕体验不太好，所以目前主要针对电脑浏览器和 iPad 做了适配，建议用大屏设备打开体验。",
+      "paragraphs": [
+        "距离上次发帖才过去 4 天，但这几天状态不错，集中把几个一直想做的硬骨头啃下来了。目前网站已经正式升级到 v1.7 版本，来 V 站同步一下这次的更新内容。",
+        "直达地址：https://cn.explorewith.dad",
+        "这次给太空视图加入了一个重磅新成员——天宫空间站。",
+        "除了可以在 3D 地球轨道上直接看到天宫运行之外，还专门做了一个通过手机寻找天宫的功能。",
+        "掏出手机打开网页，就可以结合手机端体验来定位和寻找天宫空间站的方位，把屏幕里的 3D 太空和头顶的真实夜空联动起来，带娃或者自己抬头看天都挺有意思的。",
+        "之前有朋友觉得地球拉近之后还不够清楚，这次把地球的缩放上限提升到了 16 级。现在从外太空一路俯冲下来，海岸线、地形纹理和城市轮廓的清晰度都上了一个台阶，从全球视角切入城市沙盘的过渡也更连贯了。",
+        "美国 · 纽约：经典的国际化大都市，高密度的城市天际线和地标群，在 3D 沙盘里逛起来非常有层次感。",
+        "巴西 · 巴西利亚：专门挑了这座极具地理和建筑特色的首都。整座城市是按飞机造型规划出来的，从高空俯瞰沙盘的视觉效果很特别，非常适合用来做城市规划和地理科普。",
+        "之前的版本以“看模型 + 听科普导览”为主，v1.7 开始尝试往可交互科普迈进一步。这次先给北京的天坛、故宫、卢沟桥三个地标加上了专属的互动实验，不再只是静态浏览，可以动手操作去理解背后的建筑或科学原理。",
+        "设备提示：因为互动实验涉及较多的操作和画面细节，手机小屏幕体验不太好，所以目前主要针对电脑浏览器和 iPad 做了适配，建议用大屏设备打开体验。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a47a494a3db6abb8915bbf72d",
+        "original": "https://www.v2ex.com/t/1263715#reply1"
+      },
+      "publishedAt": "2026-12-10T10:51:16.000Z",
+      "discoveredAt": "2026-12-10T11:36:39.506Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「3D 地理科普沙盘 cn.explorewi…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a47a494a3db6abb8915bbf72d"
+      }
+    },
+    {
+      "id": "ac02a54b756bc328d0b9bf9f0",
+      "title": "【独立创造】做了个纯前端本地跑的 X (Twitter) 2026 年度总结工具",
+      "originalTitle": null,
+      "summary": "作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路 已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下面 gif 就是我的数据尼。 https://trowlet.com/x-wrapped-2026.gif 目前该工具是纯前端处理，不保存任何数据。",
+      "content": "作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路\n\n已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下面 gif 就是我的数据尼。\n\nhttps://trowlet.com/x-wrapped-2026.gif\n\n但有个最大的缺点，就是无法针对普通 X 用户来进行数据分析。\n\n因为是基于 X 中 analytics 中的总览与内容数据来分析的尼。\n\n工具链接：https://trowlet.com/tools/twitter-wrapped",
+      "paragraphs": [
+        "作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路",
+        "已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下面 gif 就是我的数据尼。",
+        "https://trowlet.com/x-wrapped-2026.gif",
+        "但有个最大的缺点，就是无法针对普通 X 用户来进行数据分析。",
+        "因为是基于 X 中 analytics 中的总览与内容数据来分析的尼。",
+        "工具链接：https://trowlet.com/tools/twitter-wrapped"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac02a54b756bc328d0b9bf9f0",
+        "original": "https://www.v2ex.com/t/1263707#reply0"
+      },
+      "publishedAt": "2026-12-10T09:59:54.000Z",
+      "discoveredAt": "2026-12-10T10:06:23.457Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
         "产品更新"
       ],
       "score": 97,
       "selected": true,
-      "reason": "生产力范式转移：聚焦「做了 6 个免登录、纯浏览器本地运行的阅读与…」在智能体自主规划与工具链协同上的演进。",
+      "reason": "V2EX精选研判：聚焦「做了个纯前端本地跑的 X (Twitter)…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a67d8c2c7b5fccabbefb6a78c"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac02a54b756bc328d0b9bf9f0"
       }
     },
     {
-      "id": "a13eb12a2ec262d20b18b91fd",
-      "title": "【独立创造】分享一个新的全平台推送通知工具，欢迎体验！",
+      "id": "a1157f54761bd2d601d313061",
+      "title": "【独立创造】做了个纯前端本地跑的 X (Twitter) 2026 年度总结工具",
       "originalTitle": null,
-      "summary": "大家好，给大家推荐一款我们做的现代推送通知工具。 如果你需要给 AI Agent、脚本、CI/CD、信息监控或自有项目配一个顺手的通知渠道，不妨试试这个更现代的 Webhook 通知工具。它全平台适配，支持免粘贴密钥完成推送授权等现代特性。 下面介绍下几大核心功能。 1.",
-      "content": "如果你需要给 AI Agent、脚本、CI/CD、信息监控或自有项目配一个顺手的通知渠道，不妨试试这个更现代的 Webhook 通知工具。它全平台适配，支持免粘贴密钥完成推送授权等现代特性。\n\n针对 Claude Code、Codex、Cursor 等支持联网与工具调用的 AI Agent Harness 工具，我们提供了两条极简接入方式：\n\n一句话配置：请参考 https://usepush.md 帮我配置推送。 Agent 会结合上下文自动申请一个专属推送应用并返回授权链接/二维码，只需在 App 或网页确认授权即可。推送凭据会以最小权限保存在本机，全程无需手动配置，更不用把密钥贴进对话，安全零风险。\n\n官方 Agent Skill：npx skills add azurdream/meowpush-skill 交待任务时提一句「跑完通知我」即可发送通知。\n\n对于需要编程调用的场景，我们也提供 API 与 GitHub Actions 插件。一条 POST 请求就能发送通知：\n\n喵 Push 原生全平台适配，目前 Apple（iOS / iPadOS / macOS）、HarmonyOS 版本已上架应用商店，Windows 与安卓预览版可直接前往官网下载；Linux 桌面端正在开发中。\n\n富文本通知：客户端本地历史原生支持 Markdown、HTML、JSON、公式和 Mermaid 图表等格式的渲染，并支持图片提取预览与通知点按打开链接。\n\n设备组管理：多设备用户可按自身需求建立虚拟推送目标——设备组（如 工作、个人），让通知一次推送触达多台设备；即使日后换机也可随时调整设备，无需改动任何发送端配置。\n\n前面 AI 接入时自动创建的，就是喵 Push 的 应用（Application）。这也是我们建议的推送管理方式。\n\n任何长期运行的脚本、监控或使用的第三方服务，我们都推荐按用途创建独立应用，例如 CI 通知、服务器监控、签到提醒 等。这种管理模型带来了如下好处：",
+      "summary": "作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路 已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下面 gif 就是我的数据尼。 https://trowlet.com/x-wrapped-2026.gif 目前该工具是纯前端处理，不保存任何数据。",
+      "content": "作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路\n\n已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下面 gif 就是我的数据尼。\n\nhttps://trowlet.com/x-wrapped-2026.gif\n\n但有个最大的缺点，就是无法针对普通 X 用户来进行数据分析。\n\n因为是基于 X 中 analytics 中的总览与内容数据来分析的尼。\n\n工具链接：https://trowlet.com/tools/twitter-wrapped",
       "paragraphs": [
-        "如果你需要给 AI Agent、脚本、CI/CD、信息监控或自有项目配一个顺手的通知渠道，不妨试试这个更现代的 Webhook 通知工具。它全平台适配，支持免粘贴密钥完成推送授权等现代特性。",
-        "针对 Claude Code、Codex、Cursor 等支持联网与工具调用的 AI Agent Harness 工具，我们提供了两条极简接入方式：",
-        "一句话配置：请参考 https://usepush.md 帮我配置推送。 Agent 会结合上下文自动申请一个专属推送应用并返回授权链接/二维码，只需在 App 或网页确认授权即可。推送凭据会以最小权限保存在本机，全程无需手动配置，更不用把密钥贴进对话，安全零风险。",
-        "官方 Agent Skill：npx skills add azurdream/meowpush-skill 交待任务时提一句「跑完通知我」即可发送通知。",
-        "对于需要编程调用的场景，我们也提供 API 与 GitHub Actions 插件。一条 POST 请求就能发送通知：",
-        "喵 Push 原生全平台适配，目前 Apple（iOS / iPadOS / macOS）、HarmonyOS 版本已上架应用商店，Windows 与安卓预览版可直接前往官网下载；Linux 桌面端正在开发中。",
-        "富文本通知：客户端本地历史原生支持 Markdown、HTML、JSON、公式和 Mermaid 图表等格式的渲染，并支持图片提取预览与通知点按打开链接。",
-        "设备组管理：多设备用户可按自身需求建立虚拟推送目标——设备组（如 工作、个人），让通知一次推送触达多台设备；即使日后换机也可随时调整设备，无需改动任何发送端配置。",
-        "前面 AI 接入时自动创建的，就是喵 Push 的 应用（Application）。这也是我们建议的推送管理方式。",
-        "任何长期运行的脚本、监控或使用的第三方服务，我们都推荐按用途创建独立应用，例如 CI 通知、服务器监控、签到提醒 等。这种管理模型带来了如下好处："
+        "作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路",
+        "已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下面 gif 就是我的数据尼。",
+        "https://trowlet.com/x-wrapped-2026.gif",
+        "但有个最大的缺点，就是无法针对普通 X 用户来进行数据分析。",
+        "因为是基于 X 中 analytics 中的总览与内容数据来分析的尼。",
+        "工具链接：https://trowlet.com/tools/twitter-wrapped"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a13eb12a2ec262d20b18b91fd",
-        "original": "https://www.v2ex.com/t/1263443#reply0"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1157f54761bd2d601d313061",
+        "original": "https://www.v2ex.com/t/1263707#reply1"
       },
-      "publishedAt": "2026-12-09T12:54:03.000Z",
-      "discoveredAt": "2026-12-09T13:06:23.551Z",
+      "publishedAt": "2026-12-10T09:59:54.000Z",
+      "discoveredAt": "2026-12-10T11:36:40.250Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "Agent",
         "产品更新"
       ],
-      "score": 96,
+      "score": 97,
       "selected": true,
-      "reason": "生产力范式转移：聚焦「分享一个新的全平台推送通知工具，欢迎体验！」在智能体自主规划与工具链协同上的演进。",
+      "reason": "V2EX精选研判：聚焦「做了个纯前端本地跑的 X (Twitter)…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a13eb12a2ec262d20b18b91fd"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1157f54761bd2d601d313061"
       }
     },
     {
-      "id": "ad006b4f0efc83c595809fa77",
-      "title": "【独立创造】分享一个新的全平台推送通知工具，欢迎体验！",
+      "id": "ac16a9394e569a0c98c5e7840",
+      "title": "【独立创造】做了个 Android 天气 App，除了看温度，还想试试能不能解决一些日常小问题",
       "originalTitle": null,
-      "summary": "大家好，给大家推荐一款我们做的现代推送通知工具。 如果你需要给 AI Agent、脚本、CI/CD、信息监控或自有项目配一个顺手的通知渠道，不妨试试这个更现代的 Webhook 通知工具。它全平台适配，支持免粘贴密钥完成推送授权等现代特性。 下面介绍下几大核心功能。 1.",
-      "content": "如果你需要给 AI Agent、脚本、CI/CD、信息监控或自有项目配一个顺手的通知渠道，不妨试试这个更现代的 Webhook 通知工具。它全平台适配，支持免粘贴密钥完成推送授权等现代特性。\n\n针对 Claude Code、Codex、Cursor 等支持联网与工具调用的 AI Agent Harness 工具，我们提供了两条极简接入方式：\n\n一句话配置：请参考 https://usepush.md 帮我配置推送。 Agent 会结合上下文自动申请一个专属推送应用并返回授权链接/二维码，只需在 App 或网页确认授权即可。推送凭据会以最小权限保存在本机，全程无需手动配置，更不用把密钥贴进对话，安全零风险。\n\n官方 Agent Skill：npx skills add azurdream/meowpush-skill 交待任务时提一句「跑完通知我」即可发送通知。\n\n对于需要编程调用的场景，我们也提供 API 与 GitHub Actions 插件。一条 POST 请求就能发送通知：\n\n喵 Push 原生全平台适配，目前 Apple（iOS / iPadOS / macOS）、HarmonyOS 版本已上架应用商店，Windows 与安卓预览版可直接前往官网下载；Linux 桌面端正在开发中。\n\n富文本通知：客户端本地历史原生支持 Markdown、HTML、JSON、公式和 Mermaid 图表等格式的渲染，并支持图片提取预览与通知点按打开链接。\n\n设备组管理：多设备用户可按自身需求建立虚拟推送目标——设备组（如 工作、个人），让通知一次推送触达多台设备；即使日后换机也可随时调整设备，无需改动任何发送端配置。\n\n前面 AI 接入时自动创建的，就是喵 Push 的 应用（Application）。这也是我们建议的推送管理方式。\n\n任何长期运行的脚本、监控或使用的第三方服务，我们都推荐按用途创建独立应用，例如 CI 通知、服务器监控、签到提醒 等。这种管理模型带来了如下好处：",
+      "summary": "最近做了一个 Android 天气 App，叫 Weather Mind，拿出来给大家看看。 天气 App 大家手机里基本都有，再做一个，确实很容易被问到：系统自带的不够用吗？ 所以这个项目里，我比较想尝试的是：除了展示天气数据，能不能再往日常使用的场景走一步。 比如准备出门跑步，看到温度、湿度、风速、降水概率之后，还是得自己判断现在适不适合去。晾衣服、洗车也是类似的情况。 于是我在常规天气预报之外，加了一些围绕这些问题的功能。",
+      "content": "最近做了一个 Android 天气 App，叫 Weather Mind，拿出来给大家看看。\n\n天气 App 大家手机里基本都有，再做一个，确实很容易被问到：系统自带的不够用吗？\n\n所以这个项目里，我比较想尝试的是：除了展示天气数据，能不能再往日常使用的场景走一步。\n\n比如准备出门跑步，看到温度、湿度、风速、降水概率之后，还是得自己判断现在适不适合去。晾衣服、洗车也是类似的情况。\n\n于是我在常规天气预报之外，加了一些围绕这些问题的功能。\n\n除了实时天气、未来 48 小时趋势和 7 天预报，也可以直接问：\n\n这部分用了手机本地运行的模型，需要先下载。天气数据本身仍然要联网获取，本地推理的速度也会受手机性能影响，尤其是涉及图片的时候。\n\n我自己也想听听大家的看法：天气这种信息密度不算高的场景，用对话来查询到底有没有必要？还是把信息和图表做好，就已经够了？\n\n目前有晾衣服、洗车、户外活动这些入口，可以根据接下来一段时间的天气给出参考。\n\n做这些功能，是因为“未来几小时湿度多少”和“衣服今天能不能晾干”，虽然有关联，但后者更接近打开天气 App 时真正想知道的事情。",
       "paragraphs": [
-        "如果你需要给 AI Agent、脚本、CI/CD、信息监控或自有项目配一个顺手的通知渠道，不妨试试这个更现代的 Webhook 通知工具。它全平台适配，支持免粘贴密钥完成推送授权等现代特性。",
-        "针对 Claude Code、Codex、Cursor 等支持联网与工具调用的 AI Agent Harness 工具，我们提供了两条极简接入方式：",
-        "一句话配置：请参考 https://usepush.md 帮我配置推送。 Agent 会结合上下文自动申请一个专属推送应用并返回授权链接/二维码，只需在 App 或网页确认授权即可。推送凭据会以最小权限保存在本机，全程无需手动配置，更不用把密钥贴进对话，安全零风险。",
-        "官方 Agent Skill：npx skills add azurdream/meowpush-skill 交待任务时提一句「跑完通知我」即可发送通知。",
-        "对于需要编程调用的场景，我们也提供 API 与 GitHub Actions 插件。一条 POST 请求就能发送通知：",
-        "喵 Push 原生全平台适配，目前 Apple（iOS / iPadOS / macOS）、HarmonyOS 版本已上架应用商店，Windows 与安卓预览版可直接前往官网下载；Linux 桌面端正在开发中。",
-        "富文本通知：客户端本地历史原生支持 Markdown、HTML、JSON、公式和 Mermaid 图表等格式的渲染，并支持图片提取预览与通知点按打开链接。",
-        "设备组管理：多设备用户可按自身需求建立虚拟推送目标——设备组（如 工作、个人），让通知一次推送触达多台设备；即使日后换机也可随时调整设备，无需改动任何发送端配置。",
-        "前面 AI 接入时自动创建的，就是喵 Push 的 应用（Application）。这也是我们建议的推送管理方式。",
-        "任何长期运行的脚本、监控或使用的第三方服务，我们都推荐按用途创建独立应用，例如 CI 通知、服务器监控、签到提醒 等。这种管理模型带来了如下好处："
+        "最近做了一个 Android 天气 App，叫 Weather Mind，拿出来给大家看看。",
+        "天气 App 大家手机里基本都有，再做一个，确实很容易被问到：系统自带的不够用吗？",
+        "所以这个项目里，我比较想尝试的是：除了展示天气数据，能不能再往日常使用的场景走一步。",
+        "比如准备出门跑步，看到温度、湿度、风速、降水概率之后，还是得自己判断现在适不适合去。晾衣服、洗车也是类似的情况。",
+        "于是我在常规天气预报之外，加了一些围绕这些问题的功能。",
+        "除了实时天气、未来 48 小时趋势和 7 天预报，也可以直接问：",
+        "这部分用了手机本地运行的模型，需要先下载。天气数据本身仍然要联网获取，本地推理的速度也会受手机性能影响，尤其是涉及图片的时候。",
+        "我自己也想听听大家的看法：天气这种信息密度不算高的场景，用对话来查询到底有没有必要？还是把信息和图表做好，就已经够了？",
+        "目前有晾衣服、洗车、户外活动这些入口，可以根据接下来一段时间的天气给出参考。",
+        "做这些功能，是因为“未来几小时湿度多少”和“衣服今天能不能晾干”，虽然有关联，但后者更接近打开天气 App 时真正想知道的事情。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad006b4f0efc83c595809fa77",
-        "original": "https://www.v2ex.com/t/1263443#reply5"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac16a9394e569a0c98c5e7840",
+        "original": "https://www.v2ex.com/t/1263704#reply3"
       },
-      "publishedAt": "2026-12-09T12:54:03.000Z",
-      "discoveredAt": "2026-12-10T00:36:25.054Z",
+      "publishedAt": "2026-12-10T09:57:55.000Z",
+      "discoveredAt": "2026-12-10T12:36:31.368Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "Agent",
         "产品更新"
       ],
-      "score": 96,
+      "score": 92,
       "selected": true,
-      "reason": "生产力范式转移：聚焦「分享一个新的全平台推送通知工具，欢迎体验！」在智能体自主规划与工具链协同上的演进。",
+      "reason": "V2EX精选研判：聚焦「做了个 Android 天气 App，除了看…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad006b4f0efc83c595809fa77"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac16a9394e569a0c98c5e7840"
       }
     },
     {
-      "id": "aa3522cc4c10f807f3e0a4ced",
-      "title": "【独立创造】分享一个新的全平台推送通知工具，欢迎体验！",
+      "id": "a2fe323b3aa8d186aac7af23e",
+      "title": "【独立创造】做了个 Android 天气 App，除了看温度，还想试试能不能解决一些日常小问题",
       "originalTitle": null,
-      "summary": "大家好，给大家推荐一款我们做的现代推送通知工具。 如果你需要给 AI Agent、脚本、CI/CD、信息监控或自有项目配一个顺手的通知渠道，不妨试试这个更现代的 Webhook 通知工具。它全平台适配，支持免粘贴密钥完成推送授权等现代特性。 下面介绍下几大核心功能。 1.",
-      "content": "如果你需要给 AI Agent、脚本、CI/CD、信息监控或自有项目配一个顺手的通知渠道，不妨试试这个更现代的 Webhook 通知工具。它全平台适配，支持免粘贴密钥完成推送授权等现代特性。\n\n针对 Claude Code、Codex、Cursor 等支持联网与工具调用的 AI Agent Harness 工具，我们提供了两条极简接入方式：\n\n一句话配置：请参考 https://usepush.md 帮我配置推送。 Agent 会结合上下文自动申请一个专属推送应用并返回授权链接/二维码，只需在 App 或网页确认授权即可。推送凭据会以最小权限保存在本机，全程无需手动配置，更不用把密钥贴进对话，安全零风险。\n\n官方 Agent Skill：npx skills add azurdream/meowpush-skill 交待任务时提一句「跑完通知我」即可发送通知。\n\n对于需要编程调用的场景，我们也提供 API 与 GitHub Actions 插件。一条 POST 请求就能发送通知：\n\n喵 Push 原生全平台适配，目前 Apple（iOS / iPadOS / macOS）、HarmonyOS 版本已上架应用商店，Windows 与安卓预览版可直接前往官网下载；Linux 桌面端正在开发中。\n\n富文本通知：客户端本地历史原生支持 Markdown、HTML、JSON、公式和 Mermaid 图表等格式的渲染，并支持图片提取预览与通知点按打开链接。\n\n设备组管理：多设备用户可按自身需求建立虚拟推送目标——设备组（如 工作、个人），让通知一次推送触达多台设备；即使日后换机也可随时调整设备，无需改动任何发送端配置。\n\n前面 AI 接入时自动创建的，就是喵 Push 的 应用（Application）。这也是我们建议的推送管理方式。\n\n任何长期运行的脚本、监控或使用的第三方服务，我们都推荐按用途创建独立应用，例如 CI 通知、服务器监控、签到提醒 等。这种管理模型带来了如下好处：",
+      "summary": "最近做了一个 Android 天气 App，叫 Weather Mind，拿出来给大家看看。 天气 App 大家手机里基本都有，再做一个，确实很容易被问到：系统自带的不够用吗？ 所以这个项目里，我比较想尝试的是：除了展示天气数据，能不能再往日常使用的场景走一步。 比如准备出门跑步，看到温度、湿度、风速、降水概率之后，还是得自己判断现在适不适合去。晾衣服、洗车也是类似的情况。 于是我在常规天气预报之外，加了一些围绕这些问题的功能。",
+      "content": "最近做了一个 Android 天气 App，叫 Weather Mind，拿出来给大家看看。\n\n天气 App 大家手机里基本都有，再做一个，确实很容易被问到：系统自带的不够用吗？\n\n所以这个项目里，我比较想尝试的是：除了展示天气数据，能不能再往日常使用的场景走一步。\n\n比如准备出门跑步，看到温度、湿度、风速、降水概率之后，还是得自己判断现在适不适合去。晾衣服、洗车也是类似的情况。\n\n于是我在常规天气预报之外，加了一些围绕这些问题的功能。\n\n除了实时天气、未来 48 小时趋势和 7 天预报，也可以直接问：\n\n这部分用了手机本地运行的模型，需要先下载。天气数据本身仍然要联网获取，本地推理的速度也会受手机性能影响，尤其是涉及图片的时候。\n\n我自己也想听听大家的看法：天气这种信息密度不算高的场景，用对话来查询到底有没有必要？还是把信息和图表做好，就已经够了？\n\n目前有晾衣服、洗车、户外活动这些入口，可以根据接下来一段时间的天气给出参考。\n\n做这些功能，是因为“未来几小时湿度多少”和“衣服今天能不能晾干”，虽然有关联，但后者更接近打开天气 App 时真正想知道的事情。",
       "paragraphs": [
-        "如果你需要给 AI Agent、脚本、CI/CD、信息监控或自有项目配一个顺手的通知渠道，不妨试试这个更现代的 Webhook 通知工具。它全平台适配，支持免粘贴密钥完成推送授权等现代特性。",
-        "针对 Claude Code、Codex、Cursor 等支持联网与工具调用的 AI Agent Harness 工具，我们提供了两条极简接入方式：",
-        "一句话配置：请参考 https://usepush.md 帮我配置推送。 Agent 会结合上下文自动申请一个专属推送应用并返回授权链接/二维码，只需在 App 或网页确认授权即可。推送凭据会以最小权限保存在本机，全程无需手动配置，更不用把密钥贴进对话，安全零风险。",
-        "官方 Agent Skill：npx skills add azurdream/meowpush-skill 交待任务时提一句「跑完通知我」即可发送通知。",
-        "对于需要编程调用的场景，我们也提供 API 与 GitHub Actions 插件。一条 POST 请求就能发送通知：",
-        "喵 Push 原生全平台适配，目前 Apple（iOS / iPadOS / macOS）、HarmonyOS 版本已上架应用商店，Windows 与安卓预览版可直接前往官网下载；Linux 桌面端正在开发中。",
-        "富文本通知：客户端本地历史原生支持 Markdown、HTML、JSON、公式和 Mermaid 图表等格式的渲染，并支持图片提取预览与通知点按打开链接。",
-        "设备组管理：多设备用户可按自身需求建立虚拟推送目标——设备组（如 工作、个人），让通知一次推送触达多台设备；即使日后换机也可随时调整设备，无需改动任何发送端配置。",
-        "前面 AI 接入时自动创建的，就是喵 Push 的 应用（Application）。这也是我们建议的推送管理方式。",
-        "任何长期运行的脚本、监控或使用的第三方服务，我们都推荐按用途创建独立应用，例如 CI 通知、服务器监控、签到提醒 等。这种管理模型带来了如下好处："
+        "最近做了一个 Android 天气 App，叫 Weather Mind，拿出来给大家看看。",
+        "天气 App 大家手机里基本都有，再做一个，确实很容易被问到：系统自带的不够用吗？",
+        "所以这个项目里，我比较想尝试的是：除了展示天气数据，能不能再往日常使用的场景走一步。",
+        "比如准备出门跑步，看到温度、湿度、风速、降水概率之后，还是得自己判断现在适不适合去。晾衣服、洗车也是类似的情况。",
+        "于是我在常规天气预报之外，加了一些围绕这些问题的功能。",
+        "除了实时天气、未来 48 小时趋势和 7 天预报，也可以直接问：",
+        "这部分用了手机本地运行的模型，需要先下载。天气数据本身仍然要联网获取，本地推理的速度也会受手机性能影响，尤其是涉及图片的时候。",
+        "我自己也想听听大家的看法：天气这种信息密度不算高的场景，用对话来查询到底有没有必要？还是把信息和图表做好，就已经够了？",
+        "目前有晾衣服、洗车、户外活动这些入口，可以根据接下来一段时间的天气给出参考。",
+        "做这些功能，是因为“未来几小时湿度多少”和“衣服今天能不能晾干”，虽然有关联，但后者更接近打开天气 App 时真正想知道的事情。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa3522cc4c10f807f3e0a4ced",
-        "original": "https://www.v2ex.com/t/1263443#reply4"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2fe323b3aa8d186aac7af23e",
+        "original": "https://www.v2ex.com/t/1263704#reply0"
       },
-      "publishedAt": "2026-12-09T12:54:03.000Z",
-      "discoveredAt": "2026-12-09T20:06:23.327Z",
+      "publishedAt": "2026-12-10T09:57:55.000Z",
+      "discoveredAt": "2026-12-10T10:06:24.197Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "Agent",
         "产品更新"
       ],
-      "score": 96,
+      "score": 92,
       "selected": true,
-      "reason": "生产力范式转移：聚焦「分享一个新的全平台推送通知工具，欢迎体验！」在智能体自主规划与工具链协同上的演进。",
+      "reason": "V2EX精选研判：聚焦「做了个 Android 天气 App，除了看…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa3522cc4c10f807f3e0a4ced"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2fe323b3aa8d186aac7af23e"
       }
     },
     {
-      "id": "a7f069cea920d8485f87faa38",
-      "title": "【独立创造】分享一个新的全平台推送通知工具，欢迎体验！",
+      "id": "a1cd915e1ef85d60570f466aa",
+      "title": "【独立创造】做了个 Android 天气 App，除了看温度，还想试试能不能解决一些日常小问题",
       "originalTitle": null,
-      "summary": "大家好，给大家推荐一款我们做的现代推送通知工具。 如果你需要给 AI Agent、脚本、CI/CD、信息监控或自有项目配一个顺手的通知渠道，不妨试试这个更现代的 Webhook 通知工具。它全平台适配，支持免粘贴密钥完成推送授权等现代特性。 下面介绍下几大核心功能。 1.",
-      "content": "如果你需要给 AI Agent、脚本、CI/CD、信息监控或自有项目配一个顺手的通知渠道，不妨试试这个更现代的 Webhook 通知工具。它全平台适配，支持免粘贴密钥完成推送授权等现代特性。\n\n针对 Claude Code、Codex、Cursor 等支持联网与工具调用的 AI Agent Harness 工具，我们提供了两条极简接入方式：\n\n一句话配置：请参考 https://usepush.md 帮我配置推送。 Agent 会结合上下文自动申请一个专属推送应用并返回授权链接/二维码，只需在 App 或网页确认授权即可。推送凭据会以最小权限保存在本机，全程无需手动配置，更不用把密钥贴进对话，安全零风险。\n\n官方 Agent Skill：npx skills add azurdream/meowpush-skill 交待任务时提一句「跑完通知我」即可发送通知。\n\n对于需要编程调用的场景，我们也提供 API 与 GitHub Actions 插件。一条 POST 请求就能发送通知：\n\n喵 Push 原生全平台适配，目前 Apple（iOS / iPadOS / macOS）、HarmonyOS 版本已上架应用商店，Windows 与安卓预览版可直接前往官网下载；Linux 桌面端正在开发中。\n\n富文本通知：客户端本地历史原生支持 Markdown、HTML、JSON、公式和 Mermaid 图表等格式的渲染，并支持图片提取预览与通知点按打开链接。\n\n设备组管理：多设备用户可按自身需求建立虚拟推送目标——设备组（如 工作、个人），让通知一次推送触达多台设备；即使日后换机也可随时调整设备，无需改动任何发送端配置。\n\n前面 AI 接入时自动创建的，就是喵 Push 的 应用（Application）。这也是我们建议的推送管理方式。\n\n任何长期运行的脚本、监控或使用的第三方服务，我们都推荐按用途创建独立应用，例如 CI 通知、服务器监控、签到提醒 等。这种管理模型带来了如下好处：",
+      "summary": "最近做了一个 Android 天气 App，叫 Weather Mind，拿出来给大家看看。 天气 App 大家手机里基本都有，再做一个，确实很容易被问到：系统自带的不够用吗？ 所以这个项目里，我比较想尝试的是：除了展示天气数据，能不能再往日常使用的场景走一步。 比如准备出门跑步，看到温度、湿度、风速、降水概率之后，还是得自己判断现在适不适合去。晾衣服、洗车也是类似的情况。 于是我在常规天气预报之外，加了一些围绕这些问题的功能。",
+      "content": "最近做了一个 Android 天气 App，叫 Weather Mind，拿出来给大家看看。\n\n天气 App 大家手机里基本都有，再做一个，确实很容易被问到：系统自带的不够用吗？\n\n所以这个项目里，我比较想尝试的是：除了展示天气数据，能不能再往日常使用的场景走一步。\n\n比如准备出门跑步，看到温度、湿度、风速、降水概率之后，还是得自己判断现在适不适合去。晾衣服、洗车也是类似的情况。\n\n于是我在常规天气预报之外，加了一些围绕这些问题的功能。\n\n除了实时天气、未来 48 小时趋势和 7 天预报，也可以直接问：\n\n这部分用了手机本地运行的模型，需要先下载。天气数据本身仍然要联网获取，本地推理的速度也会受手机性能影响，尤其是涉及图片的时候。\n\n我自己也想听听大家的看法：天气这种信息密度不算高的场景，用对话来查询到底有没有必要？还是把信息和图表做好，就已经够了？\n\n目前有晾衣服、洗车、户外活动这些入口，可以根据接下来一段时间的天气给出参考。\n\n做这些功能，是因为“未来几小时湿度多少”和“衣服今天能不能晾干”，虽然有关联，但后者更接近打开天气 App 时真正想知道的事情。",
       "paragraphs": [
-        "如果你需要给 AI Agent、脚本、CI/CD、信息监控或自有项目配一个顺手的通知渠道，不妨试试这个更现代的 Webhook 通知工具。它全平台适配，支持免粘贴密钥完成推送授权等现代特性。",
-        "针对 Claude Code、Codex、Cursor 等支持联网与工具调用的 AI Agent Harness 工具，我们提供了两条极简接入方式：",
-        "一句话配置：请参考 https://usepush.md 帮我配置推送。 Agent 会结合上下文自动申请一个专属推送应用并返回授权链接/二维码，只需在 App 或网页确认授权即可。推送凭据会以最小权限保存在本机，全程无需手动配置，更不用把密钥贴进对话，安全零风险。",
-        "官方 Agent Skill：npx skills add azurdream/meowpush-skill 交待任务时提一句「跑完通知我」即可发送通知。",
-        "对于需要编程调用的场景，我们也提供 API 与 GitHub Actions 插件。一条 POST 请求就能发送通知：",
-        "喵 Push 原生全平台适配，目前 Apple（iOS / iPadOS / macOS）、HarmonyOS 版本已上架应用商店，Windows 与安卓预览版可直接前往官网下载；Linux 桌面端正在开发中。",
-        "富文本通知：客户端本地历史原生支持 Markdown、HTML、JSON、公式和 Mermaid 图表等格式的渲染，并支持图片提取预览与通知点按打开链接。",
-        "设备组管理：多设备用户可按自身需求建立虚拟推送目标——设备组（如 工作、个人），让通知一次推送触达多台设备；即使日后换机也可随时调整设备，无需改动任何发送端配置。",
-        "前面 AI 接入时自动创建的，就是喵 Push 的 应用（Application）。这也是我们建议的推送管理方式。",
-        "任何长期运行的脚本、监控或使用的第三方服务，我们都推荐按用途创建独立应用，例如 CI 通知、服务器监控、签到提醒 等。这种管理模型带来了如下好处："
+        "最近做了一个 Android 天气 App，叫 Weather Mind，拿出来给大家看看。",
+        "天气 App 大家手机里基本都有，再做一个，确实很容易被问到：系统自带的不够用吗？",
+        "所以这个项目里，我比较想尝试的是：除了展示天气数据，能不能再往日常使用的场景走一步。",
+        "比如准备出门跑步，看到温度、湿度、风速、降水概率之后，还是得自己判断现在适不适合去。晾衣服、洗车也是类似的情况。",
+        "于是我在常规天气预报之外，加了一些围绕这些问题的功能。",
+        "除了实时天气、未来 48 小时趋势和 7 天预报，也可以直接问：",
+        "这部分用了手机本地运行的模型，需要先下载。天气数据本身仍然要联网获取，本地推理的速度也会受手机性能影响，尤其是涉及图片的时候。",
+        "我自己也想听听大家的看法：天气这种信息密度不算高的场景，用对话来查询到底有没有必要？还是把信息和图表做好，就已经够了？",
+        "目前有晾衣服、洗车、户外活动这些入口，可以根据接下来一段时间的天气给出参考。",
+        "做这些功能，是因为“未来几小时湿度多少”和“衣服今天能不能晾干”，虽然有关联，但后者更接近打开天气 App 时真正想知道的事情。"
       ],
       "originalContent": null,
       "source": {
         "name": "V2EX·独立开发与副业"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7f069cea920d8485f87faa38",
-        "original": "https://www.v2ex.com/t/1263443#reply6"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1cd915e1ef85d60570f466aa",
+        "original": "https://www.v2ex.com/t/1263704#reply1"
       },
-      "publishedAt": "2026-12-09T12:54:03.000Z",
-      "discoveredAt": "2026-12-10T01:06:33.563Z",
+      "publishedAt": "2026-12-10T09:57:55.000Z",
+      "discoveredAt": "2026-12-10T12:06:24.886Z",
       "category": "money",
       "tags": [
         "搞钱变现",
         "教程/实践",
         "编码",
-        "Agent",
         "产品更新"
       ],
-      "score": 96,
+      "score": 92,
       "selected": true,
-      "reason": "生产力范式转移：聚焦「分享一个新的全平台推送通知工具，欢迎体验！」在智能体自主规划与工具链协同上的演进。",
+      "reason": "V2EX精选研判：聚焦「做了个 Android 天气 App，除了看…」的一手事实与行业演进信号。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7f069cea920d8485f87faa38"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1cd915e1ef85d60570f466aa"
+      }
+    },
+    {
+      "id": "af36d5e7871dd134572b49208",
+      "title": "【独立创造】嫌英文 AI 长文太长、普通摘要太水，我做了一个忠实原文的 AI RSS 阅读台（免登录试读 + 开源 24 源 OPML）",
+      "originalTitle": null,
+      "summary": "平时每天要追不少英文工程博客（OpenAI、Lil'Log、Simon Willison、Hacker News 等），痛点一直很明确： 直接刷二手快讯和算法推荐流，标题党多、信息密度低； 订阅一手 RSS，动辄五六千字英文长文，通勤时根本啃不动，收藏夹越积越厚； 很多套壳 AI 摘要喜欢瞎编或浓缩成三句正确的废话，把最值钱的推导和反例全丢了。",
+      "content": "平时每天要追不少英文工程博客（OpenAI、Lil'Log、Simon Willison、Hacker News 等），痛点一直很明确：\n\n直接刷二手快讯和算法推荐流，标题党多、信息密度低；\n\n订阅一手 RSS，动辄五六千字英文长文，通勤时根本啃不动，收藏夹越积越厚；\n\n很多套壳 AI 摘要喜欢瞎编或浓缩成三句正确的废话，把最值钱的推导和反例全丢了。\n\n于是给自己打磨了一个克制的个人阅读台 RSS Pal：https://rss.morefreeze.top/?utm_source=v2ex\n\n免登录实时试读任意长文：首页直接贴一篇公开英文/中文长文链接（或者点预设的 Lil'Log / Paul Graham / Simon Willison 文章），不用注册就能看忠实原文的 30 秒结构化中文要点：https://rss.morefreeze.top/#try-now\n\n开源 24 源标准 OPML 清单（零锁定）：把 6 大类共 24 个实测可抓取的一手源整理成了开源仓库（含标准 OPML 2.0，可直接导入 NetNewsWire / Miniflux / Folo 等任意客户端）：https://github.com/morefreeze/awesome-ai-engineering-rss 也可以免登录直接在这里逛 6 组精选合集或一键导出 OPML：https://rss.morefreeze.top/packs?utm_source=v2ex\n\nRSS + 网摘 + 公开精读短链：平时刷到不想立刻看的单篇长文，支持通过浏览器扩展 / iPhone 快捷指令收进同一个阅读台，也可以一键生成公开精读分享页（样例：https://r.morefreeze.top/ssdAdxOh7y0K ）\n\n完全无广告、无算法信息流、支持随时全量 OPML 导出，目前开放公测（无需邀请码，邮箱 / GitHub / Google 都能直接开始）。\n\n欢迎拿你平时最难啃的英文技术博客去首页贴链接砸场子，看看忠实原文摘要还有哪些可以改进的地方；",
+      "paragraphs": [
+        "平时每天要追不少英文工程博客（OpenAI、Lil'Log、Simon Willison、Hacker News 等），痛点一直很明确：",
+        "直接刷二手快讯和算法推荐流，标题党多、信息密度低；",
+        "订阅一手 RSS，动辄五六千字英文长文，通勤时根本啃不动，收藏夹越积越厚；",
+        "很多套壳 AI 摘要喜欢瞎编或浓缩成三句正确的废话，把最值钱的推导和反例全丢了。",
+        "于是给自己打磨了一个克制的个人阅读台 RSS Pal：https://rss.morefreeze.top/?utm_source=v2ex",
+        "免登录实时试读任意长文：首页直接贴一篇公开英文/中文长文链接（或者点预设的 Lil'Log / Paul Graham / Simon Willison 文章），不用注册就能看忠实原文的 30 秒结构化中文要点：https://rss.morefreeze.top/#try-now",
+        "开源 24 源标准 OPML 清单（零锁定）：把 6 大类共 24 个实测可抓取的一手源整理成了开源仓库（含标准 OPML 2.0，可直接导入 NetNewsWire / Miniflux / Folo 等任意客户端）：https://github.com/morefreeze/awesome-ai-engineering-rss 也可以免登录直接在这里逛 6 组精选合集或一键导出 OPML：https://rss.morefreeze.top/packs?utm_source=v2ex",
+        "RSS + 网摘 + 公开精读短链：平时刷到不想立刻看的单篇长文，支持通过浏览器扩展 / iPhone 快捷指令收进同一个阅读台，也可以一键生成公开精读分享页（样例：https://r.morefreeze.top/ssdAdxOh7y0K ）",
+        "完全无广告、无算法信息流、支持随时全量 OPML 导出，目前开放公测（无需邀请码，邮箱 / GitHub / Google 都能直接开始）。",
+        "欢迎拿你平时最难啃的英文技术博客去首页贴链接砸场子，看看忠实原文摘要还有哪些可以改进的地方；"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af36d5e7871dd134572b49208",
+        "original": "https://www.v2ex.com/t/1263695#reply0"
+      },
+      "publishedAt": "2026-12-10T09:38:53.000Z",
+      "discoveredAt": "2026-12-10T10:06:24.937Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "部署/工程",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「嫌英文 AI 长文太长、普通摘要太水，我做了…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af36d5e7871dd134572b49208"
+      }
+    },
+    {
+      "id": "a86b3b0a2e88a8b2d51e8ad30",
+      "title": "【独立创造】做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
+      "originalTitle": null,
+      "summary": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+      "content": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。\n\n后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。\n\n收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。\n\n所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。\n\n1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。\n\n2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳\n\nMac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。\n\niPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）\n\n翻面是音标、释义、发音，还有你在不同地方遇到它的句子\n\n按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习",
+      "paragraphs": [
+        "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。",
+        "后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。",
+        "收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+        "所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。",
+        "1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。",
+        "2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳",
+        "Mac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。",
+        "iPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）",
+        "翻面是音标、释义、发音，还有你在不同地方遇到它的句子",
+        "按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a86b3b0a2e88a8b2d51e8ad30",
+        "original": "https://www.v2ex.com/t/1263679#reply42"
+      },
+      "publishedAt": "2026-12-10T08:53:53.000Z",
+      "discoveredAt": "2026-12-10T15:36:30.776Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "语音",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了个可以带原文例句复习英语单词的 App …」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a86b3b0a2e88a8b2d51e8ad30"
+      }
+    },
+    {
+      "id": "a772b75e20ceaf14c38fd06dc",
+      "title": "【独立创造】做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
+      "originalTitle": null,
+      "summary": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+      "content": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。\n\n后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。\n\n收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。\n\n所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。\n\n1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。\n\n2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳\n\nMac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。\n\niPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）\n\n翻面是音标、释义、发音，还有你在不同地方遇到它的句子\n\n按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习",
+      "paragraphs": [
+        "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。",
+        "后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。",
+        "收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+        "所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。",
+        "1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。",
+        "2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳",
+        "Mac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。",
+        "iPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）",
+        "翻面是音标、释义、发音，还有你在不同地方遇到它的句子",
+        "按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a772b75e20ceaf14c38fd06dc",
+        "original": "https://www.v2ex.com/t/1263679#reply28"
+      },
+      "publishedAt": "2026-12-10T08:53:53.000Z",
+      "discoveredAt": "2026-12-10T10:06:25.679Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "语音",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了个可以带原文例句复习英语单词的 App …」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a772b75e20ceaf14c38fd06dc"
+      }
+    },
+    {
+      "id": "ae1387a2808e6b04e9aa6fc07",
+      "title": "【独立创造】做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
+      "originalTitle": null,
+      "summary": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+      "content": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。\n\n后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。\n\n收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。\n\n所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。\n\n1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。\n\n2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳\n\nMac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。\n\niPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）\n\n翻面是音标、释义、发音，还有你在不同地方遇到它的句子\n\n按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习",
+      "paragraphs": [
+        "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。",
+        "后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。",
+        "收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+        "所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。",
+        "1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。",
+        "2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳",
+        "Mac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。",
+        "iPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）",
+        "翻面是音标、释义、发音，还有你在不同地方遇到它的句子",
+        "按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae1387a2808e6b04e9aa6fc07",
+        "original": "https://www.v2ex.com/t/1263679#reply29"
+      },
+      "publishedAt": "2026-12-10T08:53:53.000Z",
+      "discoveredAt": "2026-12-10T10:36:42.587Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "语音",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了个可以带原文例句复习英语单词的 App …」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae1387a2808e6b04e9aa6fc07"
+      }
+    },
+    {
+      "id": "ace55b2c9d9d019ad7505f197",
+      "title": "【独立创造】做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
+      "originalTitle": null,
+      "summary": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+      "content": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。\n\n后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。\n\n收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。\n\n所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。\n\n1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。\n\n2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳\n\nMac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。\n\niPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）\n\n翻面是音标、释义、发音，还有你在不同地方遇到它的句子\n\n按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习",
+      "paragraphs": [
+        "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。",
+        "后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。",
+        "收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+        "所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。",
+        "1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。",
+        "2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳",
+        "Mac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。",
+        "iPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）",
+        "翻面是音标、释义、发音，还有你在不同地方遇到它的句子",
+        "按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ace55b2c9d9d019ad7505f197",
+        "original": "https://www.v2ex.com/t/1263679#reply33"
+      },
+      "publishedAt": "2026-12-10T08:53:53.000Z",
+      "discoveredAt": "2026-12-10T11:36:40.996Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "语音",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了个可以带原文例句复习英语单词的 App …」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ace55b2c9d9d019ad7505f197"
+      }
+    },
+    {
+      "id": "aa893324158b4985bd0811156",
+      "title": "【独立创造】做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
+      "originalTitle": null,
+      "summary": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+      "content": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。\n\n后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。\n\n收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。\n\n所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。\n\n1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。\n\n2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳\n\nMac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。\n\niPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）\n\n翻面是音标、释义、发音，还有你在不同地方遇到它的句子\n\n按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习",
+      "paragraphs": [
+        "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。",
+        "后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。",
+        "收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+        "所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。",
+        "1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。",
+        "2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳",
+        "Mac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。",
+        "iPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）",
+        "翻面是音标、释义、发音，还有你在不同地方遇到它的句子",
+        "按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa893324158b4985bd0811156",
+        "original": "https://www.v2ex.com/t/1263679#reply43"
+      },
+      "publishedAt": "2026-12-10T08:53:53.000Z",
+      "discoveredAt": "2026-12-10T16:06:22.189Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "语音",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了个可以带原文例句复习英语单词的 App …」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa893324158b4985bd0811156"
+      }
+    },
+    {
+      "id": "a7a3aa41ba65729854741f727",
+      "title": "【独立创造】做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
+      "originalTitle": null,
+      "summary": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+      "content": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。\n\n后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。\n\n收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。\n\n所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。\n\n1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。\n\n2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳\n\nMac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。\n\niPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）\n\n翻面是音标、释义、发音，还有你在不同地方遇到它的句子\n\n按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习",
+      "paragraphs": [
+        "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。",
+        "后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。",
+        "收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+        "所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。",
+        "1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。",
+        "2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳",
+        "Mac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。",
+        "iPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）",
+        "翻面是音标、释义、发音，还有你在不同地方遇到它的句子",
+        "按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7a3aa41ba65729854741f727",
+        "original": "https://www.v2ex.com/t/1263679#reply30"
+      },
+      "publishedAt": "2026-12-10T08:53:53.000Z",
+      "discoveredAt": "2026-12-10T11:06:26.398Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "语音",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了个可以带原文例句复习英语单词的 App …」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7a3aa41ba65729854741f727"
+      }
+    },
+    {
+      "id": "a17fe4baa8c80cfab48056dca",
+      "title": "【独立创造】做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
+      "originalTitle": null,
+      "summary": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+      "content": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。\n\n后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。\n\n收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。\n\n所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。\n\n1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。\n\n2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳\n\nMac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。\n\niPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）\n\n翻面是音标、释义、发音，还有你在不同地方遇到它的句子\n\n按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习",
+      "paragraphs": [
+        "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。",
+        "后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。",
+        "收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+        "所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。",
+        "1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。",
+        "2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳",
+        "Mac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。",
+        "iPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）",
+        "翻面是音标、释义、发音，还有你在不同地方遇到它的句子",
+        "按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a17fe4baa8c80cfab48056dca",
+        "original": "https://www.v2ex.com/t/1263679#reply36"
+      },
+      "publishedAt": "2026-12-10T08:53:53.000Z",
+      "discoveredAt": "2026-12-10T12:06:25.628Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "语音",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了个可以带原文例句复习英语单词的 App …」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a17fe4baa8c80cfab48056dca"
+      }
+    },
+    {
+      "id": "a45f8a7c25f21260d521501f4",
+      "title": "【独立创造】做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
+      "originalTitle": null,
+      "summary": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+      "content": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。\n\n后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。\n\n收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。\n\n所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。\n\n1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。\n\n2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳\n\nMac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。\n\niPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）\n\n翻面是音标、释义、发音，还有你在不同地方遇到它的句子\n\n按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习",
+      "paragraphs": [
+        "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。",
+        "后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。",
+        "收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。",
+        "所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。",
+        "1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。",
+        "2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳",
+        "Mac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。",
+        "iPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）",
+        "翻面是音标、释义、发音，还有你在不同地方遇到它的句子",
+        "按「忘了 / 模糊 / 记得 / 简单」打分，用 FSRS 排下一次复习"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a45f8a7c25f21260d521501f4",
+        "original": "https://www.v2ex.com/t/1263679#reply37"
+      },
+      "publishedAt": "2026-12-10T08:53:53.000Z",
+      "discoveredAt": "2026-12-10T13:06:20.331Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "语音",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了个可以带原文例句复习英语单词的 App …」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a45f8a7c25f21260d521501f4"
       }
     }
   ]
