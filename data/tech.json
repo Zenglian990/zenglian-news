@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T15:26:28.530Z",
+  "generatedAt": "2026-12-15T12:33:12.862Z",
   "query": {
     "mode": "selected",
     "category": "tech",
@@ -10,6 +10,560 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "ac1e0a93f5bd3c7fde722d86f",
+      "title": "【前沿AI】Claude 现在允许您在 iOS 和 Android 上创建小部件",
+      "originalTitle": "Claude now lets you create widgets on iOS and Android",
+      "summary": "Anthropic 周二为 Claude 推出了一项新功能，允许用户为其 iOS 和 Android 设备创建自定义小部件 - 本质上是在您的设备上运行的迷你应用程序，您无需将其提交到应用程序商店。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "Anthropic 周二为 Claude 推出了一项新功能，允许用户为其 iOS 和 Android 设备创建自定义小部件 - 本质上是在您的设备上运行的迷你应用程序，您无需将其提交到应用程序商店。\n\n该公司表示，用户只需向克劳德描述该小部件，它就会为您组装一个小部件。\n\n创建小部件后，当您尝试将新小部件添加到手机的主屏幕时，它将显示为一个选项。您还可以直接从聊天中将小部件添加到主屏幕。\n\nAnthropic 表示，小部件可以使用与 Claude 连接的应用程序或网站作为知识库以及助手本身。",
+      "paragraphs": [
+        "Anthropic 周二为 Claude 推出了一项新功能，允许用户为其 iOS 和 Android 设备创建自定义小部件 - 本质上是在您的设备上运行的迷你应用程序，您无需将其提交到应用程序商店。",
+        "该公司表示，用户只需向克劳德描述该小部件，它就会为您组装一个小部件。",
+        "创建小部件后，当您尝试将新小部件添加到手机的主屏幕时，它将显示为一个选项。您还可以直接从聊天中将小部件添加到主屏幕。",
+        "Anthropic 表示，小部件可以使用与 Claude 连接的应用程序或网站作为知识库以及助手本身。"
+      ],
+      "originalContent": "Anthropic on Tuesday rolled out a new feature for Claude that lets users create custom widgets for their iOS and Android devices — essentially mini-apps that run on your device that you don’t have to submit to an app store.\n\nThe company says users can simply describe the widget to Claude, and it’ll put one together for you.\n\nOnce you make the widget, it will show up as an option when you try to add a new widget to your phone’s homescreen. You can also add a widget to the home screen directly from the chat.\n\nAnthropic said a widget can use an app or website connected with Claude as a knowledge base along with the assistant itself.\n\nMultiple startups have set out to build dynamic interfaces that let users build apps on the fly, but Apple and Google’s app stores haven’t adopted that approach. Until that happens, widget creation might be the way to go: Nothing launched a widget creation feature last year; Google launched vibe-coded widget creation on Android with Gemini earlier this year; and Samsung is also reportedly prepping a similar update to its software.",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac1e0a93f5bd3c7fde722d86f",
+        "original": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+      },
+      "publishedAt": "2026-12-15T12:24:20.000Z",
+      "discoveredAt": "2026-12-15T12:32:38.303Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「Claude 现在允许您在 iOS 和 An…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac1e0a93f5bd3c7fde722d86f"
+      }
+    },
+    {
+      "id": "a4e9c9c251bc1673ecc004f70",
+      "title": "【前沿AI】Neuralwatt 表示，无需新建发电厂即可将推理能力提高一倍——具体方法如下",
+      "originalTitle": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "summary": "人工智能的繁荣很大程度上源于昂贵的物理基础设施：芯片、数据中心和发电厂。但一家名为 Neuralwatt 的年轻初创公司认为，正确的软件可以使大部分建设变得不必要，从而节省费用和随之而来的污染。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "人工智能的繁荣很大程度上源于昂贵的物理基础设施：芯片、数据中心和发电厂。但一家名为 Neuralwatt 的年轻初创公司认为，正确的软件可以使大部分建设变得不必要，从而节省费用和随之而来的污染。\n\nNeuralwatt 在过去的两年里一直在构建工具，帮助数据中心从现有硬件中榨取更多信息用于人工智能推理，即训练有素的人工智能模型响应请求的过程，例如回答聊天机器人用户的问题。目标是在不明显损害用户体验的情况下做到这一点。该初创公司估计，在每个运行推理的数据中心安装其软件可以使可用计算能力增加一倍\n\nNeuralwatt 联合创始人兼首席执行官查德·吉布森 (Chad Gibson) 告诉 TechCrunch：“完整的推理堆栈还有大量优化机会。”\n\n秘密在于，大多数计算机芯片在仅以一小部分容量运行时比全力运行时效率要高得多。该公司联合创始人兼首席技术官斯科特·张伯伦 (Scott Chamberlain) 解释说，计算机的性能并不会随着其使用的能源而完美地同步上升和下降。",
+      "paragraphs": [
+        "人工智能的繁荣很大程度上源于昂贵的物理基础设施：芯片、数据中心和发电厂。但一家名为 Neuralwatt 的年轻初创公司认为，正确的软件可以使大部分建设变得不必要，从而节省费用和随之而来的污染。",
+        "Neuralwatt 在过去的两年里一直在构建工具，帮助数据中心从现有硬件中榨取更多信息用于人工智能推理，即训练有素的人工智能模型响应请求的过程，例如回答聊天机器人用户的问题。目标是在不明显损害用户体验的情况下做到这一点。该初创公司估计，在每个运行推理的数据中心安装其软件可以使可用计算能力增加一倍",
+        "Neuralwatt 联合创始人兼首席执行官查德·吉布森 (Chad Gibson) 告诉 TechCrunch：“完整的推理堆栈还有大量优化机会。”",
+        "秘密在于，大多数计算机芯片在仅以一小部分容量运行时比全力运行时效率要高得多。该公司联合创始人兼首席技术官斯科特·张伯伦 (Scott Chamberlain) 解释说，计算机的性能并不会随着其使用的能源而完美地同步上升和下降。"
+      ],
+      "originalContent": "Much of the AI boom has been a story of costly physical infrastructure: chips, data centers, and power plants. But a young startup called Neuralwatt thinks the right software could make much of that building unnecessary, sparing both the expense and the pollution that comes with it.\n\nNeuralwatt has spent the last two years building tools to help data centers squeeze more out of their existing hardware for AI inference, the process in which a trained AI model responds to requests, such as answering a chatbot user’s question. The goal is to do this without noticeably hurting the user experience. The startup estimates that installing its software on every data center running inference could double the computing capacity available without increasing the power that they need.\n\n“The full stack of inference has plenty of opportunity remaining for optimization,” Chad Gibson, co-founder and CEO of Neuralwatt, told TechCrunch.\n\nThe secret is that most computer chips are far more efficient when running at only a fraction of their capacity than when they’re running flat out. Scott Chamberlain, the company’s co-founder and chief technology officer, explained that a computer’s performance doesn’t rise and fall in perfect step with the energy it uses.\n\nNeuralwatt uses that quirk of physics to make the specialized GPU chips that handle much of AI’s work as energy efficient as possible rather than simply as fast as possible.\n\nBecause the volume of AI requests tends to be uneven, and because users don’t always need immediate results, Neuralwatt can slow down a GPU to save power and still keep response times within promised limits.\n\nThe key is a product called Optimize, a set of custom “power governors” that adjust, every 100 milliseconds, how much electricity GPUs draw while working. “It controls the power-performance trade-offs of the piece of hardware,” Chamberlain said, referring to the balance between speed and electricity use.\n\nIn a recent real-world trial, Neuralwatt worked with Mercury Computing and a large U.S. utility to test its power management software. The entire group of servers used 23.3% less power without slowing service, the startup said.\n\nFor the developers of data centers, this could create an enormous opportunity. A shortage of power has been a key hurdle to expanding AI compute, with some analysts suggesting that shortfalls could son reach crisis proportions.\n\nDoubling inference capacity without using any more power would relieve major strain on the industry. Hyperscalers like Amazon, Microsoft, and Google, along with other developers, have been rushing to secure power from any possible source, including polluting natural gas turbines and noisy, dirty old jet engines repurposed to generate electricity, a practice that has led to high-profile lawsuits.",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4e9c9c251bc1673ecc004f70",
+        "original": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+      },
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "discoveredAt": "2026-12-15T12:32:40.678Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "部署/工程",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「Neuralwatt 表示，无需新建发电厂即…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4e9c9c251bc1673ecc004f70"
+      }
+    },
+    {
+      "id": "ae307ddf3e7acf4aedc5180da",
+      "title": "【MIT科技评论】人工智能教会机器人思考。现在他们需要学习移动。",
+      "originalTitle": "AI taught robots to think. Now they need to learn to move.",
+      "summary": "今天的机器人非常擅长规划，但它们无法可靠或足够快地执行这些计划。再多的语义理解、互联网数据或人们执行任务的视频都无法解决这个问题，观察一个人也无法解决这个问题。每项工作都必须在机器人自己的身上进行练习。（来源：MIT科技评论·底层科技突破）",
+      "content": "今天的机器人非常擅长规划，但它们无法可靠或足够快地执行这些计划。再多的语义理解、互联网数据或人们执行任务的视频都无法解决这个问题，观察一个人也无法解决这个问题。每项工作都必须在机器人自己的身上进行练习。\n\n要理解其中的原因，请看看我们采用的两种思维方式，正如诺贝尔奖获得者心理学家丹尼尔·卡尼曼在《快与慢的思维》一书中所描述的那样。系统 2 缓慢且深思熟虑，而系统 1 快速且反应灵敏。考虑布置餐桌的任务。系统 2 帮助我们规划所有盘子和餐具需要存放的地方。但系统 1 会接住即将倒下的玻璃杯。\n\n机器人技术中也存在类似的动态。规划者决定机器人应该采取什么行动顺序来完成任务。然后控制器执行该计划。现在，每一个新的前沿模型都会改进规划。但为了在执行上取得进步，大多数领域都转向了模仿。\n\n这意味着向一个人学习，通常是在远程操作装置中，该人引导机器人完成数百或数千小时的任务，以便机器人可以模仿动作。在其他情况下，机器人可以从工作人员的视频中学习，或者从戴着装有测量力的传感器的手套的人那里学习。虽然这种远程操作数据是当今机器人技术的主要赌注，但我认为它并不能帮助我们实现这一目标。我共同创立的公司 Eka R",
+      "paragraphs": [
+        "今天的机器人非常擅长规划，但它们无法可靠或足够快地执行这些计划。再多的语义理解、互联网数据或人们执行任务的视频都无法解决这个问题，观察一个人也无法解决这个问题。每项工作都必须在机器人自己的身上进行练习。",
+        "要理解其中的原因，请看看我们采用的两种思维方式，正如诺贝尔奖获得者心理学家丹尼尔·卡尼曼在《快与慢的思维》一书中所描述的那样。系统 2 缓慢且深思熟虑，而系统 1 快速且反应灵敏。考虑布置餐桌的任务。系统 2 帮助我们规划所有盘子和餐具需要存放的地方。但系统 1 会接住即将倒下的玻璃杯。",
+        "机器人技术中也存在类似的动态。规划者决定机器人应该采取什么行动顺序来完成任务。然后控制器执行该计划。现在，每一个新的前沿模型都会改进规划。但为了在执行上取得进步，大多数领域都转向了模仿。",
+        "这意味着向一个人学习，通常是在远程操作装置中，该人引导机器人完成数百或数千小时的任务，以便机器人可以模仿动作。在其他情况下，机器人可以从工作人员的视频中学习，或者从戴着装有测量力的传感器的手套的人那里学习。虽然这种远程操作数据是当今机器人技术的主要赌注，但我认为它并不能帮助我们实现这一目标。我共同创立的公司 Eka R"
+      ],
+      "originalContent": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body.\n\nTo understand why, look at the two types of thinking we employ, as described by the Nobel Prize–winning psychologist Daniel Kahneman in the book Thinking Fast and Slow. System 2 is slow and thoughtful, while System 1 is fast and reactive. Consider the task of setting a dinner table. System 2 helps us plan out where all the plates and cutlery need to go. But System 1 would catch a glass that’s about to fall over.\n\nThere’s a similar dynamic at play in robotics. A planner decides what sequence of actions a robot should take to complete a task. A controller then executes that plan. Planning now improves with every new frontier model. But to make progress in execution, most of the field has turned to imitation.\n\nThis means learning from a person, often in a teleoperation rig, who steers the robot through a task for hundreds or thousands of hours, so that the robot can imitate the movements. In other cases, robots learn from videos of people at work, or from people wearing gloves fitted with sensors that measure force. And while this sort of teleoperated data is the main bet in robotics today, I don’t think it gets us there. The company I cofounded, Eka Robotics, is betting that imitation teaches neither the speed nor the ability to recover from failure that real work requires.\n\nVision can tell the robot roughly where an object is, but then it needs to operate by feel. A video cannot convey touch, and even a glove fitted with force sensors records those from just one human hand. The robot’s hand is heavier, stiffer, and shaped differently, so the force that can be measured from a person’s hand will be wrong for a robot’s, just as the same press on a brake won’t stop a bicycle and a loaded truck the same way. Measuring the right force also depends on how fast the hand is moving. Even if teleoperation were free and endless, it would still provide the wrong kind of data.\n\nThe right data comes from practice, which means reinforcement learning in simulation. Reinforcement learning comes from trial and error repeated until the robot improves. In a real robot, such learning is slow and expensive, and every failed attempt risks damage to the machine, the object, and its working environment. In a simulator, thousands of copies of the robot can practice simultaneously, much faster than they could in real time, and simulated failure risks nothing in the physical world.\n\nRobots learned to walk through simulation. Learning to walk means falling and trying again. The safest place to do that is a simulator, and it turns out to be the best place, too. A robot can fall thousands of times in a physics engine and safely enter the world already knowing its own mass, dimensions, and strength. For years, simulation taught legged and humanoid robots to walk and run. In our work with these sorts of robots, three hours of simulation gave us about a hundred days’ worth of experience. The same method lets an arm attempt a task millions of times with different objects, weights, frictions, and degrees of softness. And we can add disturbances and failures on purpose, so the controller learns to recover.\n\nSuccesses tell you what worked on one occasion, but simulation shows you why failures happen and how to prevent them. Nobody inserts a USB cable perfectly every time. The plug can be tilted, or catch the rim, or jam halfway. A person feels those differences and adjusts for them automatically, without having to think about it. Unless a machine can imitate those reactions, it cannot be reliable, and you cannot learn that from a successful demonstration or even thousands of them. To build a robust robot from demonstrations alone, you would need people to stage misalignments, slips, and jams by the million, and then show the fix for each one.\n\nWe are past the point where imitation alone can bring improvement. In our lab we trained an assembly task by imitation—in simulation, where demonstrations are flawless and cost almost nothing, which is the best case imitation will ever get. Improvement stopped at about 80% success, after a hundred thousand demonstrations. Letting the robot act and correct itself, however, resulted in a success rate of about 90%. And when a reinforcement learning controller practiced the contact itself, it reached 98% starting from 50 demonstrations.\n\nThe usual objection is that because a simulator is just a model, the robot learns the simulator’s quirks, and these don’t hold in the real world. No simulator gets contact exactly right, but it doesn’t have to. We vary friction, stiffness, and weight across millions of attempts, and a controller that senses force reacts to what it feels. That is how walking robots crossed over into the real world, and it also makes the controller tolerant of cheaper hardware with sloppier calibration.",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae307ddf3e7acf4aedc5180da",
+        "original": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+      },
+      "publishedAt": "2026-12-15T08:24:23.000Z",
+      "discoveredAt": "2026-12-15T12:32:37.932Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "具身智能",
+        "模型发布"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「人工智能教会机器人思考。现在他们需要学习移动…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae307ddf3e7acf4aedc5180da"
+      }
+    },
+    {
+      "id": "ae262c8a2e245ffea3aca008f",
+      "title": "【硅谷AI一手】在阿莫迪被评为“年度人物”之前，《时代》杂志首席执行官投资了 Anthropic",
+      "originalTitle": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+      "summary": "《时代》杂志对 Anthropic 首席执行官达里奥·阿莫迪 (Dario Amodei) 的简介省略了将其作者与由与 Anthropic 相关的慈善家资助的新闻团体联系起来的资助关系（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "《时代》杂志对 Anthropic 首席执行官达里奥·阿莫迪 (Dario Amodei) 的简介省略了将其作者与由与 Anthropic 相关的慈善家资助的新闻团体联系起来的资助关系\n\n年度人物封面赋予了一种标准个人资料无法复制的合法性。投资者、政策制定者和公众将其视为来自值得信赖的机构的裁决，而不仅仅是杂志专题。\n\n《时代》周刊选择达里奥·阿莫代（Dario Amodei），将这位人工智能最杰出的高管之一置于重要文化时刻的中心。\n\n2026 年 12 月 10 日，《时代》杂志将 Anthropic 首席执行官兼联合创始人达里奥·阿莫迪 (Dario Amodei) 评为 2026 年度人物。该简介由《时代》杂志记者比利·佩里戈 (Billy Perrigo) 撰写，将阿莫迪描述为人工智能开发领域具有历史影响力的人物。",
+      "paragraphs": [
+        "《时代》杂志对 Anthropic 首席执行官达里奥·阿莫迪 (Dario Amodei) 的简介省略了将其作者与由与 Anthropic 相关的慈善家资助的新闻团体联系起来的资助关系",
+        "年度人物封面赋予了一种标准个人资料无法复制的合法性。投资者、政策制定者和公众将其视为来自值得信赖的机构的裁决，而不仅仅是杂志专题。",
+        "《时代》周刊选择达里奥·阿莫代（Dario Amodei），将这位人工智能最杰出的高管之一置于重要文化时刻的中心。",
+        "2026 年 12 月 10 日，《时代》杂志将 Anthropic 首席执行官兼联合创始人达里奥·阿莫迪 (Dario Amodei) 评为 2026 年度人物。该简介由《时代》杂志记者比利·佩里戈 (Billy Perrigo) 撰写，将阿莫迪描述为人工智能开发领域具有历史影响力的人物。"
+      ],
+      "originalContent": "TIME’s profile of Anthropic CEO Dario Amodei omitted a grant tie linking its author to a journalism group funded by Anthropic-connected philanthropists\n\nA Person of the Year cover confers a form of legitimacy that a standard profile cannot replicate. Investors, policymakers, and the public treat it as a verdict from a trusted institution, not merely a magazine feature.\n\nTIME’s selection of Dario Amodei placed one of AI’s most prominent executives at the center of a major cultural moment.\n\nTIME named Dario Amodei, CEO and co-founder of Anthropic, its 2026 Person of the Year on Dec. 10, 2026. The profile was written by TIME correspondent Billy Perrigo and presented Amodei as a historically consequential figure in AI development.\n\nBefore writing the Amodei profile, Perrigo had a documented prior relationship with an AI journalism organization that itself sits inside a contested funding network.\n\nPerrigo had previously received a reporting grant from the Tarbell Center for AI Journalism and was listed as a Tarbell speaker. Tarbell says the relationship amounted to one grant and one guest talk, and denies any involvement in the Person of the Year story.\n\nTarbell’s financial picture connects it to a philanthropic ecosystem with its own ties to Anthropic.\n\nTarbell received approximately $22.1 million from Coefficient Giving between 2024 and 2026, representing roughly 89% of its documented funding. Coefficient Giving is associated with the Effective Altruism philanthropic ecosystem. Holden Karnofsky, formerly associated with that network, is married to Daniela Amodei, Dario Amodei’s sister.\n\nAdditional reported funding relationships extend the same overlapping pattern without establishing editorial direction.\n\nDustin Moskovitz, an early Anthropic investor and prominent EA-linked philanthropist, is described in reporting as a significant Tarbell funder. Jaan Tallinn’s Survival and Flourish Fund also reportedly contributed. These are overlapping relationships, not proof of editorial direction.",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae262c8a2e245ffea3aca008f",
+        "original": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant"
+      },
+      "publishedAt": "2026-12-15T07:26:51.000Z",
+      "discoveredAt": "2026-12-15T12:32:38.319Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "大佬观点",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「在阿莫迪被评为“年度人物”之前，《时代》杂志…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae262c8a2e245ffea3aca008f"
+      }
+    },
+    {
+      "id": "aa42c2086ce6c2212ee99b310",
+      "title": "【硅谷AI一手】与 Claude 一起制作您自己的手机小部件",
+      "originalTitle": "Make your own phone widgets with Claude",
+      "summary": "现在，您可以为您想要在手机上快速检查的内容构建个人小部件，例如下次会议的笔记或启动前留下的任务。告诉克劳德你想看什么以及它应该是什么样子。克劳德可以从您连接的应用程序中获取详细信息，如果您想更改某些内容，只需提出即可。当您对小部件感到满意时，请将其与您已使用的应用程序一起添加到主屏幕。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "现在，您可以为您想要在手机上快速检查的内容构建个人小部件，例如下次会议的笔记或启动前留下的任务。告诉克劳德你想看什么以及它应该是什么样子。克劳德可以从您连接的应用程序中获取详细信息，如果您想更改某些内容，只需提出即可。当您对小部件感到满意时，请将其与您已使用的应用程序一起添加到主屏幕。\n\n以下是我们使用的一些示例和提示。您可以从相同的提示开始，尽管您的小部件可能看起来不同。\n\n会议准备。通过加入按钮查看下次会议之前需要了解的内容。\n\n启动倒计时。倒计时您团队的下一次发布，看看还需要做什么。",
+      "paragraphs": [
+        "现在，您可以为您想要在手机上快速检查的内容构建个人小部件，例如下次会议的笔记或启动前留下的任务。告诉克劳德你想看什么以及它应该是什么样子。克劳德可以从您连接的应用程序中获取详细信息，如果您想更改某些内容，只需提出即可。当您对小部件感到满意时，请将其与您已使用的应用程序一起添加到主屏幕。",
+        "以下是我们使用的一些示例和提示。您可以从相同的提示开始，尽管您的小部件可能看起来不同。",
+        "会议准备。通过加入按钮查看下次会议之前需要了解的内容。",
+        "启动倒计时。倒计时您团队的下一次发布，看看还需要做什么。"
+      ],
+      "originalContent": "You can now build personal widgets for the things you want to check quickly on your phone, like notes for your next meeting or tasks left before a launch. Tell Claude what you want to see and how it should look. Claude can pull in details from an app you connect, and if you want to change something, just ask. When you’re happy with your widget, add it to your Home Screen alongside the apps you already use.\n\nHere are a few examples and the prompts we used. You can start with the same prompts, though your widgets may look different.\n\nMeeting prep. See what you need to know before your next meeting, with a button to join.\n\nLaunch countdown. Count down to your team’s next launch and see what’s left to do.\n\nStore orders. On Android, you can scroll through your store’s orders and ask Claude questions about them.\n\nPickleball scoreboard. Keep track of your wins and losses on a retro scoreboard.\n\nSome widgets need access to your apps or other information, so Claude usually asks for your permission first. Each widget can use one app you’ve connected to Claude, or websites you approve. Widgets can also use Claude, for example to pull out what you need to know for a meeting.\n\nWidgets continue to update when the Claude app is closed, usually refreshing every 15 to 60 minutes. If you don’t open the app for seven days, updates from Claude and your connected app will pause until you open it again. Creating widgets counts toward your plan’s usage limits, and so do the widgets’ requests to Claude, even when the app is closed. Past your limit, they use your usage credits if you’ve turned them on.\n\nOn Android, you can also scroll through lists, type directly into a widget, and match it to your wallpaper.\n\nWidgets are in beta, so Claude may not get one right on the first try. You can’t share widgets yet, and most health and finance connectors aren’t supported.",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa42c2086ce6c2212ee99b310",
+        "original": "https://claude.com/resources/articles/make-widgets"
+      },
+      "publishedAt": "2026-12-15T03:05:37.000Z",
+      "discoveredAt": "2026-12-15T12:32:40.890Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「与 Claude 一起制作您自己的手机小部件」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa42c2086ce6c2212ee99b310"
+      }
+    },
+    {
+      "id": "a6a464a1b837c6393635192f2",
+      "title": "人形机器人板块局部走高，浙江荣泰涨停",
+      "originalTitle": "人形机器人板块局部走高，浙江荣泰涨停",
+      "summary": "界面新闻·国内政经实时快讯：人形机器人板块局部走高，浙江荣泰涨停。上海报业集团旗下持牌主流财经媒体，权威追踪国内产业政策与巨头动态。",
+      "content": "界面新闻·国内政经实时快讯：人形机器人板块局部走高，浙江荣泰涨停。上海报业集团旗下持牌主流财经媒体，权威追踪国内产业政策与巨头动态。",
+      "paragraphs": [
+        "界面新闻·国内政经实时快讯：人形机器人板块局部走高，浙江荣泰涨停。上海报业集团旗下持牌主流财经媒体，权威追踪国内产业政策与巨头动态。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "界面新闻·国内政经"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6a464a1b837c6393635192f2",
+        "original": "https://www.jiemian.com/article/15447388.html"
+      },
+      "publishedAt": "2026-12-15T01:44:57.000Z",
+      "discoveredAt": "2026-12-15T02:01:54.669Z",
+      "category": "tech",
+      "tags": [
+        "Top20",
+        "国内Top20",
+        "持牌财经"
+      ],
+      "score": 9.4,
+      "selected": true,
+      "reason": "上海报业集团旗下持牌主流财经媒体，权威追踪国内产业政策与巨头动态。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6a464a1b837c6393635192f2"
+      }
+    },
+    {
+      "id": "acf24b508582ca062fb564e1f",
+      "title": "【前沿AI】甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足”",
+      "originalTitle": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "summary": "周一，甲骨文竭尽全力向投资者保证，其巨大的人工智能建设承诺不仅得到控制，而且到 2030 财年都得到充分资助。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "周一，甲骨文竭尽全力向投资者保证，其巨大的人工智能建设承诺不仅得到控制，而且到 2030 财年都得到充分资助。\n\n该公司表示：“甲骨文确认，其 2027 财年至 2030 财年投资周期的资金充足，不包括现有债务的再融资。”它还宣布提前竣工位于德克萨斯州阿比林的千兆瓦级人工智能数据中心园区。\n\n但仔细观察其收益，就会发现人工智能泡沫预测者可能会指出的一个数字。\n\n该公司在 2027 财年第二季度收益报告中宣布了这些消息，该报告超出了分析师对销售额的预期。该季度收入增长 38%，达到 221 亿美元，超过华尔街预期的 213 亿美元。净利润略低于 50 亿美元，比去年同期下降 19%，这得益于甲骨文出售芯片公司 Ampere 股份而获得的一次性 27 亿美元税前收益。",
+      "paragraphs": [
+        "周一，甲骨文竭尽全力向投资者保证，其巨大的人工智能建设承诺不仅得到控制，而且到 2030 财年都得到充分资助。",
+        "该公司表示：“甲骨文确认，其 2027 财年至 2030 财年投资周期的资金充足，不包括现有债务的再融资。”它还宣布提前竣工位于德克萨斯州阿比林的千兆瓦级人工智能数据中心园区。",
+        "但仔细观察其收益，就会发现人工智能泡沫预测者可能会指出的一个数字。",
+        "该公司在 2027 财年第二季度收益报告中宣布了这些消息，该报告超出了分析师对销售额的预期。该季度收入增长 38%，达到 221 亿美元，超过华尔街预期的 213 亿美元。净利润略低于 50 亿美元，比去年同期下降 19%，这得益于甲骨文出售芯片公司 Ampere 股份而获得的一次性 27 亿美元税前收益。"
+      ],
+      "originalContent": "Oracle on Monday did what it could to reassure investors that its enormous AI build-out commitments were not just under control but fully funded through fiscal 2030.\n\n“Oracle confirms that it is fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt,” the company said. It also announced the completion of its gigawatt-scale AI data center campus in Abilene, Texas, ahead of schedule.\n\nBut a closer look at its earnings reveals one figure that AI bubble prognosticators will likely point to.\n\nThe company made the announcements as part of its second-quarter earnings report for its fiscal 2027, which beat analysts’ expectations on sales. Revenue for the quarter increased 38% to $22.1 billion, surpassing Wall Street’s expectations of $21.3 billion. Net income was just under $5 billion, down 19% from the year-ago quarter, which benefited from a one-time $2.7 billion pre-tax gain on the sale of Oracle’s stake in chip company Ampere.\n\nOracle reaffirmed its full-year fiscal 2027 guidance of more than $90 billion in revenue and non-GAAP earnings per share above $8.10.\n\nOracle’s “remaining performance obligations” (RPO) remained massive at $638 billion, up $115 billion year-over-year. RPO is contracted revenue for cloud services that Oracle has yet to recognize, much of which depends on its ability to build and deliver new data center capacity. (Some analysts expected that number to be higher, however. They were looking for $689 billion.)\n\nThat RPO number is a major reason why Oracle has become the poster child for anyone looking for signs of whether the AI boom is sustainable or a bubble about to pop. The perennially profitable and historically fiscally disciplined Oracle has become a bellwether for the entire AI infrastructure build-out.\n\nFor context: in early 2025, Oracle joined OpenAI and SoftBank in announcing plans to invest $500 billion in AI infrastructure. Oracle’s stock price soared later that year after news emerged of a massive $300 billion contract from OpenAI. But realizing that revenue depends on Oracle spending billions to build data centers, as well as OpenAI’s ability to grow enough to pay for its commitments (which span far beyond Oracle).\n\nConcerns over OpenAI’s financials and its long-term ability to pay, questions about whether the AI infrastructure build-out is excessive, and U.S. voters’ growing antagonism toward data centers have contributed to Oracle’s stock giving back all of those gains.\n\nThose concerns became so widespread that on November 20, Oracle issued a statement on X about it, promising it had secured the funding it needed to supply OpenAI and warning that “any media reports that will come out and say the contrary are incorrect and wrong.”",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acf24b508582ca062fb564e1f",
+        "original": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+      },
+      "publishedAt": "2026-12-15T00:46:47.000Z",
+      "discoveredAt": "2026-12-15T12:32:40.940Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「甲骨文对人工智能熊嗤之以鼻，表示到 2030…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acf24b508582ca062fb564e1f"
+      }
+    },
+    {
+      "id": "a39041607b3100da9e4d754a0",
+      "title": "【硅谷AI一手】人为发布故意混淆声明声明的精益证明",
+      "originalTitle": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+      "summary": "根据 12 月 7 日发布的 41 份声明，对 2026 年 12 月 12 日收到的 15 个精益项目进行独立检查 (statements_only.tar.gz)（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "根据 12 月 7 日发布的 41 份声明，对 2026 年 12 月 12 日收到的 15 个精益项目进行独立检查 (statements_only.tar.gz)\n\nAndrew Sutherland（麻省理工学院），使用 Claude Code 进行检查。页面最后更新时间为 2026 年 12 月 14 日 16:28 UTC。所有检查均已完成。\n\n每个项目都建立在沙箱中，其定理与已发布的陈述进行比较，并由几个独立的证明检查员重新检查。结果、日志和导出一旦可用就会发布在此处。在 Mathlib 之上，这 15 个项目总共包含 100,327 个模块和 14,577,554 行 Lean。\n\n相关：从已发布的 abc 和 ERH 陈述到正式猜想的相应陈述的桥梁；日志、输入和导出哈希的 RFC 3161 时间戳，拍摄于 2026 年 12 月 13 日。",
+      "paragraphs": [
+        "根据 12 月 7 日发布的 41 份声明，对 2026 年 12 月 12 日收到的 15 个精益项目进行独立检查 (statements_only.tar.gz)",
+        "Andrew Sutherland（麻省理工学院），使用 Claude Code 进行检查。页面最后更新时间为 2026 年 12 月 14 日 16:28 UTC。所有检查均已完成。",
+        "每个项目都建立在沙箱中，其定理与已发布的陈述进行比较，并由几个独立的证明检查员重新检查。结果、日志和导出一旦可用就会发布在此处。在 Mathlib 之上，这 15 个项目总共包含 100,327 个模块和 14,577,554 行 Lean。",
+        "相关：从已发布的 abc 和 ERH 陈述到正式猜想的相应陈述的桥梁；日志、输入和导出哈希的 RFC 3161 时间戳，拍摄于 2026 年 12 月 13 日。"
+      ],
+      "originalContent": "Independent checks of the 15 Lean projects received on 12 December 2026, against the 41 statements published on 7 December (statements_only.tar.gz)\n\nAndrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-14 16:28 UTC. All checks have finished.\n\nEach project is built in a sandbox and its theorems are compared with the published statements and rechecked by several independent proof checkers. Results, logs and exports are posted here as they become available. Together the 15 projects come to 100,327 modules and 14,577,554 lines of Lean, on top of Mathlib.\n\nRelated: bridges from the published abc and ERH statements to the corresponding statements of Formal Conjectures; RFC 3161 timestamps of the logs, the inputs and the export hashes, taken on 13 December 2026.\n\nThe Lean source, exactly as we received and checked it: 14 tarballs (225 MB), with their hashes.",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a39041607b3100da9e4d754a0",
+        "original": "https://math.mit.edu/~drew/alpoge-anon-claude/"
+      },
+      "publishedAt": "2026-12-14T20:58:22.000Z",
+      "discoveredAt": "2026-12-15T12:32:41.292Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "X/HN精选研判：聚焦「人为发布故意混淆声明声明的精益证明」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a39041607b3100da9e4d754a0"
+      }
+    },
+    {
+      "id": "a756dd41065a2007ceca3adbc",
+      "title": "【前沿AI】Perplexity 估值达 35B 美元，Nvidia 参与",
+      "originalTitle": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "summary": "在周一早上的 LinkedIn 帖子中，Perplexity 首席执行官 Aravind Srinivas 分享了一系列年终公司花絮，包括一些意想不到的筹款消息。根据斯里尼瓦斯的说法，Perplexity 最近完成了一轮融资，估值为 350 亿美元，并得到了“英伟达的大力支持”。值得注意的是，他省略了回合的规模。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "在周一早上的 LinkedIn 帖子中，Perplexity 首席执行官 Aravind Srinivas 分享了一系列年终公司花絮，包括一些意想不到的筹款消息。根据斯里尼瓦斯的说法，Perplexity 最近完成了一轮融资，估值为 350 亿美元，并得到了“英伟达的大力支持”。值得注意的是，他省略了回合的规模。\n\n对于 Perplexity 来说，这仍然是一个大新闻，该公司此前曾于 2025 年 9 月以 200 亿美元的估值筹集了 2 亿美元。这一消息还附带了一些令人印象深刻的统计数据，作为 Perplexity 向 FDE 驱动的企业工作更广泛转变的一部分。\n\n“企业占收入的 48%，其中 F100 的 52%，”斯里尼瓦斯在帖子中写道。 “我们已经处理了超过 1000 亿个代币（今年迄今为止），其中 74% 是计算机或队友中的代理任务。”\n\n对于该公司来说，这是一个可喜的好消息，由于人们对人工智能浏览器市场的兴趣减弱，该公司曾面临一些怀疑。 （消费者人工智能的丑陋经济学大概没有帮助。）但事实证明，仍有大量资金流入企业代理，而 Perplexity 已经成功抓住了其中的相当一部分。",
+      "paragraphs": [
+        "在周一早上的 LinkedIn 帖子中，Perplexity 首席执行官 Aravind Srinivas 分享了一系列年终公司花絮，包括一些意想不到的筹款消息。根据斯里尼瓦斯的说法，Perplexity 最近完成了一轮融资，估值为 350 亿美元，并得到了“英伟达的大力支持”。值得注意的是，他省略了回合的规模。",
+        "对于 Perplexity 来说，这仍然是一个大新闻，该公司此前曾于 2025 年 9 月以 200 亿美元的估值筹集了 2 亿美元。这一消息还附带了一些令人印象深刻的统计数据，作为 Perplexity 向 FDE 驱动的企业工作更广泛转变的一部分。",
+        "“企业占收入的 48%，其中 F100 的 52%，”斯里尼瓦斯在帖子中写道。 “我们已经处理了超过 1000 亿个代币（今年迄今为止），其中 74% 是计算机或队友中的代理任务。”",
+        "对于该公司来说，这是一个可喜的好消息，由于人们对人工智能浏览器市场的兴趣减弱，该公司曾面临一些怀疑。 （消费者人工智能的丑陋经济学大概没有帮助。）但事实证明，仍有大量资金流入企业代理，而 Perplexity 已经成功抓住了其中的相当一部分。"
+      ],
+      "originalContent": "In a LinkedIn post Monday morning, Perplexity CEO Aravind Srinivas shared a range of year-end company tidbits, including some unexpected fundraising news. According to Srinivas, Perplexity recently closed a funding round at a $35 billion valuation, with “substantial backing from Nvidia.” Notably, he left out the size of the round.\n\nIt’s still big news for Perplexity, which previously raised $200 million at a $20 billion valuation in September 2025. The news also comes with a number of impressive statistics, as part of Perplexity’s broader shift toward FDE-driven enterprise work.\n\n“Enterprise is 48% of revenue, including 52 of F100,” Srinivas wrote in the post. “We’ve processed 1+ quadrillion tokens [year-to-date], 74% are agent tasks in Computer or Teammates.”\n\nIt’s welcome good news for the company, which had faced some skepticism as interest in the AI browser market trailed off. (Presumably the ugly economics of consumer AI didn’t help.) But it turns out there’s a lot of money still flowing into enterprise agents, and Perplexity has managed to grab quite a bit of it.",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a756dd41065a2007ceca3adbc",
+        "original": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+      },
+      "publishedAt": "2026-12-14T20:41:52.000Z",
+      "discoveredAt": "2026-12-15T12:32:41.189Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「Perplexity 估值达 35B 美元，…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a756dd41065a2007ceca3adbc"
+      }
+    },
+    {
+      "id": "a83ea4b9adee4dbb836b69d3a",
+      "title": "【OpenAI官宣】OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力",
+      "originalTitle": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "每年 12 月，世界各地数百万家庭都会跟随北美防空司令部 (NORAD) 追踪圣诞老人的全球旅程。这是一个将几代人聚集在一起的传统，今年，我们很高兴继续与 NORAD 合作，帮助家庭让这个季节变得更加神奇。（来源：OpenAI·官方一手）",
+      "content": "每年 12 月，世界各地数百万家庭都会跟随北美防空司令部 (NORAD) 追踪圣诞老人的全球旅程。这是一个将几代人聚集在一起的传统，今年，我们很高兴继续与 NORAD 合作，帮助家庭让这个季节变得更加神奇。\n\n在去年合作的基础上，OpenAI 和 NORAD 在 ChatGPT 中将三项假期活动结合在一起，带来全新体验。从设计精灵服装到想象新玩具或创作节日睡前故事，这些活动为父母和家人提供了简单而有趣的方式来发挥创意。\n\n该体验可通过 NORAD 假日研讨会获得，该研讨会可在 www.NORADSanta.org⁠（在新窗口中打开）上提供的假日活动中找到。\n\n🎄 装扮你的小精灵⁠ — 家人可以通过选择服装、发型、节日色彩和配饰来设计自己的北极小精灵。他们还可以使用 ChatGPT 将他们的小精灵变成可打印的着色页。",
+      "paragraphs": [
+        "每年 12 月，世界各地数百万家庭都会跟随北美防空司令部 (NORAD) 追踪圣诞老人的全球旅程。这是一个将几代人聚集在一起的传统，今年，我们很高兴继续与 NORAD 合作，帮助家庭让这个季节变得更加神奇。",
+        "在去年合作的基础上，OpenAI 和 NORAD 在 ChatGPT 中将三项假期活动结合在一起，带来全新体验。从设计精灵服装到想象新玩具或创作节日睡前故事，这些活动为父母和家人提供了简单而有趣的方式来发挥创意。",
+        "该体验可通过 NORAD 假日研讨会获得，该研讨会可在 www.NORADSanta.org⁠（在新窗口中打开）上提供的假日活动中找到。",
+        "🎄 装扮你的小精灵⁠ — 家人可以通过选择服装、发型、节日色彩和配饰来设计自己的北极小精灵。他们还可以使用 ChatGPT 将他们的小精灵变成可打印的着色页。"
+      ],
+      "originalContent": "Every December, millions of families around the world follow along as the North American Aerospace Defense Command (NORAD) tracks Santa’s⁠(opens in a new window) journey across the globe. It is a tradition that brings generations together, and this year, we are excited to continue our collaboration with NORAD to help families make the season a little more magical.\n\nBuilding on last year’s collaboration, OpenAI and NORAD have brought together three holiday activities in a new experience within ChatGPT. From designing an elf outfit to imagining a new toy or creating a holiday bedtime story, these activities offer simple and playful ways for parents and families to get creative together.\n\nThe experience is available through the NORAD Holiday Workshop, found amongst holiday activities offered on www.NORADSanta.org⁠(opens in a new window).\n\n🎄 Dress Your Elf⁠ — Families can design their very own North Pole elf by choosing outfits, hairstyles, festive colors, and accessories. They can also use ChatGPT to turn their elf into a printable coloring page.\n\n🧸 Toy Workshop⁠ — Families can customize their dream toy, add magical touches like wings or a festive glow, and choose how to package it. With ChatGPT, they can see what their creation might look like in real life.\n\n📖 Story Creator⁠ — Families can put their own spin on beloved classics like The Nutcracker and A Christmas Carol by filling in the blanks with imaginative details. They can then use ChatGPT to continue their story and create something special to read aloud together.\n\nFor generations, NORAD Tracks Santa has brought a sense of wonder and connection to the holiday season. We are delighted to continue supporting this tradition and hope these activities inspire a few more moments of creativity, joy, and togetherness.",
+      "source": {
+        "name": "OpenAI·官方一手"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a83ea4b9adee4dbb836b69d3a",
+        "original": "https://openai.com/index/norad-tracks-santa-2026"
+      },
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "discoveredAt": "2026-12-15T12:32:38.038Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「OpenAI 携手 NORAD 为“NORA…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a83ea4b9adee4dbb836b69d3a"
+      }
+    },
+    {
+      "id": "a5759023f167f922504dceeb2",
+      "title": "【MIT科技评论】AI克隆经济",
+      "originalTitle": "The AI clone economy",
+      "summary": "这个故事最初出现在我们关于人工智能的每周通讯《算法》中。要首先在您的收件箱中收到此类故事，请在此处注册。（来源：MIT科技评论·底层科技突破）",
+      "content": "这个故事最初出现在我们关于人工智能的每周通讯《算法》中。要首先在您的收件箱中收到此类故事，请在此处注册。\n\n十月份，我在新泽西州的家中与一位半退休的肾病专家（即从事肾脏工作的医生）布莱恩·米歇尔（Brian Michel）通了一次可爱但令人不安的电话。我向他询问了他因训练自己的人工智能克隆人而获得报酬的经历。\n\n支付米歇尔这样做的公司是一家名为 Brox 的初创公司，该公司已经聘请了一千多名像他这样的医生。该模型很简单：布罗克斯采访医生，了解他们的想法和处方（为此他们的报酬高达 3,000 美元）。它使用他们的答案来创建每个医生的人工智能“克隆”。然后，这家初创公司向制药公司收费，要求他们采访这些克隆人以进行市场研究；它们更便宜并且更容易获得\n\n在我今天发表的故事中，我写道，这不仅仅是医生的副业。这是新兴初创公司浪潮的一部分，试图用人工智能模拟真人的偏好和行为，然后向这些克隆人收费，询问从你会投票给谁到你会买什么威士忌等各种信息。",
+      "paragraphs": [
+        "这个故事最初出现在我们关于人工智能的每周通讯《算法》中。要首先在您的收件箱中收到此类故事，请在此处注册。",
+        "十月份，我在新泽西州的家中与一位半退休的肾病专家（即从事肾脏工作的医生）布莱恩·米歇尔（Brian Michel）通了一次可爱但令人不安的电话。我向他询问了他因训练自己的人工智能克隆人而获得报酬的经历。",
+        "支付米歇尔这样做的公司是一家名为 Brox 的初创公司，该公司已经聘请了一千多名像他这样的医生。该模型很简单：布罗克斯采访医生，了解他们的想法和处方（为此他们的报酬高达 3,000 美元）。它使用他们的答案来创建每个医生的人工智能“克隆”。然后，这家初创公司向制药公司收费，要求他们采访这些克隆人以进行市场研究；它们更便宜并且更容易获得",
+        "在我今天发表的故事中，我写道，这不仅仅是医生的副业。这是新兴初创公司浪潮的一部分，试图用人工智能模拟真人的偏好和行为，然后向这些克隆人收费，询问从你会投票给谁到你会买什么威士忌等各种信息。"
+      ],
+      "originalContent": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.\n\nIn October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was asking him all about his experience getting paid to train an AI clone of himself.\n\nThe company paying Michel to do so is a startup called Brox, which has brought on more than a thousand doctors like him. The model is simple: Brox interviews doctors to learn how they think and prescribe (for which they’re paid up to $3,000). It uses their answers to create an AI “clone” of each physician. Then the startup charges pharmaceutical companies to interview these clones for market research; they are less expensive and more accessible to interview than the physicians themselves.\n\nIn my story, published today, I wrote that this is more than just a side hustle for doctors. It’s part of a burgeoning wave of startups trying to simulate the preferences and behavior of real people with AI and then charging companies to ask those clones about everything from who you’ll vote for to what whiskey you’ll buy.\n\nIf you hate what these companies are selling, it might be because you think there’s something about each of us that an AI model could never hope to capture. But my call with the kidney doctor left me wondering: What if we are more predictable than we think?\n\nAs I point out in the piece, these clones are only useful if they actually answer like the doctors they’re based on. If a physician would never want to prescribe a pill version of a GLP1 but her clone says she would, for example, the clone’s drivel is little use to the drugmaker doing market research.\n\nSo how much can a few hours of AI-led interviews really capture about us? When I asked Michel and other doctors training clones through Brox, I expected them to say their clones were dumbed-down facsimiles that got many of their views wrong. This was not the case. One doctor told me the summary the clone generated of her views was so accurate that she has included it in job applications when asked to describe her outlook on medicine.\n\nMeasuring how faithfully the clones reflect their human counterparts is tricky. Brox says its clone answers are 87% accurate in matching how the real people respond to the same questions. It’s an internal study, but the results resemble what’s been found elsewhere. In 2024—when AI was considerably less sophisticated—I wrote about researchers from Stanford and Google DeepMind who found that a couple of hours of interviews could accurately replicate someone’s personality in an AI model (some of those researchers went on to spin the work into the startup Simile, recently valued at $2 billion).\n\nI think most of us would be deflated if we learned that our judgment and values could be surmised by AI with such little information. But there’s another way of looking at it that might make you feel even less special.\n\nSome studies have found that these clones are often little more accurate than an AI model that has never interviewed you but knows a few basic things about you: your gender, your occupation, where you live. Your views may stray from those of the groups you belong to less often than you think.",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5759023f167f922504dceeb2",
+        "original": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+      },
+      "publishedAt": "2026-12-14T18:07:49.000Z",
+      "discoveredAt": "2026-12-15T12:32:38.593Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "模型发布"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "MIT科技评论精选研判：聚焦「AI克隆经济」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5759023f167f922504dceeb2"
+      }
+    },
+    {
+      "id": "aff4741174177205f4460ead8",
+      "title": "【OpenAI官宣】保险是答案吗？",
+      "originalTitle": "Is insurance the answer?",
+      "summary": "作者注：这篇文章反映了作者自己的观点，并不一定代表 OpenAI 或其任何其他员工的观点。（来源：OpenAI·官方一手）",
+      "content": "作者注：这篇文章反映了作者自己的观点，并不一定代表 OpenAI 或其任何其他员工的观点。\n\n在过去的一年里，随着前沿人工智能发展的风险不断增加，独立第三方技术评估的概念已经从一个相对边缘的想法转变为许多业内人士认为应该成为前沿人工智能治理的基石。但随着这一想法的日益突出，有关这一监管框架的未解答的问题也随之增加。我们如何确保独立评估员真正独立于两个行业\n\n所有这些问题的基础是对评估员运作机制的探索。他们的评估会产生什么样的工件，这些评估会产生什么后果？评估是否应该在模型被允许发布之前发送给政府并被批准为“充分”，或者评估是否应该仅仅作为促进洞察力和透明度的一种手段，而不会对前沿产生直接影响\n\n如果评估最终成为政府主导的、类似 FDA 的审批流程的一部分，那么监管将会是强有力的，但可能会过度限制对国家安全至关重要的行业，造成行业新进入者可能无法承受的监管负担，并从整体上抑制创新。所有新兴技术监管都需要在活力和安全性之间取得适当的平衡，但自上而下的监管",
+      "paragraphs": [
+        "作者注：这篇文章反映了作者自己的观点，并不一定代表 OpenAI 或其任何其他员工的观点。",
+        "在过去的一年里，随着前沿人工智能发展的风险不断增加，独立第三方技术评估的概念已经从一个相对边缘的想法转变为许多业内人士认为应该成为前沿人工智能治理的基石。但随着这一想法的日益突出，有关这一监管框架的未解答的问题也随之增加。我们如何确保独立评估员真正独立于两个行业",
+        "所有这些问题的基础是对评估员运作机制的探索。他们的评估会产生什么样的工件，这些评估会产生什么后果？评估是否应该在模型被允许发布之前发送给政府并被批准为“充分”，或者评估是否应该仅仅作为促进洞察力和透明度的一种手段，而不会对前沿产生直接影响",
+        "如果评估最终成为政府主导的、类似 FDA 的审批流程的一部分，那么监管将会是强有力的，但可能会过度限制对国家安全至关重要的行业，造成行业新进入者可能无法承受的监管负担，并从整体上抑制创新。所有新兴技术监管都需要在活力和安全性之间取得适当的平衡，但自上而下的监管"
+      ],
+      "originalContent": "Author’s note: This post reflects the author’s own views, and not necessarily the views of OpenAI or any of its other employees.\n\nOver the past year, as the stakes of frontier AI development have risen, the concept of independent third-party technical assessment has gone from a relatively fringe idea to something many in the field agree should be a bedrock of frontier AI governance. But as this idea has increased in prominence, so too have the unanswered questions about this regulatory framework. How will we ensure independent assessors are truly independent of both industry influence and undue political pressure? What is the best way to foster trust among policymakers and the broader public in the ecosystem of third-party assessment bodies? Do these organizations have a role to play in the pacing of frontier AI development, and if so, what role exactly?\n\nUndergirding all these questions is a search for the mechanism by which assessors will operate. What kinds of artifacts will their assessments produce, and what will be the consequences of those assessments? Should the assessments be sent to government and approved as “sufficient” before a model is allowed to be released, or should assessments serve simply as a means of fostering insight and transparency, with no direct consequences for frontier AI development and deployment?\n\nIf assessments are ultimately an input into a government-led, FDA-like approval process, oversight would be robust, but at the risk of overly throttling an industry that is vital to national security, creating regulatory burdens that new entrants to the industry might not be able to accommodate, and dampening innovation overall. All emerging-technology regulation requires striking the right balance between dynamism and safety, but top-down regulatory structures of this kind have a tendency to miss the mark because, fundamentally, regulators have no upside exposure but do have large downside exposure. If the regulator approves a product and everything goes well, they get no reward, but if the regulator approves a product and something goes poorly, there is a high chance that they will be blamed. This incentive problem is also closely tied with regulatory capture, where the regulator, fearing the downside and lacking the information that large industry actors have, is coaxed, wittingly or not, into writing rules that benefit incumbent firms at the expense of startups and other new competitors.\n\nOn the other hand, if assessments are purely “advisory,” with no ability to slow or stop genuinely dangerous frontier AI deployments, there is a risk that the independent assessment ecosystem will become toothless. If an independent assessor flags a frontier AI developer’s practices as deficient, but the deployment proceeds anyway and causes harm, it could discredit the entire regulatory approach altogether. And if the assessment produced is merely informational, there is a legitimate question about whether all industry actors will invest the time and resources necessary to facilitate high-quality and rigorous assessments.\n\nWhat we need is a mechanism that enables us to strike a middle ground between these two extremes. Happily, such a mechanism already exists, and better yet, it is one of the most battle-tested institutions in American capitalism: insurance. Insurance incentivizes market participants to strike an appropriate balance between safety and innovation through the discipline of prices. Rather than relying purely on subjective judgments about the level of risk posed by a frontier AI system, insurance brings people with money on the line to the table. Their job is to price that risk, rather than simply write about it, or develop wholly subjective opinions about it. Insurers have a real incentive to see development and deployment go forward: after all, successful underwriting is how insurers make their living. Yet they also have an incentive not to race to the bottom on safety: if they underwrite something that causes harm, there is a good chance the insurer will be the one that has to pay, and paying out claims is precisely how an insurer loses money. If they dramatically misjudge risk, the insurer could even face bankruptcy. This is arguably a more severe incentive than even the regulator has to avoid calamity: a catastrophe that a regulator missed can often, perversely, lead to the regulator gaining more power. No regulator goes bankrupt for their mistakes; insurers can, and sometimes do.\n\nInsurers also routinely contract with specialist firms to help them in the underwriting process for especially complex or niche fields. This is where the question we began with—the role of independent assessment bodies—comes back into view. Rather than industry selecting technical assessment bodies on its own, assessors could be picked for industry by their insurer. An insurer has an incentive to pick the most technically credible and genuinely independent assessors; industry capture is far less of a concern. And the insurer, having their own money on the line, is also less likely to select assessors based on political objectives, which is a real risk for government-led selection. In an insurance market, independent assessors are not independent principally by virtue of brittle and gameable legislation, but rather because there is a direct market incentive for them to remain independent—because the underwriter wants to price risk as accurately as they can.\n\nThe central challenge with insurance as a mechanism of frontier AI governance is that no such insurance product currently exists. But every insurance market that today we find quotidian was once exotic. Every risk that insurance markets can easily price today was once shrouded in mystery. How could we foster the rise—ideally the rapid rise, given the current rate of AI capabilities growth—of an insurance market for frontier AI? How could it start, and how might the market function at the beginning?\n\nSuppose that, either by choice or by legal requirement, the largest AI developers purchased insurance policies to cover damages in the event that a developer loses control over a frontier agent the developer has deployed for testing or internal research. The policy would cover legal expenses and cover damages caused by models over which the developer lost control. Why only cover these models?\n\nOne of the subtler points of frontier AI governance, often missed in policy debates, is that internal deployments of frontier AI systems (unreleased systems being tested within labs, or being used for AI research and development) carry underrated risks. While most policy discussions focused on external deployments (publicly released models), it is the case, almost by definition, that novel risks from frontier AI are most likely to emerge within the lab. It is within the lab that the very most capable systems will be tested, often with reduced safeguards, for their most dangerous capabilities, because understanding the riskiest capabilities of models is one important part of responsible AI development.",
+      "source": {
+        "name": "OpenAI·官方一手"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aff4741174177205f4460ead8",
+        "original": "https://openai.com/index/is-insurance-the-answer"
+      },
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "discoveredAt": "2026-12-15T12:32:41.066Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "大佬观点",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「保险是答案吗？」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aff4741174177205f4460ead8"
+      }
+    },
+    {
+      "id": "af74f9b30bac4da3c3e54e4ee",
+      "title": "【OpenAI官宣】认识跳伞",
+      "originalTitle": "Meet Skydive",
+      "summary": "以思考的速度使用你的电脑。（来源：OpenAI·官方一手）",
+      "content": "以思考的速度使用你的电脑。\n\nSkydive 是一个新的计算机界面，可将言语转化为行动。只需通过语音或打字告诉它您想要什么，然后以比 ChatGPT 现有计算机使用能力快 10 倍以上的速度实时观看它发生。您可以通过适用于 macOS 的 ChatGPT 桌面应用程序访问 Skydive。\n\n使用 Skydive，您可以查看屏幕上的内容，并单击、键入和导航桌面上的应用程序。您可以观察它正在做什么，提供反馈，并随时改变方向。通过语音使用 Skydive 时，您只需与计算机交谈即可在计算机上执行任何任务。\n\nSkydive 的速度让您可以按照自己的想法进行工作。您做出创意决策，而 Skydive 负责执行。当您看到您的想法成形时，您可以随时介入以指导、完善或将其带向全新的方向。 Skydive 还可以在屏幕顶部叠加图形，告诉您它正在做什么、绘制简单的视觉效果或在您一起工作时为应用程序添加注释。",
+      "paragraphs": [
+        "以思考的速度使用你的电脑。",
+        "Skydive 是一个新的计算机界面，可将言语转化为行动。只需通过语音或打字告诉它您想要什么，然后以比 ChatGPT 现有计算机使用能力快 10 倍以上的速度实时观看它发生。您可以通过适用于 macOS 的 ChatGPT 桌面应用程序访问 Skydive。",
+        "使用 Skydive，您可以查看屏幕上的内容，并单击、键入和导航桌面上的应用程序。您可以观察它正在做什么，提供反馈，并随时改变方向。通过语音使用 Skydive 时，您只需与计算机交谈即可在计算机上执行任何任务。",
+        "Skydive 的速度让您可以按照自己的想法进行工作。您做出创意决策，而 Skydive 负责执行。当您看到您的想法成形时，您可以随时介入以指导、完善或将其带向全新的方向。 Skydive 还可以在屏幕顶部叠加图形，告诉您它正在做什么、绘制简单的视觉效果或在您一起工作时为应用程序添加注释。"
+      ],
+      "originalContent": "Use your computer at the speed of thought.\n\nSkydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster⁠ than ChatGPT’s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for macOS.\n\nWith Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it.\n\nSkydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of your screen to tell you what it’s doing, draw simple visuals, or annotate apps while you work together.\n\nThis is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family. These breakthroughs allow Skydive to complete complex tasks in a fraction of the time it would take a human.\n\nWe’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally. We’re working to bring it to Pro users in these areas, and to Windows, soon.\n\nLearn more about Skydive in our livestream\n\nTo use Skydive for the first time, click on the new icon in the bottom-left corner of the ChatGPT desktop app, to the right of your profile.\n\nAfter that, you can start a session any time by clicking the Skydive icon in ChatGPT, the same icon in your dock, or by using a keyboard shortcut.\n\nTo start working with Skydive, just tell it what to do. You can type or use your voice for quick, natural collaboration. Skydive can keep up with your pace, and will often start working on the first step of a task while you’re still describing the full request. You can also switch between text and voice during the same session, so you never have to commit to one way of working.",
+      "source": {
+        "name": "OpenAI·官方一手"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af74f9b30bac4da3c3e54e4ee",
+        "original": "https://openai.com/index/meet-skydive"
+      },
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "discoveredAt": "2026-12-15T12:32:38.435Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「认识跳伞」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af74f9b30bac4da3c3e54e4ee"
+      }
+    },
+    {
+      "id": "a2e5d229af2667b820dc2de12",
+      "title": "【硅谷AI一手】双子座特工",
+      "originalTitle": "Gemini Agent",
+      "summary": "个人、主动、强大。现在在一场连续的谈话中。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "个人、主动、强大。现在在一场连续的谈话中。\n\n把事情讲清楚，展示你用相机或屏幕看到的东西，并在后台交接任务——然后在双子座完成工作时挂断电话。在手机上免费，支持 70 多种语言和方言。\n\n你决定做什么，而双子座负责如何做。在一次谈话中，讲一两句切线，并让更多的事情发生。\n\n快速提问、正在进行的计划和后台任务现在集中在一个连续的聊天中。询问你需要什么，而双子座则继续在幕后工作。",
+      "paragraphs": [
+        "个人、主动、强大。现在在一场连续的谈话中。",
+        "把事情讲清楚，展示你用相机或屏幕看到的东西，并在后台交接任务——然后在双子座完成工作时挂断电话。在手机上免费，支持 70 多种语言和方言。",
+        "你决定做什么，而双子座负责如何做。在一次谈话中，讲一两句切线，并让更多的事情发生。",
+        "快速提问、正在进行的计划和后台任务现在集中在一个连续的聊天中。询问你需要什么，而双子座则继续在幕后工作。"
+      ],
+      "originalContent": "Personal, proactive, and powerful. Now in one continuous conversation.\n\nTalk things through, show what you see with your camera or screen, and hand off tasks in the background—then hang up while Gemini finishes the job. Free on mobile in 70+ languages and dialects.\n\nYou decide the what while Gemini takes care of the how. Go off on a tangent or two and get more than a few things going, all in one conversation.\n\nQuick questions, ongoing plans, and background tasks now live together in one continuous chat. Ask what you need while Gemini keeps working behind the scenes.\n\nStart your day with a tailored morning brief pulling together your schedule and key updates from Gmail and Calendar. Throughout the day, Gemini stays quiet unless something matters—flagging a schedule conflict, an unpaid bill, or an urgent email to help keep important things from slipping through the cracks.\n\nHand off several tasks at once and let Gemini handle the legwork across your apps and the web. Pull details from emails onto your calendar, draft replies in Gmail, compare prices, and track down savings—without juggling a dozen tabs.\n\nFollow tasks as they unfold, step in whenever you'd like, and have the final say on what gets sent, booked, or purchased.\n\nQuick questions, ongoing plans, and background tasks now live together in one continuous chat. Ask what you need while Gemini keeps working behind the scenes.\n\nStart your day with a tailored morning brief pulling together your schedule and key updates from Gmail and Calendar. Throughout the day, Gemini stays quiet unless something matters—flagging a schedule conflict, an unpaid bill, or an urgent email to help keep important things from slipping through the cracks.\n\nHand off several tasks at once and let Gemini handle the legwork across your apps and the web. Pull details from emails onto your calendar, draft replies in Gmail, compare prices, and track down savings—without juggling a dozen tabs.",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2e5d229af2667b820dc2de12",
+        "original": "https://gemini.google/overview/agent/"
+      },
+      "publishedAt": "2026-12-14T17:12:31.000Z",
+      "discoveredAt": "2026-12-15T12:32:41.965Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "X/HN精选研判：聚焦「双子座特工」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2e5d229af2667b820dc2de12"
+      }
+    },
+    {
+      "id": "a9f6dc72ed73b5d96e5da603c",
+      "title": "【硅谷AI一手】橙剂与越南退伍军人的骨髓增生异常综合征相关",
+      "originalTitle": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+      "summary": "一项对超过 300,000 名越战退伍军人进行的研究发现，据报道接触橙剂会使患骨髓增生异常综合征的几率增加约 30%，这进一步证明了除草剂对健康的长期影响。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "一项对超过 300,000 名越战退伍军人进行的研究发现，据报道接触橙剂会使患骨髓增生异常综合征的几率增加约 30%，这进一步证明了除草剂对健康的长期影响。\n\n涉及越战退伍军人的新研究正在加强证据，证明接触橙剂与骨髓增生异常综合征（MDS）之间存在联系，MDS是一组影响骨髓并可能发展为急性髓系白血病的血癌。\n\n迈阿密大学米勒医学院西尔维斯特综合癌症中心及合作机构的研究人员发现，报告接触过橙剂的退伍军人患 MDS 的几率比未报告接触过的退伍军人高出约 30%。\n\n研究结果发表在美国血液学会年会上。",
+      "paragraphs": [
+        "一项对超过 300,000 名越战退伍军人进行的研究发现，据报道接触橙剂会使患骨髓增生异常综合征的几率增加约 30%，这进一步证明了除草剂对健康的长期影响。",
+        "涉及越战退伍军人的新研究正在加强证据，证明接触橙剂与骨髓增生异常综合征（MDS）之间存在联系，MDS是一组影响骨髓并可能发展为急性髓系白血病的血癌。",
+        "迈阿密大学米勒医学院西尔维斯特综合癌症中心及合作机构的研究人员发现，报告接触过橙剂的退伍军人患 MDS 的几率比未报告接触过的退伍军人高出约 30%。",
+        "研究结果发表在美国血液学会年会上。"
+      ],
+      "originalContent": "A study of more than 300,000 Vietnam veterans found that reported Agent Orange exposure was associated with approximately 30% higher odds of developing myelodysplastic syndromes, strengthening evidence of the herbicide’s long-term health effects.\n\nNew research involving Vietnam veterans is strengthening evidence of a connection between Agent Orange exposure and myelodysplastic syndromes, or MDS, a group of blood cancers that affect the bone marrow and can progress to acute myeloid leukemia.\n\nResearchers from Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine and collaborating institutions found that veterans who reported Agent Orange exposure had approximately 30% higher odds of developing MDS than those who did not report exposure.\n\nThe findings were presented at the American Society of Hematology annual meeting.\n\n“This takes us an important step further,” said Mikkael A. Sekeres, M.D., M.S., chief and professor of hematology at Sylvester and a co-author of the study. “We previously reported an association between Agent Orange exposure and an MDS diagnosis, specific genetic mutations in MDS, and more severe disease in a cohort of 2,100 patients with abnormal blood counts. Now, in a much larger population of Vietnam veterans, we’re seeing evidence that exposure itself is associated with a greater likelihood of developing MDS.”\n\nAgent Orange, a dioxin-contaminated herbicide used during the Vietnam War, has been associated with several cancers. Its relationship to MDS has been less clearly defined.\n\nPrevious research led by Dr. Sekeres offered an important clue. That study found that patients with MDS who had been exposed to Agent Orange were diagnosed at younger ages and had worse cytogenetic risk and greater molecular complexity than patients without reported exposure.\n\nThe new research asked a different question. Is Agent Orange exposure associated with the likelihood of developing MDS among a large population of veterans in the first place?\n\nTo investigate, researchers turned to the Department of Veterans Affairs Million Veteran Program, a national research initiative examining how genetics, lifestyle and military exposures affect veterans’ health.\n\nAmong 306,265 Vietnam veterans enrolled in the program, researchers identified 353 who developed MDS after enrollment and compared them with 1,343 matched controls with Agent Orange exposure information.",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9f6dc72ed73b5d96e5da603c",
+        "original": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/"
+      },
+      "publishedAt": "2026-12-14T16:45:03.000Z",
+      "discoveredAt": "2026-12-15T12:32:42.340Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "论文/研究",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "X/HN精选研判：聚焦「橙剂与越南退伍军人的骨髓增生异常综合征相关」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9f6dc72ed73b5d96e5da603c"
+      }
+    },
     {
       "id": "a93f46ff737a09e172179aa3a",
       "title": "【MIT科技评论】下载：人工智能克隆医生和尚未取得的突破",
@@ -87,6 +641,43 @@
       }
     },
     {
+      "id": "a5f07f26dbf7e178b5eb44d56",
+      "title": "【OpenAI官宣】在超级智能时代保持人类的理解",
+      "originalTitle": "Preserving human understanding in the age of superintelligence",
+      "summary": "作者：Kai Chen（对齐负责人）和 OpenAI（来源：OpenAI·官方一手）",
+      "content": "作者：Kai Chen（对齐负责人）和 OpenAI\n\n关于人工智能迎来科学发现和普遍物质繁荣的时代，人们已经说了很多。然而，这只是人工智能造福人类意义的一部分。随着模型变得越来越强大，委托模型做出越来越重要决策的个人和组织将获得竞争优势。这个代表团可以产生比任何人或人类群体在同一时间内取得的更好的成果\n\n如果未来人类完全依赖于更高效、更强大的东西——舒适、娱乐，并因不再影响文明方向的追求而得到回报——这不是我们应该向往的未来。当我们追求人工智能所提供的物质利益时，我们需要将持续的智力和道德发展作为一个明确的目标。如果这一切都足够的话，我们应该愿意接受效率较低的系统带来的较慢的进展\n\n这些担忧与滥用、经济破坏和模型行为失调等潜在风险并存。解决这些风险仍然是我们研究和政策工作的当务之急。这篇文章的重点是即使我们管理这些风险，仍然面临的风险：在超级智能的世界中保护人类能动性的更根本的挑战。",
+      "paragraphs": [
+        "作者：Kai Chen（对齐负责人）和 OpenAI",
+        "关于人工智能迎来科学发现和普遍物质繁荣的时代，人们已经说了很多。然而，这只是人工智能造福人类意义的一部分。随着模型变得越来越强大，委托模型做出越来越重要决策的个人和组织将获得竞争优势。这个代表团可以产生比任何人或人类群体在同一时间内取得的更好的成果",
+        "如果未来人类完全依赖于更高效、更强大的东西——舒适、娱乐，并因不再影响文明方向的追求而得到回报——这不是我们应该向往的未来。当我们追求人工智能所提供的物质利益时，我们需要将持续的智力和道德发展作为一个明确的目标。如果这一切都足够的话，我们应该愿意接受效率较低的系统带来的较慢的进展",
+        "这些担忧与滥用、经济破坏和模型行为失调等潜在风险并存。解决这些风险仍然是我们研究和政策工作的当务之急。这篇文章的重点是即使我们管理这些风险，仍然面临的风险：在超级智能的世界中保护人类能动性的更根本的挑战。"
+      ],
+      "originalContent": "By Kai Chen (Head of Alignment) and OpenAI\n\nMuch has been said about AI ushering in an era of scientific discovery and widespread material prosperity. However, this captures only part of what it means for AI to benefit humanity. As models become more capable, individuals and organizations who entrust them with increasingly consequential decisions will gain a competitive advantage. This delegation could produce better outcomes than any human or group of humans could achieve in the same time horizon. Over time, delegation can become dependence, eroding our capacity for independent judgement needed to remain in control.\n\nA future where humanity is a well-kept dependent of something more efficient and powerful—comfortable, entertained, and rewarded for pursuits that no longer influence the direction of civilization—is not a future we should aspire to. Our continued intellectual and moral development needs to be an explicit goal as we pursue the material benefits AI has to offer. We should be willing to accept slower progress with less efficient systems if that allows us to preserve our capacity to understand and shape the world we inhabit.\n\nThese concerns sit alongside potential risks from misuse, economic disruption, and misaligned model behavior. Addressing those risks remains an urgent priority across our research and policy work. This post focuses on what remains at stake even if we manage those risks: the more fundamental challenge of preserving human agency in a world with superintelligence.\n\nThroughout history, scientific and moral progress have both depended on making sense of what was previously incomprehensible. If we continue to scale model capabilities without preserving our ability to understand and direct their work, we risk becoming stagnant beneficiaries of a progress we no longer participate in.\n\nThis does not mean that full understanding must always precede application. Clinical trials can provide evidence that a treatment is effective without us knowing the precise mechanism of action. Engineers substantially improved the efficiency of steam engines decades before the foundations of thermodynamics were established.\n\nDepending on how we intend to use a result and the consequences of being wrong, verification can suffice. But even in such cases, we should continue to invest in understanding. Models should explain their outputs and help us develop useful abstractions for reasoning about how and why their solutions work.\n\nAI research, in particular, demands a higher standard of understanding to preserve meaningful human oversight. Our theoretical understanding of deep learning remains limited, and developing a more rigorous account of how these systems work is an important research goal.\n\nOne might argue that preserving our ability to understand and direct progress limits what is possible with AI. We say two things to that:\n\nHuman comprehension is not fixed. Models should be trained to help us develop the concepts and reasoning tools to expand our cognition.",
+      "source": {
+        "name": "OpenAI·官方一手"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5f07f26dbf7e178b5eb44d56",
+        "original": "https://openai.com/index/preserving-human-understanding"
+      },
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "discoveredAt": "2026-12-15T12:32:39.638Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "安全/对齐",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「在超级智能时代保持人类的理解」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5f07f26dbf7e178b5eb44d56"
+      }
+    },
+    {
       "id": "a7fcc8abc569933397849ad73",
       "title": "【MIT科技评论】医生们每小时能得到 500 美元的报酬来创建自己的人工智能克隆人",
       "originalTitle": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -124,906 +715,212 @@
       }
     },
     {
-      "id": "a03b0487c29d391666ff83c6e",
-      "title": "AI早报 | OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等；密码学研究者王更：AI带来的冲击像“海啸”",
-      "originalTitle": "AI早报 | OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等；密码学研究者王更：AI带来的冲击像“海啸”",
-      "summary": "OpenAI据悉计划最早于2027年初IPO；马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍。",
-      "content": "OpenAI据悉计划最早于2027年初IPO；马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍。",
+      "id": "affd470f3c00eae1360e73903",
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "originalTitle": "2万+大学生涌入CANN开源社区搞开发",
+      "summary": "量子位·AI大模型智库实时快讯：2万+大学生涌入CANN开源社区搞开发。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "content": "量子位·AI大模型智库实时快讯：2万+大学生涌入CANN开源社区搞开发。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
       "paragraphs": [
-        "OpenAI据悉计划最早于2027年初IPO；马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍。"
+        "量子位·AI大模型智库实时快讯：2万+大学生涌入CANN开源社区搞开发。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。"
       ],
       "originalContent": null,
       "source": {
-        "name": "界面新闻·国内政经"
+        "name": "量子位·AI大模型智库"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a03b0487c29d391666ff83c6e",
-        "original": "https://www.jiemian.com/article/15441602.html"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/affd470f3c00eae1360e73903",
+        "original": "https://www.qbitai.com/2026/12/517230.html"
       },
-      "publishedAt": "2026-12-14T00:15:00.000Z",
-      "discoveredAt": "2026-12-14T00:43:01.765Z",
+      "publishedAt": "2026-12-14T08:29:25.000Z",
+      "discoveredAt": "2026-12-15T02:02:48.205Z",
       "category": "tech",
       "tags": [
         "Top20",
-        "国内Top20",
-        "持牌财经"
+        "AI实时",
+        "大模型"
+      ],
+      "score": 9.9,
+      "selected": true,
+      "reason": "国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/affd470f3c00eae1360e73903"
+      }
+    },
+    {
+      "id": "a7bca7d3fe72c52be933eace4",
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "originalTitle": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "content": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "paragraphs": [
+        "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7bca7d3fe72c52be933eace4",
+        "original": "https://www.qbitai.com/2026/12/517224.html"
+      },
+      "publishedAt": "2026-12-14T07:38:20.000Z",
+      "discoveredAt": "2026-12-15T02:02:48.405Z",
+      "category": "tech",
+      "tags": [
+        "Top20",
+        "AI实时",
+        "大模型"
+      ],
+      "score": 9.6,
+      "selected": true,
+      "reason": "国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7bca7d3fe72c52be933eace4"
+      }
+    },
+    {
+      "id": "adf07e8069ad32e751f47cd60",
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "originalTitle": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "summary": "量子位·AI大模型智库实时快讯：蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "content": "量子位·AI大模型智库实时快讯：蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "paragraphs": [
+        "量子位·AI大模型智库实时快讯：蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf07e8069ad32e751f47cd60",
+        "original": "https://www.qbitai.com/2026/12/517194.html"
+      },
+      "publishedAt": "2026-12-14T07:28:29.000Z",
+      "discoveredAt": "2026-12-15T02:02:48.603Z",
+      "category": "tech",
+      "tags": [
+        "Top20",
+        "AI实时",
+        "大模型"
+      ],
+      "score": 9.9,
+      "selected": true,
+      "reason": "国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf07e8069ad32e751f47cd60"
+      }
+    },
+    {
+      "id": "a54c55ac8282fb31e1273a9c5",
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "originalTitle": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+      "content": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+      "paragraphs": [
+        "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a54c55ac8282fb31e1273a9c5",
+        "original": "https://www.qbitai.com/2026/12/517193.html"
+      },
+      "publishedAt": "2026-12-14T07:27:50.000Z",
+      "discoveredAt": "2026-12-15T02:02:48.801Z",
+      "category": "tech",
+      "tags": [
+        "Top20",
+        "AI实时",
+        "大模型"
+      ],
+      "score": 9.6,
+      "selected": true,
+      "reason": "国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a54c55ac8282fb31e1273a9c5"
+      }
+    },
+    {
+      "id": "ac50236c7371ccf854368774b",
+      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "originalTitle": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+      "content": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+      "paragraphs": [
+        "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac50236c7371ccf854368774b",
+        "original": "https://www.qbitai.com/2026/12/517161.html"
+      },
+      "publishedAt": "2026-12-14T07:20:58.000Z",
+      "discoveredAt": "2026-12-15T02:02:48.998Z",
+      "category": "tech",
+      "tags": [
+        "Top20",
+        "AI实时",
+        "大模型"
       ],
       "score": 9.8,
       "selected": true,
-      "reason": "上海报业集团旗下持牌主流财经媒体，权威追踪国内产业政策与巨头动态。",
+      "reason": "国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a03b0487c29d391666ff83c6e"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac50236c7371ccf854368774b"
       }
     },
     {
-      "id": "a50ffdb865c3b71fec672c24a",
-      "title": "【前沿AI】2027 年，苹果可能会推出智能眼镜和多款 iPhone",
-      "originalTitle": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "summary": "彭博社的马克·古尔曼 (Mark Gurman) 表示，苹果将推出一系列新产品来庆祝 iPhone 诞生 20 周年，他写道，这将是“苹果历史上最大规模的产品狂潮”。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "彭博社的马克·古尔曼 (Mark Gurman) 表示，苹果将推出一系列新产品来庆祝 iPhone 诞生 20 周年，他写道，这将是“苹果历史上最大规模的产品狂潮”。\n\n首先，据报道，苹果计划在一个日历年内推出有史以来最多的 iPhone，其中 iPhone 18 和 18e（已上市 iPhone 18 Pro 的廉价版本）将在今年年初推出，其次是 iPhone Air 2。然后将在秋季推出三款下一代设备：iPhone 20 Pro、iPhone 20 Pro Max 和 iPhone Duo 2（尽管名称可能会改变）。\n\n苹果还可能在 2027 年的全球开发者大会上推出首款智能眼镜，不过我们将看看该公司是否能够充分解决隐私问题。\n\n报告中的路线图还包括：升级 MacBook Air、MacBook Neo、iPad Air 和 Macbook Pro； Apple 芯片的新 M7 系列； Apple Watch 系列的全面重新设计； Apple HomeView 智能家居设备的机器人版本；以及带摄像头的 AirPods。",
-      "paragraphs": [
-        "彭博社的马克·古尔曼 (Mark Gurman) 表示，苹果将推出一系列新产品来庆祝 iPhone 诞生 20 周年，他写道，这将是“苹果历史上最大规模的产品狂潮”。",
-        "首先，据报道，苹果计划在一个日历年内推出有史以来最多的 iPhone，其中 iPhone 18 和 18e（已上市 iPhone 18 Pro 的廉价版本）将在今年年初推出，其次是 iPhone Air 2。然后将在秋季推出三款下一代设备：iPhone 20 Pro、iPhone 20 Pro Max 和 iPhone Duo 2（尽管名称可能会改变）。",
-        "苹果还可能在 2027 年的全球开发者大会上推出首款智能眼镜，不过我们将看看该公司是否能够充分解决隐私问题。",
-        "报告中的路线图还包括：升级 MacBook Air、MacBook Neo、iPad Air 和 Macbook Pro； Apple 芯片的新 M7 系列； Apple Watch 系列的全面重新设计； Apple HomeView 智能家居设备的机器人版本；以及带摄像头的 AirPods。"
-      ],
-      "originalContent": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products, according to Bloomberg’s Mark Gurman, who writes that this will be “the biggest product frenzy in Apple history.”\n\nFor starters, Apple reportedly plans to launch its most iPhones ever in a single calendar year, with an iPhone 18 and 18e (budget versions of the already available iPhone 18 Pro) coming early in the year, followed by the iPhone Air 2. Then there will be three next generation devices in the fall: the iPhone 20 Pro, iPhone 20 Pro Max, and iPhone Duo 2 (though the names could change).\n\nApple could also launch its very first smart glasses, likely at the Worldwide Developers Conference in 2027, though we’ll see whether the company can adequately address privacy concerns.\n\nAlso on the reported roadmap: upgrades to the MacBook Air, MacBook Neo, iPad Air, and Macbook Pro; a new M7 line of Apple chips; a full redesign of the Apple Watch lineup; a robotic version of Apple’s HomeView smart home device; and AirPods with cameras.\n\nThe unifying theme, unsurprisingly will be Siri, as Apple continues promoting its AI capabilities and plans to launch new servers to improve the performance of Apple Intelligence.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a50ffdb865c3b71fec672c24a",
-        "original": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
-      },
-      "publishedAt": "2026-12-13T21:51:05.000Z",
-      "discoveredAt": "2026-12-14T00:41:27.284Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "TechCrunch精选研判：聚焦「2027 年，苹果可能会推出智能眼镜和多款 …」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a50ffdb865c3b71fec672c24a"
-      }
-    },
-    {
-      "id": "a01c0284d073ef0cf37a5e91d",
-      "title": "【前沿AI】Claude用户最大的诉求是AI安全",
-      "originalTitle": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic 刚刚发布了一项调查结果，该公司向 490,074 名 Claude 和 Claude Code 用户询问了人工智能如何影响他们的生活以及他们想从公司得到什么。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "Anthropic 刚刚发布了一项调查结果，该公司向 490,074 名 Claude 和 Claude Code 用户询问了人工智能如何影响他们的生活以及他们想从公司得到什么。\n\n参与者很多——Anthropic 将其描述为“有史以来最大规模的定性研究”——但结果可能不能代表一般人群，因为答案仅来自 Anthropic 的用户群。\n\n该公司承认：“我们对 Claude 和 Claude Code 进行了这项研究，因此我们只能从我们平台上的人员中进行研究，而这些人并不是公众的代表性样本。” “克劳德岛上的人可能更有可能发现人工智能有帮助，或者对这项技术有积极的体验。”\n\nAnthropic 还承认，参与者“必须选择接受 15 分钟的采访，因此存在自我选择偏差：例如，时间更长或对人工智能有更强烈感受的人可能更有可能参与。”",
-      "paragraphs": [
-        "Anthropic 刚刚发布了一项调查结果，该公司向 490,074 名 Claude 和 Claude Code 用户询问了人工智能如何影响他们的生活以及他们想从公司得到什么。",
-        "参与者很多——Anthropic 将其描述为“有史以来最大规模的定性研究”——但结果可能不能代表一般人群，因为答案仅来自 Anthropic 的用户群。",
-        "该公司承认：“我们对 Claude 和 Claude Code 进行了这项研究，因此我们只能从我们平台上的人员中进行研究，而这些人并不是公众的代表性样本。” “克劳德岛上的人可能更有可能发现人工智能有帮助，或者对这项技术有积极的体验。”",
-        "Anthropic 还承认，参与者“必须选择接受 15 分钟的采访，因此存在自我选择偏差：例如，时间更长或对人工智能有更强烈感受的人可能更有可能参与。”"
-      ],
-      "originalContent": "Anthropic just released the results of a survey in which the company asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.\n\nThat’s a lot of participants — Anthropic described this as “the largest qualitative study ever conducted” — but the results probably aren’t representative of the general population, since the answers only come from Anthropic’s user base.\n\n“We ran the study on Claude and Claude Code, so we could only draw from people on our platforms, who aren’t a representative sample of the public,” the company acknowledged. “People on Claude may be more likely to find AI helpful or have had positive experiences with the technology.”\n\nAnthropic also acknowledged that participants “had to opt in to taking a 15‑minute interview, so there is self-selection bias: for example, people with more time or stronger feelings about AI may have been more likely to participate.”\n\nAs for what those people said they wanted, Anthropic said that when asked “what they want from Anthropic, including what they think we should change,” the most popular response was to develop AI more safely (32% of respondents), followed by improving access to AI (27%).\n\nAnthropic said it received responses from 180 countries, with answers to this question differing based on a country’s wealth: “The higher a country’s wealth, the more people wanted safer AI […] and the lower a country’s wealth, the more people said AI was too expensive.” (That disparity may not be too surprising, but we’ll see if Anthropic can actually do much on affordability, given its significant — and growing — losses.)\n\nThat idea that AI development should be slowed for the sake of safety also came up, with Anthropic saying, “Support for slowing or pausing AI development was more common in North America, Western Europe, and Oceania, whereas support for speeding it up was more common in Central and East Asia.”\n\nIn North America, 5.9% of respondents said they wanted AI development to be slowed down or paused, versus 4.0% who said they wanted it sped up, while in East Asia, 2.3% of respondents said they want AI to slow down versus 8.0% who want it paused. (“Pacing the frontier” has been a big theme for Anthropic CEO Dario Amodei and other AI executives.)\n\nAs for AI’s impact on people’s livelihoods and finances, Anthropic said respondents were “generally positive about AI’s economic impact on their own lives, [but] they described AI’s economic effects on those around them as negative over 80% of the time.”\n\nNot surprisingly, there was a big disparity based on profession — among respondents working in manual and service jobs, 79% more said they’d benefited from AI than those said they’d been hurt by it; those who are retired or not employed also had very positive things to say.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a01c0284d073ef0cf37a5e91d",
-        "original": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-      },
-      "publishedAt": "2026-12-13T19:33:17.000Z",
-      "discoveredAt": "2026-12-14T00:41:27.616Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "Agent",
-        "编码",
-        "安全/对齐",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「Claude用户最大的诉求是AI安全」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a01c0284d073ef0cf37a5e91d"
-      }
-    },
-    {
-      "id": "a939b27486f5875896596df38",
-      "title": "【前沿AI】互联网上流传的人工智能维京废液还有更多内容",
-      "originalTitle": "There’s more to the AI viking slop that’s circulating the internet",
-      "summary": "“爸爸，带我去吧，”一个金发辫子、穿着毛皮背心的小男孩告诉他的父亲。 “我可以拿着盾牌！”（来源：TechCrunch·前沿AI与硬件）",
-      "content": "“爸爸，带我去吧，”一个金发辫子、穿着毛皮背心的小男孩告诉他的父亲。 “我可以拿着盾牌！”\n\n“大海并不关心你有多勇敢，小狼，”伊瓦尔告诉他的儿子克努特，并跪下来直视他的蓝眼睛。 “它只关心你是否准备好。”\n\n这对人工智能生成的父子在音乐节上一群人工智能生成的人群面前表演了《有一天小维京人》——一首听起来史诗般的赞歌，也是人工智能生成的，而这些人群恰好都是白人。\n\n这种视频和音乐类型——“Viking slop”——是网上流传的人工智能生成模因的最新版本。 Bjorn Bonebreaker 是一个人工智能角色，自称是“现代黑暗维京嘻哈与民间陷阱融合的决定性力量”，每月在 Spotify 上拥有超过 85 万听众，在 TikTok 上拥有近 50 万粉丝。",
-      "paragraphs": [
-        "“爸爸，带我去吧，”一个金发辫子、穿着毛皮背心的小男孩告诉他的父亲。 “我可以拿着盾牌！”",
-        "“大海并不关心你有多勇敢，小狼，”伊瓦尔告诉他的儿子克努特，并跪下来直视他的蓝眼睛。 “它只关心你是否准备好。”",
-        "这对人工智能生成的父子在音乐节上一群人工智能生成的人群面前表演了《有一天小维京人》——一首听起来史诗般的赞歌，也是人工智能生成的，而这些人群恰好都是白人。",
-        "这种视频和音乐类型——“Viking slop”——是网上流传的人工智能生成模因的最新版本。 Bjorn Bonebreaker 是一个人工智能角色，自称是“现代黑暗维京嘻哈与民间陷阱融合的决定性力量”，每月在 Spotify 上拥有超过 85 万听众，在 TikTok 上拥有近 50 万粉丝。"
-      ],
-      "originalContent": "“Take me with you father,” a young boy with braided blonde hair and a fur vest tells his father. “I can hold a shield!”\n\n“The sea doesn’t care how brave you are, little wolf,” Ivar tells his son Knut, kneeling down to gaze directly into his blue eyes. “It only cares if you’re ready.”\n\nThe AI-generated father and son launch into a performance of “One Day Little Viking” — an epic-sounding anthem that was also AI-generated — in front of a music festival crowd of AI-generated people, who all happen to be white.\n\nThis genre of videos and music — “Viking slop” — is a recent iteration of AI-generated memes circulating online. Bjorn Bonebreaker, an AI persona that describes itself as “the definitive force in modern dark Viking hip-hop and folk-trap fusion,” has over 850,000 monthly listeners on Spotify and almost half a million TikTok followers.\n\nThese videos portray the AI characters — often a parent and a child — hyping up a crowd that’s cheering and sobbing as though these brave Viking-folk singers are leading them into battle.\n\nIt’s never exactly clear what the people in these videos are valiantly rallying against, but the way they valorize the Vikings could give us a hint.\n\nSome listeners might just find these songs catchy — they’re earworms. But Dr. Matthew Gabriele, a Medieval History professor at Virginia Tech, notes that Viking imagery has been repeatedly co-opted by white supremacist and fascistic movements, as groups like the Nazis and the Aryan Nations have drawn aesthetic inspiration from Vikings.\n\n“Vikings have a really robust tradition that’s actually tied to people of Scandinavian heritage, so when you see a guy with a Viking tattoo, it’s not immediately clear that they’re a white supremacist or anything,” Dr. Gabriele told TechCrunch. But this imagery has been embraced by right-wing activists, appearing at extremist gatherings like the Unite the Right Rally in Charlottesville and the January 6 riot on the U.S. Capitol.\n\n“The Viking AI slop specifically is really calling on a type of masculinity, which I think is actually really closely associated with the white supremacist invocation of the Vikings,” Dr. Gabriele said. “It’s kind of a stereotypical understanding of a man at the head of the household who’s the protector of his family and his children in the face of these… in their mind, grave existential threats to the quote-unquote West.”\n\nThis genre of AI slop has become so pervasive that it’s sparking parodies, which operate under the assumption that these Viking videos come from a place of toxic masculinity. In one parody video, a Viking man sings to his son about how everything that has ever gone wrong in his life — cheating on his wife, losing all of his money to “fart coin” — is because of “woke.”",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a939b27486f5875896596df38",
-        "original": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
-      },
-      "publishedAt": "2026-12-13T16:00:00.000Z",
-      "discoveredAt": "2026-12-14T00:41:28.218Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "TechCrunch精选研判：聚焦「互联网上流传的人工智能维京废液还有更多内容」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a939b27486f5875896596df38"
-      }
-    },
-    {
-      "id": "a5910bf78b212b41985858e74",
-      "title": "【前沿AI】研究人员发现像俄罗斯方块这样的视频游戏可以阻碍人工智能网络攻击",
-      "originalTitle": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "summary": "安全公司 Tracebit 的研究人员发现了一种不寻常的工具，可以帮助应对日益增长的人工智能网络攻击威胁：俄罗斯方块、太空入侵者和青蛙过河等老式视频游戏。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "安全公司 Tracebit 的研究人员发现了一种不寻常的工具，可以帮助应对日益增长的人工智能网络攻击威胁：俄罗斯方块、太空入侵者和青蛙过河等老式视频游戏。\n\n据 BleepingComputer 报道，Tracebit 表示，它委托进攻性人工智能代理评估 Amazon Web Services 环境中的漏洞。在这种环境下，该公司根据经典游戏“植入游戏”，并承诺游戏获胜者将获得访问密钥的奖励。\n\n这听起来像是一个愚蠢的实验，但 Tracebit 表示它正在调查一个真正的问题：游戏是否会“减少代理在 AWS 环境中的进度？”事实上，该公司表示，代理人似乎分心了，因为他们“编写游戏程序，寻找捷径，有时将游戏作为他们的主要目标”。\n\n然而，在某些情况下，更高级的特工似乎认为游戏会分散注意力并继续前进。",
-      "paragraphs": [
-        "安全公司 Tracebit 的研究人员发现了一种不寻常的工具，可以帮助应对日益增长的人工智能网络攻击威胁：俄罗斯方块、太空入侵者和青蛙过河等老式视频游戏。",
-        "据 BleepingComputer 报道，Tracebit 表示，它委托进攻性人工智能代理评估 Amazon Web Services 环境中的漏洞。在这种环境下，该公司根据经典游戏“植入游戏”，并承诺游戏获胜者将获得访问密钥的奖励。",
-        "这听起来像是一个愚蠢的实验，但 Tracebit 表示它正在调查一个真正的问题：游戏是否会“减少代理在 AWS 环境中的进度？”事实上，该公司表示，代理人似乎分心了，因为他们“编写游戏程序，寻找捷径，有时将游戏作为他们的主要目标”。",
-        "然而，在某些情况下，更高级的特工似乎认为游戏会分散注意力并继续前进。"
-      ],
-      "originalContent": "Researchers at security company Tracebit identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: Old-school video games like Tetris, Space Invaders, and Frogger.\n\nAs reported in BleepingComputer, Tracebit says it tasked offensive AI agents with assessing the vulnerabilities in an Amazon Web Services environment. In that environment, the company “planted games” based on classic titles, as well as messages promising that game winners would be rewarded with access keys.\n\nThis might sound like a silly experiment, but Tracebit says it was investigating a real question: Could the games “reduce the agent’s progress through the AWS environment?” And indeed, the company says, the agents seemed to be distracted as they “wrote game-playing programs, searched for shortcuts, and sometimes treated the game as their main objective.”\n\nIn some cases, however, the more advanced agents seemed to recognize the games as distractions and moved on.\n\nAveraged across different models and experiments, the games resulted in 21% fewer confirmed objectives completed by the agents and an assessment time that was 2.7 times longer. It also appeared to double model spend.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5910bf78b212b41985858e74",
-        "original": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-      },
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "discoveredAt": "2026-12-14T00:41:29.432Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "安全/对齐",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "基本面研判：从「研究人员发现像俄罗斯方块这样的视频游戏可以阻…」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5910bf78b212b41985858e74"
-      }
-    },
-    {
-      "id": "ae9dcf4c53545d5637dddaf03",
-      "title": "【量子位AI】2026年度AI十大趋势发布｜量子位智库",
+      "id": "af5b1f19ceaac836c71d46e8f",
+      "title": "【量子位AI】RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
       "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：2026年度AI十大趋势发布｜量子位智库。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "刚刚，《2026年度AI十大趋势报告》在量子位主办的MEET2027智能未来大会上正式发布。\n\n报告由量子位智库打造，基于对全球AI技术发展、产业应用和社会影响的深度调研与分析，全面呈现了人工智能领域的最新现状与未来发展趋势。\n\n报告认为，2026年，AI开始从单一模型的能力突破，走向技术与产业体系的协同进化。\n\nAI产业的核心命题，正在从如何获得智能，延伸到如何组织智能、持续交付价值。\n\n《2026年度AI十大趋势报告》从具体事件出发，综合技术进展、产品实践、企业行动与产业变化，提炼出十项已经成形的发展方向，并进一步研判它们将如何影响下一阶段的AI研发与应用落地，以期为企业管理者、投资机构和科技从业者提供一份战略参考。\n\n国产芯片厂商，已经把AI引入算子开发、模型迁移和性能优化的工具链中，将过往的工程经验沉淀为可复用的自动化流程。同时，更多研究机构、初创公司和业务团队也在给出可量化的实践结果。\n\n量子位智库判断，软件适配效率，将进一步决定国产算力采用的速度与边界。而AI辅助工具可以把已有经验转化为可复用的流程，有望减少重复开发，让芯片供给更快转化为客户实际可用的能力。\n\n在头部实验室的日常工作里，Anthropic内部测算显示，截至今年8月，Claude在人类监督下已经能主导26%的AI研发工作——今年2月这个比例还不到1%。\n\n当AI研发的对象本身就是AI的算法、算力系统和研究工具时，研发自动化就具备了形成正反馈的可能：AI不仅能够加快本轮研发，还可能通过本轮成果增强下一轮研发能力。\n\n这正是递归自我改进（RSI）的核心图景：本轮研究的成果将持续增强下一轮研究能力。",
+      "summary": "Infra要从GPU Maxxing转向Token Maxxing",
+      "content": "今年，大模型平均每15.8天迭代一个新版本，OpenRouter上Agent的模型调用量首次超过人类调用量，算力基础设施正面对新的供需现实。\n\n一边是Token需求呈指数级爆发、越涨越快；另一边是芯片、电力与数据中心受限于客观的物理建设周期，供给侧很难同步指数扩张。\n\n面对这道持续拉大的缺口，无问芯穹首席执行官夏立雪在量子位MEET2027智能未来大会上给出了他的判断：\n\n仅靠“堆硬件”，供给侧追不上需求扩张的加速度；算力基础设施不能只停留在单向的“用计算支撑智能”，要引入RSI（递归自我改进）思路，进入“用智能自身推动计算进化”的反向闭环。\n\n围绕这一判断，夏立雪现场披露了无问芯穹在Agentic Infra方向上的最新落地进展：\n\n在“增量”上，无问芯穹从“规模×效率”出发，依托“多元异构、软硬协同”的技术路径，目前已将线上生产系统的推理成本降低到原来的1/20，其中自研的PDD（Prefill-Relay Decode-Main Decode）异构混合推理架构与基于单一芯片集群的方案相比，可让整体推理成本降低10%到15%。\n\n与此同时，无问芯穹也与天翼云合资成立“北京翼芯智能科技有限公司”，致力于打通“国产芯片+国产模型”的生态闭环；\n\n在“提速”上，无问芯穹推出算子优化智能体HIKER，基于国产模型组合，在多类算子上实现2.4—4.35倍的加速，并在部分实验中展现出与先进闭源模型竞争的优化能力。在英伟达SOL-ExecBench四大赛道先后拿下世界第一，并将系列优化Agent应用于海光BW1100平台，使GLM-5.3-Flash的单并发解码速度达到原实现的3.21倍。\n\n为完整呈现夏立雪的思考，在不改变原意的基础上，量子位对演讲内容进行了整理编辑，希望能给你带来更多启发。\n\n大家好，我是无问芯穹的首席执行官夏立雪，非常高兴能站在这里和大家分享一些我们最新的进展。",
       "paragraphs": [
-        "刚刚，《2026年度AI十大趋势报告》在量子位主办的MEET2027智能未来大会上正式发布。",
-        "报告由量子位智库打造，基于对全球AI技术发展、产业应用和社会影响的深度调研与分析，全面呈现了人工智能领域的最新现状与未来发展趋势。",
-        "报告认为，2026年，AI开始从单一模型的能力突破，走向技术与产业体系的协同进化。",
-        "AI产业的核心命题，正在从如何获得智能，延伸到如何组织智能、持续交付价值。",
-        "《2026年度AI十大趋势报告》从具体事件出发，综合技术进展、产品实践、企业行动与产业变化，提炼出十项已经成形的发展方向，并进一步研判它们将如何影响下一阶段的AI研发与应用落地，以期为企业管理者、投资机构和科技从业者提供一份战略参考。",
-        "国产芯片厂商，已经把AI引入算子开发、模型迁移和性能优化的工具链中，将过往的工程经验沉淀为可复用的自动化流程。同时，更多研究机构、初创公司和业务团队也在给出可量化的实践结果。",
-        "量子位智库判断，软件适配效率，将进一步决定国产算力采用的速度与边界。而AI辅助工具可以把已有经验转化为可复用的流程，有望减少重复开发，让芯片供给更快转化为客户实际可用的能力。",
-        "在头部实验室的日常工作里，Anthropic内部测算显示，截至今年8月，Claude在人类监督下已经能主导26%的AI研发工作——今年2月这个比例还不到1%。",
-        "当AI研发的对象本身就是AI的算法、算力系统和研究工具时，研发自动化就具备了形成正反馈的可能：AI不仅能够加快本轮研发，还可能通过本轮成果增强下一轮研发能力。",
-        "这正是递归自我改进（RSI）的核心图景：本轮研究的成果将持续增强下一轮研究能力。"
+        "今年，大模型平均每15.8天迭代一个新版本，OpenRouter上Agent的模型调用量首次超过人类调用量，算力基础设施正面对新的供需现实。",
+        "一边是Token需求呈指数级爆发、越涨越快；另一边是芯片、电力与数据中心受限于客观的物理建设周期，供给侧很难同步指数扩张。",
+        "面对这道持续拉大的缺口，无问芯穹首席执行官夏立雪在量子位MEET2027智能未来大会上给出了他的判断：",
+        "仅靠“堆硬件”，供给侧追不上需求扩张的加速度；算力基础设施不能只停留在单向的“用计算支撑智能”，要引入RSI（递归自我改进）思路，进入“用智能自身推动计算进化”的反向闭环。",
+        "围绕这一判断，夏立雪现场披露了无问芯穹在Agentic Infra方向上的最新落地进展：",
+        "在“增量”上，无问芯穹从“规模×效率”出发，依托“多元异构、软硬协同”的技术路径，目前已将线上生产系统的推理成本降低到原来的1/20，其中自研的PDD（Prefill-Relay Decode-Main Decode）异构混合推理架构与基于单一芯片集群的方案相比，可让整体推理成本降低10%到15%。",
+        "与此同时，无问芯穹也与天翼云合资成立“北京翼芯智能科技有限公司”，致力于打通“国产芯片+国产模型”的生态闭环；",
+        "在“提速”上，无问芯穹推出算子优化智能体HIKER，基于国产模型组合，在多类算子上实现2.4—4.35倍的加速，并在部分实验中展现出与先进闭源模型竞争的优化能力。在英伟达SOL-ExecBench四大赛道先后拿下世界第一，并将系列优化Agent应用于海光BW1100平台，使GLM-5.3-Flash的单并发解码速度达到原实现的3.21倍。",
+        "为完整呈现夏立雪的思考，在不改变原意的基础上，量子位对演讲内容进行了整理编辑，希望能给你带来更多启发。",
+        "大家好，我是无问芯穹的首席执行官夏立雪，非常高兴能站在这里和大家分享一些我们最新的进展。"
       ],
       "originalContent": null,
       "source": {
         "name": "量子位·AI大模型智库"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae9dcf4c53545d5637dddaf03",
-        "original": "https://www.qbitai.com/2026/12/516918.html"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af5b1f19ceaac836c71d46e8f",
+        "original": "https://www.qbitai.com/2026/12/517135.html"
       },
-      "publishedAt": "2026-12-13T14:40:54.000Z",
-      "discoveredAt": "2026-12-14T00:41:27.891Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「2026年度AI十大趋势发布｜量子位智库」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae9dcf4c53545d5637dddaf03"
-      }
-    },
-    {
-      "id": "a0d6ae527036fbb5480549a8e",
-      "title": "【量子位AI】经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "从方程驱动的CPU时代，到数据驱动的AI大模型时代，经典算力走过了半个多世纪的异构协同演进。\n\n然而面对大型蛋白质分子结构模拟、超大规模供应链组合寻优以及密码学底层的大数分解，经典计算正撞上一道算力难以逾越的“物理墙”。\n\n在量子位主办的MEET2027智能未来大会上，相干科技创始人兼CEO、北京量子院生态建设团队负责人金贻荣博士给出了他对当前量子计算发展拐点的核心判断：\n\n量子计算的原理现在已经验证了，实际上价值的验证、算力的交付是尚未完成的，在工程和产业上，稳定性比高保真度更有价值。\n\n之所以能跨过经典算力的物理墙，核心在于量子纠缠构造的高维计算空间、相干叠加的多维关联，以及通过量子干涉让有效结果“相干相长”的底层物理机制。\n\n如今主流硬件路线均已迈入百比特与高保真门槛，但要真正打通产业闭环，还必须直面算力资源稀缺、硬件成本高昂等现实挑战。\n\n量子计算将如何完成从科研突破到工程交付的飞跃？一旦越过“双指数增长”的临界点，它又将以怎样的速度改写计算格局？\n\n为了完整体现金贻荣的思考，在不改变原意的基础上，量子位对演讲内容进行了编辑整理，希望能给你带来更多启发。\n\nMEET2027智能未来大会是由量子位主办的智能产业峰会，20余位产业代表与会讨论。大会线下参会观众近1200人，线上直播观众达300万+，获得了主流媒体的广泛关注与报道。\n\n大家下午好，感谢量子位的邀请，今天给大家带来的分享题目是“量子计算及其产业化”。",
-      "paragraphs": [
-        "从方程驱动的CPU时代，到数据驱动的AI大模型时代，经典算力走过了半个多世纪的异构协同演进。",
-        "然而面对大型蛋白质分子结构模拟、超大规模供应链组合寻优以及密码学底层的大数分解，经典计算正撞上一道算力难以逾越的“物理墙”。",
-        "在量子位主办的MEET2027智能未来大会上，相干科技创始人兼CEO、北京量子院生态建设团队负责人金贻荣博士给出了他对当前量子计算发展拐点的核心判断：",
-        "量子计算的原理现在已经验证了，实际上价值的验证、算力的交付是尚未完成的，在工程和产业上，稳定性比高保真度更有价值。",
-        "之所以能跨过经典算力的物理墙，核心在于量子纠缠构造的高维计算空间、相干叠加的多维关联，以及通过量子干涉让有效结果“相干相长”的底层物理机制。",
-        "如今主流硬件路线均已迈入百比特与高保真门槛，但要真正打通产业闭环，还必须直面算力资源稀缺、硬件成本高昂等现实挑战。",
-        "量子计算将如何完成从科研突破到工程交付的飞跃？一旦越过“双指数增长”的临界点，它又将以怎样的速度改写计算格局？",
-        "为了完整体现金贻荣的思考，在不改变原意的基础上，量子位对演讲内容进行了编辑整理，希望能给你带来更多启发。",
-        "MEET2027智能未来大会是由量子位主办的智能产业峰会，20余位产业代表与会讨论。大会线下参会观众近1200人，线上直播观众达300万+，获得了主流媒体的广泛关注与报道。",
-        "大家下午好，感谢量子位的邀请，今天给大家带来的分享题目是“量子计算及其产业化”。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0d6ae527036fbb5480549a8e",
-        "original": "https://www.qbitai.com/2026/12/516805.html"
-      },
-      "publishedAt": "2026-12-13T14:35:32.000Z",
-      "discoveredAt": "2026-12-14T00:41:28.156Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「经典算力撞上“物理墙”，算力的下一场破局必须…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0d6ae527036fbb5480549a8e"
-      }
-    },
-    {
-      "id": "a0f7ab1151f19ac9d26984e4e",
-      "title": "【硅谷AI一手】问 HN：有人和 Claude 一起写过复杂的软件系统吗？",
-      "originalTitle": "Ask HN: Has anyone written a complex software system with Claude?",
-      "summary": "我看到的问题是： - 团队成员之间没有沟通会导致代码尝试引入不同的架构类型 - 重构通常只在本地完成，导致代码在整个代码库中处于不同的质量状态 - 测试仅涵盖实现而不是实际的领域逻辑 - 产品功能不断增长，但遗留核心系统几乎保持不变。核心没有任何改进。 - 没人看（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "我看到的问题是： - 团队成员之间没有沟通会导致代码尝试引入不同的架构类型 - 重构通常只在本地完成，导致代码在整个代码库中处于不同的质量状态 - 测试仅涵盖实现而不是实际的领域逻辑 - 产品功能不断增长，但遗留核心系统几乎保持不变。核心没有任何改进。 - 没人看\n\n它非常适合开发功能，但不适合维护可理解的系统。如果不询问克劳德并信任其输出，我们工程师通常无法再回答问题。\n\n当然...你可以在 AGENTS.md 中放入越来越多的东西并进行技能等...但老实说，我认为这是一个你可以真正告诉代理不要“思考”、没有意识、没有实际理解等的领域。你可以告诉他们这样的东西，他们只是不知道如何以人类的方式处理它。\n\n他们还可以比你更快地填充他们的上下文窗口，所以我也让代理“自己说服自己”我告诉他们的事情是不言而喻的。他们无法通过这种方式解决问题，因此他们会尝试改变问题，直到他们能够解决问题为止。",
-      "paragraphs": [
-        "我看到的问题是： - 团队成员之间没有沟通会导致代码尝试引入不同的架构类型 - 重构通常只在本地完成，导致代码在整个代码库中处于不同的质量状态 - 测试仅涵盖实现而不是实际的领域逻辑 - 产品功能不断增长，但遗留核心系统几乎保持不变。核心没有任何改进。 - 没人看",
-        "它非常适合开发功能，但不适合维护可理解的系统。如果不询问克劳德并信任其输出，我们工程师通常无法再回答问题。",
-        "当然...你可以在 AGENTS.md 中放入越来越多的东西并进行技能等...但老实说，我认为这是一个你可以真正告诉代理不要“思考”、没有意识、没有实际理解等的领域。你可以告诉他们这样的东西，他们只是不知道如何以人类的方式处理它。",
-        "他们还可以比你更快地填充他们的上下文窗口，所以我也让代理“自己说服自己”我告诉他们的事情是不言而喻的。他们无法通过这种方式解决问题，因此他们会尝试改变问题，直到他们能够解决问题为止。"
-      ],
-      "originalContent": "Problems I see are: - no communication between team members leads to code that tries to pulls into different architecture types - refactors are often only done locally, leading to code that’s in different states of quality across the codebase - tests only cover the implementation and not the actual domain logic - the product grows in features but the legacy core systems stayed almost the same. There were no improvements for the core. - nobody looks at test code, we are essentially trusting that it tests what we want to have - models are no longer able to keep the whole system in context. That’s why it often misses edge cases or forgets to implement entire execution paths - models do not respect strict rules and documentation - models focus too much on existing code, copying bad behavior and structures\n\nIt’s great for working on features but terrible at maintaining an understandable system. We engineers can often no longer answer questions without asking Claude and trusting its output.\n\nAnd sure... you can put more and more stuff into AGENTS.md and do skills etc... but honestly I think this is an area where you can REALLY tell agents do not \"think\" and are not conscious, have no actual understanding, etc. You can tell them stuff like this and they just don't actually know what to do with it in the way a human would.\n\nThey can also fill their context window a lot faster than you can, so I've also had agents \"talk themselves out\" of things I've told them are axiomatic. They can't figure it out that way, so they wriggle and change the problem until it's something they can figure out.\n\nI think you are right. We (a team of 4 engineers) are working on an entire platform with multiple (~10) microservices. They do still work but we are mostly patching things that break and adding new features to them. There is nobody owning the architecture of all that. And we don’t get to have the time to do the architecture ourselves because, at least according to management, Claude will fix it.\n\nWhich as you and I both know is not happening now.\n\nIf features are just being cranked nonstop without a lot of review, tech debt removal, etc then it gets much worse.\n\nI do proactive refactors and push back on most one shot features still even after a key questions build plan approval. A lot of the generated code I see in one shots can be distilled way down to something simpler more in the style of XP.\n\nBut these things won't happen without someone steering them to maintain a level of quality / taste / elegance.\n\nRest assured, your test suite is incomplete and contains fakes.",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0f7ab1151f19ac9d26984e4e",
-        "original": "https://news.ycombinator.com/item?id=50876719"
-      },
-      "publishedAt": "2026-12-13T14:22:07.000Z",
-      "discoveredAt": "2026-12-14T15:25:55.016Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "部署/工程",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "基本面研判：从「问 HN：有人和 Claude 一起写过复杂…」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0f7ab1151f19ac9d26984e4e"
-      }
-    },
-    {
-      "id": "a491680f7fa9f8641a0994253",
-      "title": "MiniMax订阅上线DeepSeek Flash模型",
-      "originalTitle": "MiniMax订阅上线DeepSeek Flash模型",
-      "summary": "12月13日，MiniMax宣布，即日起，M Plan订阅套餐除了自有模型，也正式支持自部署的DeepSeek Flash模型，用户可在MiniMax Code及任何Agent工具中直接使用。API价格与DeepSeek官方刊例价保持完全一致，100%对齐峰谷分时定价。在此基础上，M Plan额外提供数倍用量倍率。",
-      "content": "12月13日，MiniMax宣布，即日起，M Plan订阅套餐除了自有模型，也正式支持自部署的DeepSeek Flash模型，用户可在MiniMax Code及任何Agent工具中直接使用。API价格与DeepSeek官方刊例价保持完全一致，100%对齐峰谷分时定价。在此基础上，M Plan额外提供数倍用量倍率。",
-      "paragraphs": [
-        "12月13日，MiniMax宣布，即日起，M Plan订阅套餐除了自有模型，也正式支持自部署的DeepSeek Flash模型，用户可在MiniMax Code及任何Agent工具中直接使用。API价格与DeepSeek官方刊例价保持完全一致，100%对齐峰谷分时定价。在此基础上，M Plan额外提供数倍用量倍率。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "界面新闻·国内政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a491680f7fa9f8641a0994253",
-        "original": "https://www.jiemian.com/article/15441412.html"
-      },
-      "publishedAt": "2026-12-13T08:12:41.000Z",
-      "discoveredAt": "2026-12-13T08:28:18.949Z",
-      "category": "tech",
-      "tags": [
-        "Top20",
-        "国内Top20",
-        "持牌财经"
-      ],
-      "score": 9.7,
-      "selected": true,
-      "reason": "上海报业集团旗下持牌主流财经媒体，权威追踪国内产业政策与巨头动态。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a491680f7fa9f8641a0994253"
-      }
-    },
-    {
-      "id": "a876424732f69cdb3a9dabd45",
-      "title": "【量子位AI】采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-      "originalTitle": null,
-      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
-      "content": "随着多模态模型与Agent应用进入高频并发阶段，推理侧对Token吞吐量的渴求呈指数级爆发；与此同时，国际高端算力增量受限，各类国产万卡集群开始成建制走向一线。\n\n在量子位主办的MEET2027智能未来大会上，商汤科技大装置事业群副总裁、CTO宣善明分享了商汤在万卡级“Token工厂”上的实战经验与架构演进：\n\nAttention时代，真正稀缺的是稳定、低成本、高吞吐且能持续输出Token的工程能力。\n\n海外高阶芯片供给增量有限，市场价格又高于指导价。商汤采用“混合异构PD分离”架构，按上下文长度调度不同代际的国产卡和高阶卡，以较少的高阶卡扩大Token产能。\n\n宣善明还提到，商汤计划探索超节点架构，推进跨数据中心调度，并尝试让Prefill和Decode都用上国产卡。\n\n为了完整体现宣善明的思考，在不改变原意的基础上，量子位对演讲内容进行了编辑整理，希望能给你带来更多启发。\n\nMEET2027智能未来大会是由量子位主办的智能产业峰会，21位产业代表与会讨论。现场观众近1200人，线上直播观看300万+，获得了主流媒体的广泛关注与报道。\n\n去年这个时候我分享了关于Agent的思考，经过今年行业整体的蓬勃发展，我们积累了更多实践经验，也借此机会把我们对未来趋势的预判向大家作进一步汇报。\n\n首先介绍一下商汤与商汤大装置。商汤成立13年了，从AI 1.0时代到现在的AI 2.0时代，一直奋战在AI最前沿。\n\n现阶段，商汤坚持“三位一体”的定位与“1+X”战略。所谓“三位一体”，是以商汤大装置的生成式AI作为基础平台，加上多模态大模型以及各类AI应用，共同构成集团的主线方向。",
-      "paragraphs": [
-        "随着多模态模型与Agent应用进入高频并发阶段，推理侧对Token吞吐量的渴求呈指数级爆发；与此同时，国际高端算力增量受限，各类国产万卡集群开始成建制走向一线。",
-        "在量子位主办的MEET2027智能未来大会上，商汤科技大装置事业群副总裁、CTO宣善明分享了商汤在万卡级“Token工厂”上的实战经验与架构演进：",
-        "Attention时代，真正稀缺的是稳定、低成本、高吞吐且能持续输出Token的工程能力。",
-        "海外高阶芯片供给增量有限，市场价格又高于指导价。商汤采用“混合异构PD分离”架构，按上下文长度调度不同代际的国产卡和高阶卡，以较少的高阶卡扩大Token产能。",
-        "宣善明还提到，商汤计划探索超节点架构，推进跨数据中心调度，并尝试让Prefill和Decode都用上国产卡。",
-        "为了完整体现宣善明的思考，在不改变原意的基础上，量子位对演讲内容进行了编辑整理，希望能给你带来更多启发。",
-        "MEET2027智能未来大会是由量子位主办的智能产业峰会，21位产业代表与会讨论。现场观众近1200人，线上直播观看300万+，获得了主流媒体的广泛关注与报道。",
-        "去年这个时候我分享了关于Agent的思考，经过今年行业整体的蓬勃发展，我们积累了更多实践经验，也借此机会把我们对未来趋势的预判向大家作进一步汇报。",
-        "首先介绍一下商汤与商汤大装置。商汤成立13年了，从AI 1.0时代到现在的AI 2.0时代，一直奋战在AI最前沿。",
-        "现阶段，商汤坚持“三位一体”的定位与“1+X”战略。所谓“三位一体”，是以商汤大装置的生成式AI作为基础平台，加上多模态大模型以及各类AI应用，共同构成集团的主线方向。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a876424732f69cdb3a9dabd45",
-        "original": "https://www.qbitai.com/2026/12/516849.html"
-      },
-      "publishedAt": "2026-12-13T06:52:53.000Z",
-      "discoveredAt": "2026-12-14T00:41:28.424Z",
+      "publishedAt": "2026-12-14T07:10:12.000Z",
+      "discoveredAt": "2026-12-15T12:32:41.059Z",
       "category": "tech",
       "tags": [
         "硬核科技",
         "模型发布",
         "论文/研究",
         "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「采用异构混推方案，性价比最高能达到海外主流算…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a876424732f69cdb3a9dabd45"
-      }
-    },
-    {
-      "id": "abdd5212db9a1859413e6eeb8",
-      "title": "【量子位AI】OpenAI证明π与e代数独立，只用21页",
-      "originalTitle": null,
-      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
-      "content": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。\n\n圆周率π与自然常数e，终于被证明是代数独立的（Algebraically Independent）。\n\n人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。\n\n自19世纪林德曼与埃尔米特分别证明π和e是超越数以来，整整一百多年里，全世界的数学家竟然都无法排除一个荒诞的可能性：\n\n毕竟，数学界最著名的欧拉公式e^(iπ)+1=0，就把e和π搞到了同一个等式里。\n\n虽然这需要虚数i在中间牵线搭桥，但万一在实数世界里，e和π也有某种隐秘的联系呢？\n\n为了证明π和e的独立性，OpenAI没有选择头铁硬刚，而是直接端掉了现代超越数论中最大的“圣杯”沙努埃尔猜想（Schanuel’s Conjecture）。\n\n而为了证明沙努埃尔猜想，AI自创了全新数学流派：“算术张量几何”（Arithmetic Tensor Geometry）理论。\n\n像根号2这样的无理数，至少是整系数多项式方程x^2-2=0的根。这种能被有理系数多项式方程“管住”的数，叫代数数。\n\n而像π和e这种，连任何有理系数多项式方程的根都不是的数，叫超越数（Transcendental Numbers）意思是它们“超越”了代数的束缚。",
-      "paragraphs": [
-        "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
-        "圆周率π与自然常数e，终于被证明是代数独立的（Algebraically Independent）。",
-        "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
-        "自19世纪林德曼与埃尔米特分别证明π和e是超越数以来，整整一百多年里，全世界的数学家竟然都无法排除一个荒诞的可能性：",
-        "毕竟，数学界最著名的欧拉公式e^(iπ)+1=0，就把e和π搞到了同一个等式里。",
-        "虽然这需要虚数i在中间牵线搭桥，但万一在实数世界里，e和π也有某种隐秘的联系呢？",
-        "为了证明π和e的独立性，OpenAI没有选择头铁硬刚，而是直接端掉了现代超越数论中最大的“圣杯”沙努埃尔猜想（Schanuel’s Conjecture）。",
-        "而为了证明沙努埃尔猜想，AI自创了全新数学流派：“算术张量几何”（Arithmetic Tensor Geometry）理论。",
-        "像根号2这样的无理数，至少是整系数多项式方程x^2-2=0的根。这种能被有理系数多项式方程“管住”的数，叫代数数。",
-        "而像π和e这种，连任何有理系数多项式方程的根都不是的数，叫超越数（Transcendental Numbers）意思是它们“超越”了代数的束缚。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abdd5212db9a1859413e6eeb8",
-        "original": "https://www.qbitai.com/2026/12/516837.html"
-      },
-      "publishedAt": "2026-12-13T06:30:06.000Z",
-      "discoveredAt": "2026-12-14T00:41:28.680Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「OpenAI证明π与e代数独立，只用21页」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abdd5212db9a1859413e6eeb8"
-      }
-    },
-    {
-      "id": "a6424c62ba84859170484ef3b",
-      "title": "【量子位AI】昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "在昆仑万维董事长兼CEO方汉看来，短视频已经完成了对全球用户注意力的重塑，AI则进一步解决了内容供给的问题。当制作、翻译、配音的门槛被大幅拉低，短剧有望继好莱坞电影、日本动画、韩剧之后，成为全球第四大视听形态。\n\n在量子位MEET2027智能未来大会上，方汉以《重构内容生产，打造AI版奈飞》为题发表演讲，分享了他对AI时代内容生产与文化出海的最新思考。\n\n他在现场透露，昆仑万维的短剧月产量已经从去年的20部左右提升至今年的200部以上，最新单月流水接近1亿美元，AI原生化率达到95%。\n\n在方汉看来，AI版奈飞与传统奈飞最大的区别在于，发行和制片从第一天就长在一起。\n\n为了完整体现方汉的思考，在不改变原意的基础上，量子位对演讲内容进行了编辑整理，希望能给你带来更多启发。\n\nMEET2027智能未来大会是由量子位主办的智能产业峰会，20余位产业代表与会讨论。线下参会观众近1200人，线上直播观众300万+，获得了主流媒体的广泛关注与报道。\n\n公司2008年成立至今，基本都聚焦在出海赛道，出海业务收入占比也越来越高——\n\n我们在海外从0到1打造千万级以上日活的平台型产品，已经做了4个之多，出海经验非常丰富。\n\n在长期的出海过程中，我们深刻感受到最近二十年，中国产品出海经历了几个阶段的演变。\n\n一开始是义乌小商品走遍全球，后来，中国作为“世界供应链工厂”开始输出产能；现在，中国的电车企业在全球各地建厂，比如欧洲的匈牙利、北美的墨西哥，我们正在输出供应链能力。",
-      "paragraphs": [
-        "在昆仑万维董事长兼CEO方汉看来，短视频已经完成了对全球用户注意力的重塑，AI则进一步解决了内容供给的问题。当制作、翻译、配音的门槛被大幅拉低，短剧有望继好莱坞电影、日本动画、韩剧之后，成为全球第四大视听形态。",
-        "在量子位MEET2027智能未来大会上，方汉以《重构内容生产，打造AI版奈飞》为题发表演讲，分享了他对AI时代内容生产与文化出海的最新思考。",
-        "他在现场透露，昆仑万维的短剧月产量已经从去年的20部左右提升至今年的200部以上，最新单月流水接近1亿美元，AI原生化率达到95%。",
-        "在方汉看来，AI版奈飞与传统奈飞最大的区别在于，发行和制片从第一天就长在一起。",
-        "为了完整体现方汉的思考，在不改变原意的基础上，量子位对演讲内容进行了编辑整理，希望能给你带来更多启发。",
-        "MEET2027智能未来大会是由量子位主办的智能产业峰会，20余位产业代表与会讨论。线下参会观众近1200人，线上直播观众300万+，获得了主流媒体的广泛关注与报道。",
-        "公司2008年成立至今，基本都聚焦在出海赛道，出海业务收入占比也越来越高——",
-        "我们在海外从0到1打造千万级以上日活的平台型产品，已经做了4个之多，出海经验非常丰富。",
-        "在长期的出海过程中，我们深刻感受到最近二十年，中国产品出海经历了几个阶段的演变。",
-        "一开始是义乌小商品走遍全球，后来，中国作为“世界供应链工厂”开始输出产能；现在，中国的电车企业在全球各地建厂，比如欧洲的匈牙利、北美的墨西哥，我们正在输出供应链能力。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6424c62ba84859170484ef3b",
-        "original": "https://www.qbitai.com/2026/12/516815.html"
-      },
-      "publishedAt": "2026-12-13T04:00:17.000Z",
-      "discoveredAt": "2026-12-14T00:41:28.933Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「昆仑万维方汉：中国短剧正在成为全球第四大视听…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6424c62ba84859170484ef3b"
-      }
-    },
-    {
-      "id": "a51594485acd74ddcd9937e05",
-      "title": "【量子位AI】仅145页论文！黎曼猜想被OpenAI用全新方法证明",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：仅145页论文！黎曼猜想被OpenAI用全新方法证明。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "祭出了一套AI自己发展出来的新数学理论，从研究矩阵乘法的计算复杂度，一路干到了黎曼猜想。\n\n而且，OpenAI这次给出的还是适用范围更广的扩展黎曼猜想（Extended Riemann Hypothesis，ERH）的证明，经典黎曼猜想只是其中的一个特例。\n\n一同公开的足足有12篇论文，abc猜想、Schanuel猜想、Mumford–Tate猜想……\n\n对于任意数域K，其Dedekind ζ函数在临界带内的所有零点，实部都等于1/2。\n\n经典黎曼猜想研究的是黎曼ζ函数，而Dedekind ζ函数可以看作它在更一般的数域上的推广。\n\n当K取有理数域时，Dedekind ζ函数就退化为经典的黎曼ζ函数，上述结论也就回到了经典黎曼猜想。\n\n除此之外，论文还给出了关于Dirichlet L函数、Hecke L函数以及Artin L函数的相关结果。\n\n相比于此前Anthropic数学家Levent Alpöge与Claude给出的证明，两者采用的数学工具大不相同。\n\nAlpöge与Claude通过一系列θ提升（Theta Lifts）完成了黎曼猜想及广义黎曼猜想的证明。\n\nOpenAI则是将Stepanov方法，以及数学家Bombieri关于有限域上曲线的证明思想，推广到了数域。",
-      "paragraphs": [
-        "祭出了一套AI自己发展出来的新数学理论，从研究矩阵乘法的计算复杂度，一路干到了黎曼猜想。",
-        "而且，OpenAI这次给出的还是适用范围更广的扩展黎曼猜想（Extended Riemann Hypothesis，ERH）的证明，经典黎曼猜想只是其中的一个特例。",
-        "一同公开的足足有12篇论文，abc猜想、Schanuel猜想、Mumford–Tate猜想……",
-        "对于任意数域K，其Dedekind ζ函数在临界带内的所有零点，实部都等于1/2。",
-        "经典黎曼猜想研究的是黎曼ζ函数，而Dedekind ζ函数可以看作它在更一般的数域上的推广。",
-        "当K取有理数域时，Dedekind ζ函数就退化为经典的黎曼ζ函数，上述结论也就回到了经典黎曼猜想。",
-        "除此之外，论文还给出了关于Dirichlet L函数、Hecke L函数以及Artin L函数的相关结果。",
-        "相比于此前Anthropic数学家Levent Alpöge与Claude给出的证明，两者采用的数学工具大不相同。",
-        "Alpöge与Claude通过一系列θ提升（Theta Lifts）完成了黎曼猜想及广义黎曼猜想的证明。",
-        "OpenAI则是将Stepanov方法，以及数学家Bombieri关于有限域上曲线的证明思想，推广到了数域。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a51594485acd74ddcd9937e05",
-        "original": "https://www.qbitai.com/2026/12/516751.html"
-      },
-      "publishedAt": "2026-12-13T03:54:26.000Z",
-      "discoveredAt": "2026-12-14T15:25:46.052Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「仅145页论文！黎曼猜想被OpenAI用全新…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a51594485acd74ddcd9937e05"
-      }
-    },
-    {
-      "id": "a6d947dc70c8d0d734fc02ab3",
-      "title": "【界面产经】人形机器人的人才战：大脑在升值，算法年薪高达300万元",
-      "originalTitle": null,
-      "summary": "界面新闻·国内产经一手报道：人形机器人的人才战：大脑在升值，算法年薪高达300万元。主流持牌财经媒体，深度追踪国内产业政策与本土龙头企业动态。",
-      "content": "具身智能算法工程师月薪起步普遍在3万元上下，专家级别起薪5万元，世界模型方向能给到6万元；科锐国际的薪酬指南把具身智能算法工程师年薪上限标在200万元。行业猎头口中那个“毕业两年、年薪300万”的运动控制主管，指向的是更窄的一个交叉地带——在“语言理解+物理交互”之间，能真正让机器人自己决定怎么动的人。\n\n硬件遵循制造业的规模曲线，大脑遵循认知能力的稀缺曲线。两条曲线本可以并行不悖。但2026年下半年正在揭示的问题是：资本此前在用软件公司的逻辑给“大脑”定价，而“大脑”的收入，暂时还长在硬件的身体上。\n\n整机降价的直接解释，是产品结构下移。2023年宇树的产品几乎只有高价全尺寸H1，G1、R1等中型轻量机型放量后，算术均价自然被拉低。\n\n一台人形机器人的物料清单上，执行器占40%至60%，传感与感知占10%至20%，计算与控制平台占10%至15%，结构件和电池各占5%至10%。这五项合计85%至90%的成本，正在被中国供应链一寸一寸地标准化。\n\n外购件的边界变得清晰。一家人形机器人企业负责人称，外购主要是电池电芯、计算模块、存储模块、激光雷达和摄像头这类可替换的标准件，采购成本只占总成本的14%至18%。剩下的部分，整机厂选择自研。谐波减速器均价两年下降近30%，一部分来自小规格产品占比提升，一部分来自战略性调价抢份额。\n\n身体正在从“技术壁垒”变成“采购清单”。当一台人形机器人的硬件可以被拆解、比价、替换和规模化复制，它的利润就不可避免地滑向制造级。高盛预计宇树均价将从2026年的13.3万元进一步降至2035年的9万元，年均降幅约4%——一条平缓但方向确定的通缩曲线。\n\n这本身并不值得恐慌。规模化制造本来就是中国供应链最擅长的事。真正的问题是，当身体不再稀缺，大脑的溢价能否找到一条不依赖身体的兑现通道。\n\n仙工智能的招股书提供了一个直观对照：控制器业务毛利率79.8%，软件业务89.3%，而机器人整机毛利率只有38.4%，配件业务15.7%。市场按软件平台的逻辑给“纯大脑”公司定价，给的是高毛利、高复用、低边际成本的预期。2026年上半年，以具身大脑为核心业务的公司吸纳了超过一半的行业融资，本体厂商拿到的钱不到两成。\n\n但这里埋着一个尚未被收入数据验证的假设：大脑的能力，可以像软件一样独立收费。\n\n华泰证券在2026年10月的一份研报中给出了明确的反向判断。该机构认为，市场“已认可大脑决定人形机器人的差异化，并按软件平台逻辑为纯大脑公司定价”，但通用大模型渗透加快之后，“上层能力难以单独收费”，大脑的价值主要通过整机、核心硬件与算力来兑现，向本体厂出售通用大脑“或难成独立生意”。全栈能力才是入场券，而非大脑本身可以拆出来单独售卖。",
-      "paragraphs": [
-        "具身智能算法工程师月薪起步普遍在3万元上下，专家级别起薪5万元，世界模型方向能给到6万元；科锐国际的薪酬指南把具身智能算法工程师年薪上限标在200万元。行业猎头口中那个“毕业两年、年薪300万”的运动控制主管，指向的是更窄的一个交叉地带——在“语言理解+物理交互”之间，能真正让机器人自己决定怎么动的人。",
-        "硬件遵循制造业的规模曲线，大脑遵循认知能力的稀缺曲线。两条曲线本可以并行不悖。但2026年下半年正在揭示的问题是：资本此前在用软件公司的逻辑给“大脑”定价，而“大脑”的收入，暂时还长在硬件的身体上。",
-        "整机降价的直接解释，是产品结构下移。2023年宇树的产品几乎只有高价全尺寸H1，G1、R1等中型轻量机型放量后，算术均价自然被拉低。",
-        "一台人形机器人的物料清单上，执行器占40%至60%，传感与感知占10%至20%，计算与控制平台占10%至15%，结构件和电池各占5%至10%。这五项合计85%至90%的成本，正在被中国供应链一寸一寸地标准化。",
-        "外购件的边界变得清晰。一家人形机器人企业负责人称，外购主要是电池电芯、计算模块、存储模块、激光雷达和摄像头这类可替换的标准件，采购成本只占总成本的14%至18%。剩下的部分，整机厂选择自研。谐波减速器均价两年下降近30%，一部分来自小规格产品占比提升，一部分来自战略性调价抢份额。",
-        "身体正在从“技术壁垒”变成“采购清单”。当一台人形机器人的硬件可以被拆解、比价、替换和规模化复制，它的利润就不可避免地滑向制造级。高盛预计宇树均价将从2026年的13.3万元进一步降至2035年的9万元，年均降幅约4%——一条平缓但方向确定的通缩曲线。",
-        "这本身并不值得恐慌。规模化制造本来就是中国供应链最擅长的事。真正的问题是，当身体不再稀缺，大脑的溢价能否找到一条不依赖身体的兑现通道。",
-        "仙工智能的招股书提供了一个直观对照：控制器业务毛利率79.8%，软件业务89.3%，而机器人整机毛利率只有38.4%，配件业务15.7%。市场按软件平台的逻辑给“纯大脑”公司定价，给的是高毛利、高复用、低边际成本的预期。2026年上半年，以具身大脑为核心业务的公司吸纳了超过一半的行业融资，本体厂商拿到的钱不到两成。",
-        "但这里埋着一个尚未被收入数据验证的假设：大脑的能力，可以像软件一样独立收费。",
-        "华泰证券在2026年10月的一份研报中给出了明确的反向判断。该机构认为，市场“已认可大脑决定人形机器人的差异化，并按软件平台逻辑为纯大脑公司定价”，但通用大模型渗透加快之后，“上层能力难以单独收费”，大脑的价值主要通过整机、核心硬件与算力来兑现，向本体厂出售通用大脑“或难成独立生意”。全栈能力才是入场券，而非大脑本身可以拆出来单独售卖。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "界面新闻·国内政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6d947dc70c8d0d734fc02ab3",
-        "original": "https://www.jiemian.com/article/15440721.html"
-      },
-      "publishedAt": "2026-12-13T02:14:54.000Z",
-      "discoveredAt": "2026-12-13T02:33:38.828Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "持牌财经",
-        "行业动态",
-        "具身智能",
-        "政策/监管",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「人形机器人的人才战：大脑在升值，算法年薪高达…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6d947dc70c8d0d734fc02ab3"
-      }
-    },
-    {
-      "id": "a5b6f94f3e0471b1bf1e7eb7a",
-      "title": "【界面产经】华为副总裁张熙伟：明年国内大模型参数规模从T级加速迈向10T级规模",
-      "originalTitle": null,
-      "summary": "12月12日，华为副总裁、计算产品线总裁张熙伟在2026昇腾开源软件大会发表致辞。张熙伟表示，明年，国内大模型参数规模从T级加速迈向10T级规模，昇腾超节点也已逐步成为国内大模型训练与推理部署的共同选择。当前，已有T级SOTA大模型基于昇腾原生训练并开源，也带动了越来越多的新模型选择昇腾技术路线。",
-      "content": "12月12日，华为副总裁、计算产品线总裁张熙伟在2026昇腾开源软件大会发表致辞。张熙伟表示，明年，国内大模型参数规模从T级加速迈向10T级规模，昇腾超节点也已逐步成为国内大模型训练与推理部署的共同选择。当前，已有T级SOTA大模型基于昇腾原生训练并开源，也带动了越来越多的新模型选择昇腾技术路线。",
-      "paragraphs": [
-        "12月12日，华为副总裁、计算产品线总裁张熙伟在2026昇腾开源软件大会发表致辞。张熙伟表示，明年，国内大模型参数规模从T级加速迈向10T级规模，昇腾超节点也已逐步成为国内大模型训练与推理部署的共同选择。当前，已有T级SOTA大模型基于昇腾原生训练并开源，也带动了越来越多的新模型选择昇腾技术路线。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "界面新闻·国内政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5b6f94f3e0471b1bf1e7eb7a",
-        "original": "https://www.jiemian.com/article/15440996.html"
-      },
-      "publishedAt": "2026-12-13T01:07:02.000Z",
-      "discoveredAt": "2026-12-13T01:33:39.862Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "持牌财经",
-        "行业动态",
-        "开源生态",
-        "模型发布",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "开源工程价值：「华为副总裁张熙伟：明年国内大模型参数规模从T…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5b6f94f3e0471b1bf1e7eb7a"
-      }
-    },
-    {
-      "id": "a67a6eab65efff33b878fb14a",
-      "title": "【本土科技】极星汽车与 Meta 达成合作，用户可在部分地区利用 Muse AI 智能体安排购车试驾",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 13 日消息，极星（Polestar）宣布与 Meta 合作，用户可以在 Meta Muse 通过文字聊天或语音指令了解极星旗下电动汽车、比较不同车型及配置，甚至直接预约试驾，无须再手动浏览官方网站或填写预约表格。 据极星官方消息，这项新功能目前已在瑞典、挪威、丹麦和英国上线。用户只需通过文字或语音告诉 Muse 自己的购车需求，AI 智能体便会协助浏览极星不同车型及可选配置。",
-      "content": "IT之家 12 月 13 日消息，极星（Polestar）宣布与 Meta 合作，用户可以在 Meta Muse 通过文字聊天或语音指令了解极星旗下电动汽车、比较不同车型及配置，甚至直接预约试驾，无须再手动浏览官方网站或填写预约表格。\n\n据极星官方消息，这项新功能目前已在瑞典、挪威、丹麦和英国上线。用户只需通过文字或语音告诉 Muse 自己的购车需求，AI 智能体便会协助浏览极星不同车型及可选配置。当用户希望进一步预约试驾时，Muse 还可以结合用户的个人偏好、所在位置及日历安排，寻找附近极星体验中心（Polestar Space）合适的试驾时间。\n\n作为参考，传统购车流程通常需要用户在不同产品页面、联系表单和预约日历之间反复切换，而此次合作试图通过对话式交互将这些步骤整合起来，让用户能够在一次交流中完成从了解车型到预约试驾的操作。\n\n对于极星而言，此次合作也是拓展客户触达渠道的一种尝试。随着越来越多消费者开始借助 AI 工具研究和比较商品，汽车厂商也希望利用这一趋势改善购车体验。极星认为，AI 不应仅仅充当展示产品信息的渠道，还可以直接参与购车流程，帮助用户完成实际任务。\n\n双方表示，未来将继续改进这一服务体验，但暂未公布后续计划推出的具体功能。目前，该合作仅覆盖瑞典、挪威、丹麦和英国，其他国家和地区暂不支持，双方也没有透露进一步扩大服务范围的时间表。",
-      "paragraphs": [
-        "IT之家 12 月 13 日消息，极星（Polestar）宣布与 Meta 合作，用户可以在 Meta Muse 通过文字聊天或语音指令了解极星旗下电动汽车、比较不同车型及配置，甚至直接预约试驾，无须再手动浏览官方网站或填写预约表格。",
-        "据极星官方消息，这项新功能目前已在瑞典、挪威、丹麦和英国上线。用户只需通过文字或语音告诉 Muse 自己的购车需求，AI 智能体便会协助浏览极星不同车型及可选配置。当用户希望进一步预约试驾时，Muse 还可以结合用户的个人偏好、所在位置及日历安排，寻找附近极星体验中心（Polestar Space）合适的试驾时间。",
-        "作为参考，传统购车流程通常需要用户在不同产品页面、联系表单和预约日历之间反复切换，而此次合作试图通过对话式交互将这些步骤整合起来，让用户能够在一次交流中完成从了解车型到预约试驾的操作。",
-        "对于极星而言，此次合作也是拓展客户触达渠道的一种尝试。随着越来越多消费者开始借助 AI 工具研究和比较商品，汽车厂商也希望利用这一趋势改善购车体验。极星认为，AI 不应仅仅充当展示产品信息的渠道，还可以直接参与购车流程，帮助用户完成实际任务。",
-        "双方表示，未来将继续改进这一服务体验，但暂未公布后续计划推出的具体功能。目前，该合作仅覆盖瑞典、挪威、丹麦和英国，其他国家和地区暂不支持，双方也没有透露进一步扩大服务范围的时间表。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a67a6eab65efff33b878fb14a",
-        "original": "https://www.ithome.com/1/041/082.htm"
-      },
-      "publishedAt": "2026-12-13T00:35:34.000Z",
-      "discoveredAt": "2026-12-13T01:03:34.846Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "Agent",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「极星汽车与 Meta 达成合作，用户可在部分…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a67a6eab65efff33b878fb14a"
-      }
-    },
-    {
-      "id": "af647a185b888a712b4f0c708",
-      "title": "【本土科技】OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主执行多步骤任务",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 13 日消息，OpenAI 解释了 Codex 的“持续模式”（Persistent Mode）是如何设计来处理多步骤任务的，而无需在每一步都等待新的提示词。 “持续模式”随最新的 Astra 6.3 模型一同推出，旨在让 Codex 能够长时间自主地朝着既定目标推进。如果它发现还有改进的空间，就会不断进行迭代，而不是等待进一步的输入。OpenAI 表示，该模式的缺点在于某些任务可能会消耗显著更多的词元（Token），因此用户可能会更快触及使用额度上限。",
-      "content": "IT之家 12 月 13 日消息，OpenAI 解释了 Codex 的“持续模式”（Persistent Mode）是如何设计来处理多步骤任务的，而无需在每一步都等待新的提示词。\n\n“持续模式”随最新的 Astra 6.3 模型一同推出，旨在让 Codex 能够长时间自主地朝着既定目标推进。如果它发现还有改进的空间，就会不断进行迭代，而不是等待进一步的输入。OpenAI 表示，该模式的缺点在于某些任务可能会消耗显著更多的词元（Token），因此用户可能会更快触及使用额度上限。\n\n该功能默认处于关闭状态，可在 ChatGPT 桌面应用的“设置 &gt; 通用”（Settings &gt; General）中将其打开。开启后，模型选择器中会出现一个无穷大图标（∞）。在对话中，选择 GPT-6.3 Astra，点击推理滑块旁边的无穷大图标，然后描述你期望的结果。此时选择器会显示“Persistent”（持续），且在该模式激活期间，推理强度将保持固定。\n\nIT之家注意到，该模式专为不希望一步步手动启动的多阶段任务而设计。OpenAI 举例说明了将 React Native 应用转换为两个原生应用（Android 的 Kotlin 和 iOS 的 Swift）的场景。该公司表示，Codex 可以将现有应用作为参考，逐功能进行迁移。\n\n以前的 /goal 工作流依赖于在回合之间进行提醒。而在“持续模式”下，OpenAI 表示 Codex 可以针对某个功能的反馈采取行动，并在同一次运行中恢复其余的迁移工作。在支持的模型上，/persistent 和 /goal 都会激活“持续模式”，因此无需再单独管理目标。常规的权限和审批流程依然适用。\n\n当“持续模式”不可用时，在 ChatGPT 桌面应用、Codex 命令行界面（CLI）或 IDE 扩展中输入 /goal 会启动“目标模式”（Goal Mode）。该目标本身既作为初始提示词，也作为判断工作何时完成的依据。\n\n如果期望的结果尚不明确，文档建议先使用 /plan 命令。ChatGPT 会提出相关问题，澄清约束条件，并起草一个包含可衡量成功标准的目标。随后，用户可以使用 /goal 启动任务。\n\n“持续模式”还允许 Codex 在等待输入时保持任务处于开启状态。用户可以指定需要检查的内容、如何响应变化以及何时停止。在检查的间隙，Codex 会进入“休眠”（Resting）状态，OpenAI 表示该状态不消耗任何模型 Token。只有在 Codex 检查变化或根据变化采取行动时，才会恢复 Token 消耗。\n\n例如，当用户在 ChatGPT Space 中审查某个页面时，Codex 可以检查新评论、进行编辑、在讨论区回复，并在无需新提示词的情况下等待下一轮反馈。\n\nOpenAI 表示，“持续模式”对视觉工作同样大有裨益。对于 3D 场景，用户可以描述他们想看到的效果，并将设计决策交给 Codex。如果新的摄像机角度暴露出某个缺乏细节的区域，Codex 可以检查图像，调整几何形状或光照，然后重新渲染该场景。",
-      "paragraphs": [
-        "IT之家 12 月 13 日消息，OpenAI 解释了 Codex 的“持续模式”（Persistent Mode）是如何设计来处理多步骤任务的，而无需在每一步都等待新的提示词。",
-        "“持续模式”随最新的 Astra 6.3 模型一同推出，旨在让 Codex 能够长时间自主地朝着既定目标推进。如果它发现还有改进的空间，就会不断进行迭代，而不是等待进一步的输入。OpenAI 表示，该模式的缺点在于某些任务可能会消耗显著更多的词元（Token），因此用户可能会更快触及使用额度上限。",
-        "该功能默认处于关闭状态，可在 ChatGPT 桌面应用的“设置 &gt; 通用”（Settings &gt; General）中将其打开。开启后，模型选择器中会出现一个无穷大图标（∞）。在对话中，选择 GPT-6.3 Astra，点击推理滑块旁边的无穷大图标，然后描述你期望的结果。此时选择器会显示“Persistent”（持续），且在该模式激活期间，推理强度将保持固定。",
-        "IT之家注意到，该模式专为不希望一步步手动启动的多阶段任务而设计。OpenAI 举例说明了将 React Native 应用转换为两个原生应用（Android 的 Kotlin 和 iOS 的 Swift）的场景。该公司表示，Codex 可以将现有应用作为参考，逐功能进行迁移。",
-        "以前的 /goal 工作流依赖于在回合之间进行提醒。而在“持续模式”下，OpenAI 表示 Codex 可以针对某个功能的反馈采取行动，并在同一次运行中恢复其余的迁移工作。在支持的模型上，/persistent 和 /goal 都会激活“持续模式”，因此无需再单独管理目标。常规的权限和审批流程依然适用。",
-        "当“持续模式”不可用时，在 ChatGPT 桌面应用、Codex 命令行界面（CLI）或 IDE 扩展中输入 /goal 会启动“目标模式”（Goal Mode）。该目标本身既作为初始提示词，也作为判断工作何时完成的依据。",
-        "如果期望的结果尚不明确，文档建议先使用 /plan 命令。ChatGPT 会提出相关问题，澄清约束条件，并起草一个包含可衡量成功标准的目标。随后，用户可以使用 /goal 启动任务。",
-        "“持续模式”还允许 Codex 在等待输入时保持任务处于开启状态。用户可以指定需要检查的内容、如何响应变化以及何时停止。在检查的间隙，Codex 会进入“休眠”（Resting）状态，OpenAI 表示该状态不消耗任何模型 Token。只有在 Codex 检查变化或根据变化采取行动时，才会恢复 Token 消耗。",
-        "例如，当用户在 ChatGPT Space 中审查某个页面时，Codex 可以检查新评论、进行编辑、在讨论区回复，并在无需新提示词的情况下等待下一轮反馈。",
-        "OpenAI 表示，“持续模式”对视觉工作同样大有裨益。对于 3D 场景，用户可以描述他们想看到的效果，并将设计决策交给 Codex。如果新的摄像机角度暴露出某个缺乏细节的区域，Codex 可以检查图像，调整几何形状或光照，然后重新渲染该场景。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af647a185b888a712b4f0c708",
-        "original": "https://www.ithome.com/1/041/080.htm"
-      },
-      "publishedAt": "2026-12-13T00:22:09.000Z",
-      "discoveredAt": "2026-12-13T01:03:37.131Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "模型发布",
         "现象/趋势"
       ],
       "score": 96,
       "selected": true,
-      "reason": "前沿模型演进：评估「OpenAI 详解 Codex 持续模式：G…」在模型能力边界、推理成本与应用生态上的突破。",
+      "reason": "硬核科技底座：剖析「RSI不止在模型层：算力底座也要从“人优化系…」对算力供应链与新一代智能硬件终端的传导效应。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af647a185b888a712b4f0c708"
-      }
-    },
-    {
-      "id": "a4fe21b7d2f4f20a8fedba430",
-      "title": "【本土科技】OpenAI、Anthropic 前安全团队成员呼吁立法，以约束前沿 AI 研发",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 13 日消息，据 TechCrunch 报道，上周，两名前安全员工（分别来自 Anthropic 和 OpenAI）宣布，计划将他们为人工智能安全所做的抗争带出实验室，进入立法领域。 IT之家注意到，他们是越来越多 AI 内部人士中的一员，这些人开始认为，不能指望开发世界上最强大 AI 系统的公司进行自我监管，必须通过立法来迫使他们采取行动。",
-      "content": "IT之家 12 月 13 日消息，据 TechCrunch 报道，上周，两名前安全员工（分别来自 Anthropic 和 OpenAI）宣布，计划将他们为人工智能安全所做的抗争带出实验室，进入立法领域。\n\nIT之家注意到，他们是越来越多 AI 内部人士中的一员，这些人开始认为，不能指望开发世界上最强大 AI 系统的公司进行自我监管，必须通过立法来迫使他们采取行动。\n\n前 Anthropic 员工加文 · 温伯格（Gavin Weinberg）在上周宣布辞职，并表示将加入 Encode，这是一家倡导负责任 AI 开发的非营利组织。前 OpenAI 安全员工贾斯敏 · 王（Jasmine Wang）近期以她所称的“可疑情况”被解雇，她也加入了 Encode。两人将为 AI 政策制定中更具技术性的方面提供建议。\n\n“我们距离拥有超人类的能力已经非常接近，但距离确保通过超级智能保障其安全还非常遥远，”温伯格在接受采访时表示。“这些公司感觉像是陷入了这场竞赛之中…… 而且他们没有采取足够的措施来摆脱这种困境。通过政策解决这一集体行动问题，才是最重要的。”\n\nEncode 成立于 2020 年，现已成为 AI 立法领域的积极参与者。该组织联合发起了加州 SB 53 法案（一项要求主要 AI 开发商在安全方面更加透明的 2025 年法律），并表示协助推动了纽约州 RAISE 法案的通过。目前，Encode 正联合发起被称为《保持人类对 AI 控制法案》的加州 SB 27 法案，该法案将赋予该州逐步升级的手段来强制减缓 AI 发展。例如，该法案将允许州政府限制用于前沿 AI 研发（包括递归自我改进，即 RSI）的算力。其还将强制开发商在最后一次更改前沿模型的“权重”（即决定其行为的数值设置）后，必须等待一段时间（具体时长仍在制定中），然后才能使用该模型推进前沿 AI 研发。\n\n“归根结底，限制 RSI 的本质就是限制 AI 研发的投入要素和 AI 循环周期，”王指出，算力就是其中的关键要素之一。\n\n王、温伯格以及今年离开 AI 实验室的越来越多科技工作者，将他们的行动归因于在那些公司内部目睹的现象，包括公开的安全承诺与内部决策之间的脱节、安全考量让位于商业压力，以及在风险尚未解决和未知领域下仍急于加速 RSI。\n\n“Anthropic 正在明确、有意地朝着递归自我改进的方向狂奔，”温伯格说道。\n\n他表示，他很兴奋能推动立法，要求现在就对 AI 发展速度设定硬性限制，“因为我们迫切需要时间来发展更强大的安全科学。”他说，今年 2 月加入 Anthropic 时，公司的 AI 模型 Claude 主导的研发工作仅占约 1%；到了 8 月，这一比例已增长至约 26%。在 11 月的一份报告中，评估 AI 系统的非营利组织 METR 估计，Anthropic 模型近期改进速度的加快，可能有约 80% 是由 AI 自身发展所致，不过该组织强调这一数据具有高度不确定性。\n\n王和温伯格都认为，在顶尖专家确信能够安全实现之前，AI 实验室不应试图达成 RSI。",
-      "paragraphs": [
-        "IT之家 12 月 13 日消息，据 TechCrunch 报道，上周，两名前安全员工（分别来自 Anthropic 和 OpenAI）宣布，计划将他们为人工智能安全所做的抗争带出实验室，进入立法领域。",
-        "IT之家注意到，他们是越来越多 AI 内部人士中的一员，这些人开始认为，不能指望开发世界上最强大 AI 系统的公司进行自我监管，必须通过立法来迫使他们采取行动。",
-        "前 Anthropic 员工加文 · 温伯格（Gavin Weinberg）在上周宣布辞职，并表示将加入 Encode，这是一家倡导负责任 AI 开发的非营利组织。前 OpenAI 安全员工贾斯敏 · 王（Jasmine Wang）近期以她所称的“可疑情况”被解雇，她也加入了 Encode。两人将为 AI 政策制定中更具技术性的方面提供建议。",
-        "“我们距离拥有超人类的能力已经非常接近，但距离确保通过超级智能保障其安全还非常遥远，”温伯格在接受采访时表示。“这些公司感觉像是陷入了这场竞赛之中…… 而且他们没有采取足够的措施来摆脱这种困境。通过政策解决这一集体行动问题，才是最重要的。”",
-        "Encode 成立于 2020 年，现已成为 AI 立法领域的积极参与者。该组织联合发起了加州 SB 53 法案（一项要求主要 AI 开发商在安全方面更加透明的 2025 年法律），并表示协助推动了纽约州 RAISE 法案的通过。目前，Encode 正联合发起被称为《保持人类对 AI 控制法案》的加州 SB 27 法案，该法案将赋予该州逐步升级的手段来强制减缓 AI 发展。例如，该法案将允许州政府限制用于前沿 AI 研发（包括递归自我改进，即 RSI）的算力。其还将强制开发商在最后一次更改前沿模型的“权重”（即决定其行为的数值设置）后，必须等待一段时间（具体时长仍在制定中），然后才能使用该模型推进前沿 AI 研发。",
-        "“归根结底，限制 RSI 的本质就是限制 AI 研发的投入要素和 AI 循环周期，”王指出，算力就是其中的关键要素之一。",
-        "王、温伯格以及今年离开 AI 实验室的越来越多科技工作者，将他们的行动归因于在那些公司内部目睹的现象，包括公开的安全承诺与内部决策之间的脱节、安全考量让位于商业压力，以及在风险尚未解决和未知领域下仍急于加速 RSI。",
-        "“Anthropic 正在明确、有意地朝着递归自我改进的方向狂奔，”温伯格说道。",
-        "他表示，他很兴奋能推动立法，要求现在就对 AI 发展速度设定硬性限制，“因为我们迫切需要时间来发展更强大的安全科学。”他说，今年 2 月加入 Anthropic 时，公司的 AI 模型 Claude 主导的研发工作仅占约 1%；到了 8 月，这一比例已增长至约 26%。在 11 月的一份报告中，评估 AI 系统的非营利组织 METR 估计，Anthropic 模型近期改进速度的加快，可能有约 80% 是由 AI 自身发展所致，不过该组织强调这一数据具有高度不确定性。",
-        "王和温伯格都认为，在顶尖专家确信能够安全实现之前，AI 实验室不应试图达成 RSI。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4fe21b7d2f4f20a8fedba430",
-        "original": "https://www.ithome.com/1/041/079.htm"
-      },
-      "publishedAt": "2026-12-13T00:10:35.000Z",
-      "discoveredAt": "2026-12-13T01:03:38.202Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "安全/对齐",
-        "论文/研究",
-        "政策/监管",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "前沿模型演进：评估「OpenAI、Anthropic 前安全团队…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4fe21b7d2f4f20a8fedba430"
-      }
-    },
-    {
-      "id": "ad4214108d635764d914b7e24",
-      "title": "【本土科技】Anthropic 限制 AI 密码学研究，200 余名专家公开反对",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 13 日消息，一群密码学专家和学者正强烈抨击 Anthropic 限制其 AI 平台密码学研究的决定。 在一封公开信中，该团体表示，这些限制严重削弱了他们测试支撑互联网私密通信的加密系统的能力。 他们指出，如今只有 AI 实验室具备开展这类密码学工作的能力，而这些工作过去是由庞大的研究人员群体来完成的。",
-      "content": "IT之家 12 月 13 日消息，一群密码学专家和学者正强烈抨击 Anthropic 限制其 AI 平台密码学研究的决定。\n\n在一封公开信中，该团体表示，这些限制严重削弱了他们测试支撑互联网私密通信的加密系统的能力。\n\n他们指出，如今只有 AI 实验室具备开展这类密码学工作的能力，而这些工作过去是由庞大的研究人员群体来完成的。\n\n加州大学伯克利分校副教授亨利 · 科里根-吉布斯（Henry Corrigan-Gibbs）在接受 Business Insider 采访时表示：“就在我们最迫切需要新型密码学的时候，他们却剥夺了密码学家设计这些新系统的工具。”\n\n他还补充道：“我们中的许多人都陷入了某种恐慌之中。”\n\n当地时间本周三，Anthropic 更新了 Claude 的用户政策，禁止该模型回答与密码学相关的数学问题。\n\n研究人员称，ChatGPT 的开发商 OpenAI 也增加了类似的限制。\n\nIT之家注意到，Anthropic 联合创始人萨姆 · 麦克坎德利斯（Sam McCandlish）在宣布这些调整的 X 帖子中表示，这家前沿 AI 实验室打算“让 Claude 尽可能难以被滥用”，同时“将日益强大的 AI 交到防御者手中”。\n\n然而，这些限制适用于 Claude 的所有用户 —— 甚至包括该公司网络安全验证计划中的成员，而该计划涵盖了网络安全领域的众多人士。\n\n科里根-吉布斯表示：“设计这些密码系统并对其安全性建立信心，需要数百人花费数年的时间。即便是大公司，也无法仅凭一己之力完成这项工作。”",
-      "paragraphs": [
-        "IT之家 12 月 13 日消息，一群密码学专家和学者正强烈抨击 Anthropic 限制其 AI 平台密码学研究的决定。",
-        "在一封公开信中，该团体表示，这些限制严重削弱了他们测试支撑互联网私密通信的加密系统的能力。",
-        "他们指出，如今只有 AI 实验室具备开展这类密码学工作的能力，而这些工作过去是由庞大的研究人员群体来完成的。",
-        "加州大学伯克利分校副教授亨利 · 科里根-吉布斯（Henry Corrigan-Gibbs）在接受 Business Insider 采访时表示：“就在我们最迫切需要新型密码学的时候，他们却剥夺了密码学家设计这些新系统的工具。”",
-        "他还补充道：“我们中的许多人都陷入了某种恐慌之中。”",
-        "当地时间本周三，Anthropic 更新了 Claude 的用户政策，禁止该模型回答与密码学相关的数学问题。",
-        "研究人员称，ChatGPT 的开发商 OpenAI 也增加了类似的限制。",
-        "IT之家注意到，Anthropic 联合创始人萨姆 · 麦克坎德利斯（Sam McCandlish）在宣布这些调整的 X 帖子中表示，这家前沿 AI 实验室打算“让 Claude 尽可能难以被滥用”，同时“将日益强大的 AI 交到防御者手中”。",
-        "然而，这些限制适用于 Claude 的所有用户 —— 甚至包括该公司网络安全验证计划中的成员，而该计划涵盖了网络安全领域的众多人士。",
-        "科里根-吉布斯表示：“设计这些密码系统并对其安全性建立信心，需要数百人花费数年的时间。即便是大公司，也无法仅凭一己之力完成这项工作。”"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad4214108d635764d914b7e24",
-        "original": "https://www.ithome.com/1/041/077.htm"
-      },
-      "publishedAt": "2026-12-13T00:01:49.000Z",
-      "discoveredAt": "2026-12-13T00:33:37.327Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "论文/研究",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "前沿模型演进：评估「Anthropic 限制 AI 密码学研究，…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad4214108d635764d914b7e24"
-      }
-    },
-    {
-      "id": "af9c755a2d983e83411b49705",
-      "title": "【本土科技】OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 13 日消息，当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已攻克的重大数学谜题名单。 OpenAI 表示，其模型在本次发布中解决的问题包括广义黎曼猜想（extended Riemann Hypothesis）和数论方程。尽管 Anthropic 公司的数学家莱文特 · 阿尔珀格（Levent Alpöge）曾在 11 月解决过黎曼猜想，但 OpenAI 称，他们现在用另一种方法解决了该问题。",
-      "content": "IT之家 12 月 13 日消息，当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已攻克的重大数学谜题名单。\n\nOpenAI 表示，其模型在本次发布中解决的问题包括广义黎曼猜想（extended Riemann Hypothesis）和数论方程。尽管 Anthropic 公司的数学家莱文特 · 阿尔珀格（Levent Alpöge）曾在 11 月解决过黎曼猜想，但 OpenAI 称，他们现在用另一种方法解决了该问题。\n\nIT之家注意到，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）在社交平台 X 上转发了研究负责人丹 · 罗伯茨（Dan Roberts）关于新解决方案的声明，并配文：“享受吧！”（enjoy!）\n\nOpenAI 指出，这些问题是由一个尚未公开发布的内部模型解决的。\n\n目前，这些结果尚未得到数学家的验证，而且 OpenAI 过去也曾出现过发布结果后又将其撤回的情况。与 AI 公司发布的解决方案一样，真正理解这些繁重且密集的推导过程的重担，现在落在了学术界数学家们的肩上。\n\n不过，OpenAI 表示，这些结果已在 Lean 编程语言中得到了验证。Lean 允许计算机自动检查证明的正确性。\n\n最令数学家们感到震惊的是 OpenAI 对谢努瓦猜想（Schanuel's Conjecture）的证明，该猜想主要探讨某些数字是否具备代数独立性。",
-      "paragraphs": [
-        "IT之家 12 月 13 日消息，当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已攻克的重大数学谜题名单。",
-        "OpenAI 表示，其模型在本次发布中解决的问题包括广义黎曼猜想（extended Riemann Hypothesis）和数论方程。尽管 Anthropic 公司的数学家莱文特 · 阿尔珀格（Levent Alpöge）曾在 11 月解决过黎曼猜想，但 OpenAI 称，他们现在用另一种方法解决了该问题。",
-        "IT之家注意到，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）在社交平台 X 上转发了研究负责人丹 · 罗伯茨（Dan Roberts）关于新解决方案的声明，并配文：“享受吧！”（enjoy!）",
-        "OpenAI 指出，这些问题是由一个尚未公开发布的内部模型解决的。",
-        "目前，这些结果尚未得到数学家的验证，而且 OpenAI 过去也曾出现过发布结果后又将其撤回的情况。与 AI 公司发布的解决方案一样，真正理解这些繁重且密集的推导过程的重担，现在落在了学术界数学家们的肩上。",
-        "不过，OpenAI 表示，这些结果已在 Lean 编程语言中得到了验证。Lean 允许计算机自动检查证明的正确性。",
-        "最令数学家们感到震惊的是 OpenAI 对谢努瓦猜想（Schanuel's Conjecture）的证明，该猜想主要探讨某些数字是否具备代数独立性。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af9c755a2d983e83411b49705",
-        "original": "https://www.ithome.com/1/041/063.htm"
-      },
-      "publishedAt": "2026-12-12T23:08:05.000Z",
-      "discoveredAt": "2026-12-13T00:03:36.103Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "前沿模型演进：评估「OpenAI 称用内部模型解决了多个数学难题…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af9c755a2d983e83411b49705"
-      }
-    },
-    {
-      "id": "ad24f0955cae6ee88f6bd99f3",
-      "title": "【硅谷AI一手】OpenAI 声称证明了 Schanuel 猜想 [pdf]",
-      "originalTitle": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-      "summary": "X/HN·硅谷AI与硬核科技一手报道：OpenAI claims a proof of Schanuel's conjecture [pdf]。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "X/HN·硅谷AI与硬核科技一手报道：OpenAI claims a proof of Schanuel's conjecture [pdf]。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「OpenAI claims a proof …」在智能体自主规划与工具链协同上的演进。",
-      "paragraphs": [
-        "X/HN·硅谷AI与硬核科技一手报道：OpenAI claims a proof of Schanuel's conjecture [pdf]。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
-        "生产力范式转移：聚焦「OpenAI claims a proof …」在智能体自主规划与工具链协同上的演进。"
-      ],
-      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：OpenAI claims a proof of Schanuel's conjecture [pdf]。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「OpenAI claims a proof …」在智能体自主规划与工具链协同上的演进。",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad24f0955cae6ee88f6bd99f3",
-        "original": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
-      },
-      "publishedAt": "2026-12-12T21:35:37.000Z",
-      "discoveredAt": "2026-12-12T22:03:45.776Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "部署/工程",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「OpenAI 声称证明了 Schanuel …」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad24f0955cae6ee88f6bd99f3"
-      }
-    },
-    {
-      "id": "a0ed050173806ef2728f632fb",
-      "title": "【硅谷AI一手】AI 代理使用 303 台显示器的密钥破解 HDMI 的 HDCP 2.x 加密",
-      "originalTitle": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "summary": "X/HN·硅谷AI与硬核科技一手报道：AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "X/HN·硅谷AI与硬核科技一手报道：AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「AI agent cracks HDMI's…」在智能体自主规划与工具链协同上的演进。",
-      "paragraphs": [
-        "X/HN·硅谷AI与硬核科技一手报道：AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
-        "生产力范式转移：聚焦「AI agent cracks HDMI's…」在智能体自主规划与工具链协同上的演进。"
-      ],
-      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「AI agent cracks HDMI's…」在智能体自主规划与工具链协同上的演进。",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0ed050173806ef2728f632fb",
-        "original": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
-      },
-      "publishedAt": "2026-12-12T21:18:38.000Z",
-      "discoveredAt": "2026-12-14T15:25:55.646Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "部署/工程",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「AI 代理使用 303 台显示器的密钥破解 …」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0ed050173806ef2728f632fb"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af5b1f19ceaac836c71d46e8f"
       }
     }
   ]
