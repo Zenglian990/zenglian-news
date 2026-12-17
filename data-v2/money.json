@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T23:54:22.096Z",
+  "generatedAt": "2026-12-17T05:17:56.154Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -10,6 +10,573 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "aef4ca0c61968170ae73cbdef",
+      "title": "【独立创造】我把飞牛 OS 塞进了容器，不需要虚拟机原生运行，影视、相册、音乐已跑通",
+      "originalTitle": null,
+      "summary": "一直觉得 NAS 系统的用户空间没有必要和宿主操作系统深度绑定。 我自己的 NAS 使用 Fedora Server，平时习惯用 rootless Podman 部署各种服务。于是前段时间产生了一个想法：能不能保留飞牛的原生应用生态，同时让它像普通容器一样运行在其他 Linux 发行版上？ 于是有了这个项目： https://github.com/100pangci/fnOS-Container-Edition 经过一段时间的逆向分析和兼容层开发，今天终于迎来了一个比较重要的…",
+      "content": "一直觉得 NAS 系统的用户空间没有必要和宿主操作系统深度绑定。\n\n我自己的 NAS 使用 Fedora Server，平时习惯用 rootless Podman 部署各种服务。于是前段时间产生了一个想法：能不能保留飞牛的原生应用生态，同时让它像普通容器一样运行在其他 Linux 发行版上？\n\nhttps://github.com/100pangci/fnOS-Container-Edition\n\n经过一段时间的逆向分析和兼容层开发，今天终于迎来了一个比较重要的里程碑。\n\n整个过程没有使用 QEMU、KVM 等虚拟机，没有挂载宿主块设备，也没有加载飞牛的私有内核模块。\n\n项目通过用户态兼容层，将飞牛依赖的部分私有文件系统及权限语义转换为标准 Linux 文件系统操作。\n\n宿主 Linux 负责内核、硬件、文件系统和存储管理，飞牛容器负责 NAS 用户空间与应用生态。\n\n目前仍处于技术预览阶段，硬件转码、NFS、局域网共享以及部分应用安装场景尚未完成验证，暂不建议用于存放重要数据。\n\n项目采用 MPL-2.0 开源协议，不分发任何飞牛专有二进制文件或系统镜像，需要用户自行获取官方 ISO，自行构建。\n\n欢迎感兴趣的朋友测试、提交 Issue，也欢迎讨论这种 NAS 容器化架构是否具有进一步发展的价值。",
+      "paragraphs": [
+        "一直觉得 NAS 系统的用户空间没有必要和宿主操作系统深度绑定。",
+        "我自己的 NAS 使用 Fedora Server，平时习惯用 rootless Podman 部署各种服务。于是前段时间产生了一个想法：能不能保留飞牛的原生应用生态，同时让它像普通容器一样运行在其他 Linux 发行版上？",
+        "https://github.com/100pangci/fnOS-Container-Edition",
+        "经过一段时间的逆向分析和兼容层开发，今天终于迎来了一个比较重要的里程碑。",
+        "整个过程没有使用 QEMU、KVM 等虚拟机，没有挂载宿主块设备，也没有加载飞牛的私有内核模块。",
+        "项目通过用户态兼容层，将飞牛依赖的部分私有文件系统及权限语义转换为标准 Linux 文件系统操作。",
+        "宿主 Linux 负责内核、硬件、文件系统和存储管理，飞牛容器负责 NAS 用户空间与应用生态。",
+        "目前仍处于技术预览阶段，硬件转码、NFS、局域网共享以及部分应用安装场景尚未完成验证，暂不建议用于存放重要数据。",
+        "项目采用 MPL-2.0 开源协议，不分发任何飞牛专有二进制文件或系统镜像，需要用户自行获取官方 ISO，自行构建。",
+        "欢迎感兴趣的朋友测试、提交 Issue，也欢迎讨论这种 NAS 容器化架构是否具有进一步发展的价值。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aef4ca0c61968170ae73cbdef",
+        "original": "https://www.v2ex.com/t/1265430#reply0"
+      },
+      "publishedAt": "2026-12-17T05:10:04.000Z",
+      "discoveredAt": "2026-12-17T05:17:31.347Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "视频",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "开源工程价值：「我把飞牛 OS 塞进了容器，不需要虚拟机原生…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aef4ca0c61968170ae73cbdef"
+      }
+    },
+    {
+      "id": "a7e1dbf4ab8ee0af4e053a8a2",
+      "title": "【独立创造】用三个月 + 80B Token 做出开源版 Muse 后，我意识到要自己做 Tier0 用户",
+      "originalTitle": null,
+      "summary": "三个月，80B Tokens，我们开源了 Muse 式的端侧 Personal Agent，让 PA 实现开源、透明、平权，本地直跑或设备互联，100% 控制你的所有数据 AGI 的下一个 Milestone 是交互，PA 是交互的阶段性产品形态之一 但 PA 如果要实现真正 Personal，就不应该只能活在云端，只调用云模型、云虚拟机、存储云数据库 所以我们开源了 NearSide，也是 PA 赛道的早期探索 支持十数个连接器，围绕你的 Context 展开 提取你的 T…",
+      "content": "三个月，80B Tokens，我们开源了 Muse 式的端侧 Personal Agent，让 PA 实现开源、透明、平权，本地直跑或设备互联，100% 控制你的所有数据\n\nAGI 的下一个 Milestone 是交互，PA 是交互的阶段性产品形态之一\n\n但 PA 如果要实现真正 Personal，就不应该只能活在云端，只调用云模型、云虚拟机、存储云数据库\n\n所以我们开源了 NearSide，也是 PA 赛道的早期探索\n\n提取你的 Timeline 和画像、每天写日记、主动关心主动提醒\n\nbrowser-use/mobile-use/computer-use\n\n所有模型调用自定义配置，每一个模块透明可见，甚至支持模型端侧直接推理\n\nNearSide v1.2 [本次版本更新新增功能]：\n\n多设备互联支持，支持把定时任务、主动推送生成、记忆提取等长程任务委派到任意设备端\n\n微信式托管 hub ：支持自建，只作流量通道和保存密文，不存任何云数据",
+      "paragraphs": [
+        "三个月，80B Tokens，我们开源了 Muse 式的端侧 Personal Agent，让 PA 实现开源、透明、平权，本地直跑或设备互联，100% 控制你的所有数据",
+        "AGI 的下一个 Milestone 是交互，PA 是交互的阶段性产品形态之一",
+        "但 PA 如果要实现真正 Personal，就不应该只能活在云端，只调用云模型、云虚拟机、存储云数据库",
+        "所以我们开源了 NearSide，也是 PA 赛道的早期探索",
+        "提取你的 Timeline 和画像、每天写日记、主动关心主动提醒",
+        "browser-use/mobile-use/computer-use",
+        "所有模型调用自定义配置，每一个模块透明可见，甚至支持模型端侧直接推理",
+        "NearSide v1.2 [本次版本更新新增功能]：",
+        "多设备互联支持，支持把定时任务、主动推送生成、记忆提取等长程任务委派到任意设备端",
+        "微信式托管 hub ：支持自建，只作流量通道和保存密文，不存任何云数据"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7e1dbf4ab8ee0af4e053a8a2",
+        "original": "https://www.v2ex.com/t/1265429#reply0"
+      },
+      "publishedAt": "2026-12-17T05:06:50.000Z",
+      "discoveredAt": "2026-12-17T05:17:31.399Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "端侧",
+        "开源生态",
+        "部署/工程",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "开源工程价值：「用三个月 + 80B Token 做出开源版…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7e1dbf4ab8ee0af4e053a8a2"
+      }
+    },
+    {
+      "id": "a6da42122cb1eb5609e5ec2c6",
+      "title": "【独立创造】做了个跨平台桌宠，可以用自己家猫狗的照片生成",
+      "originalTitle": null,
+      "summary": "最近做了个小软件，叫镜宠（TwinPet）。 https://twinpet.ai/zh-hans/ 简单来说，就是上传一张自己家猫或者狗的照片，生成一只可以放在电脑桌面上的宠物。 官网上放了一只叫夹子的猫，可以直接点它试试各种动作，不需要登录。往下翻也有原始照片和生成结果的对比。 桌面端用 Electron 写的，支持 Windows、macOS 和 Linux。 动作是在云端生成好之后同步到本地播放的，所以平时不需要一直联网，也不需要本地跑模型，对显卡没什么要求。",
+      "content": "https://twinpet.ai/zh-hans/\n\n简单来说，就是上传一张自己家猫或者狗的照片，生成一只可以放在电脑桌面上的宠物。\n\n官网上放了一只叫夹子的猫，可以直接点它试试各种动作，不需要登录。往下翻也有原始照片和生成结果的对比。\n\n桌面端用 Electron 写的，支持 Windows、macOS 和 Linux。\n\n动作是在云端生成好之后同步到本地播放的，所以平时不需要一直联网，也不需要本地跑模型，对显卡没什么要求。\n\n目前创建桌宠和基础待机动作是免费的，额外的动作按次购买，每个 2.49 美元起，买完可以一直用。\n\n自己创建需要邮箱登录，照片会交给 AI 服务商处理。\n\n有养猫养狗的 V 友可以试试看，看看生成出来的像不像自家那只。",
+      "paragraphs": [
+        "https://twinpet.ai/zh-hans/",
+        "简单来说，就是上传一张自己家猫或者狗的照片，生成一只可以放在电脑桌面上的宠物。",
+        "官网上放了一只叫夹子的猫，可以直接点它试试各种动作，不需要登录。往下翻也有原始照片和生成结果的对比。",
+        "桌面端用 Electron 写的，支持 Windows、macOS 和 Linux。",
+        "动作是在云端生成好之后同步到本地播放的，所以平时不需要一直联网，也不需要本地跑模型，对显卡没什么要求。",
+        "目前创建桌宠和基础待机动作是免费的，额外的动作按次购买，每个 2.49 美元起，买完可以一直用。",
+        "自己创建需要邮箱登录，照片会交给 AI 服务商处理。",
+        "有养猫养狗的 V 友可以试试看，看看生成出来的像不像自家那只。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6da42122cb1eb5609e5ec2c6",
+        "original": "https://www.v2ex.com/t/1265426#reply0"
+      },
+      "publishedAt": "2026-12-17T05:03:26.000Z",
+      "discoveredAt": "2026-12-17T05:17:31.446Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "评测/基准",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了个跨平台桌宠，可以用自己家猫狗的照片生成」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6da42122cb1eb5609e5ec2c6"
+      }
+    },
+    {
+      "id": "a0a527ef3036d8b20b3e8422f",
+      "title": "【独立创造】Xrose 更新 v0.6.0，实验性集成了 tailremote 远程桌面",
+      "originalTitle": null,
+      "summary": "https://github.com/zuoxinyu/xrose 闷头迭代到 v0.6.0，也加了很多花里胡哨的功能（代理链/节点健康评估/MCP/tailssh/taildrop 文件传输/tailremote，对，远程桌面）。 Xrose 从一开始就是为了代理+组网的场景设计的。",
+      "content": "https://github.com/zuoxinyu/xrose\n\n闷头迭代到 v0.6.0，也加了很多花里胡哨的功能（代理链/节点健康评估/MCP/tailssh/taildrop 文件传输/tailremote，对，远程桌面）。\n\nXrose 从一开始就是为了代理+组网的场景设计的。其它客户端看起来也在慢慢加入 tailscale/easytier 的支持，尤其是 flclash 和 clash verge rev 最近的更新，感觉它们的特性开始与 Xrose 撞车，所以赶紧再来推广一下。\n\nXrose 的功能覆盖是除了 Surge 外的其它客户端中 tier 1 级别的，主要差异化就是 proxy+mesh 的深度整合：\n\n甚至也可以作为旁路由网关，为其它设备提供远端代理和分流\n\n除此之外，即便不使用代理，你也可以把 Xrose 当作：\n\n组网模式：独立的 Tailscale/Easytier 共存的客户端\n\nXrose 使用 GPUI+Rust 构建，支持 Windows/macOS/Linux。会坚持以桌面用户为主，尽量贴合各平台的原生风格，不会为了移动端妥协设计成桌面上的大号手机 App。",
+      "paragraphs": [
+        "https://github.com/zuoxinyu/xrose",
+        "闷头迭代到 v0.6.0，也加了很多花里胡哨的功能（代理链/节点健康评估/MCP/tailssh/taildrop 文件传输/tailremote，对，远程桌面）。",
+        "Xrose 从一开始就是为了代理+组网的场景设计的。其它客户端看起来也在慢慢加入 tailscale/easytier 的支持，尤其是 flclash 和 clash verge rev 最近的更新，感觉它们的特性开始与 Xrose 撞车，所以赶紧再来推广一下。",
+        "Xrose 的功能覆盖是除了 Surge 外的其它客户端中 tier 1 级别的，主要差异化就是 proxy+mesh 的深度整合：",
+        "甚至也可以作为旁路由网关，为其它设备提供远端代理和分流",
+        "除此之外，即便不使用代理，你也可以把 Xrose 当作：",
+        "组网模式：独立的 Tailscale/Easytier 共存的客户端",
+        "Xrose 使用 GPUI+Rust 构建，支持 Windows/macOS/Linux。会坚持以桌面用户为主，尽量贴合各平台的原生风格，不会为了移动端妥协设计成桌面上的大号手机 App。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0a527ef3036d8b20b3e8422f",
+        "original": "https://www.v2ex.com/t/1265424#reply0"
+      },
+      "publishedAt": "2026-12-17T05:00:50.000Z",
+      "discoveredAt": "2026-12-17T05:17:31.487Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "Agent",
+        "开源生态",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "开源工程价值：「Xrose 更新 v0.6.0，实验性集成了…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0a527ef3036d8b20b3e8422f"
+      }
+    },
+    {
+      "id": "afd511adbc6fe81c02a5c9e4b",
+      "title": "【商业财报】皮罗猛烈抨击摩根大通和第一资本银行削减特朗普银行业务，但表示没有违反任何法律",
+      "originalTitle": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "summary": "美国哥伦比亚特区检察官珍妮·皮罗 (Jeanine Pirro) 周三指责摩根大通和第一资本在唐纳德·特朗普 (Donald Trump) 2020 年大选失败后不当切断了对他的服务，同时承认这些银行没有违反任何联邦法律。（来源：CNBC·商业巨头与财报）",
+      "content": "美国哥伦比亚特区检察官珍妮·皮罗 (Jeanine Pirro) 周三指责摩根大通和第一资本在唐纳德·特朗普 (Donald Trump) 2020 年大选失败后不当切断了对他的服务，同时承认这些银行没有违反任何联邦法律。\n\n在司法部的新闻发布会和长达 38 页的报告中，皮罗表示，她的办公室发现了证据，表明美国最大的五家银行因美国人的政治或宗教信仰而拒绝向他们提供银行服务。调查发现涉嫌案件涉及摩根大通、第一资本、美国银行、富国银行和道明银行。\n\n皮罗告诉记者，最引人注目的发现是，“在 2020 年 1 月大选前后的政治气候下”，特朗普及其企业据称被摩根大通和第一资本银行剥夺了银行账户。这与特朗普及其附属机构在私人诉讼中对银行提出的指控相呼应。\n\n“现在，这种行为是否违反了联邦法律？不，”皮罗说。 “没有任何联邦法律可以保护美国人免受我一直在谈论的歧视和令人愤慨、任意的行为。”",
+      "paragraphs": [
+        "美国哥伦比亚特区检察官珍妮·皮罗 (Jeanine Pirro) 周三指责摩根大通和第一资本在唐纳德·特朗普 (Donald Trump) 2020 年大选失败后不当切断了对他的服务，同时承认这些银行没有违反任何联邦法律。",
+        "在司法部的新闻发布会和长达 38 页的报告中，皮罗表示，她的办公室发现了证据，表明美国最大的五家银行因美国人的政治或宗教信仰而拒绝向他们提供银行服务。调查发现涉嫌案件涉及摩根大通、第一资本、美国银行、富国银行和道明银行。",
+        "皮罗告诉记者，最引人注目的发现是，“在 2020 年 1 月大选前后的政治气候下”，特朗普及其企业据称被摩根大通和第一资本银行剥夺了银行账户。这与特朗普及其附属机构在私人诉讼中对银行提出的指控相呼应。",
+        "“现在，这种行为是否违反了联邦法律？不，”皮罗说。 “没有任何联邦法律可以保护美国人免受我一直在谈论的歧视和令人愤慨、任意的行为。”"
+      ],
+      "originalContent": "U.S. Attorney for the District of Columbia Jeanine Pirro on Wednesday accused JPMorgan Chase and Capital One of improperly cutting off services to President Donald Trump after he lost the 2020 election, while acknowledging that the banks didn't violate any federal laws.\n\nIn a press conference and 38-page report from the Department of Justice, Pirro said her office had uncovered evidence that five of the biggest U.S. lenders had denied banking services to Americans because of their political or religious beliefs. The investigation found alleged cases involving JPMorgan, Capital One, Bank of America, Wells Fargo and TD Bank.\n\nPirro told reporters that the most striking finding was that Trump and his businesses were allegedly debanked by JPMorgan and Capital One \"following the political climate around January 2020 election.\" That echoes allegations Trump and his affiliates have made in private lawsuits against the banks.\n\n\"Now, did this behavior violate federal law? No,\" Pirro said. \"There are no federal laws that protect Americans from the discrimination and the outrageous, arbitrary behavior that I've been talking about.\"\n\nThe findings complicate Trump's campaign against debanking. The president has repeatedly called banks' decisions to cut off customers over political and religious beliefs discriminatory and unlawful, and he issued an executive order in August 2025 that directed regulators to investigate and address potentially illegal debanking.\n\nBut Pirro said Wednesday it is up to Congress to decide whether to create new protections for customers based on their political or religious beliefs.\n\nHer office sent its report to the House Financial Services Committee, Pirro added. The panel will be chaired next year by Rep. Maxine Waters, D-Calif., who has clashed with Trump over his administration's efforts to hobble the Consumer Financial Protection Bureau.\n\nThe report, which cited subpoenas to seven major banks and a review of tens of thousands of internal documents, said it found evidence that JPMorgan and Capital One considered political views in decisions about whether to maintain banking relationships.\n\nPirro said the cases involved mostly right-leaning organizations, including businesses, religious nonprofits and advocacy groups.\n\nThe most prominent findings involved Trump, whose banking relationships with JPMorgan and Capital One were terminated in 2021 following the Jan. 6 attack on the Capitol.",
+      "source": {
+        "name": "CNBC·商业巨头与财报"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afd511adbc6fe81c02a5c9e4b",
+        "original": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html"
+      },
+      "publishedAt": "2026-12-16T23:48:39.000Z",
+      "discoveredAt": "2026-12-16T23:53:27.544Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "巨头财报",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "基本面研判：从「皮罗猛烈抨击摩根大通和第一资本银行削减特朗普…」关键财务指标洞察行业龙头商业化变现能力。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afd511adbc6fe81c02a5c9e4b"
+      }
+    },
+    {
+      "id": "a82a06f9630f905fb4b007225",
+      "title": "【虎嗅商业】笑死，创投圈嘉豪创飞全世界",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 佩妮Penny的世界 ，作者：佩妮小阿姨，题图来自：视觉中国 大家好，我是 penny。 今天看到个乐子，笑死我了。哈哈哈哈哈！ 死气沉沉的行业，好久没看到这么癫的事儿了，这么快乐的事情，必须要分享给大家一起开心一下。 这应该不能算我挂人吧&hellip;&hellip;毕竟这位朋友好像也没有在意这个世界的看法的样子。 有朋友分享了我一些聊天记录，看完之后，我的内心非常震撼，就我的小脑瓜，根本想象不出来世界上怎么会有这样的人。",
+      "content": "本文来自微信公众号：佩妮Penny的世界，作者：佩妮小阿姨，题图来自：视觉中国\n\n死气沉沉的行业，好久没看到这么癫的事儿了，这么快乐的事情，必须要分享给大家一起开心一下。\n\n这应该不能算我挂人吧……毕竟这位朋友好像也没有在意这个世界的看法的样子。\n\n有朋友分享了我一些聊天记录，看完之后，我的内心非常震撼，就我的小脑瓜，根本想象不出来世界上怎么会有这样的人。我的第一反应是，聊天记录是不是 AI 生成的。\n\n（槽点太多了，哈哈哈哈哈哈，已经不知道该从何说起）\n\n要注意，他不是自己一个人在发癫，他确实是拉了好多机构的人进去。有些我也认识，身边也有一些朋友和他有过交往，问了下事儿确实是真实的。\n\n更好笑的是，拉了一堆人一通输出之后，群里含他还剩 5 个人：\n\n还不光是这个哦，他还晒出了好多聊天记录，基本上都是前倨后恭，人家没回复之后，就突然开骂。\n\n（下面我就不码了，我知道大家也都是无辜受害，哈哈哈哈）\n\n现在这位大哥在交大论坛上已经有了一个名字，叫做本质哥。（交大风评受害……）",
+      "paragraphs": [
+        "本文来自微信公众号：佩妮Penny的世界，作者：佩妮小阿姨，题图来自：视觉中国",
+        "死气沉沉的行业，好久没看到这么癫的事儿了，这么快乐的事情，必须要分享给大家一起开心一下。",
+        "这应该不能算我挂人吧……毕竟这位朋友好像也没有在意这个世界的看法的样子。",
+        "有朋友分享了我一些聊天记录，看完之后，我的内心非常震撼，就我的小脑瓜，根本想象不出来世界上怎么会有这样的人。我的第一反应是，聊天记录是不是 AI 生成的。",
+        "（槽点太多了，哈哈哈哈哈哈，已经不知道该从何说起）",
+        "要注意，他不是自己一个人在发癫，他确实是拉了好多机构的人进去。有些我也认识，身边也有一些朋友和他有过交往，问了下事儿确实是真实的。",
+        "更好笑的是，拉了一堆人一通输出之后，群里含他还剩 5 个人：",
+        "还不光是这个哦，他还晒出了好多聊天记录，基本上都是前倨后恭，人家没回复之后，就突然开骂。",
+        "（下面我就不码了，我知道大家也都是无辜受害，哈哈哈哈）",
+        "现在这位大哥在交大论坛上已经有了一个名字，叫做本质哥。（交大风评受害……）"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a82a06f9630f905fb4b007225",
+        "original": "https://www.huxiu.com/article/4914141.html?f=rss"
+      },
+      "publishedAt": "2026-12-16T23:43:16.000Z",
+      "discoveredAt": "2026-12-16T23:53:27.414Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「笑死，创投圈嘉豪创飞全世界」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a82a06f9630f905fb4b007225"
+      }
+    },
+    {
+      "id": "ae1853f414b3b0b099a7d5127",
+      "title": "【虎嗅商业】2026-2027，七大线下商业变化",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 感性城市SCity ，编辑：SCityTeam，作者：拯救上班卒 ◎人们买的不再是新东西，而是“我想过这样的生活”的入口。 2026年的商业现场，所有内容和平台的身份边界都在加速融化。 品牌开始玩综合空间，做商业地产的甲方开始下场做自营，做设计的乙方转身拿物业开店。招商的人在研究怎么做内容，运营的天天在学怎么跟IP方谈分成。 过去几年大家聊“存量”聊“非标”，到了现在，这两个词其实已经不够用了，标准和非标的界限早就没有了。",
+      "content": "本文来自微信公众号： 感性城市SCity ，编辑：SCityTeam，作者：拯救上班卒\n\n◎人们买的不再是新东西，而是“我想过这样的生活”的入口。\n\n2026年的商业现场，所有内容和平台的身份边界都在加速融化。\n\n品牌开始玩综合空间，做商业地产的甲方开始下场做自营，做设计的乙方转身拿物业开店。招商的人在研究怎么做内容，运营的天天在学怎么跟IP方谈分成。\n\n过去几年大家聊“存量”聊“非标”，到了现在，这两个词其实已经不够用了，标准和非标的界限早就没有了。\n\n还有圈子里的甲方乙方甚至丙方，在这个市场活动当主业，社交媒体能改命的年代，实体、品牌、内容、卖货的新玩法层出不穷。\n\n今天我们就来聊聊，2026-2027线下商业里，七大变化趋势。\n\n“非标”干到2026年，已经变成了一种商业操盘的底层能力：你能不能在一个具体的位置，长出一套只属于这里的内容和关系。\n\n物理层面的操作：开放街区、下沉广场、绿植、公共艺术，几年下来抄作业再升级已经七七八八，但差距为什么还在，大家开始看到更内在的原始问题：如何让人待得住。\n\n非标最有意思的是，它看起来没那么依靠品牌。跑了几年大家发现，甚至也不完全靠设计。",
+      "paragraphs": [
+        "本文来自微信公众号： 感性城市SCity ，编辑：SCityTeam，作者：拯救上班卒",
+        "◎人们买的不再是新东西，而是“我想过这样的生活”的入口。",
+        "2026年的商业现场，所有内容和平台的身份边界都在加速融化。",
+        "品牌开始玩综合空间，做商业地产的甲方开始下场做自营，做设计的乙方转身拿物业开店。招商的人在研究怎么做内容，运营的天天在学怎么跟IP方谈分成。",
+        "过去几年大家聊“存量”聊“非标”，到了现在，这两个词其实已经不够用了，标准和非标的界限早就没有了。",
+        "还有圈子里的甲方乙方甚至丙方，在这个市场活动当主业，社交媒体能改命的年代，实体、品牌、内容、卖货的新玩法层出不穷。",
+        "今天我们就来聊聊，2026-2027线下商业里，七大变化趋势。",
+        "“非标”干到2026年，已经变成了一种商业操盘的底层能力：你能不能在一个具体的位置，长出一套只属于这里的内容和关系。",
+        "物理层面的操作：开放街区、下沉广场、绿植、公共艺术，几年下来抄作业再升级已经七七八八，但差距为什么还在，大家开始看到更内在的原始问题：如何让人待得住。",
+        "非标最有意思的是，它看起来没那么依靠品牌。跑了几年大家发现，甚至也不完全靠设计。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae1853f414b3b0b099a7d5127",
+        "original": "https://www.huxiu.com/article/4914145.html?f=rss"
+      },
+      "publishedAt": "2026-12-16T23:42:38.000Z",
+      "discoveredAt": "2026-12-16T23:53:27.571Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势",
+        "论文/研究"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「2026-2027，七大线下商业变化」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae1853f414b3b0b099a7d5127"
+      }
+    },
+    {
+      "id": "a80af76473649cf559d9560d0",
+      "title": "【虎嗅商业】黑石留债甩锅，全球乐高乐园咋办？",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 旅界 ，作者：theodore熙少 卖积木的亲爹，回来扛下50亿美元债。 01 卖掉乐园二十年后，乐高家族重新接手了满身债务的默林。 上周五，乐高创始家族控股公司KIRKBI宣布，将通过旗下LEGO Holding收购默林娱乐剩余52.5%的股份，卖方包括持股32%的黑石集团，预计将在2027年上半年完成交割。 消息刚落地，最先沸腾的便是大洋彼岸的华尔街债市，此前跌到七折附近的默林债券应声暴涨。 债市的剧烈波动，也将默林紧绷的财务底牌摊到了台前。",
+      "content": "本文来自微信公众号： 旅界 ，作者：theodore熙少\n\n卖掉乐园二十年后，乐高家族重新接手了满身债务的默林。\n\n上周五，乐高创始家族控股公司KIRKBI宣布，将通过旗下LEGO Holding收购默林娱乐剩余52.5%的股份，卖方包括持股32%的黑石集团，预计将在2027年上半年完成交割。\n\n消息刚落地，最先沸腾的便是大洋彼岸的华尔街债市，此前跌到七折附近的默林债券应声暴涨。\n\n债市的剧烈波动，也将默林紧绷的财务底牌摊到了台前。\n\n标普在12月15日发布的最新报告中，披露了默林截至去年末的真实账本，集团有息借款高达39.71亿英镑，折合超50亿美元，另背负逾16亿英镑长期租赁负债。\n\n按照财务口径，巨额并购借款挂在默林母体账上，但全球11座乐高乐园度假区作为集团最值钱的核心底盘，连同其余景点共同承担着偿债兜底责任。\n\n更扎眼的数据在于，默林去年光利息支出便达3.76亿英镑，标普预计其有息债务到2027年还会升至40.49亿英镑，可去年底账上现金仅剩1.23亿英镑。\n\n值得一提的是，就在收购官宣前不到三周，默林在11月24日紧急敲定6.57亿英镑的新贷款用于借新还旧，代价是将伦敦眼与伦敦海洋馆等英国核心资产单独剥离作优先抵押。\n\n伴随新贷款排到老债前面，标普随后把默林原有担保债评级从B-下调至CCC+的深水垃圾级。",
+      "paragraphs": [
+        "本文来自微信公众号： 旅界 ，作者：theodore熙少",
+        "卖掉乐园二十年后，乐高家族重新接手了满身债务的默林。",
+        "上周五，乐高创始家族控股公司KIRKBI宣布，将通过旗下LEGO Holding收购默林娱乐剩余52.5%的股份，卖方包括持股32%的黑石集团，预计将在2027年上半年完成交割。",
+        "消息刚落地，最先沸腾的便是大洋彼岸的华尔街债市，此前跌到七折附近的默林债券应声暴涨。",
+        "债市的剧烈波动，也将默林紧绷的财务底牌摊到了台前。",
+        "标普在12月15日发布的最新报告中，披露了默林截至去年末的真实账本，集团有息借款高达39.71亿英镑，折合超50亿美元，另背负逾16亿英镑长期租赁负债。",
+        "按照财务口径，巨额并购借款挂在默林母体账上，但全球11座乐高乐园度假区作为集团最值钱的核心底盘，连同其余景点共同承担着偿债兜底责任。",
+        "更扎眼的数据在于，默林去年光利息支出便达3.76亿英镑，标普预计其有息债务到2027年还会升至40.49亿英镑，可去年底账上现金仅剩1.23亿英镑。",
+        "值得一提的是，就在收购官宣前不到三周，默林在11月24日紧急敲定6.57亿英镑的新贷款用于借新还旧，代价是将伦敦眼与伦敦海洋馆等英国核心资产单独剥离作优先抵押。",
+        "伴随新贷款排到老债前面，标普随后把默林原有担保债评级从B-下调至CCC+的深水垃圾级。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a80af76473649cf559d9560d0",
+        "original": "https://www.huxiu.com/article/4914144.html?f=rss"
+      },
+      "publishedAt": "2026-12-16T23:39:32.000Z",
+      "discoveredAt": "2026-12-16T23:53:27.721Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「黑石留债甩锅，全球乐高乐园咋办？」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a80af76473649cf559d9560d0"
+      }
+    },
+    {
+      "id": "aee4ac267fcd8cc81f52668eb",
+      "title": "【虎嗅商业】清官难断家务事",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 元淦恭说 ，作者：元淦恭 前天，《南方周末》的一篇名为《百元命案：嫖客、母亲、高学历女儿们》的文章刷屏了，关于这篇文章所讲的故事，各种延伸讨论也非常之多。 我是不太敢轻易下判断的，因为这个故事的所有戏剧元素太工整太典型了。 一位生长在单亲妈妈独自以“富养”的方式养大了三个女儿，但长期以来的经济来源只是50一次的性交易。她的大女儿二女儿分别是211和985的硕士，而小女儿是211博士在读，但她们非但没有给母亲任何经济上的反哺，甚至还在心安理得地拿母亲的钱。",
+      "content": "前天，《南方周末》的一篇名为《百元命案：嫖客、母亲、高学历女儿们》的文章刷屏了，关于这篇文章所讲的故事，各种延伸讨论也非常之多。\n\n我是不太敢轻易下判断的，因为这个故事的所有戏剧元素太工整太典型了。\n\n一位生长在单亲妈妈独自以“富养”的方式养大了三个女儿，但长期以来的经济来源只是50一次的性交易。她的大女儿二女儿分别是211和985的硕士，而小女儿是211博士在读，但她们非但没有给母亲任何经济上的反哺，甚至还在心安理得地拿母亲的钱。而这样一位含辛茹苦的母亲，最终因100元的嫖资纠纷殒命。\n\n文章发出之后，系统显示它被主动删除。我不好猜测它被删除的原因。有人认为这说明这就是当年《寒门状元之死》一样的假新闻，这应该不可能，一家大型机构媒体不会在这样的原则问题上以身犯险，而在新媒体上流传的一些资料也能够印证2025年7月的杀人案确有其事。\n\n但这篇文章里的所有细节是不是都能经得起推敲，那就是另一个问题了。一篇读下来非常顺畅，让你能够完全沉浸到作者的丝滑叙事中的非虚构，在很大程度上省去了大量的信源交代和演绎过程，而且这篇稿件本身又高度依赖三个女儿的讲述，在很大程度上接近“口述回忆”。而如果一个人有历史学知识，就知道个人回忆并不一定和事实吻合，在各种史料中的信度并不高。\n\n三个女儿出生在1993年到2000年前后。她们应该出生在一个实行“一胎化政策”（无论城市乡村，所有家庭只能生育一个子女）的地区。在这样的地区，能在九十年代连生三个女儿，稍有常识的人都知道这不是一件自然而然的事，这一定是一个极度重男轻女的家庭。\n\n根据文章的交代，三个女儿的父亲是“上门女婿”，但她们都随父姓而非母姓。一个有着重男轻女思想的男性，面对“三朵金花”，他对妻子的态度应该可想而知。他们对于如何养育这三个女儿应该有着很大的分歧。恐怕在那位母亲选择从事特殊行业之前，这一家人的生活已经充满了各种摩擦。\n\n所以，当这位母亲和父亲离婚之后，她不仅要赚钱，还要给女儿足够多的投入，这是证明她自己价值，证明她和三个女儿四口人没有那个男人也能过得很好的证据。根据文章里所说，她甚至还给女儿报拉丁舞班，这种“望女成凤”的教育方式，恐怕城里人能做到的都不多。\n\n关于这位母亲的财产状况，文章里零零散散有许多处交代。她曾经买过一套旧房子，可能后来又买了一套给自己养老的三居室，她借给过一度也成为“单亲妈妈”的二女儿10万元，后来还每月给在读博士的三女儿1000元，她还买过车准备跑网约车，她身后还留下了将近100万的存款。加上培养女儿的费用和她最低限度的必要开销，她在干这行的23年里至少赚到了三四百万。\n\n如果按照50元一次的交易来计算，这笔账是无论如何都算不过来的。所以，这不可能是一个简单的“母亲靠极其廉价且多次的交易攒下钱来，然后全部用来托举女儿”的故事。如果她真有这么多钱，她在年轻时一定拥有过更高的客单价，甚至她在一些“大客户”身上，可能得到了比较可观的收益。总之，事情没有那么简单，这位母亲的经历可能比文章中写出来的复杂得多。",
+      "paragraphs": [
+        "前天，《南方周末》的一篇名为《百元命案：嫖客、母亲、高学历女儿们》的文章刷屏了，关于这篇文章所讲的故事，各种延伸讨论也非常之多。",
+        "我是不太敢轻易下判断的，因为这个故事的所有戏剧元素太工整太典型了。",
+        "一位生长在单亲妈妈独自以“富养”的方式养大了三个女儿，但长期以来的经济来源只是50一次的性交易。她的大女儿二女儿分别是211和985的硕士，而小女儿是211博士在读，但她们非但没有给母亲任何经济上的反哺，甚至还在心安理得地拿母亲的钱。而这样一位含辛茹苦的母亲，最终因100元的嫖资纠纷殒命。",
+        "文章发出之后，系统显示它被主动删除。我不好猜测它被删除的原因。有人认为这说明这就是当年《寒门状元之死》一样的假新闻，这应该不可能，一家大型机构媒体不会在这样的原则问题上以身犯险，而在新媒体上流传的一些资料也能够印证2025年7月的杀人案确有其事。",
+        "但这篇文章里的所有细节是不是都能经得起推敲，那就是另一个问题了。一篇读下来非常顺畅，让你能够完全沉浸到作者的丝滑叙事中的非虚构，在很大程度上省去了大量的信源交代和演绎过程，而且这篇稿件本身又高度依赖三个女儿的讲述，在很大程度上接近“口述回忆”。而如果一个人有历史学知识，就知道个人回忆并不一定和事实吻合，在各种史料中的信度并不高。",
+        "三个女儿出生在1993年到2000年前后。她们应该出生在一个实行“一胎化政策”（无论城市乡村，所有家庭只能生育一个子女）的地区。在这样的地区，能在九十年代连生三个女儿，稍有常识的人都知道这不是一件自然而然的事，这一定是一个极度重男轻女的家庭。",
+        "根据文章的交代，三个女儿的父亲是“上门女婿”，但她们都随父姓而非母姓。一个有着重男轻女思想的男性，面对“三朵金花”，他对妻子的态度应该可想而知。他们对于如何养育这三个女儿应该有着很大的分歧。恐怕在那位母亲选择从事特殊行业之前，这一家人的生活已经充满了各种摩擦。",
+        "所以，当这位母亲和父亲离婚之后，她不仅要赚钱，还要给女儿足够多的投入，这是证明她自己价值，证明她和三个女儿四口人没有那个男人也能过得很好的证据。根据文章里所说，她甚至还给女儿报拉丁舞班，这种“望女成凤”的教育方式，恐怕城里人能做到的都不多。",
+        "关于这位母亲的财产状况，文章里零零散散有许多处交代。她曾经买过一套旧房子，可能后来又买了一套给自己养老的三居室，她借给过一度也成为“单亲妈妈”的二女儿10万元，后来还每月给在读博士的三女儿1000元，她还买过车准备跑网约车，她身后还留下了将近100万的存款。加上培养女儿的费用和她最低限度的必要开销，她在干这行的23年里至少赚到了三四百万。",
+        "如果按照50元一次的交易来计算，这笔账是无论如何都算不过来的。所以，这不可能是一个简单的“母亲靠极其廉价且多次的交易攒下钱来，然后全部用来托举女儿”的故事。如果她真有这么多钱，她在年轻时一定拥有过更高的客单价，甚至她在一些“大客户”身上，可能得到了比较可观的收益。总之，事情没有那么简单，这位母亲的经历可能比文章中写出来的复杂得多。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aee4ac267fcd8cc81f52668eb",
+        "original": "https://www.huxiu.com/article/4914143.html?f=rss"
+      },
+      "publishedAt": "2026-12-16T23:38:04.000Z",
+      "discoveredAt": "2026-12-16T23:53:27.878Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「清官难断家务事」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aee4ac267fcd8cc81f52668eb"
+      }
+    },
+    {
+      "id": "afc5be9f5bffc08959e18c5e5",
+      "title": "【虎嗅商业】香港楼市为何一个月变天？",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：锂铍硼，题图来自：视觉中国 短短一个月，香港楼市在&ldquo;盛夏&rdquo;与&ldquo;寒冬&rdquo;之间完成了一次毫无征兆的急转弯。 把时间拨回11月，香港各大新盘售楼处还是一派久违的沸腾景象：红磡开盘现场人潮蜿蜒出商场几百米，启德新盘两轮推售两度&ldquo;日光&rdquo;，中介举着支票本在人群里小跑，认购登记表像雪片一样飞进开发商的票箱。 可一脚踏进12月，空气仿佛在一夜之间冻住了。",
+      "content": "本文来自微信公众号：秦朔朋友圈，作者：锂铍硼，题图来自：视觉中国\n\n短短一个月，香港楼市在“盛夏”与“寒冬”之间完成了一次毫无征兆的急转弯。\n\n把时间拨回11月，香港各大新盘售楼处还是一派久违的沸腾景象：红磡开盘现场人潮蜿蜒出商场几百米，启德新盘两轮推售两度“日光”，中介举着支票本在人群里小跑，认购登记表像雪片一样飞进开发商的票箱。\n\n刚过去的周末，被视为香港二手楼市风向标的“十大屋苑”全线熄火，两天加起来只成交了区区3宗，按周暴跌七成，其中更有7个大型屋苑直接“挂零”。前一周还在算着按揭利息准备入市的准买家，突然集体把支票本塞回了口袋。\n\n冷热切换如此剧烈，恰恰撕开了香港楼市最真实的一面：作为一座没有外汇管制、实行联系汇率制的自由港，香港房价从来不是一座孤岛，而是本地政策红利与全球资金定价正面碰撞的修罗场。\n\n读懂这一个月的骤冷骤热，不仅能看清香港资产接下来的真实底牌，也能给每一个关心核心城市房价走向的人，算清一笔关于政策、利率与租金的底层大账。\n\n很多隔岸观火的人看到11月“万人排队”的新闻，第一反应是：炒房团又杀回香港了？\n\n回看整个2026年，香港楼市其实一直在走“脉冲式”行情：上半年一路冲高，6月见顶后逐步降温磨底，到了11月又突然爆出一波小阳春。单看11月的一手成绩单，确实热得烫手——红磡“瑅海”两轮开盘全数抢光，启德“天玺·天”第2期两度日光，西沙“SIERRA SEA”梅开二度当日清盘，油塘“擎海”首轮当天售罄。热门项目认购登记动辄突破10000份，超额认购约75倍，单盘累计套现逾24亿港元。\n\n但剥开这些极具视觉冲击力的海报数字，真正值得玩味的其实是藏在交易结构里的两个细节：\n\n1. 自住客与投资客的比例稳定在8:2。这个比例非常微妙。如果是10:0，说明市场一潭死水，所有人都不看好未来；如果是5:5，那是典型的投机泡沫。八成自住客打底，意味着支撑市场的是实打实的居住刚需；两成投资客进场，则为市场提供了必要的流动性与租赁房源。",
+      "paragraphs": [
+        "本文来自微信公众号：秦朔朋友圈，作者：锂铍硼，题图来自：视觉中国",
+        "短短一个月，香港楼市在“盛夏”与“寒冬”之间完成了一次毫无征兆的急转弯。",
+        "把时间拨回11月，香港各大新盘售楼处还是一派久违的沸腾景象：红磡开盘现场人潮蜿蜒出商场几百米，启德新盘两轮推售两度“日光”，中介举着支票本在人群里小跑，认购登记表像雪片一样飞进开发商的票箱。",
+        "刚过去的周末，被视为香港二手楼市风向标的“十大屋苑”全线熄火，两天加起来只成交了区区3宗，按周暴跌七成，其中更有7个大型屋苑直接“挂零”。前一周还在算着按揭利息准备入市的准买家，突然集体把支票本塞回了口袋。",
+        "冷热切换如此剧烈，恰恰撕开了香港楼市最真实的一面：作为一座没有外汇管制、实行联系汇率制的自由港，香港房价从来不是一座孤岛，而是本地政策红利与全球资金定价正面碰撞的修罗场。",
+        "读懂这一个月的骤冷骤热，不仅能看清香港资产接下来的真实底牌，也能给每一个关心核心城市房价走向的人，算清一笔关于政策、利率与租金的底层大账。",
+        "很多隔岸观火的人看到11月“万人排队”的新闻，第一反应是：炒房团又杀回香港了？",
+        "回看整个2026年，香港楼市其实一直在走“脉冲式”行情：上半年一路冲高，6月见顶后逐步降温磨底，到了11月又突然爆出一波小阳春。单看11月的一手成绩单，确实热得烫手——红磡“瑅海”两轮开盘全数抢光，启德“天玺·天”第2期两度日光，西沙“SIERRA SEA”梅开二度当日清盘，油塘“擎海”首轮当天售罄。热门项目认购登记动辄突破10000份，超额认购约75倍，单盘累计套现逾24亿港元。",
+        "但剥开这些极具视觉冲击力的海报数字，真正值得玩味的其实是藏在交易结构里的两个细节：",
+        "1. 自住客与投资客的比例稳定在8:2。这个比例非常微妙。如果是10:0，说明市场一潭死水，所有人都不看好未来；如果是5:5，那是典型的投机泡沫。八成自住客打底，意味着支撑市场的是实打实的居住刚需；两成投资客进场，则为市场提供了必要的流动性与租赁房源。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afc5be9f5bffc08959e18c5e5",
+        "original": "https://www.huxiu.com/article/4914138.html?f=rss"
+      },
+      "publishedAt": "2026-12-16T23:17:17.000Z",
+      "discoveredAt": "2026-12-16T23:53:28.034Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「香港楼市为何一个月变天？」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afc5be9f5bffc08959e18c5e5"
+      }
+    },
+    {
+      "id": "a752304801448a48877383ac5",
+      "title": "[Android] 用 GitHub Actions 构建 LineageOS 虚拟机镜像",
+      "originalTitle": "[Android] 用 GitHub Actions 构建 LineageOS 虚拟机镜像",
+      "summary": "https://github.com/aosstudio/avd Release 里提供 x86_64 和 arm64 两个镜像，预装 f-droid 和 microG，可以在 Android Studio 里使用，也可以配合我构建的 emulator 单独使用。emulator 支持一些 Google 官方不提供的架构，比如 musl 的 Linux 和 Windows on ARM。 构建一次要 10 个半小时，如果算上拆出去在其他...",
+      "content": "https://github.com/aosstudio/avd Release 里提供 x86_64 和 arm64 两个镜像，预装 f-droid 和 microG，可以在 Android Studio 里使用，也可以配合我构建的 emulator 单独使用。emulator 支持一些 Google 官方不提供的架构，比如 musl 的 Linux 和 Windows on ARM。 构建一次要 10 个半小时，如果算上拆出去在其他...",
+      "paragraphs": [
+        "https://github.com/aosstudio/avd Release 里提供 x86_64 和 arm64 两个镜像，预装 f-droid 和 microG，可以在 Android Studio 里使用，也可以配合我构建的 emulator 单独使用。emulator 支持一些 Google 官方不提供的架构，比如 musl 的 Linux 和 Windows on ARM。 构建一次要 10 个半小时，如果算上拆出去在其他..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a752304801448a48877383ac5",
+        "original": "https://www.v2ex.com/t/1265327#reply0"
+      },
+      "publishedAt": "2026-12-16T22:48:27.000Z",
+      "discoveredAt": "2026-12-16T23:56:17.165Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "副业"
+      ],
+      "score": 9.2,
+      "selected": true,
+      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a752304801448a48877383ac5"
+      }
+    },
+    {
+      "id": "ad310b9b1ec1fb1aece2be655",
+      "title": "【硅谷创投】Fintech VC Ribbit Capital 着眼于三只新基金 1.5B 美元",
+      "originalTitle": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "summary": "周三向美国证券交易委员会 (SEC) 提交的文件显示，Ribbit Capital 是一家硅谷风险投资公司，曾支持一些全球最大的金融科技公司，现已重返融资市场，可能筹集高达 15 亿美元的资金。（来源：TechCrunch·全球风险投资）",
+      "content": "周三向美国证券交易委员会 (SEC) 提交的文件显示，Ribbit Capital 是一家硅谷风险投资公司，曾支持一些全球最大的金融科技公司，现已重返融资市场，可能筹集高达 15 亿美元的资金。\n\n这家总部位于帕洛阿尔托的公司在单独的 SEC 文件中披露了三种新的投资工具，即 Ribbit Capital A、Ribbit Capital B 和 Ribbit Leap AB，每种工具的发行规模为 5 亿美元。\n\n就在 Ribbit Capital 在 5 月份披露其已从 266 名投资者那里筹集了约 5.62 亿美元的资金几个月后，最新的文件就发布了。去年 3 月，美国证券交易委员会 (SEC) 的另一份文件披露，该公司计划为另一只基金筹集 5 亿美元。\n\n值得注意的是，在提交文件时，这三只新基金均未报告筹集到任何资金。文件也没有具体说明这些基金将如何投资。此外，尚不清楚新发行的产品是更广泛的基金结构的一部分还是单独的筹款活动的一部分。 Ribbit Capital 创始人 Micky Malka 没有回应置评请求。",
+      "paragraphs": [
+        "周三向美国证券交易委员会 (SEC) 提交的文件显示，Ribbit Capital 是一家硅谷风险投资公司，曾支持一些全球最大的金融科技公司，现已重返融资市场，可能筹集高达 15 亿美元的资金。",
+        "这家总部位于帕洛阿尔托的公司在单独的 SEC 文件中披露了三种新的投资工具，即 Ribbit Capital A、Ribbit Capital B 和 Ribbit Leap AB，每种工具的发行规模为 5 亿美元。",
+        "就在 Ribbit Capital 在 5 月份披露其已从 266 名投资者那里筹集了约 5.62 亿美元的资金几个月后，最新的文件就发布了。去年 3 月，美国证券交易委员会 (SEC) 的另一份文件披露，该公司计划为另一只基金筹集 5 亿美元。",
+        "值得注意的是，在提交文件时，这三只新基金均未报告筹集到任何资金。文件也没有具体说明这些基金将如何投资。此外，尚不清楚新发行的产品是更广泛的基金结构的一部分还是单独的筹款活动的一部分。 Ribbit Capital 创始人 Micky Malka 没有回应置评请求。"
+      ],
+      "originalContent": "Ribbit Capital, a Silicon Valley venture firm that has backed some of the world’s biggest fintechs, is back in the fundraising market and could raise as much as $1.5 billion, filings with the Securities and Exchange Commission (SEC) revealed Wednesday.\n\nThe Palo Alto-based firm disclosed three new investment vehicles, namely Ribbit Capital A, Ribbit Capital B, and Ribbit Leap AB, in separate SEC filings, each listing a $500 million offering.\n\nThe latest filings come just months after Ribbit Capital disclosed in May that it had raised about $562 million from 266 investors. In March last year, a separate SEC filing revealed the firm’s plans to raise $500 million for another fund.\n\nNotably, none of the three new funds had reported any capital raised at the time of the filings. The filings also did not specify how the funds would invest. Moreover, it is unclear whether the new offerings are part of a broader fund structure or separate fundraising efforts. Ribbit Capital founder Micky Malka did not respond to a request for comments.\n\nRibbit Capital has backed several fintech companies that have since gone public, including Affirm, Coinbase, Nubank, and Robinhood. The firm has also invested heavily in India, where its bets include CRED, Fi, Groww, PhonePe, and Razorpay.\n\nFounded in 2012, Ribbit Capital has made 345 investments worldwide, leading 127 deals and recording 45 exits, per Crunchbase. The firm has raised $7.1 billion across 43 funds, and its most recent fintech investment was in co-branded credit card provider Imprint last month, according to the deal tracking site.\n\nWhile Ribbit Capital is best known for backing fintech startups, the firm has increasingly been looking beyond financial services. Its investments this year have included AI coding startup Cognition and robotics startup Enigma, whose $71 million seed round it co-led with Index Ventures in July. Ribbit Capital also ventured into defense tech, co-leading Mach Industries’ $300 million round in June before investing again in September.\n\nRibbit Capital has also been investing in energy and climate tech, backing startups such as Base Power, Antora Energy, and, most recently, Rivan Industries, which raised $100 million just last week.\n\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.\n\nJagmeet covers startups, tech policy-related updates, and all other major tech-centric developments from India for TechCrunch. He previously worked as a principal correspondent at NDTV.",
+      "source": {
+        "name": "TechCrunch·全球风险投资"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad310b9b1ec1fb1aece2be655",
+        "original": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+      },
+      "publishedAt": "2026-12-16T22:40:04.000Z",
+      "discoveredAt": "2026-12-16T23:53:29.881Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "硅谷创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「Fintech VC Ribbit Capi…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad310b9b1ec1fb1aece2be655"
+      }
+    },
+    {
+      "id": "a24f9053630b17defc472174e",
+      "title": "[Claude] Claude 网络验证计划 Mythos 5.1 和 5.2",
+      "originalTitle": "[Claude] Claude 网络验证计划 Mythos 5.1 和 5.2",
+      "summary": "Claude CVP（网络验证计划）+ Mythos 5.1 和 5.2 搭配 Ultra 套餐 仅限感兴趣者咨询 @ andeliexin （Telegram）",
+      "content": "Claude CVP（网络验证计划）+ Mythos 5.1 和 5.2 搭配 Ultra 套餐 仅限感兴趣者咨询 @ andeliexin （Telegram）",
+      "paragraphs": [
+        "Claude CVP（网络验证计划）+ Mythos 5.1 和 5.2 搭配 Ultra 套餐 仅限感兴趣者咨询 @ andeliexin （Telegram）"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a24f9053630b17defc472174e",
+        "original": "https://www.v2ex.com/t/1265326#reply0"
+      },
+      "publishedAt": "2026-12-16T22:07:13.000Z",
+      "discoveredAt": "2026-12-16T23:56:17.426Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "副业"
+      ],
+      "score": 9.4,
+      "selected": true,
+      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a24f9053630b17defc472174e"
+      }
+    },
+    {
+      "id": "aebaaccbfd0659e62350c45aa",
+      "title": "【独角兽动态】硅谷最大赌注背后的登月计划、资金和思想：Google X 的 StrictlyVC",
+      "originalTitle": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "summary": "在 StrictlyVC 活动中，我们庆祝社区并为与会者提供充足的机会进行交流，但我们知道我们的演讲者会带来更多的兴奋。（来源：TechCrunch·独角兽与并购）",
+      "content": "在 StrictlyVC 活动中，我们庆祝社区并为与会者提供充足的机会进行交流，但我们知道我们的演讲者会带来更多的兴奋。\n\n这就是为什么 2027 年我们的首场活动将由硅谷的两位明星拉开帷幕，活动将于 2027 年 2 月 4 日在山景城的 Google X 总部举行。名额有限，因此请迅速行动，在假期忙不过来之前在这里获取门票。\n\n参观登月工厂总部 X，聆听这些运营负责人 Astro Teller 的讲述。 X 负责过 Waymo、Google Brain、Wing 无人机、Verily Life Sciences 以及团队取得这些成功的无数其他项目。\n\nTeller 一直是初创企业中的一个机构；早在 2014 年，我们就邀请他作为一位杰出的演讲者参加 Disrupt，这是有原因的。但 Disrupt Stage 和 StrictlyVC 之间还是有区别的，巨大的舞台和人群逐渐退去，取而代之的是更坦诚的言论和观众的直接提问。",
+      "paragraphs": [
+        "在 StrictlyVC 活动中，我们庆祝社区并为与会者提供充足的机会进行交流，但我们知道我们的演讲者会带来更多的兴奋。",
+        "这就是为什么 2027 年我们的首场活动将由硅谷的两位明星拉开帷幕，活动将于 2027 年 2 月 4 日在山景城的 Google X 总部举行。名额有限，因此请迅速行动，在假期忙不过来之前在这里获取门票。",
+        "参观登月工厂总部 X，聆听这些运营负责人 Astro Teller 的讲述。 X 负责过 Waymo、Google Brain、Wing 无人机、Verily Life Sciences 以及团队取得这些成功的无数其他项目。",
+        "Teller 一直是初创企业中的一个机构；早在 2014 年，我们就邀请他作为一位杰出的演讲者参加 Disrupt，这是有原因的。但 Disrupt Stage 和 StrictlyVC 之间还是有区别的，巨大的舞台和人群逐渐退去，取而代之的是更坦诚的言论和观众的直接提问。"
+      ],
+      "originalContent": "At StrictlyVC events, we celebrate the community and give attendees plenty of opportunities to mix and mingle, but we know that our speakers are what bring in even more excitement.\n\nThat’s why 2027 will start off with two stars of Silicon Valley at our first event, taking place at Google X’s headquarters in Mountain View on February 4, 2027. Capacity is limited, so act quickly and get your ticket here before getting too busy with the holidays.\n\nVisit X, the Moonshot Factory’s headquarters and hear from Astro Teller, the person in charge of those operations. X has been responsible for Waymo, Google Brain, Wing drones, Verily Life Sciences, plus countless other projects from which the team has built those successes.\n\nTeller has been an institution in the startup scene; there’s a reason we’ve brought him to Disrupt as far back as 2014 as a prominent speaker. But there’s a difference between the Disrupt Stage and StrictlyVC, with the huge stage and crowds receding in favor of more candid remarks and getting direct questions from the audience.\n\nAnd while founders may want to get his perspective on emerging markets, the chaos of AI, or their own pitches, Teller has a founding journey of his own, having been the co-founding CEO of both BodyMedia Inc. and SANDbOX AD before becoming the co-founding CEO of Cerebellum Capital. It’s time to get the full spectrum of experiences within Silicon Valley.\n\nThe Moonshot Factory connections run deep within Silicon Valley, and that brings us to Gideon Yu. He’s currently the co-owner of the San Francisco 49ers, and he’s the founder and managing partner of Series X Capital, a VC firm that’s working exclusively with Alphabet’s X.\n\nIf you’re looking for expert insight into the financial realities of the new year and of earning investment or reaping its returns, Yu is the speaker you’ll want to hear from. He’s worked as the CFO of both then-Facebook and YouTube, leading crucial funding rounds and managing the titanic sale to Google.\n\nHe also was a general partner at Khosla Ventures, becoming the first external board member to join the firm and a lead behind the founding investment into what was then Square. And yes, the timing of the event means the 49ers could have clinched their place in the Super Bowl by the time you see Yu onstage, where you can offer some congratulations or condolences.\n\nRegister for your ticket here to see this all-star lineup on February 4, 2027.\n\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.",
+      "source": {
+        "name": "TechCrunch·独角兽与并购"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aebaaccbfd0659e62350c45aa",
+        "original": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/"
+      },
+      "publishedAt": "2026-12-16T21:51:20.000Z",
+      "discoveredAt": "2026-12-16T23:53:28.508Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "独角兽",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「硅谷最大赌注背后的登月计划、资金和思想：Go…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aebaaccbfd0659e62350c45aa"
+      }
+    },
     {
       "id": "a70d0e3cbfc22944a73d4e882",
       "title": "【独立创造】我又没抢到 DMIT 服务器，写了个小工具",
@@ -43,6 +610,78 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a70d0e3cbfc22944a73d4e882"
+      }
+    },
+    {
+      "id": "a8be98d5baa617cc2e24096ca",
+      "title": "【独角兽动态】加州大学伯克利分校教授推出平台，帮助学者在人工智能时代保护和发表他们的作品",
+      "originalTitle": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "summary": "对于那些职业生涯依赖于他们发表有影响力的研究的速度的学者来说，人工智能既是福也是祸。这就是为什么由加州大学伯克利分校天文学教授 Joshua Bloom 创立的一家名为 Valency 的新公司值得关注。（来源：TechCrunch·独角兽与并购）",
+      "content": "对于那些职业生涯依赖于他们发表有影响力的研究的速度的学者来说，人工智能既是福也是祸。这就是为什么由加州大学伯克利分校天文学教授 Joshua Bloom 创立的一家名为 Valency 的新公司值得关注。\n\n一方面，学者们正在使用人工智能模型来帮助他们的研究。另一方面，主要的人工智能实验室一直在数学、物理和密码学等各个领域与人类研究人员竞争并排挤人类研究人员，他们向长期存在的难题投入大量计算资源，其中一些实验室如果解决方案得到验证，将获得巨额奖金。\n\n这些实验室甚至面临指控，称他们的模型在学术界使用它们时以某种方式窃取了人类研究人员的工作成果，然后在自己的结果中使用这些信息。一些学术组织，特别是数学领域的组织，一直对人工智能实验室对这一切感到非常愤怒。\n\n根据其口号，Valency 希望成为该解决方案的一部分，成为“以人为本的人工智能加速研究之家”。如果 arXiv 是在法学硕士兴起之后而不是 20 世纪 90 年代建立的，那么它基本上就是一个重新构想的 arXiv，即学术文章的免费分发和存档服务。 （arXiv 也是由一位研究人员创建的。）",
+      "paragraphs": [
+        "对于那些职业生涯依赖于他们发表有影响力的研究的速度的学者来说，人工智能既是福也是祸。这就是为什么由加州大学伯克利分校天文学教授 Joshua Bloom 创立的一家名为 Valency 的新公司值得关注。",
+        "一方面，学者们正在使用人工智能模型来帮助他们的研究。另一方面，主要的人工智能实验室一直在数学、物理和密码学等各个领域与人类研究人员竞争并排挤人类研究人员，他们向长期存在的难题投入大量计算资源，其中一些实验室如果解决方案得到验证，将获得巨额奖金。",
+        "这些实验室甚至面临指控，称他们的模型在学术界使用它们时以某种方式窃取了人类研究人员的工作成果，然后在自己的结果中使用这些信息。一些学术组织，特别是数学领域的组织，一直对人工智能实验室对这一切感到非常愤怒。",
+        "根据其口号，Valency 希望成为该解决方案的一部分，成为“以人为本的人工智能加速研究之家”。如果 arXiv 是在法学硕士兴起之后而不是 20 世纪 90 年代建立的，那么它基本上就是一个重新构想的 arXiv，即学术文章的免费分发和存档服务。 （arXiv 也是由一位研究人员创建的。）"
+      ],
+      "originalContent": "AI has been both a blessing and a curse for academics whose careers depend on the velocity of impactful research they publish. That’s why a newly launched startup named Valency, founded by UC Berkeley astronomy professor Joshua Bloom, is worth watching.\n\nOn the one hand, academics are using AI models to help with their research. On the other, the major AI labs have been competing with and elbowing out human researchers in various fields — like math, physics, and cryptography — by throwing massive computing resources at long-standing difficult problems, some of which come with significant prize money if their solutions are verified.\n\nThe labs have even faced allegations that their models were somehow slurping up the human researchers’ work as the academics used them and then using that information in their own results. Some academic organizations, particularly in math, have been getting downright testy with the AI labs over all of this.\n\nValency hopes to be part of the solution as a “home for people-centered AI-accelerated research,” according to its tagline. It’s basically a reimagined arXiv, the free distribution and archive service for scholarly articles, if arXiv had been built after the rise of LLMs instead of in the 1990s. (arXiv was also created by a researcher.)\n\n“What we thought we needed to build was what we call a neutral Switzerland,” said Bloom (pictured above). “It has to be something that isn’t owned by one of these labs.”\n\nValency gives academics a new place to publish and disseminate their work, complete with a registered digital object identifier (DOI), a permanent identifier used for citations. Researchers are judged in their careers both on how many papers they publish and how influential those papers are, which is measured by how often other researchers cite them. The DOI supports the mechanism for tracking that.\n\nIn addition, Valency doesn’t have “page charges,” the thousands of dollars in fees academics pay to have their work published in major peer-reviewed scholarly journals like Nature. Instead, the startup makes its money much like the code-sharing site GitHub, by selling an enterprise version to large R&D organizations. It offers them features like zero data retention (so models can’t store and train off their work) and a private place to search the scientific literature without an AI lab’s prying eyes.\n\nAcademic and corporate researchers are “very worried about people siphoning off our IP by looking at our queries,” Bloom says.\n\nThe site itself, however, is friendly to AI search, with published papers accessible through the Model Context Protocol, a standard that lets AI tools connect to outside data.\n\nIt also offers a free AI review of each paper, to give researchers a “gut check” on the quality of the paper before they publish, Bloom says, such as whether the writing comes off as AI slop. However, academics should know that, while Valency built its own system for this free AI review, behind the scenes it uses a mix of models, including Claude, ChatGPT, and Gemini. Paid plans have additional controls to keep work from being shared with proprietary AI labs.",
+      "source": {
+        "name": "TechCrunch·独角兽与并购"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8be98d5baa617cc2e24096ca",
+        "original": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/"
+      },
+      "publishedAt": "2026-12-16T20:40:08.000Z",
+      "discoveredAt": "2026-12-16T23:53:32.736Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "独角兽",
+        "行业动态",
+        "论文/研究",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「加州大学伯克利分校教授推出平台，帮助学者在人…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8be98d5baa617cc2e24096ca"
+      }
+    },
+    {
+      "id": "a47af7ca3b924ee366132fb2d",
+      "title": "【独立变现】显示 HN：可以倒水的地形图",
+      "originalTitle": "Show HN: A relief map you can pour water on",
+      "summary": "找到你的家乡并在它上面种植一朵云。然后观看雨水从地形图上滴下来。使用 Mapbox/OSM 构建（来源：Show HN·独立开发者变现榜）",
+      "content": "找到你的家乡并在它上面种植一朵云。然后观看雨水从地形图上滴下来。使用 Mapbox/OSM 构建",
+      "paragraphs": [
+        "找到你的家乡并在它上面种植一朵云。然后观看雨水从地形图上滴下来。使用 Mapbox/OSM 构建"
+      ],
+      "originalContent": "Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM",
+      "source": {
+        "name": "Show HN·独立变现榜"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a47af7ca3b924ee366132fb2d",
+        "original": "https://tactile.earth/cloudburst/"
+      },
+      "publishedAt": "2026-12-16T19:01:09.000Z",
+      "discoveredAt": "2026-12-17T05:17:32.873Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "编码",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「显示 HN：可以倒水的地形图」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a47af7ca3b924ee366132fb2d"
       }
     },
     {
@@ -342,668 +981,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a425727a17ddcee44daf8069a"
-      }
-    },
-    {
-      "id": "a0a0f3675fdc25955fe5b3bc3",
-      "title": "【商业财报】环球影城将在奥兰多史诗宇宙公园引入 Sphere 场馆",
-      "originalTitle": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-      "summary": "周三，Universal Destinations & Experiences 和 Sphere Entertainment 宣布计划在佛罗里达州奥兰多开发 Sphere。（来源：CNBC·商业巨头与财报）",
-      "content": "周三，Universal Destinations & Experiences 和 Sphere Entertainment 宣布计划在佛罗里达州奥兰多开发 Sphere。\n\n拟议的娱乐场所将在环球影城的新主题公园 Epic Universe 旁边运营，可容纳约 18,000 个座位。\n\n据公告称，该场馆将举办沉浸式制作、现场表演和大型活动。新闻稿戏称这些活动可能包括格斗运动、会议和产品发布会。\n\nSphere Entertainment 的第一个场馆于 2023 年在拉斯维加斯开业。此后，该空间举办了包括 U2 和老鹰乐队在内的音乐传奇人物的驻场演出，以及《绿野仙踪》等具有移动座椅或定制气味等物理效果的电影的 4D 风格体验。",
-      "paragraphs": [
-        "周三，Universal Destinations & Experiences 和 Sphere Entertainment 宣布计划在佛罗里达州奥兰多开发 Sphere。",
-        "拟议的娱乐场所将在环球影城的新主题公园 Epic Universe 旁边运营，可容纳约 18,000 个座位。",
-        "据公告称，该场馆将举办沉浸式制作、现场表演和大型活动。新闻稿戏称这些活动可能包括格斗运动、会议和产品发布会。",
-        "Sphere Entertainment 的第一个场馆于 2023 年在拉斯维加斯开业。此后，该空间举办了包括 U2 和老鹰乐队在内的音乐传奇人物的驻场演出，以及《绿野仙踪》等具有移动座椅或定制气味等物理效果的电影的 4D 风格体验。"
-      ],
-      "originalContent": "Universal Destinations & Experiences and Sphere Entertainment announced plans to develop a Sphere in Orlando, Florida, on Wednesday.\n\nThe proposed entertainment venue will operate next to Universal's new theme park, Epic Universe, and will have space for about 18,000 seats.\n\nThe venue will host immersive productions, live residencies and marquee events, according to an announcement. The press release teased that these events may include combat sports, conferences and product launches.\n\nSphere Entertainment's first venue opened in Las Vegas in 2023. That space has since hosted residencies of musical legends, including U2 and the Eagles, and 4D-style experiences of films including \"The Wizard of Oz\" featuring physical effects like moving seats or custom scents.\n\nBillboard ranked the Sphere in Las Vegas first on its list of the world's top-grossing venues in 2026, according to the press release Wednesday. Sphere Entertainment, which also houses MSG Networks, reported $1.22 billion in revenue for the full year of 2025, up 8% compared with 2024.\n\nThe company has previously announced plans to open Sphere sites in Abu Dhabi and National Harbor in Maryland.\n\n\"Our vision has always been to create a global network of Spheres in cities that value entertainment, technology and creative ambition, making Orlando a competitive location in the site selection process,\" CEO of Sphere Entertainment James Dolan said in the release.\n\nUniversal Destinations & Experiences' latest investment comes despite continued headwinds at its theme park locations.\n\nComcast, Universal's parent company, reported that revenue fell 4.4% in its theme park division in the third quarter of 2026. The slowdown follows softer attendance at the Orlando parks in the company's second quarter, despite the opening of Epic Universe in May 2025.\n\nEpic cost an estimated $7 billion to build.",
-      "source": {
-        "name": "CNBC·商业巨头与财报"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0a0f3675fdc25955fe5b3bc3",
-        "original": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html"
-      },
-      "publishedAt": "2026-12-16T16:03:55.000Z",
-      "discoveredAt": "2026-12-16T17:51:29.053Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "巨头财报",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "基本面研判：从「环球影城将在奥兰多史诗宇宙公园引入 Sphe…」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0a0f3675fdc25955fe5b3bc3"
-      }
-    },
-    {
-      "id": "afc80637a38404ed5a3ee288f",
-      "title": "【独立创造】做了个 3 MB 的 Mac 清理工具，免费开源",
-      "originalTitle": null,
-      "summary": "Mac 硬盘小，Xcode 和各种包管理器的缓存又很能长，隔段时间就得手动清一遍。清理软件试过一些，要么订阅，要么太重，就自己写了一个，叫「轻扫清理」，英文名 Whisk。 安装包 3 MB 多，Swift + SwiftUI 写的，我自己的机器上扫一遍不到 2 秒。 清缓存和开发垃圾 应用缓存、日志、旧安装包，还有 DerivedData、npm、pip、Homebrew 这些。拿不准的会标「需确认」，不会默认勾上。",
-      "content": "Mac 硬盘小，Xcode 和各种包管理器的缓存又很能长，隔段时间就得手动清一遍。清理软件试过一些，要么订阅，要么太重，就自己写了一个，叫「轻扫清理」，英文名 Whisk。\n\n安装包 3 MB 多，Swift + SwiftUI 写的，我自己的机器上扫一遍不到 2 秒。\n\n应用缓存、日志、旧安装包，还有 DerivedData、npm、pip、Homebrew 这些。拿不准的会标「需确认」，不会默认勾上。\n\n图里的 AI 解读是可选的，可以接 DeepSeek 或者本机模型。只发路径、大小这类信息，不传文件内容，不配置就不会用到。\n\n会把配置、缓存、容器一起找出来。以前直接拖进废纸篓留下的残留也能找。\n\n一层层点进去看，另外也能直接列大文件，或者找很久没动过的 node_modules、.build、target。\n\n默认都是移到废纸篓，清空废纸篓之前可以一键撤销。也带了命令行和定时清理。\n\n需要 macOS 26 以上，Apple 芯片。安装包经过苹果公证。\n\n官网：https://woodui.com/whisk\n\n源码（GPL-3.0）：https://github.com/woodti/whisk",
-      "paragraphs": [
-        "Mac 硬盘小，Xcode 和各种包管理器的缓存又很能长，隔段时间就得手动清一遍。清理软件试过一些，要么订阅，要么太重，就自己写了一个，叫「轻扫清理」，英文名 Whisk。",
-        "安装包 3 MB 多，Swift + SwiftUI 写的，我自己的机器上扫一遍不到 2 秒。",
-        "应用缓存、日志、旧安装包，还有 DerivedData、npm、pip、Homebrew 这些。拿不准的会标「需确认」，不会默认勾上。",
-        "图里的 AI 解读是可选的，可以接 DeepSeek 或者本机模型。只发路径、大小这类信息，不传文件内容，不配置就不会用到。",
-        "会把配置、缓存、容器一起找出来。以前直接拖进废纸篓留下的残留也能找。",
-        "一层层点进去看，另外也能直接列大文件，或者找很久没动过的 node_modules、.build、target。",
-        "默认都是移到废纸篓，清空废纸篓之前可以一键撤销。也带了命令行和定时清理。",
-        "需要 macOS 26 以上，Apple 芯片。安装包经过苹果公证。",
-        "官网：https://woodui.com/whisk",
-        "源码（GPL-3.0）：https://github.com/woodti/whisk"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afc80637a38404ed5a3ee288f",
-        "original": "https://www.v2ex.com/t/1265320#reply0"
-      },
-      "publishedAt": "2026-12-16T15:59:25.000Z",
-      "discoveredAt": "2026-12-16T17:51:41.380Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "开源工程价值：「做了个 3 MB 的 Mac 清理工具，免费…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afc80637a38404ed5a3ee288f"
-      }
-    },
-    {
-      "id": "a77105018fe42f1d318894569",
-      "title": "【独立创造】开源了 AppleSigner，给 Mac 应用签名、验签和公证的小工具",
-      "originalTitle": null,
-      "summary": "偶尔发一次 Mac 应用，还得翻一遍 codesign 、 notarytool 和 stapler 的用法。 为了少敲几条命令，我做了 AppleSigner。 拖入 .app ，支持临时签名、开发者签名和自动公证。 支持重签未加密的 iOS 开发包（ .ipa ）。 本地验签，保留原文件，私钥始终留在钥匙串中。 Swift 原生开发，零第三方依赖，免费开源。 支持 Apple 芯片的 Mac，需 macOS 14 及以上。欢迎 V 友试用！欢迎 Star/Fork！",
-      "content": "偶尔发一次 Mac 应用，还得翻一遍 codesign、notarytool 和 stapler 的用法。\n\n为了少敲几条命令，我做了 AppleSigner。\n\n拖入 .app，支持临时签名、开发者签名和自动公证。\n\n支持 Apple 芯片的 Mac，需 macOS 14 及以上。欢迎 V 友试用！欢迎 Star/Fork！",
-      "paragraphs": [
-        "偶尔发一次 Mac 应用，还得翻一遍 codesign、notarytool 和 stapler 的用法。",
-        "为了少敲几条命令，我做了 AppleSigner。",
-        "拖入 .app，支持临时签名、开发者签名和自动公证。",
-        "支持 Apple 芯片的 Mac，需 macOS 14 及以上。欢迎 V 友试用！欢迎 Star/Fork！"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a77105018fe42f1d318894569",
-        "original": "https://www.v2ex.com/t/1265319#reply0"
-      },
-      "publishedAt": "2026-12-16T15:53:55.000Z",
-      "discoveredAt": "2026-12-16T17:51:41.659Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "开源工程价值：「开源了 AppleSigner，给 Mac …」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a77105018fe42f1d318894569"
-      }
-    },
-    {
-      "id": "a7b9f311842dbec234ba7f6ef",
-      "title": "【硅谷创投】Orange Collective 为人工智能原生风险投资制定了新策略",
-      "originalTitle": "Orange Collective has a new playbook for AI-native venture capital",
-      "summary": "尽管人们都关注数字化和颠覆性变革，但风险投资仍然是一项主要靠手工操作的业务。创始人会议仍然是面对面进行，交易是通过关系达成的，而社交大多以老式的方式进行。（来源：TechCrunch·全球风险投资）",
-      "content": "尽管人们都关注数字化和颠覆性变革，但风险投资仍然是一项主要靠手工操作的业务。创始人会议仍然是面对面进行，交易是通过关系达成的，而社交大多以老式的方式进行。\n\n但随着人工智能浪潮的临近，一家公司计划通过更加自动化的方式颠覆旧的交易流程。\n\nOrange Collective 采用了一种新方法，专注于主动尽职调查、持续的人工智能驱动研究以及果断的早期投资。周三，该公司宣布成立一支由 Blue Opal Capital 牵头的 5600 万美元新基金。该公司的有限合伙人包括 150 名 Y Combinator 校友，其中包括 Josh Kushner、Adam D’Angelo 和 SignalFire 的 Chris Farmer。\n\n新基金将投资每个 Y 组合批次中的四家公司，每家开具 100 万至 200 万美元的支票——与许多风险投资公司相比，范围有限。但有限的范围使得合作伙伴能够开创一种完全不同的方法，使用人工智能工具进行深入、持续的研究，优先考虑数据而不是面对面的接触。",
-      "paragraphs": [
-        "尽管人们都关注数字化和颠覆性变革，但风险投资仍然是一项主要靠手工操作的业务。创始人会议仍然是面对面进行，交易是通过关系达成的，而社交大多以老式的方式进行。",
-        "但随着人工智能浪潮的临近，一家公司计划通过更加自动化的方式颠覆旧的交易流程。",
-        "Orange Collective 采用了一种新方法，专注于主动尽职调查、持续的人工智能驱动研究以及果断的早期投资。周三，该公司宣布成立一支由 Blue Opal Capital 牵头的 5600 万美元新基金。该公司的有限合伙人包括 150 名 Y Combinator 校友，其中包括 Josh Kushner、Adam D’Angelo 和 SignalFire 的 Chris Farmer。",
-        "新基金将投资每个 Y 组合批次中的四家公司，每家开具 100 万至 200 万美元的支票——与许多风险投资公司相比，范围有限。但有限的范围使得合作伙伴能够开创一种完全不同的方法，使用人工智能工具进行深入、持续的研究，优先考虑数据而不是面对面的接触。"
-      ],
-      "originalContent": "For all the focus on digitization and disruptive change, venture capital is still a mostly manual business. Founder meetings still happen in person, deals are forged through relationships, and networking mostly happens the old-fashioned way.\n\nBut with the tidal wave of AI approaching, one firm has a plan to disrupt the old dealmaking process with something more automated.\n\nOrange Collective has a new approach, focused on proactive diligence, continuous AI-powered research, and decisive early investments. On Wednesday, the firm announced a new $56 million fund, anchored by Blue Opal Capital. The firm’s limited partners include 150 Y Combinator alums, including Josh Kushner, Adam D’Angelo and SignalFire’s Chris Farmer.\n\nThe new fund will invest in four companies from each Y combinator batch, writing checks of $1 million to $2 million each — a limited scope compared to many VC firms. But that limited scope has allowed the partners to pioneer a radically different approach, using AI tools to perform deep, continuous research that prioritizes data over in-person contacts.\n\n“The shape of venture is changing, just like every industry that founders are building in,” says general partner Dave Yen. “We think this is where the future is. And we’re builders at heart, so we love doing it.”\n\nAt the heart of the system is a tool called Portal, which does continuous research on every company that comes out of Y Combinator. The system pulls in the accelerator’s own data alongside public-facing info about each company, as well as traction signals like search traffic and GitHub stars. Deep research agents then pull in founder bios, hires, investment memos, and any asks the companies have made to investors. The result, as Dave puts it, “looks more like Cursor than a traditional CRM.”\n\nThat task is apparently made simpler because of the Y Combinator ecosystem, which already comes with significant structured data. Companies are already sorted into batches, and trusted information on founders and products is available from the source. Research agents just take it from there.\n\nOrange Collective’s goal is a kind of continuous, automated, due diligence process powered by AI agents. Because the data and resulting analysis is done proactively, Orange will typically only approach a founder when they’ve already decided to invest, flipping the traditional VC process on its head.\n\nRoughly 40% of Orange Collective’s current portfolio is dev tools, and Portal draws heavily on those products. The system uses Context.dev to ingest data, and most of the coding was done through Paradev’s agent developer environment, with Mastra handling the broader agent framework.\n\nThere’s a mobile app, but the firm has also built out a headless version that can output data through an MCP system or a command-line interface, making it easy for partners to cultivate their own unique setups. The next item on the roadmap is a more proactive assistant module (“Instinct for diligence”), but they haven’t gotten there quite yet.",
-      "source": {
-        "name": "TechCrunch·全球风险投资"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7b9f311842dbec234ba7f6ef",
-        "original": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
-      },
-      "publishedAt": "2026-12-16T15:15:05.000Z",
-      "discoveredAt": "2026-12-16T17:51:23.301Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "硅谷创投",
-        "行业动态",
-        "大佬观点",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「Orange Collective 为人工智…」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7b9f311842dbec234ba7f6ef"
-      }
-    },
-    {
-      "id": "a98d7cfc353da7a06cbbf1328",
-      "title": "【独立创造】我想问问像 livematrix 这种类型网站能赚到钱吗？",
-      "originalTitle": null,
-      "summary": "最近看不少人在闲鱼上卖教程、卖文章，搬 X 文章来卖，我就自己去试了几家。试下来发现，有的卖家收完钱就是发一个网盘链接。但是链接有时会失效，得回头找卖家补；另外有时还得先装个客户端。 我就突发奇想：如果卖的是一篇文章或者图文教程，能不能发个网页链接，让买家点开直接看？但又能做到保密。顺着这个想法，我做了个小站，叫 LiveMatrix 。 用法很简单。比如你在闲鱼卖一篇自己写的教程，可以把前几段放出来让人先看看。",
-      "content": "最近看不少人在闲鱼上卖教程、卖文章，搬 X 文章来卖，我就自己去试了几家。试下来发现，有的卖家收完钱就是发一个网盘链接。但是链接有时会失效，得回头找卖家补；另外有时还得先装个客户端。\n\n我就突发奇想：如果卖的是一篇文章或者图文教程，能不能发个网页链接，让买家点开直接看？但又能做到保密。顺着这个想法，我做了个小站，叫 LiveMatrix。\n\n用法很简单。比如你在闲鱼卖一篇自己写的教程，可以把前几段放出来让人先看看。对方在闲鱼买了以后，你发给他一个阅读码，他打开网页输码就能读，不用注册，也不用下载。每个买家可以用不同的码，哪个码被转发了，可以单独撤掉，不用换链接重新发一遍。\n\n有兴趣的 V 友可以试试，也想听听大家的意见，看看有什么需要补充的。",
-      "paragraphs": [
-        "最近看不少人在闲鱼上卖教程、卖文章，搬 X 文章来卖，我就自己去试了几家。试下来发现，有的卖家收完钱就是发一个网盘链接。但是链接有时会失效，得回头找卖家补；另外有时还得先装个客户端。",
-        "我就突发奇想：如果卖的是一篇文章或者图文教程，能不能发个网页链接，让买家点开直接看？但又能做到保密。顺着这个想法，我做了个小站，叫 LiveMatrix。",
-        "用法很简单。比如你在闲鱼卖一篇自己写的教程，可以把前几段放出来让人先看看。对方在闲鱼买了以后，你发给他一个阅读码，他打开网页输码就能读，不用注册，也不用下载。每个买家可以用不同的码，哪个码被转发了，可以单独撤掉，不用换链接重新发一遍。",
-        "有兴趣的 V 友可以试试，也想听听大家的意见，看看有什么需要补充的。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a98d7cfc353da7a06cbbf1328",
-        "original": "https://www.v2ex.com/t/1265309#reply0"
-      },
-      "publishedAt": "2026-12-16T15:09:01.000Z",
-      "discoveredAt": "2026-12-16T17:51:41.936Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "多模态",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「我想问问像 livematrix 这种类型网…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a98d7cfc353da7a06cbbf1328"
-      }
-    },
-    {
-      "id": "a129d21d700d1d7a9a6d006f7",
-      "title": "【独立创造】第 6 个月开始盈利，一年后为什么还没回本？我开源了一个 IAP 商业模型",
-      "originalTitle": null,
-      "summary": "假设有个用户在 12 月底买了一年会员。做明年的投放预算时，这笔钱里有多少可以用来买量，又有多少得留给接下来 12 个月的推理账单？ 为了回答这个问题，我做了 IAP Break-Even 。它按月跟踪每批新增用户，算他们什么时候付费、续订和退款，每个月还要消耗多少 Token，再把订单、收入确认和现金流分开来看。 我用一个虚构的 AI 订阅 App 跑了两次模拟。 全年广告预算不变，只改基础单次安装成本（CPI）。 每次安装 1.50 美元 。",
-      "content": "假设有个用户在 12 月底买了一年会员。做明年的投放预算时，这笔钱里有多少可以用来买量，又有多少得留给接下来 12 个月的推理账单？\n\n为了回答这个问题，我做了 IAP Break-Even。它按月跟踪每批新增用户，算他们什么时候付费、续订和退款，每个月还要消耗多少 Token，再把订单、收入确认和现金流分开来看。\n\n我用一个虚构的 AI 订阅 App 跑了两次模拟。 全年广告预算不变，只改基础单次安装成本（CPI）。\n\n每次安装 1.50 美元。从第 6 个月起，单月账单净利转正。到第 11 个月，累计账单净利也转正了。第 12 个月末，按账单算累计赚了约 28 万美元，但已售订单还有约 108 万美元的后续服务成本。扣掉这笔钱，仍差约 80 万美元。\n\n每次安装 1.10 美元。扣完后续服务成本还剩约 48 万美元。利润和现金都在一年内回正，项目在第 12 个月回本。\n\n这两个数只适用于这组假设。可以打开这个案例，切换两档 CPI，再换成自己的续订率和用量，看看结论还成不成立。\n\n另一个值得试的变量是回款时间。把 7 天改成 60 天，利润相同，资金缺口峰值却多了约 62 万美元。\n\n模型按 MIT 许可开源。无需注册，下载一个 HTML 文件就能离线运行，测算结果可以导出到 Excel。\n\n想听听做过年费订阅的朋友怎么估算后续成本。你们按平均用量预留，还是会给重度用户单独建一套假设？",
-      "paragraphs": [
-        "假设有个用户在 12 月底买了一年会员。做明年的投放预算时，这笔钱里有多少可以用来买量，又有多少得留给接下来 12 个月的推理账单？",
-        "为了回答这个问题，我做了 IAP Break-Even。它按月跟踪每批新增用户，算他们什么时候付费、续订和退款，每个月还要消耗多少 Token，再把订单、收入确认和现金流分开来看。",
-        "我用一个虚构的 AI 订阅 App 跑了两次模拟。 全年广告预算不变，只改基础单次安装成本（CPI）。",
-        "每次安装 1.50 美元。从第 6 个月起，单月账单净利转正。到第 11 个月，累计账单净利也转正了。第 12 个月末，按账单算累计赚了约 28 万美元，但已售订单还有约 108 万美元的后续服务成本。扣掉这笔钱，仍差约 80 万美元。",
-        "每次安装 1.10 美元。扣完后续服务成本还剩约 48 万美元。利润和现金都在一年内回正，项目在第 12 个月回本。",
-        "这两个数只适用于这组假设。可以打开这个案例，切换两档 CPI，再换成自己的续订率和用量，看看结论还成不成立。",
-        "另一个值得试的变量是回款时间。把 7 天改成 60 天，利润相同，资金缺口峰值却多了约 62 万美元。",
-        "模型按 MIT 许可开源。无需注册，下载一个 HTML 文件就能离线运行，测算结果可以导出到 Excel。",
-        "想听听做过年费订阅的朋友怎么估算后续成本。你们按平均用量预留，还是会给重度用户单独建一套假设？"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a129d21d700d1d7a9a6d006f7",
-        "original": "https://www.v2ex.com/t/1265305#reply0"
-      },
-      "publishedAt": "2026-12-16T14:55:23.000Z",
-      "discoveredAt": "2026-12-16T17:51:42.209Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "开源工程价值：「第 6 个月开始盈利，一年后为什么还没回本？…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a129d21d700d1d7a9a6d006f7"
-      }
-    },
-    {
-      "id": "ae5bb796fb54edb55f3775bbb",
-      "title": "【独立创造】用 Codex 做了个小工具：排查 Claude Code / Codex CLI 升级后仍是旧版本",
-      "originalTitle": null,
-      "summary": "最近用 Codex 做了开源项目 Agent CLI Maintenance ，帮助排查 Claude Code / Codex CLI 升级后仍运行旧版本 的问题。 能做什么 找出多份安装，对比路径和版本，定位 PATH 冲突并验证更新。 开发者集成 提供 Rust、TypeScript、Swift SDK 和 JSON 协议，方便开发者把 CLI 安装、版本与 PATH 检测能力集成到自己的应用。",
-      "content": "最近用 Codex 做了开源项目 Agent CLI Maintenance，帮助排查 Claude Code / Codex CLI 升级后仍运行旧版本的问题。\n\n找出多份安装，对比路径和版本，定位 PATH 冲突并验证更新。\n\n提供 Rust、TypeScript、Swift SDK 和 JSON 协议，方便开发者把 CLI 安装、版本与 PATH 检测能力集成到自己的应用。\n\n官网：免安装示例与 PATH 模拟器 · GitHub 项目\n\n欢迎试用，分享你遇到的多版本冲突或对诊断输出的反馈！",
-      "paragraphs": [
-        "最近用 Codex 做了开源项目 Agent CLI Maintenance，帮助排查 Claude Code / Codex CLI 升级后仍运行旧版本的问题。",
-        "找出多份安装，对比路径和版本，定位 PATH 冲突并验证更新。",
-        "提供 Rust、TypeScript、Swift SDK 和 JSON 协议，方便开发者把 CLI 安装、版本与 PATH 检测能力集成到自己的应用。",
-        "官网：免安装示例与 PATH 模拟器 · GitHub 项目",
-        "欢迎试用，分享你遇到的多版本冲突或对诊断输出的反馈！"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae5bb796fb54edb55f3775bbb",
-        "original": "https://www.v2ex.com/t/1265301#reply0"
-      },
-      "publishedAt": "2026-12-16T14:36:36.000Z",
-      "discoveredAt": "2026-12-16T23:53:51.332Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "Agent",
-        "开源生态",
-        "MCP/工具调用",
-        "产品更新",
-        "评测/基准"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "开源工程价值：「用 Codex 做了个小工具：排查 Clau…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae5bb796fb54edb55f3775bbb"
-      }
-    },
-    {
-      "id": "a759bea6cc4bec77eaa6419b7",
-      "title": "【独立创造】ReadFerry：一个通过 Chrome 浏览器管理 kindle 的网站",
-      "originalTitle": null,
-      "summary": "有时候 Amazon 的 sendtokindle 文件转换失败让人很抓狂，calibre 好用但是文件管理让我很难受。去网上在线转换效果有时候也并不好。 于是自己 vibe 了一个这个网页，通过 chrome 来管理 kindle，自带转换和修复功能，所有数据都在本地，不需要注册没有广告，Windows 系统的话只支持 2022 年以前的 kindle（不支持 MTP），Mac 系统所有 kindle 都支持，通过 USB 数据线连接，不需要 calibre 或者等待 am…",
-      "content": "有时候 Amazon 的 sendtokindle 文件转换失败让人很抓狂，calibre 好用但是文件管理让我很难受。去网上在线转换效果有时候也并不好。 于是自己 vibe 了一个这个网页，通过 chrome 来管理 kindle，自带转换和修复功能，所有数据都在本地，不需要注册没有广告，Windows 系统的话只支持 2022 年以前的 kindle（不支持 MTP），Mac 系统所有 kindle 都支持，通过 USB 数据线连接，不需要 calibre 或者等待 amazon 的格式转换了。我自己是 Mac+Kindle scribe，感觉这样管理书比之前方便一些。 目前支持了绝大多数的书籍格式，所以可以做到不用关心格式，直接点击发送到 kindle 就可以了。也支持一些杂七杂八的小功能，比如为书籍添加拼音或者日语假名，pdf 的裁边等等。 https://readferry.com/ 欢迎大家试用和反馈。",
-      "paragraphs": [
-        "有时候 Amazon 的 sendtokindle 文件转换失败让人很抓狂，calibre 好用但是文件管理让我很难受。去网上在线转换效果有时候也并不好。 于是自己 vibe 了一个这个网页，通过 chrome 来管理 kindle，自带转换和修复功能，所有数据都在本地，不需要注册没有广告，Windows 系统的话只支持 2022 年以前的 kindle（不支持 MTP），Mac 系统所有 kindle 都支持，通过 USB 数据线连接，不需要 calibre 或者等待 amazon 的格式转换了。我自己是 Mac+Kindle scribe，感觉这样管理书比之前方便一些。 目前支持了绝大多数的书籍格式，所以可以做到不用关心格式，直接点击发送到 kindle 就可以了。也支持一些杂七杂八的小功能，比如为书籍添加拼音或者日语假名，pdf 的裁边等等。 https://readferry.com/ 欢迎大家试用和反馈。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a759bea6cc4bec77eaa6419b7",
-        "original": "https://www.v2ex.com/t/1265297#reply0"
-      },
-      "publishedAt": "2026-12-16T14:20:39.000Z",
-      "discoveredAt": "2026-12-16T23:53:51.594Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「ReadFerry：一个通过 Chrome …」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a759bea6cc4bec77eaa6419b7"
-      }
-    },
-    {
-      "id": "a01167de2ca7b011c06c8961a",
-      "title": "【钛媒创投】张忠谋谈 AI：不是泡沫，但要控制",
-      "originalTitle": null,
-      "summary": "资料图 作者 | 硅谷Tech news，编辑 | 智客ZhiKer 2026 年这一整年，亚马逊、微软、谷歌和 Meta 相继上调全年资本开支，四家合计达到 7000 亿美元以上，较上一年增长超过六成，这些钱主要投向数据中心新建扩容与 AI 芯片采购。 作为全球芯片的主要制造方， 台积电 公布第三季度业绩时，把全年资本开支定在 600 亿至 640 亿美元，称未来三年会明显高于此前三年，未来几年将在中国台湾建设 13 座先进制程与先进封装厂。",
-      "content": "作者 | 硅谷Tech news，编辑 | 智客ZhiKer\n\n2026 年这一整年，亚马逊、微软、谷歌和 Meta 相继上调全年资本开支，四家合计达到 7000 亿美元以上，较上一年增长超过六成，这些钱主要投向数据中心新建扩容与 AI 芯片采购。\n\n作为全球芯片的主要制造方，台积电公布第三季度业绩时，把全年资本开支定在 600 亿至 640 亿美元，称未来三年会明显高于此前三年，未来几年将在中国台湾建设 13 座先进制程与先进封装厂。\n\n12 月初，一档商业管理类播客播出对台积电创办人张忠谋的专访。被问到怎么看待 AI，他明确表示AI不是泡沫，会长期与我们同在，又说“事实上，我认为它是我们需要加以控制的东西。它绝不是一个被动的工具，完全不像手机，人工智能是那种可能会超越并失控的东西”。\n\n播客主持人在开场介绍中说，智能手机和 AI 应用所需先进芯片的九成以上由台积电制造，其中许多由英伟达设计，真正把它们造出来的几乎全部是台积电。\n\n访谈中他专门谈到台积电的责任，他认为大多数人可能没有意识到，如果突然停止生产，世界经济会大幅下滑，他看过一些估算数字，但访谈现场没有做具体的引用。\n\n单就手机而言，数十亿人已经开始依赖手机，一旦停产或者大幅减产，手机要么变得昂贵得多，要么甚至不复存在，数十亿人的经济和生活方式都会受到巨大影响。这份责任既对股东，也对全球普通公众，公司很清楚。\n\n他在访谈中用手机作对照，手机能做什么，出厂时由硬件和操作系统写定，没人会担心一部手机自行扩张；AI 不一样，它的能力还能继续往上走，走到哪一步事先说不准。\n\n台积电几十年建立起来的交付信用，靠的是能力可计量、责任可分割。他并不为每一个客户做技术研发创新，每一代工艺只绑定一位真正的合作伙伴客户，28 纳米是一代，40 纳米是一代，然后是 20 纳米。\n\n某一代工艺出问题、良率不达预期时，台积电会承担自己那份责任。过去 40 年出过几次，其中一次客户不得不向它的客户支付违约金，台积电也承担了那部分，最终没有让公司盈利受到严重损害。",
-      "paragraphs": [
-        "作者 | 硅谷Tech news，编辑 | 智客ZhiKer",
-        "2026 年这一整年，亚马逊、微软、谷歌和 Meta 相继上调全年资本开支，四家合计达到 7000 亿美元以上，较上一年增长超过六成，这些钱主要投向数据中心新建扩容与 AI 芯片采购。",
-        "作为全球芯片的主要制造方，台积电公布第三季度业绩时，把全年资本开支定在 600 亿至 640 亿美元，称未来三年会明显高于此前三年，未来几年将在中国台湾建设 13 座先进制程与先进封装厂。",
-        "12 月初，一档商业管理类播客播出对台积电创办人张忠谋的专访。被问到怎么看待 AI，他明确表示AI不是泡沫，会长期与我们同在，又说“事实上，我认为它是我们需要加以控制的东西。它绝不是一个被动的工具，完全不像手机，人工智能是那种可能会超越并失控的东西”。",
-        "播客主持人在开场介绍中说，智能手机和 AI 应用所需先进芯片的九成以上由台积电制造，其中许多由英伟达设计，真正把它们造出来的几乎全部是台积电。",
-        "访谈中他专门谈到台积电的责任，他认为大多数人可能没有意识到，如果突然停止生产，世界经济会大幅下滑，他看过一些估算数字，但访谈现场没有做具体的引用。",
-        "单就手机而言，数十亿人已经开始依赖手机，一旦停产或者大幅减产，手机要么变得昂贵得多，要么甚至不复存在，数十亿人的经济和生活方式都会受到巨大影响。这份责任既对股东，也对全球普通公众，公司很清楚。",
-        "他在访谈中用手机作对照，手机能做什么，出厂时由硬件和操作系统写定，没人会担心一部手机自行扩张；AI 不一样，它的能力还能继续往上走，走到哪一步事先说不准。",
-        "台积电几十年建立起来的交付信用，靠的是能力可计量、责任可分割。他并不为每一个客户做技术研发创新，每一代工艺只绑定一位真正的合作伙伴客户，28 纳米是一代，40 纳米是一代，然后是 20 纳米。",
-        "某一代工艺出问题、良率不达预期时，台积电会承担自己那份责任。过去 40 年出过几次，其中一次客户不得不向它的客户支付违约金，台积电也承担了那部分，最终没有让公司盈利受到严重损害。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a01167de2ca7b011c06c8961a",
-        "original": "https://www.tmtpost.com/8242853.html"
-      },
-      "publishedAt": "2026-12-16T14:07:56.000Z",
-      "discoveredAt": "2026-12-16T17:51:24.828Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "基本面研判：从「张忠谋谈 AI：不是泡沫，但要控制」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a01167de2ca7b011c06c8961a"
-      }
-    },
-    {
-      "id": "a68b7587d5b205b8f5c5ae2ef",
-      "title": "【钛媒创投】我的工资一年从200万元缩水到60万元",
-      "originalTitle": "My Pay Package Shrinks From RMB 2 million to RMB 600,000 in a Year",
-      "summary": "在短短一年多的时间里，我获得了博士学位。中国顶尖大学人工智能专业的毕业生——我的估值缩水了70%：我的工作机会从字节跳动变成了一家小型自动驾驶公司，我的年薪从200万元人民币降到了60万元人民币。（来源：钛媒体·资本与一级市场）",
-      "content": "在短短一年多的时间里，我获得了博士学位。中国顶尖大学人工智能专业的毕业生——我的估值缩水了70%：我的工作机会从字节跳动变成了一家小型自动驾驶公司，我的年薪从200万元人民币降到了60万元人民币。\n\n我获得了博士学位。 2026年6月，我发了几十份简历。直到上个月底，我终于找到了自己的立足之地，与一家自动驾驶初创公司签约，总金额约为人民币60万元。\n\n我是2024年10月收到200万的offer。当时我正在读第三个博士的第二学期。那年，距离2025年夏天毕业还有将近一年的时间，字节跳动提前“预定”了我。\n\n字节跳动给我提供的职位是视频生成算法研究员。月底工资8万元；年终奖金为基本工资的3-5个月；签约奖金28万元；股权分四年归属，算下来，每年大约60万元。",
-      "paragraphs": [
-        "在短短一年多的时间里，我获得了博士学位。中国顶尖大学人工智能专业的毕业生——我的估值缩水了70%：我的工作机会从字节跳动变成了一家小型自动驾驶公司，我的年薪从200万元人民币降到了60万元人民币。",
-        "我获得了博士学位。 2026年6月，我发了几十份简历。直到上个月底，我终于找到了自己的立足之地，与一家自动驾驶初创公司签约，总金额约为人民币60万元。",
-        "我是2024年10月收到200万的offer。当时我正在读第三个博士的第二学期。那年，距离2025年夏天毕业还有将近一年的时间，字节跳动提前“预定”了我。",
-        "字节跳动给我提供的职位是视频生成算法研究员。月底工资8万元；年终奖金为基本工资的3-5个月；签约奖金28万元；股权分四年归属，算下来，每年大约60万元。"
-      ],
-      "originalContent": "In just a little over a year, I—a Ph.D. holder in artificial intelligence from a top Chinese university—saw my valuation shrink by 70%: my job offer went from a ByteDance role to a small autonomous-driving firm, and my annual pay dropped from RMB 2 million to RMB 600,000.\n\nI earned my Ph.D. in June 2026, and I sent out dozens and dozens of resumes. It wasn’t until the end of last month that I finally found a place for myself, signing with an autonomous-driving startup for a total package of about RMB 600,000.\n\nI received the RMB 2 million offer in October 2024. At the time, I was in the second semester of my third Ph.D. year, still nearly a full year away from graduating in the summer of 2025, and ByteDance “pre-booked” me early.\n\nThe position ByteDance offered me was Video Generation Algorithm Researcher. The base monthly salary was RMB 80,000; the year-end bonus was 3–5 months of base pay; the signing bonus was RMB 280,000; and the equity vested over four years—worked out, it came to about RMB 600,000 per year.\n\nRMB 2 million—an astronomical figure I’d never even dared to imagine. The only condition was that the offer would remain open until, at the latest, August 2025; before then, I had to obtain my PhD.\n\nIn February 2024, OpenAI released its video model Sora, and video generation suddenly became the hottest direction in the large-model space.\n\nBack then, I had just moved up from my second to my third year of the PhD, and I’d already been interning at a big tech company for nearly half on a foundation model for video generation.\n\nIn the second half of the year, calls from ByteDance and Tencent came one after another, inviting me to interview for video model roles; I barely prepared for Huawei and just did the interview casually, and they offered me a job with a good pay. By October, ByteDance’s offer was the first to land in my inbox.\n\nBut I didn’t manage to graduate on time.\n\nIn the spring of 2025, I had already published enough papers to meet the graduation requirements, so I took my ByteDance offer and went to my advisor to discuss graduating as scheduled.",
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a68b7587d5b205b8f5c5ae2ef",
-        "original": "https://www.tmtpost.com/8243822.html"
-      },
-      "publishedAt": "2026-12-16T13:58:08.000Z",
-      "discoveredAt": "2026-12-16T17:51:28.629Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "具身智能",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「我的工资一年从200万元缩水到60万元」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a68b7587d5b205b8f5c5ae2ef"
-      }
-    },
-    {
-      "id": "abf27a72f60c482c5ccdfc1a7",
-      "title": "【独立创造】AI 助力设计自建房",
-      "originalTitle": null,
-      "summary": "自建房两层半，砖混，面宽 12.3 米。施工图是现成的：带尺寸链的平面、逐樘编号的门窗表、剖面上的标高链。我想在开工前看到能转的三维模型，但没去用那些「上传户型图自动生成」的工具。 原因不复杂。这类工具拿一张图去猜墙和门窗，前提是你手里只有那一张图。我手里的信息好得多，尺寸标好了，门窗有编号，标高对得上。所以起点放在人读图：我读一遍，把尺寸、洞口、标高落成几份 JSON，后面建模全部由脚本按数据生成。 整条管线五步，每步能单独重跑。 数据。",
-      "content": "自建房两层半，砖混，面宽 12.3 米。施工图是现成的：带尺寸链的平面、逐樘编号的门窗表、剖面上的标高链。我想在开工前看到能转的三维模型，但没去用那些「上传户型图自动生成」的工具。\n\n原因不复杂。这类工具拿一张图去猜墙和门窗，前提是你手里只有那一张图。我手里的信息好得多，尺寸标好了，门窗有编号，标高对得上。所以起点放在人读图：我读一遍，把尺寸、洞口、标高落成几份 JSON，后面建模全部由脚本按数据生成。\n\n数据。house.json 放尺寸、洞口表、标高，interior.json 放室内，另有相机和镜头序列两份。加载时有一层校验，尺寸链对不上直接报错，不进建模。\n\n建模。一个 Blender 脚本读数据建场景，外壳 642 个对象，加结构级室内共 917 个。每个对象带角色、编号、楼层标签，后面的审计和改图靠这些标签定位。\n\n审计。这一步我觉得最值。24 条断言去量已经建好的场景，容差 1 厘米，量层高、洞口位置、阳台挑出、屋顶坡向这些。任何一条不过就非零退出，不出图。\n\n出图。12 张 1920×1200 静帧，日景 5 张、夜景 3 张（与日景同机位）、室内 4 张。另有 2 张 1400×1400 正射俯视平面，剖切 1.4 米，能和施工图平面直接叠。\n\n出片。环拍 144 帧、一层漫游 336 帧，1280×720。最后把所有产物内嵌成一个单文件 HTML，离线能开，里面带图纸和渲染的对图滑块。\n\n效果评估。体量、层高关系、门窗位置和数量、阳台挑出、屋顶坡度与老虎窗，这些东西模型能直接看出来，比翻平面图快。夜景和日景同机位，看外观材质够用。对图滑块是意外好用的部分，手指一拖就能看出渲染和图纸哪一块错位。\n\n不足也清楚。它定位是效果示意，不是施工图，任何尺寸最后都要回图纸核。室内只做到结构级，没有装修细节。审计覆盖的范围就是我自己写进去的那些断言，断言之外它不会替我盯，所以改图之后我仍然会把门窗表过一遍。\n\n这条管线的前因后果写在之前那帖里：https://www.v2ex.com/t/1257494",
-      "paragraphs": [
-        "自建房两层半，砖混，面宽 12.3 米。施工图是现成的：带尺寸链的平面、逐樘编号的门窗表、剖面上的标高链。我想在开工前看到能转的三维模型，但没去用那些「上传户型图自动生成」的工具。",
-        "原因不复杂。这类工具拿一张图去猜墙和门窗，前提是你手里只有那一张图。我手里的信息好得多，尺寸标好了，门窗有编号，标高对得上。所以起点放在人读图：我读一遍，把尺寸、洞口、标高落成几份 JSON，后面建模全部由脚本按数据生成。",
-        "数据。house.json 放尺寸、洞口表、标高，interior.json 放室内，另有相机和镜头序列两份。加载时有一层校验，尺寸链对不上直接报错，不进建模。",
-        "建模。一个 Blender 脚本读数据建场景，外壳 642 个对象，加结构级室内共 917 个。每个对象带角色、编号、楼层标签，后面的审计和改图靠这些标签定位。",
-        "审计。这一步我觉得最值。24 条断言去量已经建好的场景，容差 1 厘米，量层高、洞口位置、阳台挑出、屋顶坡向这些。任何一条不过就非零退出，不出图。",
-        "出图。12 张 1920×1200 静帧，日景 5 张、夜景 3 张（与日景同机位）、室内 4 张。另有 2 张 1400×1400 正射俯视平面，剖切 1.4 米，能和施工图平面直接叠。",
-        "出片。环拍 144 帧、一层漫游 336 帧，1280×720。最后把所有产物内嵌成一个单文件 HTML，离线能开，里面带图纸和渲染的对图滑块。",
-        "效果评估。体量、层高关系、门窗位置和数量、阳台挑出、屋顶坡度与老虎窗，这些东西模型能直接看出来，比翻平面图快。夜景和日景同机位，看外观材质够用。对图滑块是意外好用的部分，手指一拖就能看出渲染和图纸哪一块错位。",
-        "不足也清楚。它定位是效果示意，不是施工图，任何尺寸最后都要回图纸核。室内只做到结构级，没有装修细节。审计覆盖的范围就是我自己写进去的那些断言，断言之外它不会替我盯，所以改图之后我仍然会把门窗表过一遍。",
-        "这条管线的前因后果写在之前那帖里：https://www.v2ex.com/t/1257494"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abf27a72f60c482c5ccdfc1a7",
-        "original": "https://www.v2ex.com/t/1265290#reply0"
-      },
-      "publishedAt": "2026-12-16T13:24:38.000Z",
-      "discoveredAt": "2026-12-16T23:53:51.747Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「AI 助力设计自建房」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abf27a72f60c482c5ccdfc1a7"
-      }
-    },
-    {
-      "id": "a5e34a233e3a8f152ca9f4ce9",
-      "title": "【钛媒创投】四个月干到行业第一，豆包工作没有什么魔法",
-      "originalTitle": null,
-      "summary": "上线四个月，DAU突破1200万，豆包工作与飞书的企业客户ARR合计超过65亿元。 如果把这组数字扔进消费级应用市场，顶多算个不错的爆款，放到中国ToB市场，就不寻常了。 在企业服务圈混过的人都知道，让中国企业掏钱买软件有多难，安全评审排半年，权限审批走三轮，好不容易进了内网，员工能不能用好又是另外一件事。",
-      "content": "上线四个月，DAU突破1200万，豆包工作与飞书的企业客户ARR合计超过65亿元。\n\n如果把这组数字扔进消费级应用市场，顶多算个不错的爆款，放到中国ToB市场，就不寻常了。\n\n在企业服务圈混过的人都知道，让中国企业掏钱买软件有多难，安全评审排半年，权限审批走三轮，好不容易进了内网，员工能不能用好又是另外一件事。\n\n2026年的职场更挑剔，几乎每个打工人的电脑里都已经挂着一两个AI对话框，写周报和润色邮件早就成了免费标配，送积分的时候大家都很热情，真让老板按人头签合同付年费，那就只能换来一句抱歉。\n\n12月16日的火山引擎Force大会上，8月底才正式亮相的豆包工作，硬生生交出了国内企业办公Agent行业第一的成绩单。首次现场参加火山引擎Force大会的字节跳动CEO梁汝波在台上直言，65亿人民币在传统办公协同领域已经是个很大的数字，而字节一直认为AI是比PC、Web和Mobile都要高得多的高峰。\n\n“企业服务是字节跳动的一项核心业务，公司将长期、坚定地投入。”在他看来，AI对企业的帮助不等同于传统SaaS只提升一点效率，长期来看AI就是生产力本身，会直接改写企业的竞争力和业务结果。\n\n现在，从医院到中小学，从电商直播间到传统制造车间，很多原本离AI很远的普通职场人每天都在用它干活，上百家挑剔到骨子里的头部企业也愿意持续续费。这113天里，豆包工作究竟做对了什么，值得我们回过头来好好看看。\n\n豆包工作起跑时的牌面很好，8月底一发布，它就没把自己做成悬浮在办公软件之外的独立网页，直接共用飞书的企业账号和权限体系，把企业多年攒下来的文档、群聊上下文与安全红线原封不动接了过来。后来又拉上TRAE打通统一账号与订阅，全员办公和专业研发落进了同一套账本里。\n\n但，牌面好不等于能赢。9月到11月，豆包工作几乎保持着一周一更的频率，翻完那份更新清单你会发现，团队没花心思去卷写诗作画，一头扎进了企业办公里最脏、最累、传统软件十年都没啃动的硬骨头里。\n\n最典型的一块骨头，就是企业里那些跑了十来年、压根没有接口的老旧系统。",
-      "paragraphs": [
-        "上线四个月，DAU突破1200万，豆包工作与飞书的企业客户ARR合计超过65亿元。",
-        "如果把这组数字扔进消费级应用市场，顶多算个不错的爆款，放到中国ToB市场，就不寻常了。",
-        "在企业服务圈混过的人都知道，让中国企业掏钱买软件有多难，安全评审排半年，权限审批走三轮，好不容易进了内网，员工能不能用好又是另外一件事。",
-        "2026年的职场更挑剔，几乎每个打工人的电脑里都已经挂着一两个AI对话框，写周报和润色邮件早就成了免费标配，送积分的时候大家都很热情，真让老板按人头签合同付年费，那就只能换来一句抱歉。",
-        "12月16日的火山引擎Force大会上，8月底才正式亮相的豆包工作，硬生生交出了国内企业办公Agent行业第一的成绩单。首次现场参加火山引擎Force大会的字节跳动CEO梁汝波在台上直言，65亿人民币在传统办公协同领域已经是个很大的数字，而字节一直认为AI是比PC、Web和Mobile都要高得多的高峰。",
-        "“企业服务是字节跳动的一项核心业务，公司将长期、坚定地投入。”在他看来，AI对企业的帮助不等同于传统SaaS只提升一点效率，长期来看AI就是生产力本身，会直接改写企业的竞争力和业务结果。",
-        "现在，从医院到中小学，从电商直播间到传统制造车间，很多原本离AI很远的普通职场人每天都在用它干活，上百家挑剔到骨子里的头部企业也愿意持续续费。这113天里，豆包工作究竟做对了什么，值得我们回过头来好好看看。",
-        "豆包工作起跑时的牌面很好，8月底一发布，它就没把自己做成悬浮在办公软件之外的独立网页，直接共用飞书的企业账号和权限体系，把企业多年攒下来的文档、群聊上下文与安全红线原封不动接了过来。后来又拉上TRAE打通统一账号与订阅，全员办公和专业研发落进了同一套账本里。",
-        "但，牌面好不等于能赢。9月到11月，豆包工作几乎保持着一周一更的频率，翻完那份更新清单你会发现，团队没花心思去卷写诗作画，一头扎进了企业办公里最脏、最累、传统软件十年都没啃动的硬骨头里。",
-        "最典型的一块骨头，就是企业里那些跑了十来年、压根没有接口的老旧系统。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5e34a233e3a8f152ca9f4ce9",
-        "original": "https://www.tmtpost.com/8243539.html"
-      },
-      "publishedAt": "2026-12-16T12:25:58.000Z",
-      "discoveredAt": "2026-12-16T17:51:28.978Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "安全/对齐",
-        "模型发布",
-        "教程/实践",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「四个月干到行业第一，豆包工作没有什么魔法」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5e34a233e3a8f152ca9f4ce9"
-      }
-    },
-    {
-      "id": "a40473ac764b0789ed793fc3d",
-      "title": "【钛媒创投】主业见顶、盈利三连降，“榨菜茅”瞄上魔芋赛道",
-      "originalTitle": null,
-      "summary": "（图片系AI生成） 一包榨菜撑起基本盘多年，&ldquo;榨菜茅&rdquo;又抛新叙事。 12月15日晚间， 涪陵榨菜 （002507.SZ）发布公告称，公司拟以自有资金4500万元对重庆西大魔芋生物科技有限公司（以下简称&ldquo;西大魔芋&rdquo;）进行增资，取得后者约14.47%的股权。 对于此次投资，公司称是为进一步落实&ldquo;2+N&rdquo;核心发展战略，探索轻资产模式拓宽公司品类与产品边界。",
-      "content": "12月15日晚间，涪陵榨菜（002507.SZ）发布公告称，公司拟以自有资金4500万元对重庆西大魔芋生物科技有限公司（以下简称“西大魔芋”）进行增资，取得后者约14.47%的股权。\n\n对于此次投资，公司称是为进一步落实“2+N”核心发展战略，探索轻资产模式拓宽公司品类与产品边界。\n\n笔者注意到，此次切入魔芋赛道背后，涪陵榨菜业绩承压，迫切需要寻找新增长曲线。但公司多元化战略实际已经实施多年，此前收购落地或筹谋案例颇多，从结果看，难言乐观。\n\n公告显示，交易协议已于12月14日在重庆市涪陵区签署，涪陵榨菜拟以5.5261元/注册资本的价格，认购西大魔芋新增注册资本814.32万元，其中814.32万元计入注册资本，其余3685.68万元作为溢价进入资本公积。以收益法评估，西大魔芋投前估值为2.66亿元。\n\n本次交易前，西大魔芋控股股东、实际控制人汤玉兰持有40.5106%股权，并担任董事长、经理。其他股东包括重庆市北碚新兴产业股权投资基金合伙企业（有限合伙）（持股20.0858%）、张盛林（15.5810%）、沈阳三石采收机器人科技有限公司（6.2324%）、重庆艾洣诺福科技有限公司（6.2324%）、西南大学资产经营有限公司（5.6611%）等。增资完成后，汤玉兰持股比例将降至34.6489%，涪陵榨菜以14.4695%的持股比例成为第三大股东。\n\n公告称，本次增资完成后，西大魔芋设董事会，董事会由5名董事组成，涪陵榨菜与北碚产业基金各委派1名董事参与重大决策；公司原则上不干涉西大魔芋管理层，业绩承诺期内原有经营权不变。\n\n资料显示，西大魔芋已初步构建起从前端育种、种植到后端精粉加工、制品制造的一体化产业链。但由于标的公司后端精粉、制品产能构建及市场销售尚需一定过程，西大魔芋初级农产品及魔芋精粉处于大量外销状态，少量被内部供应用于加工为精粉和制品，上中下游产业链协同度需要进一步提升。此次投资款中，4000万元拟用于涪陵制品基地生产设备、厂房装修，500万元用于补充西大魔芋沙坪坝跨境精粉加工项目流动资金。\n\n截至2026年10月末，西大魔芋总资产2.25亿元，净资产1.27亿元；2025年实现营业收入1.85亿元、净利润2146.13万元，2026年1-10月实现营业收入1.57亿元、净利润1499.39万元。毛利率方面，2025年和2026年前10个月分别为29.09%和21.89%。\n\n值得注意的是，此次增资还设置了业绩承诺。西大魔芋及原始股东共同承诺，2026年-2028年营收分别不低于2亿元、2.7亿元、3.5亿元，净利润分别不低于2321万元、3494万元、4900万元。若出现西大魔芋未能在2029年12月31日前完成合格上市或整体被并购、未能完成业绩承诺、发生重大经营风险等情形，涪陵榨菜有权要求汤玉兰回购届时所持全部或部分股权，回购价格按投资款加计年化6%（单利）利息并加上公司按持股比例享有的已公布未分配利润计算。\n\n涪陵榨菜表示，本次投资是为进一步落实“2+N”核心发展战略，探索轻资产模式拓宽公司品类与产品边界。所谓“2+N”战略，是指以榨菜和“榨菜+”、酱类和“酱类+”为双轮，叠加N个新品类。笔者梳理发现，该战略在2026年才成为公司对外的主要战略表述，此次被写入公告。",
-      "paragraphs": [
-        "12月15日晚间，涪陵榨菜（002507.SZ）发布公告称，公司拟以自有资金4500万元对重庆西大魔芋生物科技有限公司（以下简称“西大魔芋”）进行增资，取得后者约14.47%的股权。",
-        "对于此次投资，公司称是为进一步落实“2+N”核心发展战略，探索轻资产模式拓宽公司品类与产品边界。",
-        "笔者注意到，此次切入魔芋赛道背后，涪陵榨菜业绩承压，迫切需要寻找新增长曲线。但公司多元化战略实际已经实施多年，此前收购落地或筹谋案例颇多，从结果看，难言乐观。",
-        "公告显示，交易协议已于12月14日在重庆市涪陵区签署，涪陵榨菜拟以5.5261元/注册资本的价格，认购西大魔芋新增注册资本814.32万元，其中814.32万元计入注册资本，其余3685.68万元作为溢价进入资本公积。以收益法评估，西大魔芋投前估值为2.66亿元。",
-        "本次交易前，西大魔芋控股股东、实际控制人汤玉兰持有40.5106%股权，并担任董事长、经理。其他股东包括重庆市北碚新兴产业股权投资基金合伙企业（有限合伙）（持股20.0858%）、张盛林（15.5810%）、沈阳三石采收机器人科技有限公司（6.2324%）、重庆艾洣诺福科技有限公司（6.2324%）、西南大学资产经营有限公司（5.6611%）等。增资完成后，汤玉兰持股比例将降至34.6489%，涪陵榨菜以14.4695%的持股比例成为第三大股东。",
-        "公告称，本次增资完成后，西大魔芋设董事会，董事会由5名董事组成，涪陵榨菜与北碚产业基金各委派1名董事参与重大决策；公司原则上不干涉西大魔芋管理层，业绩承诺期内原有经营权不变。",
-        "资料显示，西大魔芋已初步构建起从前端育种、种植到后端精粉加工、制品制造的一体化产业链。但由于标的公司后端精粉、制品产能构建及市场销售尚需一定过程，西大魔芋初级农产品及魔芋精粉处于大量外销状态，少量被内部供应用于加工为精粉和制品，上中下游产业链协同度需要进一步提升。此次投资款中，4000万元拟用于涪陵制品基地生产设备、厂房装修，500万元用于补充西大魔芋沙坪坝跨境精粉加工项目流动资金。",
-        "截至2026年10月末，西大魔芋总资产2.25亿元，净资产1.27亿元；2025年实现营业收入1.85亿元、净利润2146.13万元，2026年1-10月实现营业收入1.57亿元、净利润1499.39万元。毛利率方面，2025年和2026年前10个月分别为29.09%和21.89%。",
-        "值得注意的是，此次增资还设置了业绩承诺。西大魔芋及原始股东共同承诺，2026年-2028年营收分别不低于2亿元、2.7亿元、3.5亿元，净利润分别不低于2321万元、3494万元、4900万元。若出现西大魔芋未能在2029年12月31日前完成合格上市或整体被并购、未能完成业绩承诺、发生重大经营风险等情形，涪陵榨菜有权要求汤玉兰回购届时所持全部或部分股权，回购价格按投资款加计年化6%（单利）利息并加上公司按持股比例享有的已公布未分配利润计算。",
-        "涪陵榨菜表示，本次投资是为进一步落实“2+N”核心发展战略，探索轻资产模式拓宽公司品类与产品边界。所谓“2+N”战略，是指以榨菜和“榨菜+”、酱类和“酱类+”为双轮，叠加N个新品类。笔者梳理发现，该战略在2026年才成为公司对外的主要战略表述，此次被写入公告。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a40473ac764b0789ed793fc3d",
-        "original": "https://www.tmtpost.com/8243681.html"
-      },
-      "publishedAt": "2026-12-16T12:17:34.000Z",
-      "discoveredAt": "2026-12-16T17:51:29.254Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "模型发布",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「主业见顶、盈利三连降，“榨菜茅”瞄上魔芋赛道」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a40473ac764b0789ed793fc3d"
-      }
-    },
-    {
-      "id": "a5e9af5da7a5c4f43886a4dfe",
-      "title": "【钛媒创投】倍轻松一年内再曝实控人占款，3618万未清偿或被ST",
-      "originalTitle": null,
-      "summary": "2026年倍轻松（688793.SH）过得并不轻松。 12月15日晚，倍轻松公告自查发现控股股东、实际控制人马学军通过供应链金融业务形成的非经营性资金占用，合计发生额3618.69万元、占最近一期经审计净资产15.52%，逾期（含罚息）3615.58万元，且暂无法确认清偿情况。按公告口径，15.52%的分母是2025年末经审计归母净资产2.33亿元；若以今年三季末的1.48亿元计，这笔占款相当于最新净资产的约24% 。 同时，若1个月内未完成清偿或整改，公司将有被ST的风险。",
-      "content": "2026年倍轻松（688793.SH）过得并不轻松。\n\n12月15日晚，倍轻松公告自查发现控股股东、实际控制人马学军通过供应链金融业务形成的非经营性资金占用，合计发生额3618.69万元、占最近一期经审计净资产15.52%，逾期（含罚息）3615.58万元，且暂无法确认清偿情况。按公告口径，15.52%的分母是2025年末经审计归母净资产2.33亿元；若以今年三季末的1.48亿元计，这笔占款相当于最新净资产的约24%。同时，若1个月内未完成清偿或整改，公司将有被ST的风险。\n\n值得注意的是，这已是马学军2026年内第二笔被公开披露的占款。10月23日公司曾披露一笔658.03万元，并援引马学军\"除上述事项外，不存在其他非经营性资金占用事项\"的确认。其占用通道也在升级：2024年是孙公司转款、员工备用金、预付货款，2025年起换成存单质押担保，再到如今借道持牌机构的供应链金融——手法越来越\"专业\"。\n\n而把时间线拉长看，资金占用只是上市公司失控的表象。过去一年的时间内，公司财务总监在半年内四度易人、实控人因操纵自家股票被罚没1184.19万元并遭5年市场禁入。治理层面的坍塌最终映射在业绩曲线上，2025年公司由盈转亏，2026年前三季度亏损进一步扩大，这家2021年才登陆科创板的“按摩仪第一股”，正站在ST风险与持续亏损的交叉口。\n\n12月15日晚的公告显示，倍轻松披露在自查时发现五笔债务追偿的事项，经核查确认是马学军通过与银行机构及第三方公司开展供应链金融业务合作形成对公司的非经营性资金占用，五笔合计发生额3618.69万元、占最近一期经审计净资产15.52%，逾期（含罚息）3615.58万元，实际被追偿金额同为3615.58万元。\n\n与此同时，公司方面表示，此次核查尚未完成、已经披露的金额并非全部潜在占用，最终是否存在其他非经营性资金占用及总额尚不确定，并“暂无法确认相关款项清偿情况”，也就是说最终马学军通过上述方式占用上市公司的资金或许更多。\n\n按照《上海证券交易所科创板股票上市规则》，控股股东及关联人非经营性占用资金余额达最近一期经审计净资产5%以上或超1000万元、1个月内未清偿或整改的，将被实施其他风险警示，公司亦在公告中提示了这一后果。金额门槛在公告当晚就已被突破，变量只剩时间：清偿窗口指向2027年1月15日前。\n\n12月16日，公告披露后的交易日倍轻松股价大幅低开，最终收盘报11.48元、跌幅达10.59%，总市值跌破10亿元，年初至今累计跌幅约47%。\n\n上交所纪律处分决定书〔2026〕102号查明，2021—2023年度公司就已存在资金占用，本金发生额分别为415万元、793.23万元、1122.69万元，占当期净资产0.63%、1.68%、2.77%。加上2024年的8593.29万元，上市五年、累计五次占用。\n\n实际上，这并非2026年首度披露对公司非经营性资金占用的事项。10月23日，公司曾公告自查发现两笔债务追偿，确认马学军于2025年9月经“银行+第三方供应链金融”通道形成的占用，发生额658.03万元、逾期（含罚息）323.72万元，不过当时马学军清偿完毕。所以在当时的公告中，倍轻松方面还特别表示“经马学军确认，除上述事项外，不存在其他非经营性资金占用事项”。",
-      "paragraphs": [
-        "2026年倍轻松（688793.SH）过得并不轻松。",
-        "12月15日晚，倍轻松公告自查发现控股股东、实际控制人马学军通过供应链金融业务形成的非经营性资金占用，合计发生额3618.69万元、占最近一期经审计净资产15.52%，逾期（含罚息）3615.58万元，且暂无法确认清偿情况。按公告口径，15.52%的分母是2025年末经审计归母净资产2.33亿元；若以今年三季末的1.48亿元计，这笔占款相当于最新净资产的约24%。同时，若1个月内未完成清偿或整改，公司将有被ST的风险。",
-        "值得注意的是，这已是马学军2026年内第二笔被公开披露的占款。10月23日公司曾披露一笔658.03万元，并援引马学军\"除上述事项外，不存在其他非经营性资金占用事项\"的确认。其占用通道也在升级：2024年是孙公司转款、员工备用金、预付货款，2025年起换成存单质押担保，再到如今借道持牌机构的供应链金融——手法越来越\"专业\"。",
-        "而把时间线拉长看，资金占用只是上市公司失控的表象。过去一年的时间内，公司财务总监在半年内四度易人、实控人因操纵自家股票被罚没1184.19万元并遭5年市场禁入。治理层面的坍塌最终映射在业绩曲线上，2025年公司由盈转亏，2026年前三季度亏损进一步扩大，这家2021年才登陆科创板的“按摩仪第一股”，正站在ST风险与持续亏损的交叉口。",
-        "12月15日晚的公告显示，倍轻松披露在自查时发现五笔债务追偿的事项，经核查确认是马学军通过与银行机构及第三方公司开展供应链金融业务合作形成对公司的非经营性资金占用，五笔合计发生额3618.69万元、占最近一期经审计净资产15.52%，逾期（含罚息）3615.58万元，实际被追偿金额同为3615.58万元。",
-        "与此同时，公司方面表示，此次核查尚未完成、已经披露的金额并非全部潜在占用，最终是否存在其他非经营性资金占用及总额尚不确定，并“暂无法确认相关款项清偿情况”，也就是说最终马学军通过上述方式占用上市公司的资金或许更多。",
-        "按照《上海证券交易所科创板股票上市规则》，控股股东及关联人非经营性占用资金余额达最近一期经审计净资产5%以上或超1000万元、1个月内未清偿或整改的，将被实施其他风险警示，公司亦在公告中提示了这一后果。金额门槛在公告当晚就已被突破，变量只剩时间：清偿窗口指向2027年1月15日前。",
-        "12月16日，公告披露后的交易日倍轻松股价大幅低开，最终收盘报11.48元、跌幅达10.59%，总市值跌破10亿元，年初至今累计跌幅约47%。",
-        "上交所纪律处分决定书〔2026〕102号查明，2021—2023年度公司就已存在资金占用，本金发生额分别为415万元、793.23万元、1122.69万元，占当期净资产0.63%、1.68%、2.77%。加上2024年的8593.29万元，上市五年、累计五次占用。",
-        "实际上，这并非2026年首度披露对公司非经营性资金占用的事项。10月23日，公司曾公告自查发现两笔债务追偿，确认马学军于2025年9月经“银行+第三方供应链金融”通道形成的占用，发生额658.03万元、逾期（含罚息）323.72万元，不过当时马学军清偿完毕。所以在当时的公告中，倍轻松方面还特别表示“经马学军确认，除上述事项外，不存在其他非经营性资金占用事项”。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5e9af5da7a5c4f43886a4dfe",
-        "original": "https://www.tmtpost.com/8243649.html"
-      },
-      "publishedAt": "2026-12-16T12:10:16.000Z",
-      "discoveredAt": "2026-12-16T17:51:29.535Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "钛媒体精选研判：聚焦「倍轻松一年内再曝实控人占款，3618万未清偿…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5e9af5da7a5c4f43886a4dfe"
-      }
-    },
-    {
-      "id": "aa82261073ad9878e076b3b33",
-      "title": "【钛媒创投】当思考从必需品变成消费品，人类社会将如何演化？",
-      "originalTitle": null,
-      "summary": "（本文作者为 防冷书斋，钛媒体经授权发布） 文 | 防冷书斋⁠ ⁠ 如果从一个不那么严肃的角度审视人类文明史，过去几千年，人类最成功的一项事业可能就是偷懒。 从驯养牲畜到建立现代工业体系，一代又一代人付出了巨大的努力，让今天的人能够相对轻松地过上祖先难以想象的物质生活。 然而，文明发展到今天，却出现了一幕颇为荒诞的场景。一个人早上开车上班，乘电梯进入办公室，晚上却花钱走进健身房，在一台原地不动的跑步机上跑五公里。",
-      "content": "如果从一个不那么严肃的角度审视人类文明史，过去几千年，人类最成功的一项事业可能就是偷懒。\n\n从驯养牲畜到建立现代工业体系，一代又一代人付出了巨大的努力，让今天的人能够相对轻松地过上祖先难以想象的物质生活。\n\n然而，文明发展到今天，却出现了一幕颇为荒诞的场景。一个人早上开车上班，乘电梯进入办公室，晚上却花钱走进健身房，在一台原地不动的跑步机上跑五公里。人类发展出庞大的工业体系来节约体力，又发展出另一个产业，让自己重新消耗体力。\n\n如今，AI将这场劳动解放进一步推进到脑力劳动领域。当越来越多的事情不需要亲自完成，技术进步又会怎样影响人自身的发展？享受同样的技术红利，人们会走向怎样不同的人生？普通人又有哪些麻烦值得自己承担？\n\n哈佛大学进化生物学家丹尼尔·利伯曼2015年的研究提出，人类既适应了持续的耐力活动，也倾向于避免不必要的体力消耗。在祖先食物供应不稳定的环境里，有能力获得食物，同时又懂得节约能量，显然有助于生存。\n\n今天，热量容易获得，体力劳动也有了替代方案，原有的行为倾向却没有消失。生物学将类似现象称为进化失配：曾经有益于生存的行为，在新环境中反而可能损害健康。\n\n大脑似乎也很会精打细算。买一台洗衣机，我们很少会研究所有品牌和型号。按照赫伯特·西蒙的有限理性理论，人的时间和信息处理能力有限，找到一个足够好的方案，往往比继续寻找最优方案更加合理。\n\n2010年，心理学家Kool等人通过实验发现，在其他条件相近时，人们倾向于选择认知要求较低的任务。2024年，《心理学公报》发表的一项元分析汇总了170项研究、358种任务和4670名参与者的数据，发现脑力努力与负面情绪存在较强关联。\n\n市场竞争进一步将节约努力变成了技术进步的动力。农民购买拖拉机，工厂引进自动化设备，都希望用更少的投入创造更多产出。即使人人勤劳，企业也有动力采用替代人力的技术。\n\n从社会分工到机械化，人类先后将不擅长的工作交给别人，将体力劳动交给机器。数字工具承担了大量记忆和计算工作，如今部分分析和判断也可以交给AI。",
-      "paragraphs": [
-        "如果从一个不那么严肃的角度审视人类文明史，过去几千年，人类最成功的一项事业可能就是偷懒。",
-        "从驯养牲畜到建立现代工业体系，一代又一代人付出了巨大的努力，让今天的人能够相对轻松地过上祖先难以想象的物质生活。",
-        "然而，文明发展到今天，却出现了一幕颇为荒诞的场景。一个人早上开车上班，乘电梯进入办公室，晚上却花钱走进健身房，在一台原地不动的跑步机上跑五公里。人类发展出庞大的工业体系来节约体力，又发展出另一个产业，让自己重新消耗体力。",
-        "如今，AI将这场劳动解放进一步推进到脑力劳动领域。当越来越多的事情不需要亲自完成，技术进步又会怎样影响人自身的发展？享受同样的技术红利，人们会走向怎样不同的人生？普通人又有哪些麻烦值得自己承担？",
-        "哈佛大学进化生物学家丹尼尔·利伯曼2015年的研究提出，人类既适应了持续的耐力活动，也倾向于避免不必要的体力消耗。在祖先食物供应不稳定的环境里，有能力获得食物，同时又懂得节约能量，显然有助于生存。",
-        "今天，热量容易获得，体力劳动也有了替代方案，原有的行为倾向却没有消失。生物学将类似现象称为进化失配：曾经有益于生存的行为，在新环境中反而可能损害健康。",
-        "大脑似乎也很会精打细算。买一台洗衣机，我们很少会研究所有品牌和型号。按照赫伯特·西蒙的有限理性理论，人的时间和信息处理能力有限，找到一个足够好的方案，往往比继续寻找最优方案更加合理。",
-        "2010年，心理学家Kool等人通过实验发现，在其他条件相近时，人们倾向于选择认知要求较低的任务。2024年，《心理学公报》发表的一项元分析汇总了170项研究、358种任务和4670名参与者的数据，发现脑力努力与负面情绪存在较强关联。",
-        "市场竞争进一步将节约努力变成了技术进步的动力。农民购买拖拉机，工厂引进自动化设备，都希望用更少的投入创造更多产出。即使人人勤劳，企业也有动力采用替代人力的技术。",
-        "从社会分工到机械化，人类先后将不擅长的工作交给别人，将体力劳动交给机器。数字工具承担了大量记忆和计算工作，如今部分分析和判断也可以交给AI。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa82261073ad9878e076b3b33",
-        "original": "https://www.tmtpost.com/8242333.html"
-      },
-      "publishedAt": "2026-12-16T09:47:25.000Z",
-      "discoveredAt": "2026-12-16T10:01:43.553Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "钛媒体精选研判：聚焦「当思考从必需品变成消费品，人类社会将如何演化…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa82261073ad9878e076b3b33"
-      }
-    },
-    {
-      "id": "a077ad3cbf612c8b21bffe05c",
-      "title": "【钛媒创投】“海鲜火锅第一股”，主动摘牌",
-      "originalTitle": null,
-      "summary": "（本文作者为 红餐网，钛媒体经授权发布） 文 | 红餐网 挂牌近十年后，&ldquo;海鲜火锅第一股&rdquo;摘牌了。 12月14日，武汉红鼎豆捞正式终止在新三板挂牌。这家成立于2007年的餐饮企业，甚至比海底捞还早两年多进入资本市场。 在如今如火如荼的火锅行业，红鼎豆捞或许算不上什么明星品牌。但在 十年前，这家武汉火锅企业的生意做得相当气派：主打中高端海鲜火锅，人均消费超过200元，9家门店，3万多平方米的营业面积，鼎盛时期，武汉一家门店的年营收就超过半个亿。",
-      "content": "12月14日，武汉红鼎豆捞正式终止在新三板挂牌。这家成立于2007年的餐饮企业，甚至比海底捞还早两年多进入资本市场。\n\n在如今如火如荼的火锅行业，红鼎豆捞或许算不上什么明星品牌。但在十年前，这家武汉火锅企业的生意做得相当气派：主打中高端海鲜火锅，人均消费超过200元，9家门店，3万多平方米的营业面积，鼎盛时期，武汉一家门店的年营收就超过半个亿。\n\n彼时，红鼎豆捞已经有了全国化的野心。但此后的故事却没有按照预想中的剧本发展，短暂进军北京、上海失利后，红鼎豆捞最终还是退回了武汉。\n\n早在今年10月，红鼎豆捞就已经披露了拟申请终止挂牌的相关公告。\n\n彼时，红鼎豆捞的经营状况其实已经有所好转。今年上半年，红鼎豆捞实现营收约4216万元，同比下降9.81%，但归母净亏损已经从去年同期的377万元收窄至65.63万元。\n\n不过，短期内的减亏，还不足以消化过去几年累积的亏损。\n\n有意思的是，虽然在新三板待了近十年，但红鼎豆捞与资本市场的联系并不算紧密。\n\n据同花顺数据，挂牌近十年，红鼎豆捞甚至没有过一次定增，也就是说，公司从未通过这一方式在新三板募过钱。截至今年6月底，红鼎豆捞也只有13名股东，股东人数已连续数年没有发生变化。\n\n某种程度上来说，红鼎豆捞的股权结构依然带有浓厚的私企色彩。\n\n这与红鼎豆捞当初对资本市场的期待多少有些出入。在2016年年报中，红鼎豆捞就曾提出，要借助新三板资本平台探索新的商业模式，并在未来3-5年拓展全国市场。",
-      "paragraphs": [
-        "12月14日，武汉红鼎豆捞正式终止在新三板挂牌。这家成立于2007年的餐饮企业，甚至比海底捞还早两年多进入资本市场。",
-        "在如今如火如荼的火锅行业，红鼎豆捞或许算不上什么明星品牌。但在十年前，这家武汉火锅企业的生意做得相当气派：主打中高端海鲜火锅，人均消费超过200元，9家门店，3万多平方米的营业面积，鼎盛时期，武汉一家门店的年营收就超过半个亿。",
-        "彼时，红鼎豆捞已经有了全国化的野心。但此后的故事却没有按照预想中的剧本发展，短暂进军北京、上海失利后，红鼎豆捞最终还是退回了武汉。",
-        "早在今年10月，红鼎豆捞就已经披露了拟申请终止挂牌的相关公告。",
-        "彼时，红鼎豆捞的经营状况其实已经有所好转。今年上半年，红鼎豆捞实现营收约4216万元，同比下降9.81%，但归母净亏损已经从去年同期的377万元收窄至65.63万元。",
-        "不过，短期内的减亏，还不足以消化过去几年累积的亏损。",
-        "有意思的是，虽然在新三板待了近十年，但红鼎豆捞与资本市场的联系并不算紧密。",
-        "据同花顺数据，挂牌近十年，红鼎豆捞甚至没有过一次定增，也就是说，公司从未通过这一方式在新三板募过钱。截至今年6月底，红鼎豆捞也只有13名股东，股东人数已连续数年没有发生变化。",
-        "某种程度上来说，红鼎豆捞的股权结构依然带有浓厚的私企色彩。",
-        "这与红鼎豆捞当初对资本市场的期待多少有些出入。在2016年年报中，红鼎豆捞就曾提出，要借助新三板资本平台探索新的商业模式，并在未来3-5年拓展全国市场。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a077ad3cbf612c8b21bffe05c",
-        "original": "https://www.tmtpost.com/8243320.html"
-      },
-      "publishedAt": "2026-12-16T09:43:47.000Z",
-      "discoveredAt": "2026-12-16T10:01:44.312Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "基本面研判：从「“海鲜火锅第一股”，主动摘牌」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a077ad3cbf612c8b21bffe05c"
       }
     }
   ]
