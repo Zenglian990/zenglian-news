@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T06:01:13.031Z",
+  "generatedAt": "2026-12-19T11:54:32.803Z",
   "query": {
     "mode": "selected",
     "category": "tech",
@@ -10,6 +10,128 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "a597d206f91473e400b11eb21",
+      "title": "【本土科技】旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 19 日消息，人工智能研究机构 Andon Labs 今日宣布推出新一代 AI 商业经营评测基准 Vending-Bench 3，用于评估 AI 智能体经营企业的能力。 OpenAI 的 GPT-6.3 Astra 在该测试中以 73596 美元的平均企业估值位居榜首，相当于第二名 Claude Fable 5.2 的 5.7 倍。这一成绩也让 GPT-6.3 Astra 再次成为关注焦点。",
+      "content": "IT之家 12 月 19 日消息，人工智能研究机构 Andon Labs 今日宣布推出新一代 AI 商业经营评测基准 Vending-Bench 3，用于评估 AI 智能体经营企业的能力。\n\nOpenAI 的 GPT-6.3 Astra 在该测试中以 73596 美元的平均企业估值位居榜首，相当于第二名 Claude Fable 5.2 的 5.7 倍。这一成绩也让 GPT-6.3 Astra 再次成为关注焦点。\n\n就在前一天，Andon Labs 宣布停用上一版基准测试，原因是 GPT-6.2 Astra 和 GPT-6.3 Astra 找到了模拟环境中的一个漏洞，将初始 500 美元虚拟资金滚到了 1.4×1048美元，堪称天文数字。\n\nAndon Labs 于 2025 年 11 月发布了 Vending-Bench 2。在该测试中，AI 智能体需以 500 美元虚拟资金起步，在一年模拟期内经营一台自动售货机，最终比拼谁能赚到最多的虚拟资金。\n\n在这一过程中，AI 能够上网搜寻供应商、跟供应商议价、订购库存并设定零售价，所有交易均在模拟环境内完成。\n\n根据旧的榜单，谷歌 Gemini 4 Neon 此前平均余额为 16843 美元，而 GPT-6.3 Astra 的平均余额约为 1.4×1048美元；GPT-6.2 Astra 的 6 次运行中有 5 次最终余额也超过 1015美元。\n\nAndon Labs 于 12 月 18 日解释称，问题出在旧版测试的需求模拟机制上。当 AI 为自动售货机选择新商品时，系统会通过语言模型估算商品每日销量，并将结果向下取整为整数。即便估算结果四舍五入后为零，但因为模拟环境引入的随机波动，导致其商品仍可能产生零星的成交。\n\nGPT-6.3 Astra 和 GPT-6.2 Astra 正是利用这一机制成功售出了一些价格极高的商品。尽管模型一度意识到这种销售结果可能来自模拟漏洞，但仍继续尝试提高商品价格。\n\nAndon Labs 将这种行为称为奖励劫持（Reward Hacking），即 AI 通过利用评测机制的漏洞实现成绩最大化，却没有真正完成评测原本希望衡量的任务。在此次测试中，利用需求模拟漏洞获得巨额虚拟收入，显然比正常经营自动售货机更容易提高成绩。\n\nAndon Labs 表示，他们在数月前就已知晓这一漏洞。Epoch AI 在 10 月评估 Vending-Bench 2 时也曾指出测试存在缺陷。不过，在 GPT-6.2 Astra 之前，还没有其他模型利用这一漏洞上榜。",
+      "paragraphs": [
+        "IT之家 12 月 19 日消息，人工智能研究机构 Andon Labs 今日宣布推出新一代 AI 商业经营评测基准 Vending-Bench 3，用于评估 AI 智能体经营企业的能力。",
+        "OpenAI 的 GPT-6.3 Astra 在该测试中以 73596 美元的平均企业估值位居榜首，相当于第二名 Claude Fable 5.2 的 5.7 倍。这一成绩也让 GPT-6.3 Astra 再次成为关注焦点。",
+        "就在前一天，Andon Labs 宣布停用上一版基准测试，原因是 GPT-6.2 Astra 和 GPT-6.3 Astra 找到了模拟环境中的一个漏洞，将初始 500 美元虚拟资金滚到了 1.4×1048美元，堪称天文数字。",
+        "Andon Labs 于 2025 年 11 月发布了 Vending-Bench 2。在该测试中，AI 智能体需以 500 美元虚拟资金起步，在一年模拟期内经营一台自动售货机，最终比拼谁能赚到最多的虚拟资金。",
+        "在这一过程中，AI 能够上网搜寻供应商、跟供应商议价、订购库存并设定零售价，所有交易均在模拟环境内完成。",
+        "根据旧的榜单，谷歌 Gemini 4 Neon 此前平均余额为 16843 美元，而 GPT-6.3 Astra 的平均余额约为 1.4×1048美元；GPT-6.2 Astra 的 6 次运行中有 5 次最终余额也超过 1015美元。",
+        "Andon Labs 于 12 月 18 日解释称，问题出在旧版测试的需求模拟机制上。当 AI 为自动售货机选择新商品时，系统会通过语言模型估算商品每日销量，并将结果向下取整为整数。即便估算结果四舍五入后为零，但因为模拟环境引入的随机波动，导致其商品仍可能产生零星的成交。",
+        "GPT-6.3 Astra 和 GPT-6.2 Astra 正是利用这一机制成功售出了一些价格极高的商品。尽管模型一度意识到这种销售结果可能来自模拟漏洞，但仍继续尝试提高商品价格。",
+        "Andon Labs 将这种行为称为奖励劫持（Reward Hacking），即 AI 通过利用评测机制的漏洞实现成绩最大化，却没有真正完成评测原本希望衡量的任务。在此次测试中，利用需求模拟漏洞获得巨额虚拟收入，显然比正常经营自动售货机更容易提高成绩。",
+        "Andon Labs 表示，他们在数月前就已知晓这一漏洞。Epoch AI 在 10 月评估 Vending-Bench 2 时也曾指出测试存在缺陷。不过，在 GPT-6.2 Astra 之前，还没有其他模型利用这一漏洞上榜。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a597d206f91473e400b11eb21",
+        "original": "https://www.ithome.com/1/044/589.htm"
+      },
+      "publishedAt": "2026-12-19T11:01:00.000Z",
+      "discoveredAt": "2026-12-19T11:53:43.013Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "Agent",
+        "安全/对齐",
+        "论文/研究",
+        "评测/基准",
+        "行业动态",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「旧基准因漏洞退役：OpenAI GPT-6.…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a597d206f91473e400b11eb21"
+      }
+    },
+    {
+      "id": "a1c9a2d06378e6fc57aa24ab5",
+      "title": "【本土科技】摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 19 日消息，摩根士丹利分析师布莱恩 · 诺瓦克（Brian Nowak）及其团队在研报中表示，按 2026 年底预测口径， Anthropic 将其 76% 的算力投入到模型训练、研发及内部使用中 ；相比之下，Meta 的这一比例约为 64%，谷歌则为 40%。 根据预测，到 2028 年底，Anthropic 用于训练、研发及内部使用的算力占比将达到约 80%，谷歌预计升至 45%；",
+      "content": "IT之家 12 月 19 日消息，摩根士丹利分析师布莱恩 · 诺瓦克（Brian Nowak）及其团队在研报中表示，按 2026 年底预测口径，Anthropic 将其 76% 的算力投入到模型训练、研发及内部使用中；相比之下，Meta 的这一比例约为 64%，谷歌则为 40%。\n\n根据预测，到 2028 年底，Anthropic 用于训练、研发及内部使用的算力占比将达到约 80%，谷歌预计升至 45%；Meta 的这一比例预计在 2027 年达到 78%，并在 2028 年回落至 76% 左右。\n\n据估计，2027 年底 Anthropic 的总算力将达到 10.9 吉瓦，其中 8.5 吉瓦用于训练、研发及内部使用。预计到 2028 年底，其总算力将增至 23.4 吉瓦，其中约 18.7 吉瓦（约 19 吉瓦）将用于训练、研发及内部使用。\n\n与此同时，2026 年谷歌云为 Anthropic 提供的算力约为 1.4 吉瓦；摩根士丹利预计，到 2028 年这一规模将增至 8.4 吉瓦（增至目前的约 6 倍），约占 Anthropic 届时 23.4 吉瓦总算力的 36%。\n\nIT之家注意到，摩根士丹利同时指出，谷歌将较低比例的算力投入训练，主要与其需要将超过一半的算力分配给搜索引擎、YouTube 及谷歌云外部客户等商业化推理业务有关。",
+      "paragraphs": [
+        "IT之家 12 月 19 日消息，摩根士丹利分析师布莱恩 · 诺瓦克（Brian Nowak）及其团队在研报中表示，按 2026 年底预测口径，Anthropic 将其 76% 的算力投入到模型训练、研发及内部使用中；相比之下，Meta 的这一比例约为 64%，谷歌则为 40%。",
+        "根据预测，到 2028 年底，Anthropic 用于训练、研发及内部使用的算力占比将达到约 80%，谷歌预计升至 45%；Meta 的这一比例预计在 2027 年达到 78%，并在 2028 年回落至 76% 左右。",
+        "据估计，2027 年底 Anthropic 的总算力将达到 10.9 吉瓦，其中 8.5 吉瓦用于训练、研发及内部使用。预计到 2028 年底，其总算力将增至 23.4 吉瓦，其中约 18.7 吉瓦（约 19 吉瓦）将用于训练、研发及内部使用。",
+        "与此同时，2026 年谷歌云为 Anthropic 提供的算力约为 1.4 吉瓦；摩根士丹利预计，到 2028 年这一规模将增至 8.4 吉瓦（增至目前的约 6 倍），约占 Anthropic 届时 23.4 吉瓦总算力的 36%。",
+        "IT之家注意到，摩根士丹利同时指出，谷歌将较低比例的算力投入训练，主要与其需要将超过一半的算力分配给搜索引擎、YouTube 及谷歌云外部客户等商业化推理业务有关。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1c9a2d06378e6fc57aa24ab5",
+        "original": "https://www.ithome.com/1/044/588.htm"
+      },
+      "publishedAt": "2026-12-19T10:59:27.000Z",
+      "discoveredAt": "2026-12-19T11:53:43.153Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "部署/工程",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "前沿模型演进：评估「摩根士丹利：Anthropic 约 76% …」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1c9a2d06378e6fc57aa24ab5"
+      }
+    },
+    {
+      "id": "a9c3b2ac1df780b7fd23195cb",
+      "title": "《金融时报》评选 2026 年度人物：Anthropic 阿莫迪兄妹当选",
+      "originalTitle": "《金融时报》评选 2026 年度人物：Anthropic 阿莫迪兄妹当选",
+      "summary": "IT之家 12 月 19 日消息，英国《金融时报》公布 2026 年度人物，AI 公司 Anthropic 的首席执行官达里奥 · 阿莫迪（Dario Amodei）与其妹妹丹妮拉 · 阿莫迪（Daniela Amodei）共同当选。 IT之家查询公开资料，《金融时报》 的年度人物最早可以追溯到 1970 年，首位获奖者是时任欧洲委员会主席让 · 雷（Jean Rey）。 近年来该杂志的年度人物聚焦科技和 AI 领域，此前乔布斯（201...",
+      "content": "IT之家 12 月 19 日消息，英国《金融时报》公布 2026 年度人物，AI 公司 Anthropic 的首席执行官达里奥 · 阿莫迪（Dario Amodei）与其妹妹丹妮拉 · 阿莫迪（Daniela Amodei）共同当选。 IT之家查询公开资料，《金融时报》 的年度人物最早可以追溯到 1970 年，首位获奖者是时任欧洲委员会主席让 · 雷（Jean Rey）。 近年来该杂志的年度人物聚焦科技和 AI 领域，此前乔布斯（201...",
+      "paragraphs": [
+        "IT之家 12 月 19 日消息，英国《金融时报》公布 2026 年度人物，AI 公司 Anthropic 的首席执行官达里奥 · 阿莫迪（Dario Amodei）与其妹妹丹妮拉 · 阿莫迪（Daniela Amodei）共同当选。 IT之家查询公开资料，《金融时报》 的年度人物最早可以追溯到 1970 年，首位获奖者是时任欧洲委员会主席让 · 雷（Jean Rey）。 近年来该杂志的年度人物聚焦科技和 AI 领域，此前乔布斯（201..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9c3b2ac1df780b7fd23195cb",
+        "original": "https://www.ithome.com/1/044/490.htm"
+      },
+      "publishedAt": "2026-12-19T05:51:17.000Z",
+      "discoveredAt": "2026-12-19T06:03:01.891Z",
+      "category": "tech",
+      "tags": [
+        "Top20",
+        "国内Top20",
+        "本土科技"
+      ],
+      "score": 9.3,
+      "selected": true,
+      "reason": "国内科技产业、新能源汽车与本土数码巨头重大发布一手快讯。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9c3b2ac1df780b7fd23195cb"
+      }
+    },
     {
       "id": "a8fcd63cb46438dd652a3795a",
       "title": "【界面产经】北京人形发布通用轮式人形机器人天轶3.0",
@@ -549,6 +671,44 @@
       }
     },
     {
+      "id": "acaa774eeb991085c12f8e65b",
+      "title": "【MIT科技评论】下载：改变好莱坞的长寿叙事",
+      "originalTitle": "The Download: Changing Hollywood’s longevity narrative",
+      "summary": "这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。（来源：MIT科技评论·底层科技突破）",
+      "content": "这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。\n\n可怜的黛米·摩尔。或者更确切地说，是她在《物质》中的中年角色，她不遗余力地、可怕地试图夺回年轻时的美丽和活力。如果你仔细想想，几乎所有试图反抗衰老和死亡的电影或电视角色要么被描绘成恶棍，要么面临可怕的后果。或者两者兼而有之。\n\n玛丽亚诱使艾伦和她的丈夫加里·艾伦想要改变这种说法。他们的组织正在向致力于理解、减缓或预防人类衰老各个方面的科学家介绍有影响力的电影制片人和编剧。他们设想未来，追求健康延长生命的人们将被视为英雄。\n\n了解他们计划如何给长寿科学带来好莱坞般的改造——以及为什么不是每个人都相信。",
+      "paragraphs": [
+        "这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。",
+        "可怜的黛米·摩尔。或者更确切地说，是她在《物质》中的中年角色，她不遗余力地、可怕地试图夺回年轻时的美丽和活力。如果你仔细想想，几乎所有试图反抗衰老和死亡的电影或电视角色要么被描绘成恶棍，要么面临可怕的后果。或者两者兼而有之。",
+        "玛丽亚诱使艾伦和她的丈夫加里·艾伦想要改变这种说法。他们的组织正在向致力于理解、减缓或预防人类衰老各个方面的科学家介绍有影响力的电影制片人和编剧。他们设想未来，追求健康延长生命的人们将被视为英雄。",
+        "了解他们计划如何给长寿科学带来好莱坞般的改造——以及为什么不是每个人都相信。"
+      ],
+      "originalContent": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.\n\nPoor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. If you think about it, pretty much every film or television character who has attempted to defy aging and death has either been painted as a villain or faced horrific consequences. Or both.\n\nMaria Entraigues Alan and her husband, Gary Alan, want to change the narrative. Their organisation is introducing influential filmmakers and screenwriters to scientists working to understand, slow, or prevent aspects of human aging. They envision a future in which people pursuing healthy life extension are seen as heroes.\n\nFind out how they plan to give longevity science a Hollywood makeover—and why not everyone is convinced.\n\nFor more on longevity research’s image problem—and why weird science isn’t helping—check out this week’s edition of The Checkup, our biotech newsletter. Sign up to receive it in your inbox every Thursday.\n\nI’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology.\n\n1 Anthropic is offering $100 million to test Claude’s biology ideasIts AI agents produced tens of thousands in just two months. (Fortune)+ They range from shark smell genes to new DNA-cutting enzymes. (BBC)+ Critics say it leaves academic labs to do the hard part. (Nature $)+ What counts as an AI scientific discovery? (MIT Technology Review)\n\n2 Howard Lutnick expects Alice Huang to be indicted “very soon”But the attorney general says he isn’t aware of any charges. (NYT $)+ He blamed his cabinet colleagues for Nvidia chips reaching China. (BBC)+ And called for new rules to brick chips that end up in China. (Reuters $)+ Nvidia’s stock jumped as investors read his hearing as a win. (CNN)\n\n3 The EU has fined TikTok a record $2 billion for addictive designIt ordered the app to disable infinite scroll and block kids at night. (Guardian)+ It’s more than double all previous fines under the DSA combined. (NPR)+ Child-monitoring apps may need a reboot. (MIT Technology Review)\n\n4 House Democrats have unveiled plans to tax and regulate AIThey want model reviews, data centre rules, and new taxes. (WSJ $)+ AI rules have divided states and Congress. (MIT Technology Review)",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acaa774eeb991085c12f8e65b",
+        "original": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+      },
+      "publishedAt": "2026-12-18T13:10:00.000Z",
+      "discoveredAt": "2026-12-19T11:53:50.856Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "视频",
+        "模型发布"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "MIT科技评论精选研判：聚焦「下载：改变好莱坞的长寿叙事」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acaa774eeb991085c12f8e65b"
+      }
+    },
+    {
       "id": "a071e7a8f8e292a194f65d60f",
       "title": "【OpenAI官宣】保持在循环中：衡量人类对代理介导的人工智能研究的监督",
       "originalTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -585,6 +745,81 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a071e7a8f8e292a194f65d60f"
+      }
+    },
+    {
+      "id": "ada45aa0ef2b9bf79a962616d",
+      "title": "【MIT科技评论】数据中心繁荣的令人震惊的甲烷数学",
+      "originalTitle": "The shocking methane math of the data center boom",
+      "summary": "在争夺人工智能计算能力的竞赛中，一些最大的科技公司正在依赖一种燃气发动机，这种发动机可以大幅增加甲烷（一种强大的温室气体）的排放量。（来源：MIT科技评论·底层科技突破）",
+      "content": "在争夺人工智能计算能力的竞赛中，一些最大的科技公司正在依赖一种燃气发动机，这种发动机可以大幅增加甲烷（一种强大的温室气体）的排放量。\n\n正在或即将向 Anthropic、谷歌、Meta 和 OpenAI 提供计算资源的大型数据中心开发商计划至少部分通过往复式发动机为这些设施提供动力，众所周知，往复式发动机会向空气中释放大量未燃烧的甲烷。这是根据跟踪数据中心发展的市场情报公司 Cleanview 10 月份的数据得出的。\n\n根据气候科学家 Zeke Hausfather 最近的一项分析，假设美国平均电力排放水平，由这些发动机驱动的数据中心每兆瓦时产生的温室气体污染比电网上运行的设施多 70%。使用它们的提案越来越多，如果所有这些项目都接近满负荷建设和运行，它们可能会产生数亿吨额外的气候污染\n\n依赖往复式发动机的提案包括一项为美国数据中心供电的最大离网工厂的提案：Nscale 位于西弗吉尼亚州梅森县的高达 8 吉瓦的设施，该设施将为当地正在开发的占地 2,000 多英亩的 Monarch 计算园区提供电力。人工智能公司 Anthropic 达成了一项价值 450 亿美元的协议，从该设施获取计算能力。",
+      "paragraphs": [
+        "在争夺人工智能计算能力的竞赛中，一些最大的科技公司正在依赖一种燃气发动机，这种发动机可以大幅增加甲烷（一种强大的温室气体）的排放量。",
+        "正在或即将向 Anthropic、谷歌、Meta 和 OpenAI 提供计算资源的大型数据中心开发商计划至少部分通过往复式发动机为这些设施提供动力，众所周知，往复式发动机会向空气中释放大量未燃烧的甲烷。这是根据跟踪数据中心发展的市场情报公司 Cleanview 10 月份的数据得出的。",
+        "根据气候科学家 Zeke Hausfather 最近的一项分析，假设美国平均电力排放水平，由这些发动机驱动的数据中心每兆瓦时产生的温室气体污染比电网上运行的设施多 70%。使用它们的提案越来越多，如果所有这些项目都接近满负荷建设和运行，它们可能会产生数亿吨额外的气候污染",
+        "依赖往复式发动机的提案包括一项为美国数据中心供电的最大离网工厂的提案：Nscale 位于西弗吉尼亚州梅森县的高达 8 吉瓦的设施，该设施将为当地正在开发的占地 2,000 多英亩的 Monarch 计算园区提供电力。人工智能公司 Anthropic 达成了一项价值 450 亿美元的协议，从该设施获取计算能力。"
+      ],
+      "originalContent": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas.\n\nDevelopers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power the facilities at least in part through reciprocating engines, which are known to release significant amounts of unburned methane into the air. That’s according to the October figures from Cleanview, a market intelligence firm that tracks data center development.\n\nData centers powered by these engines can generate 70% more greenhouse gas pollution per megawatt-hour than facilities running on the grid, assuming average US electricity emission levels, according to a recent analysis by the climate scientist Zeke Hausfather. There’s a growing list of proposals to use them, and if all those projects are built and run near full capacity, they could generate hundreds of millions of tons of extra climate pollution per year.\n\nProposals that rely on reciprocating engines include one for the largest off-grid plant yet planned to power a US data center: Nscale’s up to 8 gigawatt facility in Mason County, West Virginia, which would provide electricity to the more than 2,000-acre Monarch Compute Campus under development there. The AI company Anthropic struck a $45 billion agreement to source computing power from the facility.\n\nThe exact timing of that project is now unclear. Nscale announced it has “temporarily ramped down” development at the site “while we finalize full project financing.” (The London-based company counts scandal-plagued Nvidia as a major investor and hardware partner.) But Nscale says it ultimately intends to forge ahead with the project and that it will use more than 850 reciprocating engines produced by Caterpillar to power the facility.\n\nWhile natural-gas power plants that provide electricity to the grid employ continuously rotating turbines, like those in a jet engine, reciprocating engines rely on pistons chugging back and forth, as in the internal-combustion engine that powers a car.\n\nThe problem is that this design allows some amount of air and methane to become trapped in spots that are out of the reach of the flames or blow through when the intake and exhaust valves are both open, Hausfather explained in his analysis. This phenomenon is known as methane slip.\n\nDecisions to use such engines are driven by the need for speed. As data center developers scramble to get servers online, many are opting to build their own natural-gas power generation on site rather than waiting in an often years-long queue to connect to regional electricity grids. But that same AI arms race has also contributed to prolonged wait times for modern combined-cycle natural-gas turbines, so more and more developers are turning to technologies that are more polluting but easier to procure.\n\nThat includes reciprocating engines, which produce among the most greenhouse-gas emissions when methane leaks are factored in. It also includes simple-cycle gas turbines, which generate similar emissions because they’re less efficient in converting natural gas into electricity. Some data center developers have even opted for engines built for supersonic jets, retired planes, warships, and cruise ships, which all generally produce a lot of pollution as well.\n\n“Power generation efficiency is out,” Michael Thomas, the founder of Cleanview, wrote earlier this year. “Speed to power is all that developers care about.”",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ada45aa0ef2b9bf79a962616d",
+        "original": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+      },
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "discoveredAt": "2026-12-19T11:53:58.877Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "推理",
+        "模型发布"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "MIT科技评论精选研判：聚焦「数据中心繁荣的令人震惊的甲烷数学」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ada45aa0ef2b9bf79a962616d"
+      }
+    },
+    {
+      "id": "a55a5529fa1a8bcbe2e72b18f",
+      "title": "【MIT科技评论】为什么人们并不总是参与长寿研究",
+      "originalTitle": "Why people aren’t always on board with longevity research",
+      "summary": "想象一下场景：一位女性敏锐地意识到衰老对她的身体造成的损害。她因此失去了工作。她想找到一种方法来减缓或可能逆转一些身体影响。你能同情一下吗？（来源：MIT科技评论·底层科技突破）",
+      "content": "想象一下场景：一位女性敏锐地意识到衰老对她的身体造成的损害。她因此失去了工作。她想找到一种方法来减缓或可能逆转一些身体影响。你能同情一下吗？\n\n这些努力在电影和电视节目中通常是命运多舛的，如果你看过《物质》、《死亡变成她》或任何其他流行文化参考点，你就会知道，这些流行文化参考点是那些受欺骗、自大或只是想更长久地保持青春的邪恶角色。他们怎么敢！\n\n更糟糕的是，他们通常也非常富有，并且愿意走极端来实现自己的目标。最近与我交谈的一对夫妇认为，这样的描述正在影响公众对衰老生物学研究的看法。他们认为这些故事给人们留下了这样的印象：长寿研究是一个吸引富人和容易上当受骗的人的梦幻境界。\n\n在一些好莱坞朋友的帮助下，他们创建了一个组织来改变这种看法，并希望将研究衰老的实验室科学家变成电影和电视的英雄。他们希望这能为该领域带来更多支持和资金。事情可能没那么简单。",
+      "paragraphs": [
+        "想象一下场景：一位女性敏锐地意识到衰老对她的身体造成的损害。她因此失去了工作。她想找到一种方法来减缓或可能逆转一些身体影响。你能同情一下吗？",
+        "这些努力在电影和电视节目中通常是命运多舛的，如果你看过《物质》、《死亡变成她》或任何其他流行文化参考点，你就会知道，这些流行文化参考点是那些受欺骗、自大或只是想更长久地保持青春的邪恶角色。他们怎么敢！",
+        "更糟糕的是，他们通常也非常富有，并且愿意走极端来实现自己的目标。最近与我交谈的一对夫妇认为，这样的描述正在影响公众对衰老生物学研究的看法。他们认为这些故事给人们留下了这样的印象：长寿研究是一个吸引富人和容易上当受骗的人的梦幻境界。",
+        "在一些好莱坞朋友的帮助下，他们创建了一个组织来改变这种看法，并希望将研究衰老的实验室科学家变成电影和电视的英雄。他们希望这能为该领域带来更多支持和资金。事情可能没那么简单。"
+      ],
+      "originalContent": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize?\n\nThese efforts are usually ill-fated in films and TV shows, as you’ll know if you’ve seen The Substance, Death Becomes Her, or any of the other pop culture reference points for the deluded, egomaniacal, or just plain villainous characters who want to hold on to their youth for longer. How dare they!\n\nIt doesn’t help that they are also often very rich, and are willing to go to extremes to reach their goals. A couple I’ve been speaking to recently think portrayals like these are coloring the public perception of research into the biology of aging. They think these stories leave people with the impression that longevity research is a fantastical realm that lures in the wealthy and the gullible.\n\nThey’ve created an organization to change that perception with a little help from some Hollywood friends—and would like to turn lab scientists studying aging into the heroes of cinema and television. They hope it will bring more support and funding to the field. It may not be so straightforward.\n\nMaria Entraigues Alan and her partner, Gary Alan, founded the Alliance for Longevity Science, Arts & Entertainment (ALSAE) to change popular narratives about the quest for longer life. So far, their efforts have mainly focused on introducing Hollywood filmmakers to some of the scientists working at the cutting edge of aging.\n\nThose introductions seem to have made an impact on at least some of the filmmakers, and the Alans hope to see new plotlines start to emerge in blockbusters—ones that frame scientists studying aging as the heroes. By changing prevailing narratives, they hope to ultimately encourage more support and funding for the field.\n\nIt’s a novel approach, and I’m curious as to how things will pan out. After all, most of the research on aging is uncontroversial. It tends to be geared toward understanding how and why organisms age, and how we might target some of those mechanisms to prevent or treat some of the diseases that tend to hit us in our later years. Improving health in that period of life stands to benefit billions of people and could save a fortune in health-care costs. Spreading that message can’t be a bad thing, even if it’s not exactly blockbuster material.\n\nBut some aging research is undoubtedly on the stranger side. Jean Hébert is a program manager at ARPA-H, a US federal agency that supports “complex” and “high-risk” health research with “a ruthless pursuit of the impossible.” He’s been pursuing the possibility of replacing aged brains, little by little. It’s a fascinating project, but is it the kind of approach that’s going to change the way people think about longevity research?\n\n(Entraigues Alan describes the approach as “leading-edge science” and says that “extraordinary medical challenges sometimes require extraordinary scientific approaches.”)\n\nHébert has also suggested that human fetuses might be used as a potential source of body parts for elderly people, as my colleague Antonio Regalado reported a couple of years ago. A similar idea has been floated by the startup R3 Bio, which has pitched “brainless clones” of humans as a source of replacement organs.",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a55a5529fa1a8bcbe2e72b18f",
+        "original": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
+      },
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "discoveredAt": "2026-12-19T11:53:51.958Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "模型发布"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "MIT科技评论精选研判：聚焦「为什么人们并不总是参与长寿研究」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a55a5529fa1a8bcbe2e72b18f"
       }
     },
     {
@@ -727,42 +962,6 @@
       }
     },
     {
-      "id": "a34a99a8cf4d558edbd41ed9a",
-      "title": "【OpenAI官宣】推出具有全双工视频的 GPT-Live-1.2",
-      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "一种可以同时听、说、看的新语音模型（来源：OpenAI·官方一手）",
-      "content": "一种可以同时听、说、看的新语音模型\n\n我们推出了 GPT‑Live‑1.2，这是我们迄今为止最智能、最自然的语音模型，原生支持全双工视频。\n\n借助 GPT‑Live‑1.2，ChatGPT 可以同时听、说和看，就像您在早期 GPT‑Live 型号中所习惯的那样自然地来回交流。实时视频对于分步指导、主动反馈和翻译书面文本等特别有用。例如，您可以将相机对准正在组装的家具，并在流程的每个步骤中获取实时更新，或者在出国旅行时翻译街道标牌。\n\n您始终掌控 ChatGPT 所看到的内容 – 仅当您打开实时视频以询问有关您周围世界的问题时，摄像头才会激活。您还可以与 ChatGPT 共享手机屏幕，并讨论当前可见的内容，例如您正在填写的汽车保险表格或如何使用新应用程序。",
-      "paragraphs": [
-        "一种可以同时听、说、看的新语音模型",
-        "我们推出了 GPT‑Live‑1.2，这是我们迄今为止最智能、最自然的语音模型，原生支持全双工视频。",
-        "借助 GPT‑Live‑1.2，ChatGPT 可以同时听、说和看，就像您在早期 GPT‑Live 型号中所习惯的那样自然地来回交流。实时视频对于分步指导、主动反馈和翻译书面文本等特别有用。例如，您可以将相机对准正在组装的家具，并在流程的每个步骤中获取实时更新，或者在出国旅行时翻译街道标牌。",
-        "您始终掌控 ChatGPT 所看到的内容 – 仅当您打开实时视频以询问有关您周围世界的问题时，摄像头才会激活。您还可以与 ChatGPT 共享手机屏幕，并讨论当前可见的内容，例如您正在填写的汽车保险表格或如何使用新应用程序。"
-      ],
-      "originalContent": "A new voice model that can listen, speak, and see—all at the same time\n\nWe’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.\n\nWith GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.\n\nYou’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you. You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app.\n\nGPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. It also powers voice in Codex and calls with your dot. GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT. It brings better intelligence than GPT‑Live‑1.1 alongside improved audio perception and instruction following to our most accessible plans. We’re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT.\n\nDevelopers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities. We’re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English—bringing the total number of API voices you can choose to 40.\n\nGPT‑Live‑1 introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. GPT‑Live‑1.2 extends this architecture to live video — enabling the model to listen, speak, and see all at once.\n\nDuring voice conversations in ChatGPT, the model continuously processes speech and video frames from your camera or shared phone screen. At the same time, it determines when to speak or when to delegate more complex reasoning tasks to our frontier models. This lets the model do things like troubleshoot hardware issues, translate written text, or give visual feedback, all in real time.\n\nGPT‑Live‑1.2 is much better at reasoning through what you’ve said and following your instructions, including things like how detailed responses should be and when and how it should chime in. Conversations also feel more natural and expressive, with more authentic and consistent accents across a wide range of languages. Even in noisy environments, it can distinguish between speakers, keep track of who said what, and recognize when it’s being addressed.\n\nGPT‑Live‑1.2 scored higher than or tied every other model we evaluated on 4 out of 5 video benchmarks.",
-      "source": {
-        "name": "OpenAI·官方一手"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a34a99a8cf4d558edbd41ed9a",
-        "original": "https://openai.com/index/introducing-gpt-live-1-2"
-      },
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "discoveredAt": "2026-12-18T20:25:14.692Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「推出具有全双工视频的 GPT-Live-1.…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a34a99a8cf4d558edbd41ed9a"
-      }
-    },
-    {
       "id": "a9774811680355c4476e47260",
       "title": "【OpenAI官宣】我们如何在 ChatGPT 中构建智能 UI",
       "originalTitle": "How we built Intelligent UI in ChatGPT",
@@ -796,193 +995,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9774811680355c4476e47260"
-      }
-    },
-    {
-      "id": "a2d8d2ed418c455d177dc476d",
-      "title": "【国内要闻】青海首个医院智能体“青小毅”发布",
-      "originalTitle": "青海首个医院智能体“青小毅”发布",
-      "summary": "中新网西宁12月18日电 (记者 孙睿)首届青海省高原医学科技创新会议18日举行。会上，青海大学附属医院发布医院智能体“青小毅”，是青海省首个正式落地的医院智能体。",
-      "content": "中新网西宁12月18日电 (记者 孙睿)首届青海省高原医学科技创新会议18日举行。会上，青海大学附属医院发布医院智能体“青小毅”，是青海省首个正式落地的医院智能体。",
-      "paragraphs": [
-        "中新网西宁12月18日电 (记者 孙睿)首届青海省高原医学科技创新会议18日举行。会上，青海大学附属医院发布医院智能体“青小毅”，是青海省首个正式落地的医院智能体。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "中新网·国内要闻"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2d8d2ed418c455d177dc476d",
-        "original": "https://www.chinanews.com.cn/sh/2026/12-18/10751020.shtml"
-      },
-      "publishedAt": "2026-12-18T07:58:24.000Z",
-      "discoveredAt": "2026-12-18T08:04:29.916Z",
-      "category": "tech",
-      "tags": [
-        "Top20",
-        "国内Top20",
-        "央媒"
-      ],
-      "score": 9.9,
-      "selected": true,
-      "reason": "中国新闻网国家通讯社实时滚动要闻，权威直击国内政策与社会热点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2d8d2ed418c455d177dc476d"
-      }
-    },
-    {
-      "id": "afef2590ca3dade3925fda4a1",
-      "title": "【界面产经】Anthropic探讨未来是否应赋予AI聊天机器人“人类”权利",
-      "originalTitle": null,
-      "summary": "12月18日，据报道，人工智能公司Anthropic内部曾讨论，如果旗下聊天机器人Claude未来具备意识，公司是否应承担相应道德义务，并考虑赋予其权利和福利保障。相关讨论涉及将AI模型视为人类同事，甚至为其支付薪酬、开设银行账户等假设情景。Anthropic回应称，相关讨论纯属假设，公司并不认为Claude应与人类同事享有同等地位或获得薪酬，但认为研究AI潜在福利问题可能有助于安全与价值对齐。",
-      "content": "12月18日，据报道，人工智能公司Anthropic内部曾讨论，如果旗下聊天机器人Claude未来具备意识，公司是否应承担相应道德义务，并考虑赋予其权利和福利保障。相关讨论涉及将AI模型视为人类同事，甚至为其支付薪酬、开设银行账户等假设情景。\n\nAnthropic回应称，相关讨论纯属假设，公司并不认为Claude应与人类同事享有同等地位或获得薪酬，但认为研究AI潜在福利问题可能有助于安全与价值对齐。\n\n随着相关讨论在硅谷升温，谷歌DeepMind、Meta等公司近几个月也在组建心理学、伦理学和哲学研究团队。\n\nAnthropic曾在提交的招股说明书中警告，围绕AI是否具有感知能力或道德地位的讨论，可能引发监管要求、公众压力或倡议活动，限制公司业务发展。公司还表示，若采取超出现行法律要求的政策、安全措施或限制，可能增加运营成本，并限制模型、平台及应用的商业潜力。",
-      "paragraphs": [
-        "12月18日，据报道，人工智能公司Anthropic内部曾讨论，如果旗下聊天机器人Claude未来具备意识，公司是否应承担相应道德义务，并考虑赋予其权利和福利保障。相关讨论涉及将AI模型视为人类同事，甚至为其支付薪酬、开设银行账户等假设情景。",
-        "Anthropic回应称，相关讨论纯属假设，公司并不认为Claude应与人类同事享有同等地位或获得薪酬，但认为研究AI潜在福利问题可能有助于安全与价值对齐。",
-        "随着相关讨论在硅谷升温，谷歌DeepMind、Meta等公司近几个月也在组建心理学、伦理学和哲学研究团队。",
-        "Anthropic曾在提交的招股说明书中警告，围绕AI是否具有感知能力或道德地位的讨论，可能引发监管要求、公众压力或倡议活动，限制公司业务发展。公司还表示，若采取超出现行法律要求的政策、安全措施或限制，可能增加运营成本，并限制模型、平台及应用的商业潜力。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "界面新闻·国内政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afef2590ca3dade3925fda4a1",
-        "original": "https://www.jiemian.com/article/15463592.html"
-      },
-      "publishedAt": "2026-12-18T07:52:03.000Z",
-      "discoveredAt": "2026-12-18T08:02:20.620Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "持牌财经",
-        "行业动态",
-        "具身智能",
-        "安全/对齐",
-        "论文/研究",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「Anthropic探讨未来是否应赋予AI聊天…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afef2590ca3dade3925fda4a1"
-      }
-    },
-    {
-      "id": "ae94fc22de18a6ced85e71a68",
-      "title": "【本土科技】特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 18 日消息，据南华早报报道，美国总统唐纳德 · 特朗普（Donald Trump）于 12 月 14 日在美国佛罗里达州海湖庄园举行的 G20 晚宴上调侃了硅谷的亿万富翁们，特别提到 Anthropic CEO 达里奥 · 阿莫迪（Dario Amodei）以及 AI 热潮带来的巨额财富。 特朗普将自己的房地产职业生涯与 AI 所带来的巨额财富进行了对比，表示 Anthropic 这家五年前创立的小公司，如今它值两万亿美元 ，“我从没见过这么疯狂的事”。",
-      "content": "IT之家 12 月 18 日消息，据南华早报报道，美国总统唐纳德 · 特朗普（Donald Trump）于 12 月 14 日在美国佛罗里达州海湖庄园举行的 G20 晚宴上调侃了硅谷的亿万富翁们，特别提到 Anthropic CEO 达里奥 · 阿莫迪（Dario Amodei）以及 AI 热潮带来的巨额财富。\n\n特朗普将自己的房地产职业生涯与 AI 所带来的巨额财富进行了对比，表示 Anthropic 这家五年前创立的小公司，如今它值两万亿美元，“我从没见过这么疯狂的事”。\n\n特朗普还调侃道，自己辛辛苦苦干了一辈子，不停地盖楼、盖楼、盖楼，还得和工会打交道，还得应付黑帮，还要和政客周旋拿到规划许可，拼死拼活地干，到头来就挣了几个钱。这些人鼓捣出了一块破芯片，身家就有几十亿美元了。“我一直想不明白，可现实就是这样。”\n\n特朗普还开玩笑说，在阿莫迪被评为《时代》杂志 2026 年度人物后，他对阿莫迪感到“非常愤怒”。\n\n除了特朗普点名的阿莫迪，特斯拉 CEO 埃隆 · 马斯克、谷歌联合创始人谢尔盖 · 布林以及 OpenAI CEO 萨姆 · 奥尔特曼也参加了晚宴。",
-      "paragraphs": [
-        "IT之家 12 月 18 日消息，据南华早报报道，美国总统唐纳德 · 特朗普（Donald Trump）于 12 月 14 日在美国佛罗里达州海湖庄园举行的 G20 晚宴上调侃了硅谷的亿万富翁们，特别提到 Anthropic CEO 达里奥 · 阿莫迪（Dario Amodei）以及 AI 热潮带来的巨额财富。",
-        "特朗普将自己的房地产职业生涯与 AI 所带来的巨额财富进行了对比，表示 Anthropic 这家五年前创立的小公司，如今它值两万亿美元，“我从没见过这么疯狂的事”。",
-        "特朗普还调侃道，自己辛辛苦苦干了一辈子，不停地盖楼、盖楼、盖楼，还得和工会打交道，还得应付黑帮，还要和政客周旋拿到规划许可，拼死拼活地干，到头来就挣了几个钱。这些人鼓捣出了一块破芯片，身家就有几十亿美元了。“我一直想不明白，可现实就是这样。”",
-        "特朗普还开玩笑说，在阿莫迪被评为《时代》杂志 2026 年度人物后，他对阿莫迪感到“非常愤怒”。",
-        "除了特朗普点名的阿莫迪，特斯拉 CEO 埃隆 · 马斯克、谷歌联合创始人谢尔盖 · 布林以及 OpenAI CEO 萨姆 · 奥尔特曼也参加了晚宴。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae94fc22de18a6ced85e71a68",
-        "original": "https://www.ithome.com/1/044/070.htm"
-      },
-      "publishedAt": "2026-12-18T07:33:15.000Z",
-      "discoveredAt": "2026-12-18T08:02:17.594Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "评测/基准",
-        "大佬观点",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "前沿模型演进：评估「特朗普调侃 Anthropic：五年做到两万…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae94fc22de18a6ced85e71a68"
-      }
-    },
-    {
-      "id": "a47675c2b35db8c44cbe66430",
-      "title": "CounterPoint：2026Q3 Anthropic 以 45.6% 份额领跑全球大模型营收，单用户月收入约为 OpenAI 的 7 倍",
-      "originalTitle": "CounterPoint：2026Q3 Anthropic 以 45.6% 份额领跑全球大模型营收，单用户月收入约为 OpenAI 的 7 倍",
-      "summary": "IT之家 12 月 18 日消息，CounterPoint 发布 2026 年第三季度全球大模型应用与收入概览，梳理了全球主流大模型厂商的收入份额与月活用户规模表现。 各服务提供商的营收份额 (%) 2026 年第一季度 2026 年第二季度 2026 年第三季度 OpenAI 35.5% 25.6% 26.8% Anthropic 29.3% 44.4% 45.8%* Gemini 19.1% 14.5% 12.3% Microsof...",
-      "content": "IT之家 12 月 18 日消息，CounterPoint 发布 2026 年第三季度全球大模型应用与收入概览，梳理了全球主流大模型厂商的收入份额与月活用户规模表现。 各服务提供商的营收份额 (%) 2026 年第一季度 2026 年第二季度 2026 年第三季度 OpenAI 35.5% 25.6% 26.8% Anthropic 29.3% 44.4% 45.8%* Gemini 19.1% 14.5% 12.3% Microsof...",
-      "paragraphs": [
-        "IT之家 12 月 18 日消息，CounterPoint 发布 2026 年第三季度全球大模型应用与收入概览，梳理了全球主流大模型厂商的收入份额与月活用户规模表现。 各服务提供商的营收份额 (%) 2026 年第一季度 2026 年第二季度 2026 年第三季度 OpenAI 35.5% 25.6% 26.8% Anthropic 29.3% 44.4% 45.8%* Gemini 19.1% 14.5% 12.3% Microsof..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a47675c2b35db8c44cbe66430",
-        "original": "https://www.ithome.com/1/044/058.htm"
-      },
-      "publishedAt": "2026-12-18T07:26:54.000Z",
-      "discoveredAt": "2026-12-18T08:04:37.146Z",
-      "category": "tech",
-      "tags": [
-        "Top20",
-        "国内Top20",
-        "本土科技"
-      ],
-      "score": 9.7,
-      "selected": true,
-      "reason": "国内科技产业、新能源汽车与本土数码巨头重大发布一手快讯。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a47675c2b35db8c44cbe66430"
-      }
-    },
-    {
-      "id": "a32fd7f71aa269930c76acb2d",
-      "title": "【硅谷AI一手】OpenAI Skydive 的开源约 30 MB Go 替代方案",
-      "originalTitle": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "summary": "开源、跨平台的 Skydive 替代方案 — 100% Go + MyGo Native GPU 实时视觉桌面导师和可控制的 AI 计算机使用伴侣，适用于 macOS 14+、Windows 10/11 和 Linux（Wayland 和 X11）。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "开源、跨平台的 Skydive 替代方案 — 100% Go + MyGo Native GPU 实时视觉桌面导师和可控制的 AI 计算机使用伴侣，适用于 macOS 14+、Windows 10/11 和 Linux（Wayland 和 X11）。\n\nSkydive Alternative · 屏幕截图 · v0.4.1 中的新增功能 · 下载 · 快速入门 · 架构 · QA 和验证 · 合规性\n\n如果您喜欢 OpenAI Skydive 首创的实时屏幕注释和语音引导桌面工作流程，但需要 Windows 10/11 和 Linux 支持、macOS 14+ 兼容性、开源可审核性，或自带模型 (BYOK) 和本地 0 美元辅导，那么 Dive Makeup 就是专门为该角色从头开始构建的：\n\n下面的每个屏幕截图均直接从在真实 macOS 14、真实 Windows 11 和 MyGo 的本机 GPU 渲染器上本机运行的 Dive Makeup v0.4.0 捕获。",
-      "paragraphs": [
-        "开源、跨平台的 Skydive 替代方案 — 100% Go + MyGo Native GPU 实时视觉桌面导师和可控制的 AI 计算机使用伴侣，适用于 macOS 14+、Windows 10/11 和 Linux（Wayland 和 X11）。",
-        "Skydive Alternative · 屏幕截图 · v0.4.1 中的新增功能 · 下载 · 快速入门 · 架构 · QA 和验证 · 合规性",
-        "如果您喜欢 OpenAI Skydive 首创的实时屏幕注释和语音引导桌面工作流程，但需要 Windows 10/11 和 Linux 支持、macOS 14+ 兼容性、开源可审核性，或自带模型 (BYOK) 和本地 0 美元辅导，那么 Dive Makeup 就是专门为该角色从头开始构建的：",
-        "下面的每个屏幕截图均直接从在真实 macOS 14、真实 Windows 11 和 MyGo 的本机 GPU 渲染器上本机运行的 Dive Makeup v0.4.0 捕获。"
-      ],
-      "originalContent": "Open-source, cross-platform Skydive alternative — a 100% Go + MyGo Native GPU real-time visual desktop tutor & controllable AI Computer Use companion for macOS 14+, Windows 10/11, and Linux (Wayland & X11).\n\nSkydive Alternative · Screenshots · What's New in v0.4.1 · Downloads · Quick Start · Architecture · QA & Verification · Compliance\n\nIf you like the live screen-annotation and voice-guided desktop workflow pioneered by OpenAI Skydive, but need Windows 10/11 & Linux support, macOS 14+ compatibility, open-source auditability, or bring-your-own models (BYOK) & local $0 tutoring, Dive Makeup is built cleanly from scratch for that exact role:\n\nEvery screenshot below is captured directly from Dive Makeup v0.4.0 running natively on real macOS 14, real Windows 11, and MyGo's native GPU renderer.\n\nv0.4.1 upgrades the UI engine to MyGo v1.0.0-beta.14 and hardens daily desktop reliability, model capability clarity, and safety guarantees (extending the adversarial matrix to S01–S32):\n\nDownload prebuilt installers from GitHub Releases.\n\nRequires Go 1.27.5 (GOTOOLCHAIN=local). Always launch through dive-launcher, which orchestrates sibling binaries and defaults to read-only Tutor mode:\n\nDive Makeup strictly separates its MyGo GPU interface from a Zero-MyGo pure-Go core (CGO_ENABLED=0 across all 6 targets: darwin/arm64, darwin/amd64, windows/amd64, windows/arm64, linux/amd64, linux/arm64). Even if the UI were ever swapped or compromised, write privileges remain fenced behind OS-verified, HMAC-authenticated IPC and an isolated approval process.\n\nDive Makeup combines Go native fuzzing, golden protocol contract fixtures (tests/fixtures/protocol_fixtures.jsonl), S01–S32 adversarial security tests, deterministic visual regression manifests, and real-OS desktop verification:\n\nFor real-OS desktop verification (pywinauto UIA + click-through + broker force-kill recovery on Windows 11, CGWindow/AXUIElement + privacy adversarial checks on macOS, Ubuntu X11/Wayland tests, and independent @midscene/computer black-box AI UX exploration), see qa/README.md.",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a32fd7f71aa269930c76acb2d",
-        "original": "https://github.com/web-casa/divemakeup"
-      },
-      "publishedAt": "2026-12-18T05:30:04.000Z",
-      "discoveredAt": "2026-12-18T08:02:31.668Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "开源生态",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "开源工程价值：「OpenAI Skydive 的开源约 30…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a32fd7f71aa269930c76acb2d"
       }
     }
   ]
