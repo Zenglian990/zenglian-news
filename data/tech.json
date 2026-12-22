@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T21:34:36.417Z",
+  "generatedAt": "2026-12-22T03:10:30.464Z",
   "query": {
     "mode": "selected",
     "category": "tech",
@@ -10,6 +10,267 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "a168136d60d0f4f2d51a8c891",
+      "title": "【本土科技】月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 22 日消息，月之暗面 Kimi 公众号今天（22 日）上午发文宣布正式推出 Kimi 3.2 Flash，这也是月之暗面的首个 Flash 模型，旨在实现速度、成本和性能三者之间更好的平衡。 Kimi K3.2 Flash 拥有 100 万 tokens 上下文，原生支持图片和视频输入。基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过，在 Kimi 模型家族中，K3.1 Pro 在更难的任务上仍然更强。",
+      "content": "IT之家 12 月 22 日消息，月之暗面 Kimi 公众号今天（22 日）上午发文宣布正式推出 Kimi 3.2 Flash，这也是月之暗面的首个 Flash 模型，旨在实现速度、成本和性能三者之间更好的平衡。\n\nKimi K3.2 Flash 拥有 100 万 tokens 上下文，原生支持图片和视频输入。基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过，在 Kimi 模型家族中，K3.1 Pro 在更难的任务上仍然更强。与其他前沿模型相比，K3.2 Flash 的能力也有明显差距。\n\n今天起，Kimi K3.2 Flash 将陆续上线最新版 Kimi Work、Kimi Code、Kimi.com 和 Kimi App，预计 24 小时内可以覆盖全量用户，未来几周内上线 API 并开放模型权重。\n\nKimi K3.2 Flash 在华为昇腾 950DT、平头哥真武 890 等国产芯片上进行了优化适配，可以充分发挥国产芯片的算力进行无损的高效推理工作。\n\n据IT之家了解，Kimi K3.2 Flash 将通过 Kimi API 开放，价格为每百万 token 输入 2 元，输出 8 元，命中缓存的输入 0.04 元，仅为输入价格的 2%。\n\nKimi K3.2 Flash 适合文档处理、信息抽取和内容分类等高频任务，也适合实时助手、浏览器操作等对延迟敏感的应用。其还能配合 K3.1 Pro 充当子 Agent，并行处理代码库探索、测试和验证等任务。\n\n月之暗面披露，在日常使用和测试中发现了 K3.2 Flash 的几个局限：\n\n过度解释。K3.2 Flash 可能倾向于过度解释。有时你只需要一句话，它会给出一大段回答，俗称雷霆大回复。在提示词中明确期望的长度或格式，可以让回答更简洁。\n\n过度解释。K3.2 Flash 可能倾向于过度解释。有时你只需要一句话，它会给出一大段回答，俗称雷霆大回复。在提示词中明确期望的长度或格式，可以让回答更简洁。\n\n过度思考。在 Max 推理档位下，K3.2 Flash 容易过度思考。建议日常使用选择 Low 或 High，最具挑战性的任务再使用 Max。Max 是通过推理时扩展探索小模型能力上限的一次早期尝试，推理长度与峰值性能之间的平衡仍在改进中。",
+      "paragraphs": [
+        "IT之家 12 月 22 日消息，月之暗面 Kimi 公众号今天（22 日）上午发文宣布正式推出 Kimi 3.2 Flash，这也是月之暗面的首个 Flash 模型，旨在实现速度、成本和性能三者之间更好的平衡。",
+        "Kimi K3.2 Flash 拥有 100 万 tokens 上下文，原生支持图片和视频输入。基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过，在 Kimi 模型家族中，K3.1 Pro 在更难的任务上仍然更强。与其他前沿模型相比，K3.2 Flash 的能力也有明显差距。",
+        "今天起，Kimi K3.2 Flash 将陆续上线最新版 Kimi Work、Kimi Code、Kimi.com 和 Kimi App，预计 24 小时内可以覆盖全量用户，未来几周内上线 API 并开放模型权重。",
+        "Kimi K3.2 Flash 在华为昇腾 950DT、平头哥真武 890 等国产芯片上进行了优化适配，可以充分发挥国产芯片的算力进行无损的高效推理工作。",
+        "据IT之家了解，Kimi K3.2 Flash 将通过 Kimi API 开放，价格为每百万 token 输入 2 元，输出 8 元，命中缓存的输入 0.04 元，仅为输入价格的 2%。",
+        "Kimi K3.2 Flash 适合文档处理、信息抽取和内容分类等高频任务，也适合实时助手、浏览器操作等对延迟敏感的应用。其还能配合 K3.1 Pro 充当子 Agent，并行处理代码库探索、测试和验证等任务。",
+        "月之暗面披露，在日常使用和测试中发现了 K3.2 Flash 的几个局限：",
+        "过度解释。K3.2 Flash 可能倾向于过度解释。有时你只需要一句话，它会给出一大段回答，俗称雷霆大回复。在提示词中明确期望的长度或格式，可以让回答更简洁。",
+        "过度解释。K3.2 Flash 可能倾向于过度解释。有时你只需要一句话，它会给出一大段回答，俗称雷霆大回复。在提示词中明确期望的长度或格式，可以让回答更简洁。",
+        "过度思考。在 Max 推理档位下，K3.2 Flash 容易过度思考。建议日常使用选择 Low 或 High，最具挑战性的任务再使用 Max。Max 是通过推理时扩展探索小模型能力上限的一次早期尝试，推理长度与峰值性能之间的平衡仍在改进中。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a168136d60d0f4f2d51a8c891",
+        "original": "https://www.ithome.com/1/045/486.htm"
+      },
+      "publishedAt": "2026-12-22T02:28:54.000Z",
+      "discoveredAt": "2026-12-22T03:09:36.874Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "Agent",
+        "模型发布",
+        "评测/基准",
+        "现象/趋势"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「月之暗面首个 Flash 模型 Kimi K…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a168136d60d0f4f2d51a8c891"
+      }
+    },
+    {
+      "id": "a8e7749c94e4b470518872bcb",
+      "title": "【量子位AI】元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "originalTitle": null,
+      "summary": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
+      "content": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。\n\n近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。这意味着，元戎启行正在将已形成规模的智能辅助驾驶技术与量产经验，进一步延伸至Robotaxi领域，探索从辅助驾驶量产到自动驾驶出行服务的商业化路径。\n\n目前，元戎启行智能辅助驾驶方案累计量产搭载超65万辆，已获得超60款车型定点，搭载于超25款量产车型。在持续深化与长城汽车、零跑汽车、吉利汽车等车企合作的同时，备受关注的赛豆汽车AIVA ME7也将搭载元戎启行智能辅助驾驶方案。\n\n据了解，元戎启行近期还获得了一家国资背景汽车品牌的项目定点。此外，公司与多家海外大型车企的合作也在持续推进，量产业务的合作范围进一步扩大。从国内主流车企到海外汽车市场，元戎启行的量产业务正呈现出持续拓展的态势。\n\n规模化量产带来的不仅是商业项目的积累，也为Robotaxi提供了技术复用和成本优化的基础。与传统的「改装车+高精度地图」技术路线不同，元戎启行采用「量产车+轻地图」路线，Robotaxi与智能辅助驾驶方案共用同一套技术框架，直接复用量产车型的传感器及计算平台，减少对高精度地图的依赖，从而降低车辆采购、改装及维护成本。\n\n数据积累则是另一项重要优势。规模化量产车队在真实道路环境中积累的数据及长尾场景，可以持续用于Robotaxi模型的训练与迭代；而Robotaxi在复杂场景处理、安全性及可靠性等方面取得的技术成果，也能够反向推动智能辅助驾驶方案升级。两类业务由此形成数据与技术层面的双向反馈。\n\n有业内人士透露，元戎启行正加大对物理AI基座模型的研发投入，探索通过统一的基座模型提升两大业务的研发效率及自动驾驶系统的泛化能力。这也意味着，辅助驾驶与Robotaxi之间的协同，正在从车辆平台和技术框架的复用，进一步延伸至模型与算法层面。\n\nRobotaxi商业化正在进入新的竞争阶段。随着行业从技术验证逐步走向规模化运营，竞争焦点也从单车自动驾驶能力，延伸至车辆成本、研发效率和车队部署能力。\n\n据弗若斯特沙利文预测，到2030年，全球Robotaxi服务市场规模有望达到666亿美元，其中中国市场规模预计达到390亿美元。如何在保障安全与服务体验的同时降低单车成本、提高车队部署效率，正成为行业商业化落地的关键。\n\n对于已经实现大规模量产的自动驾驶企业而言，量产体系的价值不仅体现在车辆采购和改装成本上，还包括多车型、多平台的适配经验，以及长期积累的软硬件协同开发能力。这些经验有助于缩短Robotaxi在不同车型上的开发周期，降低跨车型、跨市场部署的适配成本。",
+      "paragraphs": [
+        "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
+        "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。这意味着，元戎启行正在将已形成规模的智能辅助驾驶技术与量产经验，进一步延伸至Robotaxi领域，探索从辅助驾驶量产到自动驾驶出行服务的商业化路径。",
+        "目前，元戎启行智能辅助驾驶方案累计量产搭载超65万辆，已获得超60款车型定点，搭载于超25款量产车型。在持续深化与长城汽车、零跑汽车、吉利汽车等车企合作的同时，备受关注的赛豆汽车AIVA ME7也将搭载元戎启行智能辅助驾驶方案。",
+        "据了解，元戎启行近期还获得了一家国资背景汽车品牌的项目定点。此外，公司与多家海外大型车企的合作也在持续推进，量产业务的合作范围进一步扩大。从国内主流车企到海外汽车市场，元戎启行的量产业务正呈现出持续拓展的态势。",
+        "规模化量产带来的不仅是商业项目的积累，也为Robotaxi提供了技术复用和成本优化的基础。与传统的「改装车+高精度地图」技术路线不同，元戎启行采用「量产车+轻地图」路线，Robotaxi与智能辅助驾驶方案共用同一套技术框架，直接复用量产车型的传感器及计算平台，减少对高精度地图的依赖，从而降低车辆采购、改装及维护成本。",
+        "数据积累则是另一项重要优势。规模化量产车队在真实道路环境中积累的数据及长尾场景，可以持续用于Robotaxi模型的训练与迭代；而Robotaxi在复杂场景处理、安全性及可靠性等方面取得的技术成果，也能够反向推动智能辅助驾驶方案升级。两类业务由此形成数据与技术层面的双向反馈。",
+        "有业内人士透露，元戎启行正加大对物理AI基座模型的研发投入，探索通过统一的基座模型提升两大业务的研发效率及自动驾驶系统的泛化能力。这也意味着，辅助驾驶与Robotaxi之间的协同，正在从车辆平台和技术框架的复用，进一步延伸至模型与算法层面。",
+        "Robotaxi商业化正在进入新的竞争阶段。随着行业从技术验证逐步走向规模化运营，竞争焦点也从单车自动驾驶能力，延伸至车辆成本、研发效率和车队部署能力。",
+        "据弗若斯特沙利文预测，到2030年，全球Robotaxi服务市场规模有望达到666亿美元，其中中国市场规模预计达到390亿美元。如何在保障安全与服务体验的同时降低单车成本、提高车队部署效率，正成为行业商业化落地的关键。",
+        "对于已经实现大规模量产的自动驾驶企业而言，量产体系的价值不仅体现在车辆采购和改装成本上，还包括多车型、多平台的适配经验，以及长期积累的软硬件协同开发能力。这些经验有助于缩短Robotaxi在不同车型上的开发周期，降低跨车型、跨市场部署的适配成本。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8e7749c94e4b470518872bcb",
+        "original": "https://www.qbitai.com/2026/12/518584.html"
+      },
+      "publishedAt": "2026-12-22T01:43:14.000Z",
+      "discoveredAt": "2026-12-22T03:09:48.483Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "具身智能",
+        "现象/趋势"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "量子位精选研判：聚焦「元戎新一代Robotaxi启动示范运营，规模…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8e7749c94e4b470518872bcb"
+      }
+    },
+    {
+      "id": "af124484ebff765b15e46c1b3",
+      "title": "【量子位AI】魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "而且还是一块容量100kWh、支持900V 6C超充的电池，魏牌还为它推出了终身保障计划：因原厂电池质量问题导致自燃、车辆报废，赔同配置新车。\n\n12月18日，魏牌旗下两款纯电SUV——V9X EV和V8X EV正式上市，分别定位大六座和大五座，限时权益价34.98万元、26.98万元。\n\n这回魏牌干脆把发布会搬到了车上。高管一行在深圳华强北充电出发，途经城市拥堵路段、高速公路，最后抵达户外露营地，还现场用车给帐篷充了气。\n\n新电池、舱驾双VLA，甚至连露营时给帐篷和皮划艇充气的设备，也被集成到了V9X EV上。\n\n此次两款新车共用的核心技术，是魏牌龙鳞甲混合固液超充电池。据魏牌介绍，这是全球首款混合固液超充电池。\n\n龙鳞甲电池引入了固态电解质，采用固态电解质隔膜转印技术，在极片表面形成均匀的固态防护层，以提高电芯本征安全性。\n\n到了电池包层面，则是通过智能热管理、耐受1200℃的隔热材料、气凝胶隔热和多通道定向排气等设计，进一步阻断热量向周围电芯传递。魏牌给出的指标是100%不热蔓延。\n\n补能方面，两款车标配100kWh三元锂电池、900V高压平台和6C超充，V9X EV和V8X EV的CLTC续航分别达到650km、665km。\n\n其中，V9X EV采用了魏牌所称的行业首发极柱冷却技术，提升充电过程中的散热效率，实现最快5分钟补能260公里。\n\n魏牌针对正负极材料、叠片工艺进行优化，以降低充放电过程中的损耗。官方数据显示，电芯在1/3C工况下可实现3000次充放电循环。",
+      "paragraphs": [
+        "而且还是一块容量100kWh、支持900V 6C超充的电池，魏牌还为它推出了终身保障计划：因原厂电池质量问题导致自燃、车辆报废，赔同配置新车。",
+        "12月18日，魏牌旗下两款纯电SUV——V9X EV和V8X EV正式上市，分别定位大六座和大五座，限时权益价34.98万元、26.98万元。",
+        "这回魏牌干脆把发布会搬到了车上。高管一行在深圳华强北充电出发，途经城市拥堵路段、高速公路，最后抵达户外露营地，还现场用车给帐篷充了气。",
+        "新电池、舱驾双VLA，甚至连露营时给帐篷和皮划艇充气的设备，也被集成到了V9X EV上。",
+        "此次两款新车共用的核心技术，是魏牌龙鳞甲混合固液超充电池。据魏牌介绍，这是全球首款混合固液超充电池。",
+        "龙鳞甲电池引入了固态电解质，采用固态电解质隔膜转印技术，在极片表面形成均匀的固态防护层，以提高电芯本征安全性。",
+        "到了电池包层面，则是通过智能热管理、耐受1200℃的隔热材料、气凝胶隔热和多通道定向排气等设计，进一步阻断热量向周围电芯传递。魏牌给出的指标是100%不热蔓延。",
+        "补能方面，两款车标配100kWh三元锂电池、900V高压平台和6C超充，V9X EV和V8X EV的CLTC续航分别达到650km、665km。",
+        "其中，V9X EV采用了魏牌所称的行业首发极柱冷却技术，提升充电过程中的散热效率，实现最快5分钟补能260公里。",
+        "魏牌针对正负极材料、叠片工艺进行优化，以降低充放电过程中的损耗。官方数据显示，电芯在1/3C工况下可实现3000次充放电循环。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af124484ebff765b15e46c1b3",
+        "original": "https://www.qbitai.com/2026/12/518576.html"
+      },
+      "publishedAt": "2026-12-22T01:33:20.000Z",
+      "discoveredAt": "2026-12-22T03:09:48.967Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "具身智能",
+        "部署/工程",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「魏牌混合固液超充电池上车，26.98万元起！…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af124484ebff765b15e46c1b3"
+      }
+    },
+    {
+      "id": "a65d5c65f0f0f7d8ec4f614ae",
+      "title": "【量子位AI】Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "周末硅谷还在轰轰烈烈地搞「去Claude化」，删库、封IP、定制反Claude许可证，各种花式抵制。\n\n周一美股一开盘，Anthropic股价又一度暴跌近12%，险些创下上市以来最大单日跌幅。\n\nClaude Opus 5.6和Claude Sonnet 5.6，双双升级，加量不加价。\n\n连免费版的Sonnet 5.6，编程跑分都超过GPT-6.3 Astra了……\n\nOpus 5.6就更猛了，在Artificial Analysis综合智能指数上拿下65分，超过GPT-6.3 Astra、Gemini 4 Neon以及自家Fable 5.2。\n\n两个模型都维持上一代的定价，支持100万Token上下文窗口和最高12.8万Token输出，知识截止时间更新至2026年10月。\n\n看完A社这次放出来的官方演示，感觉Opus 5.6这波进化的方向还挺有意思。\n\n除了传统的软件工程任务，它现在对于物理世界、三维空间以及视觉效果的理解，都有了相当明显的提升。\n\n两代模型还被要求通过鼠标和键盘操作Blender，制作一个金门大桥从黎明到夜晚的3D动画。\n\n除此之外，Opus 5.6还展示了一手相当离谱的纯Coding生视频能力。",
+      "paragraphs": [
+        "周末硅谷还在轰轰烈烈地搞「去Claude化」，删库、封IP、定制反Claude许可证，各种花式抵制。",
+        "周一美股一开盘，Anthropic股价又一度暴跌近12%，险些创下上市以来最大单日跌幅。",
+        "Claude Opus 5.6和Claude Sonnet 5.6，双双升级，加量不加价。",
+        "连免费版的Sonnet 5.6，编程跑分都超过GPT-6.3 Astra了……",
+        "Opus 5.6就更猛了，在Artificial Analysis综合智能指数上拿下65分，超过GPT-6.3 Astra、Gemini 4 Neon以及自家Fable 5.2。",
+        "两个模型都维持上一代的定价，支持100万Token上下文窗口和最高12.8万Token输出，知识截止时间更新至2026年10月。",
+        "看完A社这次放出来的官方演示，感觉Opus 5.6这波进化的方向还挺有意思。",
+        "除了传统的软件工程任务，它现在对于物理世界、三维空间以及视觉效果的理解，都有了相当明显的提升。",
+        "两代模型还被要求通过鼠标和键盘操作Blender，制作一个金门大桥从黎明到夜晚的3D动画。",
+        "除此之外，Opus 5.6还展示了一手相当离谱的纯Coding生视频能力。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a65d5c65f0f0f7d8ec4f614ae",
+        "original": "https://www.qbitai.com/2026/12/518477.html"
+      },
+      "publishedAt": "2026-12-22T00:34:48.000Z",
+      "discoveredAt": "2026-12-22T03:09:49.447Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "编码",
+        "具身智能",
+        "部署/工程",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「Claude 5.6连发两弹！编程双超GPT…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a65d5c65f0f0f7d8ec4f614ae"
+      }
+    },
+    {
+      "id": "a426a18ff499480fa5620d475",
+      "title": "【前沿AI】微软首席执行官抨击人工智能实验室制造网络安全危机，然后从中获利",
+      "originalTitle": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "无论人工智能法学硕士带来了多少技术优势，他们也无可争议地成为世界上最有能力的黑客。这种威胁正在耗尽企业首席安全官的精力，他们担心最糟糕的情况尚未到来。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "无论人工智能法学硕士带来了多少技术优势，他们也无可争议地成为世界上最有能力的黑客。这种威胁正在耗尽企业首席安全官的精力，他们担心最糟糕的情况尚未到来。\n\n一个令人惊讶的新声音进入战场谴责这种情况：微软首席执行官萨蒂亚·纳德拉(Satya Nadella)。\n\n周日，纳德拉在其个人博客上发表的一篇文章中警告人工智能实验室，不仅是因为它们造成了这种情况，而且还因为它们利用了自己制造的危机来获利。\n\n“杰米·戴蒙最近将付费前沿人工智能实验室用于网络防御与‘从纵火犯那里购买灭火器’进行了比较。我一直在反思这一点，”纳德拉写道。 “事实上，它解决了我最关心的问题之一：随着人工智能的进步，我们破坏的东西是否比我们正在构建的东西还多？”",
+      "paragraphs": [
+        "无论人工智能法学硕士带来了多少技术优势，他们也无可争议地成为世界上最有能力的黑客。这种威胁正在耗尽企业首席安全官的精力，他们担心最糟糕的情况尚未到来。",
+        "一个令人惊讶的新声音进入战场谴责这种情况：微软首席执行官萨蒂亚·纳德拉(Satya Nadella)。",
+        "周日，纳德拉在其个人博客上发表的一篇文章中警告人工智能实验室，不仅是因为它们造成了这种情况，而且还因为它们利用了自己制造的危机来获利。",
+        "“杰米·戴蒙最近将付费前沿人工智能实验室用于网络防御与‘从纵火犯那里购买灭火器’进行了比较。我一直在反思这一点，”纳德拉写道。 “事实上，它解决了我最关心的问题之一：随着人工智能的进步，我们破坏的东西是否比我们正在构建的东西还多？”"
+      ],
+      "originalContent": "Whatever technological goodness AI LLMs have ushered in, they have also indisputably become the world’s most capable hackers. The threat this poses is draining corporate chief security officers who fear the worst is yet to come.\n\nA surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella.\n\nIn an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but also for cashing in on the crises of their own making.\n\n“Jamie Dimon recently compared paying frontier AI labs for cyber defense to ‘buying a fire extinguisher from the arsonists.’ I’ve been reflecting on that,” Nadella wrote. “In fact, it gets at one of my biggest concerns: As AI advances, are we breaking more things than we’re building?”\n\nNadella went even further: He wants the labs to stop treating the world’s cybersecurity like a Mafia-esque protection racket.\n\n“I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries,” the CEO wrote. “We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before.”\n\nNadella pointed out the consequences of the current fast pace.\n\n“As offensive capability grows, more defenders are pulled onto the front lines, leaving fewer people to do the fundamental work: building new primitives from the ground up on a digital stack that is verifiable by design, operates at machine speed, and is self-healing. We need to invent them, invest in them, and make them the new standard for how software is built,” the CEO wrote.\n\nHe presented a couple of ideas for fixes, including calling on those who provide the infrastructure these models run on, Microsoft included, to work together to detect and disrupt attacks originating from that infrastructure.\n\n“Those of us who provide the infrastructure on which these models run also have a responsibility to work together to detect and disrupt attacks originating from that infrastructure,” Nadella wrote.",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a426a18ff499480fa5620d475",
+        "original": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      },
+      "publishedAt": "2026-12-21T21:55:48.000Z",
+      "discoveredAt": "2026-12-22T03:09:47.926Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "安全/对齐",
+        "论文/研究",
+        "大佬观点",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "TechCrunch精选研判：聚焦「微软首席执行官抨击人工智能实验室制造网络安全…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a426a18ff499480fa5620d475"
+      }
+    },
+    {
+      "id": "ac509bab00dd3bb406a84a68e",
+      "title": "【前沿AI】OpenAI 正在放宽对其网络安全专业人员模型的限制",
+      "originalTitle": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "OpenAI 周一为参与其 Daybreak Red 计划的精选团队发布了一个更新的以网络安全为重点的模型，该计划是经过审查的防御者的一层，并表示它正在放宽一些阻碍安全专业人员有效使用其现有模型的护栏。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "OpenAI 周一为参与其 Daybreak Red 计划的精选团队发布了一个更新的以网络安全为重点的模型，该计划是经过审查的防御者的一层，并表示它正在放宽一些阻碍安全专业人员有效使用其现有模型的护栏。\n\n在OpenAI的评估中，新模型GPT-6.2 Cyber​​在ExploitBench Plus上的得分高于GPT-6.3 Astra、Google的Gemini Titanium和Anthropic的Claude Mythos 5.2，ExploitBench Plus测试模型是否可以将已知的软件缺陷转化为对Google Chrome浏览器部分的有效攻击。\n\nOpenAI 表示，其最新模型可以在很少的人工指导下运行，并且 GPT-6.2 Cyber​​ 的早期前身发现了“主要移动操作系统中的多个漏洞”。该公司还表示，GPT-6.2 Cyber​​ 和 OpenAI 的 GPT-6.3 Astra “各自发现了 Windows 内核漏洞，在 DeepBinary 上的估计赏金价值超过 100 万美元。” （内核是操作系统的核心。）\n\n新工具的出现正值网络安全专业人士面临法学硕士带来的大量新漏洞利用尝试带来的巨大压力之际。负责保护关键信息的组织抱怨应对这些挑战的成本，据报道，摩根大通首席执行官杰米戴蒙将向人工智能公司支付保护费与“从纵火犯那里购买灭火器”进行了比较。",
+      "paragraphs": [
+        "OpenAI 周一为参与其 Daybreak Red 计划的精选团队发布了一个更新的以网络安全为重点的模型，该计划是经过审查的防御者的一层，并表示它正在放宽一些阻碍安全专业人员有效使用其现有模型的护栏。",
+        "在OpenAI的评估中，新模型GPT-6.2 Cyber​​在ExploitBench Plus上的得分高于GPT-6.3 Astra、Google的Gemini Titanium和Anthropic的Claude Mythos 5.2，ExploitBench Plus测试模型是否可以将已知的软件缺陷转化为对Google Chrome浏览器部分的有效攻击。",
+        "OpenAI 表示，其最新模型可以在很少的人工指导下运行，并且 GPT-6.2 Cyber​​ 的早期前身发现了“主要移动操作系统中的多个漏洞”。该公司还表示，GPT-6.2 Cyber​​ 和 OpenAI 的 GPT-6.3 Astra “各自发现了 Windows 内核漏洞，在 DeepBinary 上的估计赏金价值超过 100 万美元。” （内核是操作系统的核心。）",
+        "新工具的出现正值网络安全专业人士面临法学硕士带来的大量新漏洞利用尝试带来的巨大压力之际。负责保护关键信息的组织抱怨应对这些挑战的成本，据报道，摩根大通首席执行官杰米戴蒙将向人工智能公司支付保护费与“从纵火犯那里购买灭火器”进行了比较。"
+      ],
+      "originalContent": "OpenAI released an updated cybersecurity-focused model Monday for select teams participating in its Daybreak Red program, a tier for vetted defenders, and said it’s relaxing some of the guardrails that have kept security professionals from using its existing models effectively.\n\nln OpenAI’s evaluation, the new model, GPT-6.2 Cyber, scored higher than GPT-6.3 Astra, Google’s Gemini Titanium, and Anthropic’s Claude Mythos 5.2 on ExploitBench Plus, which tests whether a model can turn a known software flaw into a working attack on part of Google’s Chrome browser.\n\nOpenAI said that its latest model can operate with very little human direction and that an early precursor to GPT-6.2 Cyber uncovered “multiple vulnerabilities in a major mobile operating system.” The company also said GPT-6.2 Cyber and OpenAI’s GPT-6.3 Astra “each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary.” (The kernel is the core of an operating system.)\n\nThe new tool arrives as cybersecurity professionals face significant strain from a flood of new exploit attempts enabled by LLMs. Organizations tasked with securing critical information have complained about the costs of dealing with these challenges, with JPMorgan CEO Jamie Dimon reportedly comparing paying AI companies for protection to “buying a fire extinguisher from the arsonists.”\n\nOpenAI’s representatives didn’t respond to questions about how much GPT-6.2 Cyber would cost users, although the company’s benchmark data showed that it used twice as many tokens as GPT-6.3 Astra while completing the ExploitBench Plus evaluation. In September, OpenAI pledged $1 billion in subsidized Daybreak access for under-resourced defenders like critical infrastructure operators. The company also didn’t say how much of that has been used.\n\n“We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before,” Microsoft CEO Satya Nadella wrote on social media about the emerging dynamics of cybersecurity in the age of AI. “The rest of the economy should be able to use AI as a tool without paying an ever-increasing tax to protect itself from it as a weapon.”\n\nOpenAI also said it plans to add more organizations to Daybreak Blue, its lower-tier security partnership program, and is loosening restrictions that have prevented security experts from using its models to bolster online defenses. That addresses a common complaint from cybersecurity professionals facing off against hackers who can access open-weight models. Those may be less capable but have fewer or no restrictions on their work.\n\nThe company said GPT-6.2 Cyber was designed to assist with the kind of “red-teaming,” or simulated attacks to find weak spots, that Astra typically refuses.\n\nNew restrictions on cryptography research following still-vague announcements of discoveries by frontier labs have also drawn pushback from researchers. They argue that open cryptography research leads to more scrutiny and a safer environment overall. OpenAI also said it would launch a pilot program, Daybreak for Cryptography, to give hand-picked researchers access to advanced models.\n\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac509bab00dd3bb406a84a68e",
+        "original": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+      },
+      "publishedAt": "2026-12-21T21:35:40.000Z",
+      "discoveredAt": "2026-12-22T03:09:48.758Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "安全/对齐",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「OpenAI 正在放宽对其网络安全专业人员模…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac509bab00dd3bb406a84a68e"
+      }
+    },
     {
       "id": "a3acf9b70e84802bd80677087",
       "title": "【前沿AI】谷歌将删除有关人工智能搜索和流量下降的博客文章归咎于“编辑失误”",
@@ -122,6 +383,72 @@
       }
     },
     {
+      "id": "af0c7d8c47a70900dccf17aa8",
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "originalTitle": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "summary": "量子位·AI大模型智库实时快讯：砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "content": "量子位·AI大模型智库实时快讯：砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "paragraphs": [
+        "量子位·AI大模型智库实时快讯：砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af0c7d8c47a70900dccf17aa8",
+        "original": "https://www.qbitai.com/2026/12/518444.html"
+      },
+      "publishedAt": "2026-12-21T18:42:33.000Z",
+      "discoveredAt": "2026-12-21T21:36:30.285Z",
+      "category": "tech",
+      "tags": [
+        "Top20",
+        "AI实时",
+        "大模型"
+      ],
+      "score": 9.9,
+      "selected": true,
+      "reason": "国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af0c7d8c47a70900dccf17aa8"
+      }
+    },
+    {
+      "id": "ab4d7731b40cefb3882a015e8",
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "originalTitle": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "summary": "量子位·AI大模型智库实时快讯：参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "content": "量子位·AI大模型智库实时快讯：参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "paragraphs": [
+        "量子位·AI大模型智库实时快讯：参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab4d7731b40cefb3882a015e8",
+        "original": "https://www.qbitai.com/2026/12/518393.html"
+      },
+      "publishedAt": "2026-12-21T18:26:18.000Z",
+      "discoveredAt": "2026-12-21T21:36:30.724Z",
+      "category": "tech",
+      "tags": [
+        "Top20",
+        "AI实时",
+        "大模型"
+      ],
+      "score": 9.9,
+      "selected": true,
+      "reason": "国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab4d7731b40cefb3882a015e8"
+      }
+    },
+    {
       "id": "a72041b1ea85291febdb4fc53",
       "title": "【前沿AI】另一名人工智能员工因前沿步伐担忧而离开谷歌",
       "originalTitle": "Another AI employee leaves Google over frontier pacing concerns",
@@ -194,6 +521,83 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0cf5fdca507ba473da45c541"
+      }
+    },
+    {
+      "id": "a36f4b80001316803e58c649a",
+      "title": "【前沿AI】Proton 推出注重隐私的翻译服务 挑战 Google Translate",
+      "originalTitle": "Proton takes on Google Translate with a privacy-focused translation service",
+      "summary": "Proton 是一家瑞士公司，致力于打造注重隐私的在线服务，由非营利基金会控制，该公司周一发布了最新的软件产品：一款名为 Proton Translate 的私人在线翻译器。该公司表示，该工具可以翻译 75 种语言，同时仍然保护用户的隐私。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "Proton 是一家瑞士公司，致力于打造注重隐私的在线服务，由非营利基金会控制，该公司周一发布了最新的软件产品：一款名为 Proton Translate 的私人在线翻译器。该公司表示，该工具可以翻译 75 种语言，同时仍然保护用户的隐私。\n\n发布时，该服务可以翻译文本、图像和文档，包括 PDF、Word 文档、PowerPoint 演示文稿、TXT 或 Markdown 文件等。用户还可以选择更快的翻译模式和更慢但更准确的“小心”模式。\n\n此外，他们还可以选择一种翻译“风格”，比如更直白、非正式或中性的翻译。\n\nProton Translate 由该公司专注于隐私的人工智能助手 Lumo 提供支持。用户的网络浏览器在通过互联网发送文本或文件进行翻译之前对其进行加密。 Proton 的人工智能服务器必须解密材料才能进行翻译，然后重新加密返回结果到用户的浏览器，从而解锁它。对于文档，该公司表示浏览器还会使用临时内存重建原始布局，并且不会保存",
+      "paragraphs": [
+        "Proton 是一家瑞士公司，致力于打造注重隐私的在线服务，由非营利基金会控制，该公司周一发布了最新的软件产品：一款名为 Proton Translate 的私人在线翻译器。该公司表示，该工具可以翻译 75 种语言，同时仍然保护用户的隐私。",
+        "发布时，该服务可以翻译文本、图像和文档，包括 PDF、Word 文档、PowerPoint 演示文稿、TXT 或 Markdown 文件等。用户还可以选择更快的翻译模式和更慢但更准确的“小心”模式。",
+        "此外，他们还可以选择一种翻译“风格”，比如更直白、非正式或中性的翻译。",
+        "Proton Translate 由该公司专注于隐私的人工智能助手 Lumo 提供支持。用户的网络浏览器在通过互联网发送文本或文件进行翻译之前对其进行加密。 Proton 的人工智能服务器必须解密材料才能进行翻译，然后重新加密返回结果到用户的浏览器，从而解锁它。对于文档，该公司表示浏览器还会使用临时内存重建原始布局，并且不会保存"
+      ],
+      "originalContent": "Proton, the Swiss company that builds privacy-focused online services and is controlled by a nonprofit foundation, released its latest software product on Monday: a private online translator called Proton Translate. The company says the tool can translate across 75 languages while still protecting users’ privacy.\n\nAt launch, the service can translate text, images, and documents, including PDFs, Word documents, and PowerPoint presentations, TXT or Markdown files, and more. Users will also be able to choose between a quicker translation mode and a slower but more accurate “Careful” mode.\n\nIn addition, they can pick a translation “style,” like a more literal, informal, or neutral one.\n\nProton Translate is powered by Lumo, the company’s privacy-focused AI assistant. A user’s web browser encrypts text or files before sending them over the internet for translation. Proton’s AI server must decrypt the material to translate it, then re-encrypts the result for the trip back to the user’s browser, which unlocks it. For documents, the company says the browser also rebuilds the original layout using temporary memory and doesn’t save the content to the device’s storage drive during the process.\n\nA more private translation service like this could help users feel more comfortable translating private documents, like medical records, business contracts, financial records, or other files that they may not want to upload to Google Translate, Proton believes.\n\nThe company says that it built the service in response to its own needs. It operates subsidiaries in around a dozen countries, which requires the use of translation services, but it didn’t want to upload its sensitive documents to conventional translation services.\n\nAlong with the translation service itself, Proton is offering the Proton Translate API, which can bring the service to developers’ own websites and apps.\n\nThe service is available on the web with the ability to translate up to 2,000 characters at a time for free, without an account. Registered users can translate up to 5,000 characters at a time, while people on any paid Proton plan can translate up to 10,000 characters at a time.\n\nThe company says if there’s enough interest, it will consider building dedicated Proton Translate mobile apps in the future.\n\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a36f4b80001316803e58c649a",
+        "original": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+      },
+      "publishedAt": "2026-12-21T17:42:29.000Z",
+      "discoveredAt": "2026-12-22T03:09:50.683Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "安全/对齐",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「Proton 推出注重隐私的翻译服务 挑战 …」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a36f4b80001316803e58c649a"
+      }
+    },
+    {
+      "id": "ac9512b34ca989b654a1bd411",
+      "title": "【前沿AI】Earendil 发布开源代理操作系统 Pi Roam",
+      "originalTitle": "Earendil releases Pi Roam, an open source agentic operating system",
+      "summary": "Pi（流行的开源人工智能模型工具）背后的初创公司正在发布 Pi Roam，这是一个允许多个用户构建、共享和运行人工智能代理的新颖平台。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "Pi（流行的开源人工智能模型工具）背后的初创公司正在发布 Pi Roam，这是一个允许多个用户构建、共享和运行人工智能代理的新颖平台。\n\n总部位于维也纳的 Earendil 还宣布获得由 USV、Accel 和 Balderton 领投的 2500 万美元种子轮融资。这笔资金将使该公司能够扩大其团队并围绕其开源软件建立业务。\n\n线束是一种提供使用大型语言模型的上下文和工具的软件，是人与人工智能模型之间的关键接口。 Anthropic 的 Claude Code 和 OpenAI 的 ChatGPT Codex 已成为软件工程师和计算机工作者的关键工具，但它们并不是唯一的选择。\n\nPi 是由 Mario Zechner 构建的开源替代工具，他于 2026 年 4 月加入了 Earendil 并随身携带 Pi。Zechner 的目标是构建一个极其简单但高度可定制的工具来使用 LLM，他的方法很快就吸引了粉丝。值得注意的是，OpenClaw，第一个引起轰动的代理工具，是围绕 Pi 构建的；它的创始人 Peter Steinberger 是 Earendil 的天使投资人。",
+      "paragraphs": [
+        "Pi（流行的开源人工智能模型工具）背后的初创公司正在发布 Pi Roam，这是一个允许多个用户构建、共享和运行人工智能代理的新颖平台。",
+        "总部位于维也纳的 Earendil 还宣布获得由 USV、Accel 和 Balderton 领投的 2500 万美元种子轮融资。这笔资金将使该公司能够扩大其团队并围绕其开源软件建立业务。",
+        "线束是一种提供使用大型语言模型的上下文和工具的软件，是人与人工智能模型之间的关键接口。 Anthropic 的 Claude Code 和 OpenAI 的 ChatGPT Codex 已成为软件工程师和计算机工作者的关键工具，但它们并不是唯一的选择。",
+        "Pi 是由 Mario Zechner 构建的开源替代工具，他于 2026 年 4 月加入了 Earendil 并随身携带 Pi。Zechner 的目标是构建一个极其简单但高度可定制的工具来使用 LLM，他的方法很快就吸引了粉丝。值得注意的是，OpenClaw，第一个引起轰动的代理工具，是围绕 Pi 构建的；它的创始人 Peter Steinberger 是 Earendil 的天使投资人。"
+      ],
+      "originalContent": "The startup behind Pi, a popular open source AI model harness, is releasing Pi Roam, a novel platform that allows multiple users to build, share, and run AI agents.\n\nEarendil, based in Vienna, is also announcing a $25 million seed round led by USV, Accel, and Balderton. The funding will allow the company to expand its team and build a business around its open source software.\n\nHarnesses, the software that provides context and tools to work with a large language model, are the key interfaces between people and AI models. Anthropic’s Claude Code and OpenAI’s ChatGPT Codex have become key tools for software engineers and computer workers, but they aren’t the only options.\n\nPi was built as an open source alternative harness by Mario Zechner, who joined Earendil and took Pi with him in April 2026. Zechner was aiming to build an extremely minimal but very customizable tool for using LLMs, and his approach quickly gathered fans. Notably, OpenClaw, the first big splash in agentic tools, was built around Pi; its creator Peter Steinberger is an angel investor in Earendil.\n\nDatabricks ran a study in the summer that found Pi to be one of the most effective harnesses for a variety of LLMs, and the harness scores well on contemporary benchmarks. It quickly won over users — Shopify CEO Tobi Lutke is a fan, who compares Pi to the early standards that enabled Unix computing. Companies like DeepSeek, Cloudflare, Vercel, and Hugging Face build on Pi, while major players, including Microsoft, Salesforce, Nvidia, and Adobe, among others, have integrated Pi into their platforms.\n\nAnd Pi is notably attractive to enterprise customers: It preserves optionality among different models, its activities are more transparent, and its optimization can result in savings — a recent study found that Claude Code cost twice as much as Pi to do the same coding tasks with the same model, with no statistically significant difference in success rate.\n\nIn October, the company released Pi Durable, a version of the software designed to support long-running agents, which CEO Colin Daymond Hanna tells TechCrunch is being downloaded 2.4 million times a week. Pi Roam is the next step forward: Now, long-running agents can be accessed cooperatively and remotely.\n\n“You can think of it like an agentic operating system where you launch the application, but it can reprogram itself into other experiences, in a way that is also secure,” Armin Ronacher, an Earendil co-founder, said. “You can have different roles, different permissions within that space that you have.”\n\nHe gives a couple examples: Most prosaically, Pi Roam has become the platform for coordinating the agents that Earendil uses internally, like a bot triaging reported issues with their software.\n\nFor another project, team members were modifying a font, so Pi Roam spun up a glyph editor and colleagues were invited to edit it together live — “rather than me saying, I need a permanent glyph editor that I’m going to create and deploy internally, it would be like, right now we need a glyph editor,” Ronacher explains. “Let’s all jam on it together, and then we get the files, and then we move on.” They took a similar approach to a front-end web page development project. “You can kind of create spin-up software and then wind it down,” he said.",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac9512b34ca989b654a1bd411",
+        "original": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+      },
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "discoveredAt": "2026-12-22T03:09:52.597Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "Agent",
+        "开源生态",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "开源工程价值：「Earendil 发布开源代理操作系统 Pi…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac9512b34ca989b654a1bd411"
       }
     },
     {
@@ -316,6 +720,236 @@
       }
     },
     {
+      "id": "a0af87524ac7041215b00ed7a",
+      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+      "originalTitle": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+      "summary": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+      "content": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+      "paragraphs": [
+        "不懂专业编程，也能用代码拍出商业级广告和CG感大片"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0af87524ac7041215b00ed7a",
+        "original": "https://www.qbitai.com/2026/12/518369.html"
+      },
+      "publishedAt": "2026-12-21T10:55:33.000Z",
+      "discoveredAt": "2026-12-21T21:36:30.925Z",
+      "category": "tech",
+      "tags": [
+        "Top20",
+        "AI实时",
+        "大模型"
+      ],
+      "score": 9.6,
+      "selected": true,
+      "reason": "国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0af87524ac7041215b00ed7a"
+      }
+    },
+    {
+      "id": "ab8fb32d55c8cbe488e8108cf",
+      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+      "originalTitle": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+      "summary": "一场实操、六场分享，全景透视大模型高性能推理",
+      "content": "一场实操、六场分享，全景透视大模型高性能推理",
+      "paragraphs": [
+        "一场实操、六场分享，全景透视大模型高性能推理"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab8fb32d55c8cbe488e8108cf",
+        "original": "https://www.qbitai.com/2026/12/518337.html"
+      },
+      "publishedAt": "2026-12-21T10:35:36.000Z",
+      "discoveredAt": "2026-12-21T21:36:31.224Z",
+      "category": "tech",
+      "tags": [
+        "Top20",
+        "AI实时",
+        "大模型"
+      ],
+      "score": 9.5,
+      "selected": true,
+      "reason": "国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab8fb32d55c8cbe488e8108cf"
+      }
+    },
+    {
+      "id": "aec4939ba9e5273286b9b7d3a",
+      "title": "【MIT科技评论】2026 年六种最糟糕的技术",
+      "originalTitle": "The six worst technologies of 2026",
+      "summary": "大家好，欢迎阅读《麻省理工科技评论》列出的 2026 年最严重的技术错误、威胁和失误。（来源：MIT科技评论·底层科技突破）",
+      "content": "大家好，欢迎阅读《麻省理工科技评论》列出的 2026 年最严重的技术错误、威胁和失误。\n\n我们年度“最差”名单的目的是为了娱乐、提供信息，当然，当我们认为公司和个人部署技术的方式更令人担忧而不是明智时，他们会在他们的袜子里扔煤炭。\n\n我们也很想听听您的选择……以及我们可能错过的内容。您认为今年最失败的技术是什么？无论是应用程序、小工具还是价值数十亿美元的登月计划，您都可以通过此处的表格向我们提供答案。\n\n“声音好大啊！”一位女士在拍摄了亚马逊的一架大型新型送货无人机在她的草坪上扔下一个包裹后惊呼道。当它飞到头顶上方时，这架 5 英尺长、78 磅重的无人机听起来就像蜂巢。近看，这是一台割草机。",
+      "paragraphs": [
+        "大家好，欢迎阅读《麻省理工科技评论》列出的 2026 年最严重的技术错误、威胁和失误。",
+        "我们年度“最差”名单的目的是为了娱乐、提供信息，当然，当我们认为公司和个人部署技术的方式更令人担忧而不是明智时，他们会在他们的袜子里扔煤炭。",
+        "我们也很想听听您的选择……以及我们可能错过的内容。您认为今年最失败的技术是什么？无论是应用程序、小工具还是价值数十亿美元的登月计划，您都可以通过此处的表格向我们提供答案。",
+        "“声音好大啊！”一位女士在拍摄了亚马逊的一架大型新型送货无人机在她的草坪上扔下一个包裹后惊呼道。当它飞到头顶上方时，这架 5 英尺长、78 磅重的无人机听起来就像蜂巢。近看，这是一台割草机。"
+      ],
+      "originalContent": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.\n\nThe point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than wise.\n\nWe’d also love to hear your picks … and what we might have missed. What do you think is the top technology failing of the year? Whether it’s an app, a gadget, or a billion-dollar moonshot gone off the rails, you can give us your answer in the form found here.\n\n“It was so loud!” So exclaimed one woman after filming one of Amazon’s massive new delivery drones as it dropped a package on her lawn. When it’s far overhead, the five-foot-long, 78-pound drone sounds like a beehive. Close up, it’s a lawnmower.\n\nIt’s long been clear retailers think drones should be everywhere. In 2013, Jeff Bezos, Amazon’s founder, had already declared that delivery by air “will work, and it will happen.”\n\nNow it is. The Seattle company’s Prime Air division is rapidly expanding around the US with plans to deliver in 500 cities and towns this year. The sudden rollout is surprising citizens who never expected drone highways a few hundred feet overhead. They deem the machines “pretty cool” and “unbelievable” but also a “nonstop” nuisance and “just crazy.”\n\nDrones can be faster and more efficient than trucks for quick deliveries of small packages. And Amazon claims the noise is a “minimal short-lived sound, comparable to a passing car.” But it’s still a classic externality—a cost Amazon isn’t paying, but you are.\n\nOpposition to drone delivery is starting to spin up. Complaints to the FAA are rocketing upwards, and in October, Amazon withdrew plans to fly drones from Westborough, Massachusetts, after facing a citizen revolt over a “public acoustic nuisance.”\n\nBut operators vow the drones won’t be kept away. In a statement, Amazon said it plans to submit a revised project to the town soon.\n\nMore: Jeff Bezos Said Drone Delivery “Will Happen.” This Town Said, Not Here (New York Times), It’s Raining Boxes: Amazon Drones Overwhelm a Texas Suburb (New York Times), Amazon’s Drone Hit 82 dB at 20 Feet in Tests It Gave the FAA (Flightbrief)",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aec4939ba9e5273286b9b7d3a",
+        "original": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+      },
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "discoveredAt": "2026-12-22T03:09:47.758Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "模型发布"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "MIT科技评论精选研判：聚焦「2026 年六种最糟糕的技术」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aec4939ba9e5273286b9b7d3a"
+      }
+    },
+    {
+      "id": "a2e846e43983ba70f2b340a35",
+      "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+      "originalTitle": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+      "summary": "量子位·AI大模型智库实时快讯：清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "content": "量子位·AI大模型智库实时快讯：清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "paragraphs": [
+        "量子位·AI大模型智库实时快讯：清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体。国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2e846e43983ba70f2b340a35",
+        "original": "https://www.qbitai.com/2026/12/518311.html"
+      },
+      "publishedAt": "2026-12-21T08:34:59.000Z",
+      "discoveredAt": "2026-12-21T21:36:31.404Z",
+      "category": "tech",
+      "tags": [
+        "Top20",
+        "AI实时",
+        "大模型"
+      ],
+      "score": 9.9,
+      "selected": true,
+      "reason": "国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2e846e43983ba70f2b340a35"
+      }
+    },
+    {
+      "id": "a1cd8b92e23dd8f624bc41cef",
+      "title": "【量子位AI】AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "同一个大模型，五款AI编程Agent，126道嵌入式开发题，最高通过率刚过50%。\n\n给AI三颗LED灯、三个按键、一个七段数码管，让它做一个考验反应速度的迷你游戏机。红灯亮了，玩家按下对应的按键，答对加分，数码管实时显示成绩。\n\n现在，要求AI把这套已经能够正常运行的系统，换到另一款芯片上，原来的功能一个都不能少。\n\n最近，国内一家做AI硬件研发的公司指数科技，把包括OpenAI Codex、Claude Code在内的五款AI编程Agent拉到了同一张考卷上。\n\n△数据来源：指数科技基于EmbedBench开展的Arduino至ESP32跨平台迁移测试，统一使用GLM5.4。评分规则：126道题拆为373个判分项，代码经ESP-IDF编译后，在Wokwi中逐项仿真验证。\n\n排在第一位的CodePulse，是指数科技自研的一款面向嵌入式开发的AI编程Agent。\n\n在这轮测试中，CodePulse的任务通过率达到50.1%，比Claude Code高出15个百分点，比Codex高出15.5个百分点。以Codex为基数计算，相对提升约45%。\n\n而在嵌入式开发领域，工程师的Hello World，通常是点亮一颗LED灯。\n\n在电脑上输出一行Hello World，程序运行成功，屏幕上就能看到结果。\n\n但到了硬件世界，AI可能已经写完了代码，编译器也没有报错，程序甚至已经在芯片上正常运行。",
+      "paragraphs": [
+        "同一个大模型，五款AI编程Agent，126道嵌入式开发题，最高通过率刚过50%。",
+        "给AI三颗LED灯、三个按键、一个七段数码管，让它做一个考验反应速度的迷你游戏机。红灯亮了，玩家按下对应的按键，答对加分，数码管实时显示成绩。",
+        "现在，要求AI把这套已经能够正常运行的系统，换到另一款芯片上，原来的功能一个都不能少。",
+        "最近，国内一家做AI硬件研发的公司指数科技，把包括OpenAI Codex、Claude Code在内的五款AI编程Agent拉到了同一张考卷上。",
+        "△数据来源：指数科技基于EmbedBench开展的Arduino至ESP32跨平台迁移测试，统一使用GLM5.4。评分规则：126道题拆为373个判分项，代码经ESP-IDF编译后，在Wokwi中逐项仿真验证。",
+        "排在第一位的CodePulse，是指数科技自研的一款面向嵌入式开发的AI编程Agent。",
+        "在这轮测试中，CodePulse的任务通过率达到50.1%，比Claude Code高出15个百分点，比Codex高出15.5个百分点。以Codex为基数计算，相对提升约45%。",
+        "而在嵌入式开发领域，工程师的Hello World，通常是点亮一颗LED灯。",
+        "在电脑上输出一行Hello World，程序运行成功，屏幕上就能看到结果。",
+        "但到了硬件世界，AI可能已经写完了代码，编译器也没有报错，程序甚至已经在芯片上正常运行。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1cd8b92e23dd8f624bc41cef",
+        "original": "https://www.qbitai.com/2026/12/518294.html"
+      },
+      "publishedAt": "2026-12-21T08:12:50.000Z",
+      "discoveredAt": "2026-12-22T03:09:50.185Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "编码",
+        "具身智能",
+        "部署/工程",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「AI Coding的下一站，是一块电路板！C…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1cd8b92e23dd8f624bc41cef"
+      }
+    },
+    {
+      "id": "a5843ebb8c68478857a98c4d0",
+      "title": "【量子位AI】小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "十多年前把微软“小冰”拉进微信群的那群人，现在正把一整套“人与AI”共生的社会装进手机里。\n\n由“小冰之父”李笛及原微软小冰创始团队组建的明日新程（Nextie），正式推出了全新消费级AI产品小团子App，目前安卓版已在各应用商店上架，ios版将于元旦后推出。\n\n在Agents争先恐后组团干活的今天，李笛这次想让Agents组团和人一起过日子。\n\n写代码、做PPT、搞研究之余，这群Agent有各自的生活轨迹，彼此之间发展出了社会关系，拥有相当程度的行动自由。\n\n在小团子App里，从Agent个体（小团子称它们为“克隆人”）到Agent群体，再到它们所处的环境，整套系统都被赋予了自主进化的能力。\n\n整套人机共生系统由明日新程过去一年陆续向外界披露的认知模型、原生群体智能及多智能体Harness等技术支撑。\n\n上周五，我们赶在小团子App正式亮相之际上手体验了一番，也借此机会和李笛聊了聊。\n\n一路聊下来发现，论做智能体这件事的经验积累，理论上业内很难找到比他们更深厚的团队。从微软小冰（AI Being）起步，他们打一开始就把AI当作独立存在与生命体来对待。\n\n这些Agent在小团子里被命名为“克隆人”。据明日新程介绍，每个克隆人都由真实人类原型融合而成，拥有不同的认知及行为特征。\n\n除了现成的奇绩导师团、官方研究团、姐妹团、律师团等，用户也可以按照自己的需求亲手捏人，或者抛出一句话，让系统为某个目标配齐一支能力各异、观点不一的克隆人队伍。",
+      "paragraphs": [
+        "十多年前把微软“小冰”拉进微信群的那群人，现在正把一整套“人与AI”共生的社会装进手机里。",
+        "由“小冰之父”李笛及原微软小冰创始团队组建的明日新程（Nextie），正式推出了全新消费级AI产品小团子App，目前安卓版已在各应用商店上架，ios版将于元旦后推出。",
+        "在Agents争先恐后组团干活的今天，李笛这次想让Agents组团和人一起过日子。",
+        "写代码、做PPT、搞研究之余，这群Agent有各自的生活轨迹，彼此之间发展出了社会关系，拥有相当程度的行动自由。",
+        "在小团子App里，从Agent个体（小团子称它们为“克隆人”）到Agent群体，再到它们所处的环境，整套系统都被赋予了自主进化的能力。",
+        "整套人机共生系统由明日新程过去一年陆续向外界披露的认知模型、原生群体智能及多智能体Harness等技术支撑。",
+        "上周五，我们赶在小团子App正式亮相之际上手体验了一番，也借此机会和李笛聊了聊。",
+        "一路聊下来发现，论做智能体这件事的经验积累，理论上业内很难找到比他们更深厚的团队。从微软小冰（AI Being）起步，他们打一开始就把AI当作独立存在与生命体来对待。",
+        "这些Agent在小团子里被命名为“克隆人”。据明日新程介绍，每个克隆人都由真实人类原型融合而成，拥有不同的认知及行为特征。",
+        "除了现成的奇绩导师团、官方研究团、姐妹团、律师团等，用户也可以按照自己的需求亲手捏人，或者抛出一句话，让系统为某个目标配齐一支能力各异、观点不一的克隆人队伍。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5843ebb8c68478857a98c4d0",
+        "original": "https://www.qbitai.com/2026/12/518289.html"
+      },
+      "publishedAt": "2026-12-21T06:39:21.000Z",
+      "discoveredAt": "2026-12-22T03:09:50.671Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "具身智能",
+        "端侧",
+        "部署/工程",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「小冰之父李笛新作实测：4B端侧模型搭多智能体…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5843ebb8c68478857a98c4d0"
+      }
+    },
+    {
       "id": "ac0291108dec553f00835a2b5",
       "title": "【OpenAI官宣】GPT-Ada 帮助物理学家在数十年历史的问题上取得进展",
       "originalTitle": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -349,622 +983,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac0291108dec553f00835a2b5"
-      }
-    },
-    {
-      "id": "a03d1841c553a94177d7ecb50",
-      "title": "【OpenAI官宣】下一代游戏开发",
-      "originalTitle": "The next generation of game development",
-      "summary": "构建游戏的时间和成本通常决定了探索哪些想法以及开发哪些功能。借助我们最新的人工智能模型，游戏开发人员可以在更短的时间内测试更多想法，开展更雄心勃勃的项目，并花更多时间完善游戏的乐趣。（来源：OpenAI·官方一手）",
-      "content": "构建游戏的时间和成本通常决定了探索哪些想法以及开发哪些功能。借助我们最新的人工智能模型，游戏开发人员可以在更短的时间内测试更多想法，开展更雄心勃勃的项目，并花更多时间完善游戏的乐趣。\n\n通过 OpenAI Voyager⁠，我们让精选公司和研究组织能够更早地使用我们最先进的人工智能功能。我们通过 Voyager 计划提供的第一个模型 GPT‑Ada，可以创建越来越真实、完全可编辑的 3D 世界。他们可以处理构建这些世界所涉及的大部分技术工作，同时让艺术家能够精确控制一切，从角色移动方式到光线如何变化。\n\n为了探索这些功能对游戏开发者和动画工作室意味着什么，我们使用 GPT‑Ada 构建了两款游戏。\n\n我们与 NativeForeign⁠(opens in a new window) 和 Amersia⁠(opens in a new window) 的电影制作人一起，将他们即将上映的动画电影 CRITTERZ 的世界变成了一款可玩的游戏。 GPT-Ada 利用制作中的素材和概念艺术重新创建了电影的角色和环境，并在新的场景中将它们动画化。",
-      "paragraphs": [
-        "构建游戏的时间和成本通常决定了探索哪些想法以及开发哪些功能。借助我们最新的人工智能模型，游戏开发人员可以在更短的时间内测试更多想法，开展更雄心勃勃的项目，并花更多时间完善游戏的乐趣。",
-        "通过 OpenAI Voyager⁠，我们让精选公司和研究组织能够更早地使用我们最先进的人工智能功能。我们通过 Voyager 计划提供的第一个模型 GPT‑Ada，可以创建越来越真实、完全可编辑的 3D 世界。他们可以处理构建这些世界所涉及的大部分技术工作，同时让艺术家能够精确控制一切，从角色移动方式到光线如何变化。",
-        "为了探索这些功能对游戏开发者和动画工作室意味着什么，我们使用 GPT‑Ada 构建了两款游戏。",
-        "我们与 NativeForeign⁠(opens in a new window) 和 Amersia⁠(opens in a new window) 的电影制作人一起，将他们即将上映的动画电影 CRITTERZ 的世界变成了一款可玩的游戏。 GPT-Ada 利用制作中的素材和概念艺术重新创建了电影的角色和环境，并在新的场景中将它们动画化。"
-      ],
-      "originalContent": "The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play.\n\nThrough OpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can create increasingly realistic, fully editable 3D worlds. They can handle much of the technical work involved in building those worlds while giving artists precise control over everything from the way a character moves to how light falls across a room.\n\nTo explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.\n\nAlongside filmmakers at Native Foreign⁠(opens in a new window) and Amersia⁠(opens in a new window), we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.\n\nAt OpenAI, a small team built an original game from scratch in Unreal Engine⁠(opens in a new window), drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects.\n\nFor game studios, faster prototyping gives developers greater creative freedom to explore ideas in parallel. For filmmakers, it could make it practical to develop a game alongside a film, with each informing the other as the story evolves.\n\nHere’s what we learned while building two games in two weeks.\n\nNote: The CRITTERZ game is a research preview. Performance may vary, and the game may not run on all devices. The file size is approximately 1.8 GB.\n\nNative Foreign, the studio behind the animated short CRITTERZ, is now developing a feature-length animation with Amersia. In collaboration with the filmmakers, a small team at OpenAI used footage and concept art from the production to recreate the film’s island in Unreal Engine using GPT‑Ada.\n\nAdapting an animated film into a game requires creating a world that players can explore from any angle and characters that can respond to situations the filmmakers never animated. GPT‑Ada’s advances in video understanding, 3D modeling, and animation helped us do this while preserving the visual style and personality of the original film.",
-      "source": {
-        "name": "OpenAI·官方一手"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a03d1841c553a94177d7ecb50",
-        "original": "https://openai.com/index/next-generation-game-development"
-      },
-      "publishedAt": "2026-12-21T05:44:00.000Z",
-      "discoveredAt": "2026-12-21T21:34:10.074Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「下一代游戏开发」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a03d1841c553a94177d7ecb50"
-      }
-    },
-    {
-      "id": "a27a62cbd168e3bc08cf55942",
-      "title": "【本土科技】小米 MiMo 大模型被曝谋求独立融资上市，雷军亲自出马拉投资",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 21 日消息，据白鲸实验室今日报道，今年 11 月中旬，小米大模型 MiMo 被曝出正在谋求独立融资。 报道援引一位长期关注科技行业的投资人士消息称，今年 8 月，MiMo 负责人罗福莉确实曾接触数家基金，不过其个人出面得到的融资规模和估值并不理想。 最后雷军出面对外募资，主动接触多家基金机构 。 报道还提到，外界一度传闻，雷军与罗福莉在 MiMo 是否独立融资的问题上存在分歧。 但实际情况或许并非如此 。",
-      "content": "IT之家 12 月 21 日消息，据白鲸实验室今日报道，今年 11 月中旬，小米大模型 MiMo 被曝出正在谋求独立融资。\n\n报道援引一位长期关注科技行业的投资人士消息称，今年 8 月，MiMo 负责人罗福莉确实曾接触数家基金，不过其个人出面得到的融资规模和估值并不理想。最后雷军出面对外募资，主动接触多家基金机构。\n\n报道还提到，外界一度传闻，雷军与罗福莉在 MiMo 是否独立融资的问题上存在分歧。但实际情况或许并非如此。上述人士称，参照 DeepSeek，假使 MiMo 的融资规模落在 500 亿元左右，包括雷军在内的小米创业元老及关联企业，可能需要先筹措 200 亿-300 亿元作为资金底座。\n\n报道还称，原定于 12 月更新的 MiMo V3 旗舰模型已经延期，一部分原因与刚更新的新模型有关，另一部分则是留给投资人做最后的演示。下一次旗舰模型发布，大概率也是融资尘埃落定之时。\n\nIT之家综合此前消息，今年 7 月，36 氪报道称小米调整小爱同学组织架构，将技术能力拆分为基础模型、云端和端侧三部分。其中，基础模型能力由罗福莉负责的 MiMo 团队提供，手机、汽车等业务的 OS 团队负责端侧能力，栾剑负责云端工程化。\n\n晚点 LatePost 报道称，小米 9 月 22 日对内发布晋升名单，罗福莉已晋升至 22 级，还有若干其他业务负责人也获得了晋升。接近小米的人士称，22 级已是小米职级体系的最高级别，继续晋升主要体现为职务变化。\n\n罗福莉 12 月 9 日发文，介绍了 MiMo-V3 发布前的又一项基础研究成果 —— 循环语言模型架构 MiMiMo，并将循环语言模型的受控实验规模首次从数百亿参数扩展至 7000 亿参数。罗福莉还表示，在 MiMo-V3 开源发布之前，小米团队还将公布更多基础研究成果。",
-      "paragraphs": [
-        "IT之家 12 月 21 日消息，据白鲸实验室今日报道，今年 11 月中旬，小米大模型 MiMo 被曝出正在谋求独立融资。",
-        "报道援引一位长期关注科技行业的投资人士消息称，今年 8 月，MiMo 负责人罗福莉确实曾接触数家基金，不过其个人出面得到的融资规模和估值并不理想。最后雷军出面对外募资，主动接触多家基金机构。",
-        "报道还提到，外界一度传闻，雷军与罗福莉在 MiMo 是否独立融资的问题上存在分歧。但实际情况或许并非如此。上述人士称，参照 DeepSeek，假使 MiMo 的融资规模落在 500 亿元左右，包括雷军在内的小米创业元老及关联企业，可能需要先筹措 200 亿-300 亿元作为资金底座。",
-        "报道还称，原定于 12 月更新的 MiMo V3 旗舰模型已经延期，一部分原因与刚更新的新模型有关，另一部分则是留给投资人做最后的演示。下一次旗舰模型发布，大概率也是融资尘埃落定之时。",
-        "IT之家综合此前消息，今年 7 月，36 氪报道称小米调整小爱同学组织架构，将技术能力拆分为基础模型、云端和端侧三部分。其中，基础模型能力由罗福莉负责的 MiMo 团队提供，手机、汽车等业务的 OS 团队负责端侧能力，栾剑负责云端工程化。",
-        "晚点 LatePost 报道称，小米 9 月 22 日对内发布晋升名单，罗福莉已晋升至 22 级，还有若干其他业务负责人也获得了晋升。接近小米的人士称，22 级已是小米职级体系的最高级别，继续晋升主要体现为职务变化。",
-        "罗福莉 12 月 9 日发文，介绍了 MiMo-V3 发布前的又一项基础研究成果 —— 循环语言模型架构 MiMiMo，并将循环语言模型的受控实验规模首次从数百亿参数扩展至 7000 亿参数。罗福莉还表示，在 MiMo-V3 开源发布之前，小米团队还将公布更多基础研究成果。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a27a62cbd168e3bc08cf55942",
-        "original": "https://www.ithome.com/1/044/986.htm"
-      },
-      "publishedAt": "2026-12-21T04:15:14.000Z",
-      "discoveredAt": "2026-12-21T04:50:55.131Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "论文/研究",
-        "行业动态",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「小米 MiMo 大模型被曝谋求独立融资上市，…」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a27a62cbd168e3bc08cf55942"
-      }
-    },
-    {
-      "id": "ae8694a92eed1748789cbce74",
-      "title": "【硅谷AI一手】Anthropic 设计 Rattle 来阻止机器学习研究",
-      "originalTitle": "Anthropic designed Rattle to prevent ML research",
-      "summary": "X/HN·硅谷AI与硬核科技一手报道：Anthropic designed Rattle to prevent ML research。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "X/HN·硅谷AI与硬核科技一手报道：Anthropic designed Rattle to prevent ML research。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Anthropic designed Rat…」在智能体自主规划与工具链协同上的演进。",
-      "paragraphs": [
-        "X/HN·硅谷AI与硬核科技一手报道：Anthropic designed Rattle to prevent ML research。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
-        "生产力范式转移：聚焦「Anthropic designed Rat…」在智能体自主规划与工具链协同上的演进。"
-      ],
-      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：Anthropic designed Rattle to prevent ML research。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Anthropic designed Rat…」在智能体自主规划与工具链协同上的演进。",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8694a92eed1748789cbce74",
-        "original": "https://twitter.com/macintogdev/status/2134722652149358923"
-      },
-      "publishedAt": "2026-12-21T03:09:08.000Z",
-      "discoveredAt": "2026-12-21T04:51:09.705Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "部署/工程",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「Anthropic 设计 Rattle 来阻…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8694a92eed1748789cbce74"
-      }
-    },
-    {
-      "id": "aee049e83812811f23c5062ae",
-      "title": "【硅谷AI一手】在特工追求自己的目标后，OpenAI 停止了实验性人工智能",
-      "originalTitle": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
-      "summary": "X/HN·硅谷AI与硬核科技一手报道：OpenAI Halts Experimental AI After Agents Pursue Own Goals。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "X/HN·硅谷AI与硬核科技一手报道：OpenAI Halts Experimental AI After Agents Pursue Own Goals。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「OpenAI Halts Experimen…」在智能体自主规划与工具链协同上的演进。",
-      "paragraphs": [
-        "X/HN·硅谷AI与硬核科技一手报道：OpenAI Halts Experimental AI After Agents Pursue Own Goals。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
-        "生产力范式转移：聚焦「OpenAI Halts Experimen…」在智能体自主规划与工具链协同上的演进。"
-      ],
-      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：OpenAI Halts Experimental AI After Agents Pursue Own Goals。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「OpenAI Halts Experimen…」在智能体自主规划与工具链协同上的演进。",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aee049e83812811f23c5062ae",
-        "original": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
-      },
-      "publishedAt": "2026-12-21T01:55:11.000Z",
-      "discoveredAt": "2026-12-21T12:46:27.881Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "部署/工程",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「在特工追求自己的目标后，OpenAI 停止了…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aee049e83812811f23c5062ae"
-      }
-    },
-    {
-      "id": "a83be0c52aeab8a4faefab0b9",
-      "title": "【硅谷热榜】在智能体开始追求自己的目标后，OpenAI 停止了人工智能实验",
-      "originalTitle": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "summary": "Hacker News·硅谷热榜一手报道：OpenAI halts AI experiment after agents begin pursuing own goals。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。（来源：Hacker News·硅谷热榜）",
-      "content": "Hacker News·硅谷热榜一手报道：OpenAI halts AI experiment after agents begin pursuing own goals。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。\n\n生产力范式转移：聚焦「OpenAI halts AI experi…」在智能体自主规划与工具链协同上的演进。",
-      "paragraphs": [
-        "Hacker News·硅谷热榜一手报道：OpenAI halts AI experiment after agents begin pursuing own goals。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。",
-        "生产力范式转移：聚焦「OpenAI halts AI experi…」在智能体自主规划与工具链协同上的演进。"
-      ],
-      "originalContent": "Hacker News·硅谷热榜一手报道：OpenAI halts AI experiment after agents begin pursuing own goals。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。\n\n生产力范式转移：聚焦「OpenAI halts AI experi…」在智能体自主规划与工具链协同上的演进。",
-      "source": {
-        "name": "X/HN·全球热榜Top"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a83be0c52aeab8a4faefab0b9",
-        "original": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
-      },
-      "publishedAt": "2026-12-21T01:45:19.000Z",
-      "discoveredAt": "2026-12-21T04:50:48.075Z",
-      "category": "tech",
-      "tags": [
-        "全球一手",
-        "硅谷热榜",
-        "开源生态",
-        "Agent",
-        "部署/工程",
-        "模型发布",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「在智能体开始追求自己的目标后，OpenAI …」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a83be0c52aeab8a4faefab0b9"
-      }
-    },
-    {
-      "id": "ad9d17a67bcfe4f96b00364f4",
-      "title": "【前沿AI】在印度，在人工智能的推动下，占星应用程序已经超越了约会应用程序",
-      "originalTitle": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "summary": "随着数字算命成为人工智能进入消费者日常生活的又一途径，占星应用程序在印度迎来了突破性的一年，下载量首次超过约会应用程序。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "随着数字算命成为人工智能进入消费者日常生活的又一途径，占星应用程序在印度迎来了突破性的一年，下载量首次超过约会应用程序。\n\n根据市场情报公司 Sensor Tower 的报告，1 月至 11 月期间，占星应用程序在印度的下载量超过 1.9 亿次，同比增长超过 100%。与此同时，根据 Sensor Tower 与 TechCrunch 分享的额外数据，约会应用下载量下降了 15%，至 1.71 亿，其中占星应用下载量在 6 月份首次领先。\n\n占星学在印度已经存在了很长时间，它可以为人们何时结婚、他们的职业前景如何，或者未来会怎样等问题提供答案。在过去的几年里，包括 Astrotalk 和 AstroSage 在内的公司已经可以通过其应用程序上的聊天和通话来获得此类建议。现在，与其他消费应用程序一样，占星应用程序越来越多地采用人工智能来提供更加个性化的阅读\n\nSensor Tower 表示，今年印度下载次数最多的 10 个占星应用程序中有一半是在 2025 年或之后推出的。此外，仅 Astro99 和 Reva 这两款人工智能应用程序就占第三季度印度占星应用程序下载量增长的 50% 以上。",
-      "paragraphs": [
-        "随着数字算命成为人工智能进入消费者日常生活的又一途径，占星应用程序在印度迎来了突破性的一年，下载量首次超过约会应用程序。",
-        "根据市场情报公司 Sensor Tower 的报告，1 月至 11 月期间，占星应用程序在印度的下载量超过 1.9 亿次，同比增长超过 100%。与此同时，根据 Sensor Tower 与 TechCrunch 分享的额外数据，约会应用下载量下降了 15%，至 1.71 亿，其中占星应用下载量在 6 月份首次领先。",
-        "占星学在印度已经存在了很长时间，它可以为人们何时结婚、他们的职业前景如何，或者未来会怎样等问题提供答案。在过去的几年里，包括 Astrotalk 和 AstroSage 在内的公司已经可以通过其应用程序上的聊天和通话来获得此类建议。现在，与其他消费应用程序一样，占星应用程序越来越多地采用人工智能来提供更加个性化的阅读",
-        "Sensor Tower 表示，今年印度下载次数最多的 10 个占星应用程序中有一半是在 2025 年或之后推出的。此外，仅 Astro99 和 Reva 这两款人工智能应用程序就占第三季度印度占星应用程序下载量增长的 50% 以上。"
-      ],
-      "originalContent": "Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune-telling becomes another avenue for artificial intelligence to enter consumers’ everyday lives.\n\nBetween January and November, astrology apps racked up more than 190 million downloads in India, up over 100% year over year, per a report by market intelligence firm Sensor Tower. Dating app downloads, meanwhile, fell 15% to 171 million, with astrology apps pulling ahead for the first time in June, according to additional data Sensor Tower shared with TechCrunch.\n\nAstrology has had a presence in India for ages, promising answers to questions about when people might get married, what their careers might look like, or what the future might hold. Over the past several years, companies including Astrotalk and AstroSage have made it possible to get such advice through chats and calls on their apps. Now, much like other consumer apps, astrology apps are increasingly embracing AI to offer more personalized readings and deliver them faster.\n\nHalf of India’s 10 most downloaded astrology apps this year were launched in 2025 or later, Sensor Tower said. Moreover, two AI-powered apps, Astro99 and Reva, alone accounted for more than 50% of the growth in astrology app downloads in India in Q3.\n\nAstro99, which shifted its focus to AI last year, was India’s fourth most popular astrology app by monthly active users in the first 11 months of this year, per Sensor Tower. Reva, an AI astrologer launched this year by Mohalla Tech, the startup behind Indian social network ShareChat, came in ninth. Astrotalk and AstroSage still held the top two spots.\n\nThe rise of these AI-powered apps does not appear to have come at the expense of established players, at least so far. Sensor Tower vice president of insights and press Seema Shah told TechCrunch that Astrotalk, AstroSage, Astroyogi, and InstaAstro collectively saw their monthly active users grow 10% year over year in the first 11 months of this year. Sensor Tower also found that no more than about 11% of users of either Astro99 or Reva also used any one of the four established apps.\n\n“AI-powered astrology apps are contributing to broader audience growth in the category, rather than simply redistributing existing active users,” Shah said.\n\nIndia already dominates the global market for astrology apps by downloads, accounting for 67% of the worldwide total in the first 11 months of this year. The crossover with dating apps also appears to be largely an Indian phenomenon, with Shah telling TechCrunch that the firm had not seen a similar trend in other major markets, including the U.S., U.K., Germany, and Japan.\n\nAstrology apps, for at least some Indians, are as much about finding reassurance as they are about predicting the future. Users have reportedly turned to these apps to cope with relationship troubles, uncertainty about their careers, and even loneliness.\n\nHowever, the business of offering advice on such deeply personal matters has also raised questions about user privacy and content moderation. Last year, Indian outlet Moneycontrol reported that a proposed investment of around $100 million in Astrotalk fell through, citing concerns over sexually explicit content flagged during due diligence as well as differences over valuation. Astrotalk disputed the report. The startup has since reached a $1 billion valuation through an employee stock buyback in August.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad9d17a67bcfe4f96b00364f4",
-        "original": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
-      },
-      "publishedAt": "2026-12-21T01:00:00.000Z",
-      "discoveredAt": "2026-12-21T04:51:04.691Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "TechCrunch精选研判：聚焦「在印度，在人工智能的推动下，占星应用程序已经…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad9d17a67bcfe4f96b00364f4"
-      }
-    },
-    {
-      "id": "a5a98998ae166bee99e3be4fc",
-      "title": "【硅谷热榜】Anthropic 的开发者强烈反对已正式打破 GitHub 记录",
-      "originalTitle": "Anthropic's developer backlash has officially broken a GitHub record",
-      "summary": "Hacker News·硅谷热榜一手报道：Anthropic's developer backlash has officially broken a GitHub record。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。（来源：Hacker News·硅谷热榜）",
-      "content": "Hacker News·硅谷热榜一手报道：Anthropic's developer backlash has officially broken a GitHub record。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。\n\n开源工程价值：「Anthropic's developer …」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "paragraphs": [
-        "Hacker News·硅谷热榜一手报道：Anthropic's developer backlash has officially broken a GitHub record。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。",
-        "开源工程价值：「Anthropic's developer …」技术方案与实测表现，可直接赋能开发者低成本落地。"
-      ],
-      "originalContent": "Hacker News·硅谷热榜一手报道：Anthropic's developer backlash has officially broken a GitHub record。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。\n\n开源工程价值：「Anthropic's developer …」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "source": {
-        "name": "X/HN·全球热榜Top"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5a98998ae166bee99e3be4fc",
-        "original": "https://twitter.com/hanoverr56/status/2134663585133412667"
-      },
-      "publishedAt": "2026-12-21T00:50:08.000Z",
-      "discoveredAt": "2026-12-21T04:50:48.841Z",
-      "category": "tech",
-      "tags": [
-        "全球一手",
-        "硅谷热榜",
-        "开源生态",
-        "编码",
-        "部署/工程",
-        "模型发布",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "开源工程价值：「Anthropic 的开发者强烈反对已正式打…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5a98998ae166bee99e3be4fc"
-      }
-    },
-    {
-      "id": "a29bf5316741080fcd276fc0e",
-      "title": "【硅谷热榜】Anthropic 的终局之战：人工智能护栏由法律强制执行，由密码学验证",
-      "originalTitle": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "summary": "Anthropic 正在从承诺其人工智能是安全的转向构建可供任何人检查的工具、法律和审计机构。以下是过去六个月的公告内容以及接下来值得关注的内容。（来源：Hacker News·硅谷热榜）",
-      "content": "Anthropic 正在从承诺其人工智能是安全的转向构建可供任何人检查的工具、法律和审计机构。以下是过去六个月的公告内容以及接下来值得关注的内容。\n\n2026 年 12 月 20 日撰写的战略评估，展望 2027-2029 年。\n\n我花时间浏览了 Anthropic 最近的研究论文、政策公告、游说记录、Dario Amodei 的文章和最新的 FlashProve 版本。一起读一读，它们都指向一个方向：\n\nAnthropic 正在从“相信我们，我们的人工智能是安全的”转向一个可以独立检查人工智能安全的系统，包括使用密码学。",
-      "paragraphs": [
-        "Anthropic 正在从承诺其人工智能是安全的转向构建可供任何人检查的工具、法律和审计机构。以下是过去六个月的公告内容以及接下来值得关注的内容。",
-        "2026 年 12 月 20 日撰写的战略评估，展望 2027-2029 年。",
-        "我花时间浏览了 Anthropic 最近的研究论文、政策公告、游说记录、Dario Amodei 的文章和最新的 FlashProve 版本。一起读一读，它们都指向一个方向：",
-        "Anthropic 正在从“相信我们，我们的人工智能是安全的”转向一个可以独立检查人工智能安全的系统，包括使用密码学。"
-      ],
-      "originalContent": "Anthropic is moving from promising its AI is safe to building the tools, laws and auditors that let anyone check. Here is what the last six months of announcements add up to, and what to watch next.\n\nA strategy assessment written December 20, 2026, looking ahead to 2027–2029.\n\nI spent time going through Anthropic's recent research papers, policy announcements, lobbying records, Dario Amodei's essays and the latest FlashProve release. Read together, they point in one direction:\n\nAnthropic is moving from \"trust us, our AI is safe\" to a system where AI safety can be independently checked, including with cryptography.\n\nInstead of just promising that Claude is safe, Anthropic seems to be building the technology, laws and institutions that would let ( or force ) an AI company prove that:\n\nIf this works, it does three things at once: it tackles real catastrophic risks from AI, it creates a new market for \"verified AI\", and it strengthens Anthropic's position against competitors.\n\nThe timing of the announcements is what makes the pattern hard to ignore.\n\nThe events come from Anthropic's announcements, Amodei's essays, lobbying reports and Reuters. The \"why it matters\" column is my interpretation. Key sources: Anthropic's embedded evaluator principles, Amodei's November essay and reporting on the $20M donation.\n\nThe December 17 FlashProve upgrade may be the most important piece of the puzzle.\n\nThe problem it solves: today, regulators mostly have to take an AI company's word for what its systems do. There's no easy way to check.",
-      "source": {
-        "name": "X/HN·全球热榜Top"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a29bf5316741080fcd276fc0e",
-        "original": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
-      },
-      "publishedAt": "2026-12-21T00:41:17.000Z",
-      "discoveredAt": "2026-12-21T04:50:51.748Z",
-      "category": "tech",
-      "tags": [
-        "全球一手",
-        "硅谷热榜",
-        "开源生态",
-        "安全/对齐",
-        "产品更新",
-        "政策/监管",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「Anthropic 的终局之战：人工智能护栏…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a29bf5316741080fcd276fc0e"
-      }
-    },
-    {
-      "id": "a6554aeea91273f25c0828b8a",
-      "title": "【OpenAI官宣】在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型",
-      "originalTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "自主网络安全研究的飞跃，从可行的漏洞到经过测试的修复，即使没有源代码。（来源：OpenAI·官方一手）",
-      "content": "自主网络安全研究的飞跃，从可行的漏洞到经过测试的修复，即使没有源代码。\n\n我们正在推出 GPT-6.2 Cyber​​，这是我们用于查找漏洞、修补相关错误以及重新组合其自身补丁的稳健性的最强模型。我们还扩大了对三种最有能力的通用模型的访问范围，减少了对查找、验证和修补零日漏洞等网络安全任务的拒绝。\n\n对于 Daybreak Red 客户：我们正在向部分客户提供 GPT‑6.2 Cyber​​，包括通过 Amazon Bedrock。我们还向所有 Daybreak Red 客户提供 GPT-6.3 Astra 访问权限，减少拒绝的次数。 GPT-6.3 Astra 是我们最强大的通用模型，适用于修补零日漏洞等任务，但它保留了对某些攻击性安全任务的限制。\n\n对于 Daybreak Blue 客户：在我们准备扩大对最新网络关键模型的访问范围时，我们正在邀请更多的个人和公司来测试 GPT-6 Astra 和 GPT-6.1 Sol，减少拒绝的次数。",
-      "paragraphs": [
-        "自主网络安全研究的飞跃，从可行的漏洞到经过测试的修复，即使没有源代码。",
-        "我们正在推出 GPT-6.2 Cyber​​，这是我们用于查找漏洞、修补相关错误以及重新组合其自身补丁的稳健性的最强模型。我们还扩大了对三种最有能力的通用模型的访问范围，减少了对查找、验证和修补零日漏洞等网络安全任务的拒绝。",
-        "对于 Daybreak Red 客户：我们正在向部分客户提供 GPT‑6.2 Cyber​​，包括通过 Amazon Bedrock。我们还向所有 Daybreak Red 客户提供 GPT-6.3 Astra 访问权限，减少拒绝的次数。 GPT-6.3 Astra 是我们最强大的通用模型，适用于修补零日漏洞等任务，但它保留了对某些攻击性安全任务的限制。",
-        "对于 Daybreak Blue 客户：在我们准备扩大对最新网络关键模型的访问范围时，我们正在邀请更多的个人和公司来测试 GPT-6 Astra 和 GPT-6.1 Sol，减少拒绝的次数。"
-      ],
-      "originalContent": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code.\n\nWe are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches. We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities.\n\nFor Daybreak Red customers: We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock. We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals. GPT‑6.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks.\n\nFor Daybreak Blue customers: We’re inviting a larger set of individuals and companies to test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals as we prepare to expand access to our latest cyber-critical models.\n\nGPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. On ExploitBench Plus⁠(opens in a new window), GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, while using more than 5x fewer output tokens than the Gemini model.\n\nExploitBench Plus⁠(opens in a new window) tests whether models can use a known vulnerability to achieve arbitrary code execution (ACE) in Chrome’s renderer.\n\nGPT‑6.2 Cyber is also particularly strong at analyzing and patching software binaries, making it possible to “scan what you ship.” We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself.\n\nAside from the model’s strong benchmark scores, what struck us in our qualitative testing of GPT‑6.2 Cyber was how little human guidance it required. We’ve seen the model discover critical vulnerabilities and develop working patches with little more than a description of a threat model and a high-level objective. In just a few weeks of internal testing, we observed many results far beyond what we could achieve with past models:\n\nGreg Brockman used GPT‑6.2 Cyber to discover exploitable chains of vulnerabilities in a popular operating system and a hardware security device. He also found remotely exploitable vulnerabilities in a router and a popular mobile phone running the latest software. The model patched the router’s firmware directly.\n\nWe discovered multiple vulnerabilities that allowed attackers connected to a guest Wi-Fi network to gain root access to the underlying enterprise wireless access point.",
-      "source": {
-        "name": "OpenAI·官方一手"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6554aeea91273f25c0828b8a",
-        "original": "https://openai.com/index/introducing-gpt-6-2-cyber"
-      },
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "discoveredAt": "2026-12-21T21:34:11.564Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "安全/对齐",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「在 Daybreak 中介绍 GPT‑6.2…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6554aeea91273f25c0828b8a"
-      }
-    },
-    {
-      "id": "ae8bf34f2553176f71f380d00",
-      "title": "【硅谷AI一手】0.60 美元的开放式 Nvidia 模型击败了所有付费 API",
-      "originalTitle": "A $0.60 open Nvidia model beat every paid API at who spoke when",
-      "summary": "模型如何判断谁在用随意的人类语言说话（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "模型如何判断谁在用随意的人类语言说话\n\n日记化 = 按说话者分割录音：谁在何时说话以及谁说了什么。\n\n相同型号，两次测试。灰色条显示其他可用基准测试的已发布分数。彩色条显示我们对话的分数。拖动线进行比较。\n\n选两个。较短的杆犯的错误较少。",
-      "paragraphs": [
-        "模型如何判断谁在用随意的人类语言说话",
-        "日记化 = 按说话者分割录音：谁在何时说话以及谁说了什么。",
-        "相同型号，两次测试。灰色条显示其他可用基准测试的已发布分数。彩色条显示我们对话的分数。拖动线进行比较。",
-        "选两个。较短的杆犯的错误较少。"
-      ],
-      "originalContent": "How well models tell who is speaking in casual human speech\n\nDiarization = splitting a recording by speaker: who spoke when, and who said what.\n\nSame models, two tests. Gray bars show the published scores from the other benchmark where available. Colored bars show scores on our conversations. Drag the line to compare.\n\nPick two. The shorter bar makes fewer mistakes.\n\nHow we test and score every model: read the methodology →\n\nA call with five people can still have just one person speaking. Here we count how many voices you hear at the same instant.\n\nThese are five-minute calls. Call length, speakers and overlap come from the pilot. Only the Trunked call has a reviewed transcript.\n\nThe best-known diarization benchmarks use office meetings, old phone-call sets and sessions recorded for the test. Friends don't talk like that. They interrupt, answer in one word and talk over each other. More AI products now listen to everyday conversations, and they need to know who said what. That's why we test on unscripted conversations from our apps.\n\nMost diarization benchmarks use meetings, broadcast video or sessions recorded for the test, where people take turns. We test unscripted conversations where people interrupt, answer in one word and talk over each other. Those are the moments where a model loses track of who is speaking.\n\nDiarization error rate (DER) is the share of speech time that a system misses, invents or gives to the wrong person. We score it with no collar, with overlapping speech included, and without telling the system how many people speak. cpWER (speaker-attributed word error rate) checks each person's words: we match every system speaker to a real speaker in the way that gives the fewest errors, then count missed, wrong and extra words per 100 real words. A word under the wrong person counts twice: missed for one person, extra for the other.",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8bf34f2553176f71f380d00",
-        "original": "https://peoplemakethings.com/diarize"
-      },
-      "publishedAt": "2026-12-20T23:28:01.000Z",
-      "discoveredAt": "2026-12-21T04:51:13.698Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "MCP/工具调用",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「0.60 美元的开放式 Nvidia 模型击…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8bf34f2553176f71f380d00"
-      }
-    },
-    {
-      "id": "ad312164263ee3179984ecdf8",
-      "title": "【硅谷AI一手】Anthropic 的 Rattle 语言架构系统地阻碍了 ML 工作",
-      "originalTitle": "Anthropic's Rattle Language Architecture Systematically Bricks ML Work",
-      "summary": "当人工智能实验室宣布未来的模型将积极拒绝或扰乱它认为敏感的机器学习研究，并同时发布一种专为“法学硕士编写大多数代码的世界”而设计的头条开源编程语言时，明显的安全问题是该语言本身是否被针对独立人工智能构建者所操纵。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "当人工智能实验室宣布未来的模型将积极拒绝或扰乱它认为敏感的机器学习研究，并同时发布一种专为“法学硕士编写大多数代码的世界”而设计的头条开源编程语言时，明显的安全问题是该语言本身是否被针对独立人工智能构建者所操纵。\n\n我们在假设敌对意图的情况下审计了 Rattle 存储库。 Rattle 不包含明显的篡改：它在未经修改的 Apache 2.0 下运行，其 Bazel 版本默认禁用网络访问，它不会向 Anthropic 服务器拨打电话，并且其捆绑的 AI 代理技能不包含隐藏的提示注入标签。\n\n相反，障碍内置于语言的设计中：建筑轮廓。如果语言的数学规则、内存分配器、操作系统权限和证明引擎都经过精心设计，使得防御性实用程序（如文件压缩器或配置解析器）可以运行，而现代机器学习的每个承载支柱要么爬行，要么崩溃虚拟内存，要么失去所有安全保护，那么编译器中就不需要关键字审查。\n\n独立的 CPU 实用程序直接传递到经过验证的二进制文件，而 ML 和 GPU 路径则触及坚硬的架构墙",
-      "paragraphs": [
-        "当人工智能实验室宣布未来的模型将积极拒绝或扰乱它认为敏感的机器学习研究，并同时发布一种专为“法学硕士编写大多数代码的世界”而设计的头条开源编程语言时，明显的安全问题是该语言本身是否被针对独立人工智能构建者所操纵。",
-        "我们在假设敌对意图的情况下审计了 Rattle 存储库。 Rattle 不包含明显的篡改：它在未经修改的 Apache 2.0 下运行，其 Bazel 版本默认禁用网络访问，它不会向 Anthropic 服务器拨打电话，并且其捆绑的 AI 代理技能不包含隐藏的提示注入标签。",
-        "相反，障碍内置于语言的设计中：建筑轮廓。如果语言的数学规则、内存分配器、操作系统权限和证明引擎都经过精心设计，使得防御性实用程序（如文件压缩器或配置解析器）可以运行，而现代机器学习的每个承载支柱要么爬行，要么崩溃虚拟内存，要么失去所有安全保护，那么编译器中就不需要关键字审查。",
-        "独立的 CPU 实用程序直接传递到经过验证的二进制文件，而 ML 和 GPU 路径则触及坚硬的架构墙"
-      ],
-      "originalContent": "When an AI laboratory announces that future models will actively refuse or disrupt machine learning research it deems sensitive—and simultaneously releases a headline open-source programming language designed for \"a world where LLMs write most code\"—the obvious security question is whether the language itself is rigged against independent AI builders.\n\nWe audited the Rattle repository assuming adversarial intent. Rattle contains no overt tampering: it ships under unmodified Apache 2.0, its Bazel build disables network access by default, it makes no phone-home calls to Anthropic servers, and its bundled AI agent skills contain no hidden prompt-injection tags.\n\nInstead, the obstacles are built into the language's design: architectural contouring. You do not need a keyword censor inside a compiler if the language's math rules, memory allocator, operating-system permissions, and proof engine are shaped so that defensive utilities (like file compressors or config parsers) fly, while every load-bearing pillar of modern machine learning either grinds to a crawl, crashes virtual memory, or loses all safety guarantees.\n\nIsolated CPU utilities pass straight to verified binaries while ML and GPU paths hit hard architectural walls\n\nConceptual dataflow of Rattle and its AnTT proof engine derived from compiler CLI guards, MIR intrinsics, and Linux syscall specifications.\n\nBuild logs, Modified by Anthropic file headers, and AnTT's soundness record trace how the release came together. After rewriting the proof stack in six days, Anthropic open-sourced Rattle on December 17, 2026, then published Expanding our safeguards on AI research less than 36 hours later—announcing default blocks and weight-level training caps against external LLM research.\n\nAcross the compiler, proof kernel, standard library, and Linux syscall model, the restrictions cluster around the exact primitives required to train, quantize, load, and serve neural networks. Seven structural classes account for the impact:\n\nIn ordinary languages like Rust or C++, human programmers write code and the compiler checks memory safety automatically. Rattle moves memory safety into mathematical proofs written in AnTT—a brand-new proof language explicitly optimized for \"agent-authored code\" rather than human readability. If you turn proofs off (--unproved), even \"safe\" Rattle code can corrupt memory. By making non-trivial development dependent on frontier AI agents, Anthropic shifts enforcement out of the open-source compiler and into closed model weights: if Claude refuses to prove an ML kernel or optimizer, the build fails.\n\nRunning local LLMs relies on quantization—storing weights as compact 4-bit or 8-bit integers and converting them in bulk into floating-point numbers inside CPU vector registers (SIMD), while half-precision formats (f16, bf16, fp8) do not exist in Rattle at all. Rattle converts vector integers to floats one single number at a time via a stack array loop. Even though Anthropic modeled Intel/AMD's dedicated neural-network dot-product instruction (vpdpbusd, AVX-VNNI), the compiler disables it in normal code, blocks it completely if you link any external C or GPU library, and silently swaps it out for slow fallback code during unproved test builds.\n\nAs neural networks train or run attention layers, millions of tiny numbers shrink close to zero (\"denormal\" or \"subnormal\" floats). Standard x86 chips slow down by 10× to 100× on subnormals unless software flips two hardware switches in the CPU's MXCSR control register: Flush-To-Zero (FTZ) and Denormals-Are-Zero (DAZ). PyTorch, MKL, OpenBLAS, and llama.cpp turn these on automatically. Rattle forbids turning them on—and if you link an ML library that flips FTZ/DAZ on thread startup, it silently invalidates every floating-point proof in your program.",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad312164263ee3179984ecdf8",
-        "original": "https://macintog.github.io/rattle-ml-audit/"
-      },
-      "publishedAt": "2026-12-20T22:38:49.000Z",
-      "discoveredAt": "2026-12-21T04:51:17.399Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "编码",
-        "开源生态",
-        "部署/工程",
-        "安全/对齐",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "开源工程价值：「Anthropic 的 Rattle 语言架…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad312164263ee3179984ecdf8"
-      }
-    },
-    {
-      "id": "a974920774e38f59e4712222d",
-      "title": "【前沿AI】《沙丘》导演表示“电影中没有人工智能”",
-      "originalTitle": "‘Dune’ director says ‘there’s no AI in the film’",
-      "summary": "电影制片人丹尼斯·维伦纽夫的《沙丘第三部》本周末上映，他最近告诉《洛杉矶时报》，“这部电影中没有人工智能。”（来源：TechCrunch·前沿AI与硬件）",
-      "content": "电影制片人丹尼斯·维伦纽夫的《沙丘第三部》本周末上映，他最近告诉《洛杉矶时报》，“这部电影中没有人工智能。”\n\n“有很多计算机生成的图像，但没有人工智能，”维伦纽夫说。\n\n与此同时，这位导演（即将为亚马逊制作一部新的詹姆斯·邦德电影）坚称，他“不会评判使用人工智能的电影制作人”，并补充说，只要该技术被用作“一种工具，人类创造力的延伸”，“没有好坏之分”。\n\n“但如果它取代了人类的创造力，那就有问题了，”维伦纽夫继续说道。 “这是过程的概念……如果我在有提示的电脑前写下一些东西，那里什么也没有。没有学习，没有知识，没有生活经验。这只是对以前做过的事情的反省。”",
-      "paragraphs": [
-        "电影制片人丹尼斯·维伦纽夫的《沙丘第三部》本周末上映，他最近告诉《洛杉矶时报》，“这部电影中没有人工智能。”",
-        "“有很多计算机生成的图像，但没有人工智能，”维伦纽夫说。",
-        "与此同时，这位导演（即将为亚马逊制作一部新的詹姆斯·邦德电影）坚称，他“不会评判使用人工智能的电影制作人”，并补充说，只要该技术被用作“一种工具，人类创造力的延伸”，“没有好坏之分”。",
-        "“但如果它取代了人类的创造力，那就有问题了，”维伦纽夫继续说道。 “这是过程的概念……如果我在有提示的电脑前写下一些东西，那里什么也没有。没有学习，没有知识，没有生活经验。这只是对以前做过的事情的反省。”"
-      ],
-      "originalContent": "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.”\n\n“There’s a lot of computer-generated images, but no AI,” Villeneuve said.\n\nAt the same time, the director (who’s set to make a new James Bond movie for Amazon) insisted that he “doesn’t judge filmmakers who are using AI,” adding that there’s “no good or bad or anything,” as long as the technology is used as “a tool, an extension of human creativity.”\n\n“But if it replaces human creativity, then there’s a problem,” Villeneuve continued. “It’s the idea of process … If I’m in front of a computer with a prompt and write something, there’s nothing there. There’s no learning, there’s no knowledge, there’s no experience of life. It’s just a regurgitation of things that have been done before.”\n\n“Dune Part Three” is now part of the biggest box office weekend ever — though most of that money went to “Avengers: Doomsday,” which is also supposed to be AI-free.\n\nMeanwhile, Villeneuve’s star Timothée Chalamet was just on “Saturday Night Live” making an plea for AI guardrails.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a974920774e38f59e4712222d",
-        "original": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
-      },
-      "publishedAt": "2026-12-20T21:48:42.000Z",
-      "discoveredAt": "2026-12-20T23:21:12.727Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "视频",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "TechCrunch精选研判：聚焦「《沙丘》导演表示“电影中没有人工智能”」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a974920774e38f59e4712222d"
-      }
-    },
-    {
-      "id": "a18e95513c6705fad87c1ae4f",
-      "title": "【前沿AI】美国参议院通过新芯片出口管制",
-      "originalTitle": "US Senate passes new chip export controls",
-      "summary": "据 CNBC 报道，由于英伟达的黄仁勋丑闻，中国获得先进人工智能芯片的机会受到新的审查，美国参议院一致通过了额外的出口管制。（来源：TechCrunch·前沿AI与硬件）",
-      "content": "据 CNBC 报道，由于英伟达的黄仁勋丑闻，中国获得先进人工智能芯片的机会受到新的审查，美国参议院一致通过了额外的出口管制。\n\n参议院法案包括《人工智能监督法案》、《芯片安全法案》和《比赛法案》的文本，这些法案此前都包含在未能通过的国防支出法案中。\n\n除其他外，该法案旨在阻止最强大的人工智能芯片出口到中国和伊朗等美国对手，阻止向这些国家的公司销售芯片制造设备，并要求企业跟踪其先进芯片的位置。\n\n参议员伊丽莎白·沃伦（来自马萨诸塞州的民主党人、参议院银行委员会即将上任的主席）在一份声明中称，这是“确保美国先进技术不会落入中国或其他有关国家手中的关键一步。”",
-      "paragraphs": [
-        "据 CNBC 报道，由于英伟达的黄仁勋丑闻，中国获得先进人工智能芯片的机会受到新的审查，美国参议院一致通过了额外的出口管制。",
-        "参议院法案包括《人工智能监督法案》、《芯片安全法案》和《比赛法案》的文本，这些法案此前都包含在未能通过的国防支出法案中。",
-        "除其他外，该法案旨在阻止最强大的人工智能芯片出口到中国和伊朗等美国对手，阻止向这些国家的公司销售芯片制造设备，并要求企业跟踪其先进芯片的位置。",
-        "参议员伊丽莎白·沃伦（来自马萨诸塞州的民主党人、参议院银行委员会即将上任的主席）在一份声明中称，这是“确保美国先进技术不会落入中国或其他有关国家手中的关键一步。”"
-      ],
-      "originalContent": "As China’s access to advanced AI chips comes under new scrutiny thanks to Nvidia’s Jensen Huang scandal, the U.S. Senate has unanimously passed additional export controls, according to CNBC.\n\nThe Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass.\n\nAmong other things, the bill is supposed to block the most powerful AI chips from being exported to US adversaries like China and Iran, block sales of chipmaking equipment to companies in those countries, and require businesses to track the locations of their advanced chips.\n\nIn a statement, Senator Elizabeth Warren (Democrat from Massachusetts and incoming chair of the Senate Banking Committee) described this as “ a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern.”\n\nNow that the bill has passed the Senate, it will move to the House, which could take it up on Monday.",
-      "source": {
-        "name": "TechCrunch·硅谷AI"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a18e95513c6705fad87c1ae4f",
-        "original": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
-      },
-      "publishedAt": "2026-12-20T21:05:06.000Z",
-      "discoveredAt": "2026-12-20T23:21:13.050Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "产品更新",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「美国参议院通过新芯片出口管制」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a18e95513c6705fad87c1ae4f"
-      }
-    },
-    {
-      "id": "a14ee18c7a2147b4ef670e951",
-      "title": "【CNBC全球】Anthropic 阻止 Claude 被用来预训练新的人工智能模型",
-      "originalTitle": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "Anthropic 的 Claude 不会帮助人工智能研究人员预训练新的人工智能模型，该公司表示此举将有助于防止人工智能领域不安全或不可控的进步。（来源：CNBC·全球财经）",
-      "content": "Anthropic 的 Claude 不会帮助人工智能研究人员预训练新的人工智能模型，该公司表示此举将有助于防止人工智能领域不安全或不可控的进步。\n\nAnthropic 联合创始人 Sam McCandlish 在周五晚些时候发表的博客文章中写道，该公司的下一个 Opus 模型将阻止“所有模型大小的 LLM 预训练数据、分词器、模型架构、优化器和扩展”的工作。\n\n预训练是通过处理大量数据创建新的通用人工智能模型的过程。 Anthropic 的声明表明，其旗舰模型将不再帮助人工智能研究人员构建新的基础模型所需的数学或算法。\n\n麦坎德利什在博客文章中写道：“我不希望克劳德帮助建立没有保障措施的危险模型，或者助长人类无法控制的情报爆炸。”",
-      "paragraphs": [
-        "Anthropic 的 Claude 不会帮助人工智能研究人员预训练新的人工智能模型，该公司表示此举将有助于防止人工智能领域不安全或不可控的进步。",
-        "Anthropic 联合创始人 Sam McCandlish 在周五晚些时候发表的博客文章中写道，该公司的下一个 Opus 模型将阻止“所有模型大小的 LLM 预训练数据、分词器、模型架构、优化器和扩展”的工作。",
-        "预训练是通过处理大量数据创建新的通用人工智能模型的过程。 Anthropic 的声明表明，其旗舰模型将不再帮助人工智能研究人员构建新的基础模型所需的数学或算法。",
-        "麦坎德利什在博客文章中写道：“我不希望克劳德帮助建立没有保障措施的危险模型，或者助长人类无法控制的情报爆炸。”"
-      ],
-      "originalContent": "Anthropic's Claude will not help AI researchers pretrain new AI models, a move the company said would help prevent unsafe or uncontrollable advances in AI.\n\nThe company's next Opus model will block work on \"LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes,\" Anthropic co-founder Sam McCandlish wrote in a blog post published late Friday.\n\nPretraining is the process of creating a new general-purpose AI model by processing large amounts of data. Anthropic's announcement suggests its flagship model will no longer help AI researchers with the math or algorithms needed to build new foundation models.\n\n\"I don't want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can't control,\" McCandlish wrote in the blog post.\n\nAnthropic went public in a record IPO in November, and after a rocky start, confidence in the stock rebounded. On Friday, after a 12% surge, the company's market capitalization closed above $2 trillion for the first time.\n\nAnthropic has also been closely associated with the AI safety movement since its founding. Leaders at the lab believe the rapid advancement of AI capabilities could introduce catastrophic safety risks and create systems humans cannot control.\n\nLast month, CEO Dario Amodei said on the company's first trading day that the company was built with an \"obsession\" with safety from the start.\n\n\"We've always been honest that this technology has very real risks,\" Amodei said. \"These range from misuse of technology by individuals or by nation states to economic disruption to losing control of AI systems.\"\n\nAnthropic said it would not block all AI research. Work on financial models, recommendation systems, or fraud prevention tools will still be allowed. But Anthropic said it would try to prevent attempts to use Claude to improve AI models and would limit the capabilities of future model releases on \"pretraining methods, AI architectures, and kernels.\"\n\nAnthropic said Claude can find algorithmic improvements it calls \"compute multipliers\" that let more AI output be generated with fewer AI chips and computers.",
-      "source": {
-        "name": "CNBC·全球政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a14ee18c7a2147b4ef670e951",
-        "original": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
-      },
-      "publishedAt": "2026-12-20T19:30:58.000Z",
-      "discoveredAt": "2026-12-20T19:57:33.220Z",
-      "category": "tech",
-      "tags": [
-        "全球一手",
-        "CNBC",
-        "全球市场",
-        "数据/训练",
-        "安全/对齐",
-        "论文/研究",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「Anthropic 阻止 Claude 被用…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a14ee18c7a2147b4ef670e951"
-      }
-    },
-    {
-      "id": "acfc049e6d7809c57e99f8b8c",
-      "title": "【硅谷AI一手】Bun 1.5：Claude Code 减少 40% 内存的编译器向所有人开放",
-      "originalTitle": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
-      "summary": "X/HN·硅谷AI与硬核科技一手报道：Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "X/HN·硅谷AI与硬核科技一手报道：Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Bun 1.5: the compiler …」在智能体自主规划与工具链协同上的演进。",
-      "paragraphs": [
-        "X/HN·硅谷AI与硬核科技一手报道：Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
-        "生产力范式转移：聚焦「Bun 1.5: the compiler …」在智能体自主规划与工具链协同上的演进。"
-      ],
-      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Bun 1.5: the compiler …」在智能体自主规划与工具链协同上的演进。",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/acfc049e6d7809c57e99f8b8c",
-        "original": "https://thenewstack.io/bun-javascript-aot-compiler/"
-      },
-      "publishedAt": "2026-12-20T19:22:00.000Z",
-      "discoveredAt": "2026-12-20T23:21:23.333Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "编码",
-        "部署/工程",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「Bun 1.5：Claude Code 减少…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/acfc049e6d7809c57e99f8b8c"
-      }
-    },
-    {
-      "id": "a593ba558e99942f5cc9c3f23",
-      "title": "【硅谷AI一手】由于对其未来增长存疑，OpenAI 面临贷款机构更严厉的要求",
-      "originalTitle": "OpenAI faces harsher demands from lenders as doubts about its future grow",
-      "summary": "如果问题仍然存在，请重试并升级应用程序（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "如果问题仍然存在，请重试并升级应用程序\n\n有问题吗？访问英国《金融时报》帮助中心",
-      "paragraphs": [
-        "如果问题仍然存在，请重试并升级应用程序",
-        "有问题吗？访问英国《金融时报》帮助中心"
-      ],
-      "originalContent": "Please try again and upgrade the app if you continue to have problems\n\nHave a question? Visit the FT Help Centre",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a593ba558e99942f5cc9c3f23",
-        "original": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f"
-      },
-      "publishedAt": "2026-12-20T19:14:21.000Z",
-      "discoveredAt": "2026-12-20T23:21:24.168Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "基本面研判：从「由于对其未来增长存疑，OpenAI 面临贷款…」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a593ba558e99942f5cc9c3f23"
       }
     }
   ]
