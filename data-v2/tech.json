@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T07:13:05.267Z",
+  "generatedAt": "2026-12-24T15:34:25.783Z",
   "query": {
     "mode": "selected",
     "category": "tech",
@@ -10,6 +10,309 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "a746bb232c5c4c62551ac9df3",
+      "title": "【前沿AI】流行的待办事项应用 Things 现在可与 ChatGPT 和 Claude 配合使用",
+      "originalTitle": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Things 是一款广受欢迎的待办事项应用程序，也是 Apple 2026 年度 Mac 应用程序，它正在向人工智能助手敞开大门。该公司本周宣布在公开测试版中支持模型上下文协议（MCP），允许用户将他们的人工智能应用程序和助手连接到 Things 应用程序。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "Things 是一款广受欢迎的待办事项应用程序，也是 Apple 2026 年度 Mac 应用程序，它正在向人工智能助手敞开大门。该公司本周宣布在公开测试版中支持模型上下文协议（MCP），允许用户将他们的人工智能应用程序和助手连接到 Things 应用程序。\n\n如今，人们使用 Things 来创建待办事项和清单，或者提前计划一天或一周、设置提醒等等。凭借新的 MCP 服务器支持，Claude 和 ChatGPT 等 AI 应用程序现在可以使用 Things 来执行相同的操作。当用户使用人工智能时，他们可以要求它在 Things 中创建待办事项或列表，或者用标题和注释组织他们的项目，并在计划和完成时跟踪它们。 AI应用程序还可以查询事物、阅读事物\n\n此次更新将 Things 的 AI 集成扩展到苹果 Siri AI 之外，该公司于 9 月份开始支持 Siri AI。这也是生产力应用程序更广泛趋势的一个例子，这些应用程序正在向第三方人工智能代理开放，允许用户从他们已经使用的人工智能应用程序中管理他们的任务和项目。例如，除了 MCP 支持之外，Todoist 还提供自己的 Todoist Assist 功能。其他生产力应用程序，如 Notion、Asana、\n\nThings 的开发商 Cultured Code 表示，此次发布将提供两台 MCP 服务器。一个在用户的 Mac 上运行，另一个在云中运行。",
+      "paragraphs": [
+        "Things 是一款广受欢迎的待办事项应用程序，也是 Apple 2026 年度 Mac 应用程序，它正在向人工智能助手敞开大门。该公司本周宣布在公开测试版中支持模型上下文协议（MCP），允许用户将他们的人工智能应用程序和助手连接到 Things 应用程序。",
+        "如今，人们使用 Things 来创建待办事项和清单，或者提前计划一天或一周、设置提醒等等。凭借新的 MCP 服务器支持，Claude 和 ChatGPT 等 AI 应用程序现在可以使用 Things 来执行相同的操作。当用户使用人工智能时，他们可以要求它在 Things 中创建待办事项或列表，或者用标题和注释组织他们的项目，并在计划和完成时跟踪它们。 AI应用程序还可以查询事物、阅读事物",
+        "此次更新将 Things 的 AI 集成扩展到苹果 Siri AI 之外，该公司于 9 月份开始支持 Siri AI。这也是生产力应用程序更广泛趋势的一个例子，这些应用程序正在向第三方人工智能代理开放，允许用户从他们已经使用的人工智能应用程序中管理他们的任务和项目。例如，除了 MCP 支持之外，Todoist 还提供自己的 Todoist Assist 功能。其他生产力应用程序，如 Notion、Asana、",
+        "Things 的开发商 Cultured Code 表示，此次发布将提供两台 MCP 服务器。一个在用户的 Mac 上运行，另一个在云中运行。"
+      ],
+      "originalContent": "Things, a popular to-do app and Apple’s 2026 Mac App of the Year, is opening its doors to AI assistants. The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.\n\nToday, people use Things to create to-dos and checklists, or plan their day or week ahead, set reminders, and more. With its new MCP server support, AI apps like Claude and ChatGPT can now use Things to do the same. As users work with their AI, they can ask it to create to-dos or lists in Things or organize their projects with headings and notes, and keep track of them as they are scheduled and completed. AI apps can also query Things, reading the content of current notes or lists.\n\nThe update expands Things’ AI integrations beyond Apple’s Siri AI, which it began supporting in September. It’s also an example of a broader trend in productivity apps, which are opening themselves up to third-party AI agents, allowing their users to manage their tasks and projects from the AI apps they already use. For instance, Todoist offers its own Todoist Assist features in addition to MCP support. Other productivity apps like Notion, Asana, and ClickUp support MCP as well.\n\nThings’ developer, Cultured Code, says there are two MCP servers being made available with this launch. One runs on users’ Macs, while the other runs in the cloud.\n\nThe local MCP server allows AI apps to open Things on the Mac and gives the AI full access to users’ Things data. The cloud MCP server, meanwhile, can be used to create to-dos and other projects while on the go using AI mobile apps like ChatGPT, Claude, or Grok. This server also works with AI agents, like ChatGPT’s Dot, which can add items to lists and to-dos in the background.\n\nThe cloud MCP server cannot read users’ Things data—it can only enter data as it creates and edits a to-do list or project, as the user chats with their AI assistant.\n\nTo access either MCP server, users will need to update their app to Things 3.26, then follow the setup instructions for the local or cloud server. After the cloud MCP server is set up, it will be available in the user’s preferred AI app across all their devices, the company notes.\n\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.\n\nTesla delivers its first Cybercab to a private customer\n\nEarendil releases Pi Roam, an open source agentic operating system",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a746bb232c5c4c62551ac9df3",
+        "original": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      },
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "discoveredAt": "2026-12-24T15:33:47.629Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "MCP/工具调用",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「流行的待办事项应用 Things 现在可与 …」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a746bb232c5c4c62551ac9df3"
+      }
+    },
+    {
+      "id": "a662d8d3c77a9e0ed9aeca551",
+      "title": "【量子位AI】芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+      "originalTitle": null,
+      "summary": "12月23日，海信举办以“致敬电影&#038;游戏发烧友”为主题的2027年度新品发布会",
+      "content": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会\n\n12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出RGB-Mini LED 2027开年力作，“十年最强影游旗舰”海信E8T系列。此次发布的E8T和E8T Pro同步开启预售，国补后到手价分别为12999元起和14999元起。\n\n从E8N、E8Q到E8S，海信E8系列连续三代引领影游体验升级，持续收获市场满分好评。来到E8系列的第十年，海信再次向自己发起挑战。这一次，海信原生真彩RGB-Mini LED迎来全面进化，玲珑真彩背光2.0、信芯AI画质芯片H7、真彩黑曜屏首次同步升级，带来HDR色彩更饱满、暗场色彩更分明、动态色彩更精准三大突破。与此同时，专业影游体验与超薄设计美学同步进阶，三大重磅突破共同构成海信E8系列十年来最具分量的一次升级，成就海信“十年最强影游旗舰”。\n\n看HDR大片，最考验电视画质的，往往是那些高光细节。以百吋大屏上的一簇火光为例，亮度不足，火焰就少了扑面而来的灼热感；亮度拉高，色彩又容易被冲淡，甚至连周围的夜色都跟着泛灰。如何让高光足够耀眼，同时保留夜色的深邃，成为HDR画质进阶的关键。为此，海信让背光、芯片和屏幕首次同步升级。\n\n全新一代玲珑真彩背光2.0搭载行业首发的24晶玲珑真彩光芯，相较传统9晶光芯进一步提升光色控制能力，单灯亮度直接提升33%，配合行业首发的破晓高光引擎，实现至高10000nits真彩高亮度与16200个超高控色分区。其中，一项尤其值得关注的升级是，小窗口亮度较前代提升77%。这意味着，夜空中的星光、暗夜里的灯光、游戏中瞬间迸发的特效，这些只占画面一小部分、却极其影响视觉冲击力的HDR高光细节，都能拥有更加饱满的色彩与丰富的层次，精准还原创作者设定的光影意图。\n\n一簇火光转瞬即逝，一部电影却常常长达两个小时。考虑到影游发烧友的长时间观看需求，玲珑真彩背光 2.0 行业首发ACS全时真彩稳色技术，从开机到久看，从暗场到高亮，始终稳得住。\n\n背光决定画质的潜力，芯片决定这份潜力能否在每一帧兑现。当画面从静止转向高速运动，亮度、色彩和物体位置都在快速变化，对电视实时处理能力的要求也随之提升。\n\n此次算法全面升级的信芯AI画质芯片H7，依托AI三维光色同控、108bits控色精度与AI光晕自然消融技术，逐帧调整不同区域的亮度和色彩，减少亮处对周围暗部的干扰。即使镜头快速切换，人物肤色也能保持更加稳定，阴影里的面部轮廓与色彩层次更加分明，真正做到电影帧帧控色入微，游戏场场色彩稳定。\n\n全新一代真彩黑曜屏在原有黑曜屏的基础上新增真彩晶透层技术，将原色光透过率提升15%，BT.2020色域达到103%，进一步释放RGB三原色背光的色彩表现力。同时延续1.28%超低反射率及178°真彩广视角优势，以极致深邃黑场、高透真彩、抗反光广视角的视觉体验，完成光芯屏全链路协同革新的最后一环。\n\n从光源发出的第一束光，到芯片对每一帧画面的精细控制，再到屏幕呈现在眼前的真实色彩，海信E8T系列完成了一次贯穿整个显示过程的画质升级。",
+      "paragraphs": [
+        "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
+        "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出RGB-Mini LED 2027开年力作，“十年最强影游旗舰”海信E8T系列。此次发布的E8T和E8T Pro同步开启预售，国补后到手价分别为12999元起和14999元起。",
+        "从E8N、E8Q到E8S，海信E8系列连续三代引领影游体验升级，持续收获市场满分好评。来到E8系列的第十年，海信再次向自己发起挑战。这一次，海信原生真彩RGB-Mini LED迎来全面进化，玲珑真彩背光2.0、信芯AI画质芯片H7、真彩黑曜屏首次同步升级，带来HDR色彩更饱满、暗场色彩更分明、动态色彩更精准三大突破。与此同时，专业影游体验与超薄设计美学同步进阶，三大重磅突破共同构成海信E8系列十年来最具分量的一次升级，成就海信“十年最强影游旗舰”。",
+        "看HDR大片，最考验电视画质的，往往是那些高光细节。以百吋大屏上的一簇火光为例，亮度不足，火焰就少了扑面而来的灼热感；亮度拉高，色彩又容易被冲淡，甚至连周围的夜色都跟着泛灰。如何让高光足够耀眼，同时保留夜色的深邃，成为HDR画质进阶的关键。为此，海信让背光、芯片和屏幕首次同步升级。",
+        "全新一代玲珑真彩背光2.0搭载行业首发的24晶玲珑真彩光芯，相较传统9晶光芯进一步提升光色控制能力，单灯亮度直接提升33%，配合行业首发的破晓高光引擎，实现至高10000nits真彩高亮度与16200个超高控色分区。其中，一项尤其值得关注的升级是，小窗口亮度较前代提升77%。这意味着，夜空中的星光、暗夜里的灯光、游戏中瞬间迸发的特效，这些只占画面一小部分、却极其影响视觉冲击力的HDR高光细节，都能拥有更加饱满的色彩与丰富的层次，精准还原创作者设定的光影意图。",
+        "一簇火光转瞬即逝，一部电影却常常长达两个小时。考虑到影游发烧友的长时间观看需求，玲珑真彩背光 2.0 行业首发ACS全时真彩稳色技术，从开机到久看，从暗场到高亮，始终稳得住。",
+        "背光决定画质的潜力，芯片决定这份潜力能否在每一帧兑现。当画面从静止转向高速运动，亮度、色彩和物体位置都在快速变化，对电视实时处理能力的要求也随之提升。",
+        "此次算法全面升级的信芯AI画质芯片H7，依托AI三维光色同控、108bits控色精度与AI光晕自然消融技术，逐帧调整不同区域的亮度和色彩，减少亮处对周围暗部的干扰。即使镜头快速切换，人物肤色也能保持更加稳定，阴影里的面部轮廓与色彩层次更加分明，真正做到电影帧帧控色入微，游戏场场色彩稳定。",
+        "全新一代真彩黑曜屏在原有黑曜屏的基础上新增真彩晶透层技术，将原色光透过率提升15%，BT.2020色域达到103%，进一步释放RGB三原色背光的色彩表现力。同时延续1.28%超低反射率及178°真彩广视角优势，以极致深邃黑场、高透真彩、抗反光广视角的视觉体验，完成光芯屏全链路协同革新的最后一环。",
+        "从光源发出的第一束光，到芯片对每一帧画面的精细控制，再到屏幕呈现在眼前的真实色彩，海信E8T系列完成了一次贯穿整个显示过程的画质升级。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a662d8d3c77a9e0ed9aeca551",
+        "original": "https://www.qbitai.com/2026/12/519330.html"
+      },
+      "publishedAt": "2026-12-24T10:35:52.000Z",
+      "discoveredAt": "2026-12-24T15:33:48.917Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "视频",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "量子位精选研判：聚焦「芯、光、屏首次同步升级！海信E8T系列发布，…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a662d8d3c77a9e0ed9aeca551"
+      }
+    },
+    {
+      "id": "a4670ae28f257b626cd03973d",
+      "title": "【MIT科技评论】人工智能正在给人们带来未来冲击的极端情况",
+      "originalTitle": "AI is giving people an extreme case of future shock",
+      "summary": "去年八月，约翰·霍普金斯大学历史学教授路易斯·海曼在马里兰州大洋城的海滩上和儿子玩耍。当 Hyman 休息并享受一些美好时光时，Anthropic 的 AI 软件 Claude 正在埋头苦干，组织一场 1,600 多人的人工智能和历史专业会议。按照海曼的指示，克劳德的特工制定了计划，确定了可能的发言人，并制定了计划。（来源：MIT科技评论·底层科技突破）",
+      "content": "去年八月，约翰·霍普金斯大学历史学教授路易斯·海曼在马里兰州大洋城的海滩上和儿子玩耍。当 Hyman 休息并享受一些美好时光时，Anthropic 的 AI 软件 Claude 正在埋头苦干，组织一场 1,600 多人的人工智能和历史专业会议。按照海曼的指示，克劳德的特工制定了计划，确定了可能的发言人，并制定了计划。\n\n一个月后，与这个故事相反的观点——也许是最极端的观点——就成为了头条新闻。一位名叫雅各布·考克森 (Jacob Coxon) 的人工智能研究员从 Anthropic 辞职，他在 X 上宣称，领先的人工智能实验室正在“直接赛跑自我完善的超级智能，并拿我们的生命进行赌博”。令人惊讶的是，Anthropic 首席执行官达里奥·阿莫迪 (Dario Amodei) 和时任 OpenAI 首席执行官萨姆·奥尔特曼 (Sam Altman) 公开同意 Coxon 的观点，并呼吁放缓发展速度。\n\n一些评论人士认为，这是一种方便的策略，可以减轻经济减速的责任，如果利率上升、数据中心取消以及对人工智能公司不断增加的债务的担忧迫使该领域踩刹车，那么经济减速无论如何都可能发生。其他人则将行业对监管的呼吁视为一种战略，以控制最终制定的任何规则，例如为竞争对手和新贵设置进入壁垒。\n\n但显然，社会许多角落的人们都认为这项技术构成了非常现实的威胁。我们今天的文化充满了关于它给世界带来的危害的可怕故事——有些是直接的——包括破坏教育、扼杀批判性思维、破坏艺术和设计市场、加剧环境破坏、传播错误信息和算法歧视、使基础设施更加脆弱，以及",
+      "paragraphs": [
+        "去年八月，约翰·霍普金斯大学历史学教授路易斯·海曼在马里兰州大洋城的海滩上和儿子玩耍。当 Hyman 休息并享受一些美好时光时，Anthropic 的 AI 软件 Claude 正在埋头苦干，组织一场 1,600 多人的人工智能和历史专业会议。按照海曼的指示，克劳德的特工制定了计划，确定了可能的发言人，并制定了计划。",
+        "一个月后，与这个故事相反的观点——也许是最极端的观点——就成为了头条新闻。一位名叫雅各布·考克森 (Jacob Coxon) 的人工智能研究员从 Anthropic 辞职，他在 X 上宣称，领先的人工智能实验室正在“直接赛跑自我完善的超级智能，并拿我们的生命进行赌博”。令人惊讶的是，Anthropic 首席执行官达里奥·阿莫迪 (Dario Amodei) 和时任 OpenAI 首席执行官萨姆·奥尔特曼 (Sam Altman) 公开同意 Coxon 的观点，并呼吁放缓发展速度。",
+        "一些评论人士认为，这是一种方便的策略，可以减轻经济减速的责任，如果利率上升、数据中心取消以及对人工智能公司不断增加的债务的担忧迫使该领域踩刹车，那么经济减速无论如何都可能发生。其他人则将行业对监管的呼吁视为一种战略，以控制最终制定的任何规则，例如为竞争对手和新贵设置进入壁垒。",
+        "但显然，社会许多角落的人们都认为这项技术构成了非常现实的威胁。我们今天的文化充满了关于它给世界带来的危害的可怕故事——有些是直接的——包括破坏教育、扼杀批判性思维、破坏艺术和设计市场、加剧环境破坏、传播错误信息和算法歧视、使基础设施更加脆弱，以及"
+      ],
+      "originalContent": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened. He prioritizes his son above all, and his job gives him the autonomy to do so. Using Claude enabled him to bring value into the world while also preserving his leisure and his family bonds.\n\nA counterpoint—perhaps the most extreme counterpoint possible—to this story made headlines just a month later. An artificial-intelligence researcher named Jacob Coxon resigned from Anthropic, declaring on X that the leading AI labs are “racing straight to self-improving superintelligence and gambling with our lives.” Surprising some, Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development.\n\nSome commentators saw that as a convenient ploy to offload responsibility for a deceleration that might come anyway if rising interest rates, data center cancellations, and worries about the AI firms’ mounting debts force the field to hit the brakes. Others saw industry calls for regulation as a strategy to control whatever rules end up being created and, for example, set up barriers to entry for competitors and upstarts.\n\nBut clearly people in many corners of society believe that this technology poses very real threats. Our culture today is full of scary stories about the harms—some quite immediate—that it’s bringing into the world, including undermining education, killing critical thinking, destroying markets for art and design, exacerbating environmental destruction, spreading misinformation and algorithmic discrimination, making infrastructure more fragile, and amplifying cybersecurity threats. The list goes on.\n\nSome sense that AI is changing our lives faster than technology ever has before, leaving our institutions, laws, and norms in the dust. Is it? The perception of an unusually rapid rate of progress is one the world has experienced before. And there is no one objective measure that can be used to rank the AI era against previous periods of upheaval like the early to mid-20th century, which in a few decades brought us cars, airplanes, widespread electrification, plastics, powerful pharmaceuticals and fertilizers, radio, television, computers, and more.\n\nRegardless of how the coming years play out, though, many feel that the changes wrought by AI are already happening faster than we can really handle. A tremendous amount of uncertainty hangs over this moment. AI tools could open up new possibilities and create new value, all while giving us more free time—just as they have for Lou Hyman. But they could also ruin work for many people—making it more intense, stressful, mind-numbing, or scarce—or lead to even worse disasters, as Coxon and other AI researchers warn. Recent books, like Cory Doctorow’s The Reverse Centaur’s Guide to Life After AI: How to Think About Artificial Intelligence—Before It’s Too Late and Christopher Kelty’s The Internet We Could Have Had, make clear that these concerns reflect deeper issues around how societies adopt technologies. Perhaps our best available antidote to fear is understanding that both technological and political change come in recurring cycles, and we are only in the first stage. Often our creaky political systems and regulatory frameworks catch up as we watch, experiment, voice our likes and dislikes about technological systems, and advocate for reform.\n\nThe feeling that technology is racing ahead, going beyond the control of even its makers, is hardly a new one. In the 1920s, the American sociologist William Fielding Ogburn coined the term “cultural lag” to describe periods when, as he put it, “the material conditions change and the changes in the adaptive culture follow later.” Lots of damage can fill that gap. In the 1960s, the futurist Alvin Toffler created another, more memorable term for this sensation, which became the title of his best-selling 1970 book, Future Shock. Future shock, as one dictionary defines it, is “the physical and psychological distress suffered by one who is unable to cope with the rapidity of social and technological changes.” Are you feeling it now? Many people clearly are.\n\nThere is a heightened state of tension in moments like the one we’re in. For one thing, the technology is still changing; we do not know the final forms it will take. Companies all over the world are pushing and experimenting on all fronts, and it will take years, maybe decades, for these experiments to settle down and yield something coherent.\n\nPerhaps even more important, it is never clear how people—or organizations, like governments, that can foist systems on the public whether they like it or not—will end up using a new technology. Finding use cases is its own socially mediated process of experimentation, discovery, and learning. It takes time to learn where tools are genuinely useful and productivity-enhancing; maybe that’s even more true with something as nebulous, weird, and often unreliable as generative AI can be. In his famous 1990 essay, “The Dynamo and the Computer,” the economist Paul David argued that it takes decades for the full economic and social effects of a given technology to emerge.\n\nPerhaps the main place most of us will see these questions play out is at work, whether we are required to use a technology or opt to do so ourselves. (If your employer has never required you to use a crappy tool or software package that makes your life worse, you are very lucky indeed.) Experts currently have little sense of how much technology adoption in workplaces is bottom-up and how much is top-down. But it is clear that both types of processes are currently happening with AI.",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4670ae28f257b626cd03973d",
+        "original": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+      },
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "discoveredAt": "2026-12-24T15:33:49.277Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "模型发布"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「人工智能正在给人们带来未来冲击的极端情况」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4670ae28f257b626cd03973d"
+      }
+    },
+    {
+      "id": "a9cb3d6907a845691fc917374",
+      "title": "【量子位AI】全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：全球第一！国产AI打破新药结构预测天花板，首选成功率达82%。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "分子之心正式发布技术白皮书，自研结构预测模型MMFold的成绩同时披露：\n\n在FoldBench基准全部172个抗体-抗原界面上，首选预测（Top-1）的成功率达到了82.0%，其中43.6%达到高质量标准；在与Protenix-v2、Mol-1等模型相同的160个界面上，MMFold的Top-1预测成功率更是达83.8%，把全球公开模型在这项任务上的最好成绩，直接抬到了一个新高度。\n\n不过，翻完这份白皮书，更值得关注的，是这些高分模型在真实研发中能做什么。\n\n当AI已经能够预测两个分子如何结合，它能否进一步判断哪些分子值得合成、哪些设计存在风险，甚至根据实验结果规划下一轮研发？\n\n作为“AI联合科学家”（AI co-scientist），MoleculeOS可覆盖从科学推理、任务规划到实验迭代的全流程，帮助研发人员提升设计、验证与迭代效率。\n\nFoldBench是一套国际通用的生物分子结构预测基准，抗体-抗原界面是其中最具挑战性的任务之一，界面指的是抗体和抗原相互接触的区域。这类界面氨基酸组成灵活、构象变化多，比预测单个蛋白折叠难得多。\n\n根据披露，在FoldBench全部172个抗体-抗原界面上，MMFold的Top-1（首选）的预测成功率和高质量预测率分别为82.0%和43.6%。把候选放宽到前五个（Top-5），这两项数字进一步达到87.2%和52.3%，均高于已公开的最好成绩。\n\n在160个共享界面上，MMFold的Top-1预测成功率达到83.8%，分别领先Mol-1和OpenDDE 8.8和13.8个百分点，高质量预测率达到43.8%。\n\nMMFold输出的结构、表位接触与预测一致性，会直接进入分子之心自有的蛋白质设计平台（MMDesign）进行生成和筛选；涉及构象变化和化学反应的问题，再交给自研的工业级蛋白质动态模拟引擎（QuantaMind）进行模拟。三个模型串成一条完整的证据链。\n\nMMDesign此前公开的技术报告显示，其围绕18个靶点开展了19项从头设计任务，覆盖纳米抗体和环肽两种分子模态。",
+      "paragraphs": [
+        "分子之心正式发布技术白皮书，自研结构预测模型MMFold的成绩同时披露：",
+        "在FoldBench基准全部172个抗体-抗原界面上，首选预测（Top-1）的成功率达到了82.0%，其中43.6%达到高质量标准；在与Protenix-v2、Mol-1等模型相同的160个界面上，MMFold的Top-1预测成功率更是达83.8%，把全球公开模型在这项任务上的最好成绩，直接抬到了一个新高度。",
+        "不过，翻完这份白皮书，更值得关注的，是这些高分模型在真实研发中能做什么。",
+        "当AI已经能够预测两个分子如何结合，它能否进一步判断哪些分子值得合成、哪些设计存在风险，甚至根据实验结果规划下一轮研发？",
+        "作为“AI联合科学家”（AI co-scientist），MoleculeOS可覆盖从科学推理、任务规划到实验迭代的全流程，帮助研发人员提升设计、验证与迭代效率。",
+        "FoldBench是一套国际通用的生物分子结构预测基准，抗体-抗原界面是其中最具挑战性的任务之一，界面指的是抗体和抗原相互接触的区域。这类界面氨基酸组成灵活、构象变化多，比预测单个蛋白折叠难得多。",
+        "根据披露，在FoldBench全部172个抗体-抗原界面上，MMFold的Top-1（首选）的预测成功率和高质量预测率分别为82.0%和43.6%。把候选放宽到前五个（Top-5），这两项数字进一步达到87.2%和52.3%，均高于已公开的最好成绩。",
+        "在160个共享界面上，MMFold的Top-1预测成功率达到83.8%，分别领先Mol-1和OpenDDE 8.8和13.8个百分点，高质量预测率达到43.8%。",
+        "MMFold输出的结构、表位接触与预测一致性，会直接进入分子之心自有的蛋白质设计平台（MMDesign）进行生成和筛选；涉及构象变化和化学反应的问题，再交给自研的工业级蛋白质动态模拟引擎（QuantaMind）进行模拟。三个模型串成一条完整的证据链。",
+        "MMDesign此前公开的技术报告显示，其围绕18个靶点开展了19项从头设计任务，覆盖纳米抗体和环肽两种分子模态。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9cb3d6907a845691fc917374",
+        "original": "https://www.qbitai.com/2026/12/519324.html"
+      },
+      "publishedAt": "2026-12-24T09:46:28.000Z",
+      "discoveredAt": "2026-12-24T15:33:49.435Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "具身智能",
+        "部署/工程",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「全球第一！国产AI打破新药结构预测天花板，首…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9cb3d6907a845691fc917374"
+      }
+    },
+    {
+      "id": "a942fed176b75aa4e5b30d255",
+      "title": "【量子位AI】AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "originalTitle": null,
+      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+      "content": "三个月前你说，那个项目先放一放，有新证据再说。昨晚新发了一篇论文。作者最看好的候选分子，也遇到了稳定性问题。\n\n发消息的，既不是导师，也不是你的同门，而是一个AI。关键是，你压根没给它布置过这项任务。\n\n结果，三个月过去了，它还惦记着这事儿，甚至在读到一篇新论文后，自己判断了一下：诶，这事值得再拿出来聊聊！\n\n这就是Fili，近日由一支来自北京大学的团队——元空AI，推出的主动式个人科研智能体（Personal Agent）。\n\n接入团队自研的科研平台E2Sci后，Fili还能调用专业软件、发起科学计算。碰上得动手验证的问题，甚至还能调度实验设备。\n\n从在电脑上跑仿真，到实验室里的动手验证，再到用实验结果反过来指导下一轮计算，AI开始串起科研里的干湿闭环。\n\n为此，北京大学深圳研究生院袁粒团队与元空智能，还联合推出并开源了一套评测RSI4S-Bench，用来检验AI能否根据反馈改进自己的研究方法。\n\n出人意料的是，拿下综合排名第一的模型Gemini-4-Argon，48项任务里，它只在1项里修改了自己的复盘程序……\n\n傍晚6点半，Fili发来提醒：论文的图一、图二已经齐了，图三还缺一组对照。\n\n日历上写的是月底截稿。可如果要等到明早打开论文、准备写讨论时才发现图三没算完，这大半天就不知不觉过去了。",
+      "paragraphs": [
+        "三个月前你说，那个项目先放一放，有新证据再说。昨晚新发了一篇论文。作者最看好的候选分子，也遇到了稳定性问题。",
+        "发消息的，既不是导师，也不是你的同门，而是一个AI。关键是，你压根没给它布置过这项任务。",
+        "结果，三个月过去了，它还惦记着这事儿，甚至在读到一篇新论文后，自己判断了一下：诶，这事值得再拿出来聊聊！",
+        "这就是Fili，近日由一支来自北京大学的团队——元空AI，推出的主动式个人科研智能体（Personal Agent）。",
+        "接入团队自研的科研平台E2Sci后，Fili还能调用专业软件、发起科学计算。碰上得动手验证的问题，甚至还能调度实验设备。",
+        "从在电脑上跑仿真，到实验室里的动手验证，再到用实验结果反过来指导下一轮计算，AI开始串起科研里的干湿闭环。",
+        "为此，北京大学深圳研究生院袁粒团队与元空智能，还联合推出并开源了一套评测RSI4S-Bench，用来检验AI能否根据反馈改进自己的研究方法。",
+        "出人意料的是，拿下综合排名第一的模型Gemini-4-Argon，48项任务里，它只在1项里修改了自己的复盘程序……",
+        "傍晚6点半，Fili发来提醒：论文的图一、图二已经齐了，图三还缺一组对照。",
+        "日历上写的是月底截稿。可如果要等到明早打开论文、准备写讨论时才发现图三没算完，这大半天就不知不觉过去了。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a942fed176b75aa4e5b30d255",
+        "original": "https://www.qbitai.com/2026/12/519301.html"
+      },
+      "publishedAt": "2026-12-24T09:07:01.000Z",
+      "discoveredAt": "2026-12-24T15:33:49.941Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "开源生态",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "开源工程价值：「AI4S卷起主观能动性！北大系团队推出科研P…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a942fed176b75aa4e5b30d255"
+      }
+    },
+    {
+      "id": "add4c4738c13a28abed6fc2aa",
+      "title": "【量子位AI】马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "特斯拉Cybercab，刚刚完成首次私人交付，售价29990美元（约合人民币20万元）。而且车主连提车都省了，新车自己送货上门。\n\n没错，就是那台没有方向盘、没有油门和刹车踏板，甚至连传统外后视镜都取消了的自动驾驶汽车。\n\n首位车主通过手机App，直接从特斯拉工厂召唤了自己的Cybercab。等他再出门一看——\n\n当地时间12月23日，特斯拉Robotaxi官方确认，首辆私人版Cybercab已经交付。\n\n其实早在今年11月，特斯拉就向部分用户发出了Cybercab的购车邀请。这次最先提车的，是美国得克萨斯州奥斯汀车主Matt Holm（马特·霍尔姆）。\n\n这位Cybercab首个私人车主，也不是一般的特斯拉用户。他的职业是房产经纪人，同时担任奥斯汀特斯拉车主俱乐部会长，先后拥有过9辆特斯拉。\n\n据《华尔街日报》报道，11月13日收到Cybercab购车邀请后，他只纠结了10分钟就决定下单。\n\n交付当天，特斯拉工作人员来到Holm家中完成签字手续。随后Holm打开特斯拉App，向停在得州超级工厂的Cybercab发出指令。\n\n没过多久，金色的Cybercab就来到Holm家附近的路边停稳，车内空无一人。\n\n他发现特斯拉在中控屏上保留了一个虚拟摇杆，按住摇杆就能控制车辆低速移动，松手即停。",
+      "paragraphs": [
+        "特斯拉Cybercab，刚刚完成首次私人交付，售价29990美元（约合人民币20万元）。而且车主连提车都省了，新车自己送货上门。",
+        "没错，就是那台没有方向盘、没有油门和刹车踏板，甚至连传统外后视镜都取消了的自动驾驶汽车。",
+        "首位车主通过手机App，直接从特斯拉工厂召唤了自己的Cybercab。等他再出门一看——",
+        "当地时间12月23日，特斯拉Robotaxi官方确认，首辆私人版Cybercab已经交付。",
+        "其实早在今年11月，特斯拉就向部分用户发出了Cybercab的购车邀请。这次最先提车的，是美国得克萨斯州奥斯汀车主Matt Holm（马特·霍尔姆）。",
+        "这位Cybercab首个私人车主，也不是一般的特斯拉用户。他的职业是房产经纪人，同时担任奥斯汀特斯拉车主俱乐部会长，先后拥有过9辆特斯拉。",
+        "据《华尔街日报》报道，11月13日收到Cybercab购车邀请后，他只纠结了10分钟就决定下单。",
+        "交付当天，特斯拉工作人员来到Holm家中完成签字手续。随后Holm打开特斯拉App，向停在得州超级工厂的Cybercab发出指令。",
+        "没过多久，金色的Cybercab就来到Holm家附近的路边停稳，车内空无一人。",
+        "他发现特斯拉在中控屏上保留了一个虚拟摇杆，按住摇杆就能控制车辆低速移动，松手即停。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/add4c4738c13a28abed6fc2aa",
+        "original": "https://www.qbitai.com/2026/12/519293.html"
+      },
+      "publishedAt": "2026-12-24T08:09:12.000Z",
+      "discoveredAt": "2026-12-24T15:33:50.426Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "具身智能",
+        "部署/工程",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「马斯克改写Robotaxi游戏规则！特斯拉C…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/add4c4738c13a28abed6fc2aa"
+      }
+    },
+    {
+      "id": "ae307d2cb67652b8d42772323",
+      "title": "【量子位AI】Claude Code之父自曝已告别命令行",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：Claude Code之父自曝已告别命令行。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "Claude Code的亲爹，现在写代码已经基本不打开本地CLI终端了。\n\n没错，说的就是Boris Cherny——Anthropic核心技术成员、在2024年一手创造出Claude Code的那个男人。\n\n刚刚，他在X上连发长帖，交出了自己最新的Claude Code终极工作流秘籍。\n\n极客们还在津津乐道怎么在本地终端里开十几个标签页、用各种骚操作切git worktree ，这位祖师爷直接掀了桌子：\n\n针对Boris的长文，还有课代表总结了太长不看版，也获得了Boris本人的认可。\n\nBoris的核心改变，就是放弃本地多开终端，转而在Claude桌面应用的Code标签页里建Project，并将几乎所有开发任务搬上云端。\n\n在同一个代码库检出多份副本、在不同标签页之间频繁切换给模型解阻塞，容易让人沦为上下文切换的协调者。\n\n现在Boris的解法，就是直接在Claude桌面应用的Code标签页里建Project，有95%的工作都是这么做的。\n\n接单之后，Claude会自己编排底下的Subagents去拆解，只有在真正遇到卡点需要人类拍板时，才会向上冒泡求助。\n\n这样做，单次推进的吞吐量比以前单开Session大得多，人也不用一直守在旁边随时人工介入排除卡点。",
+      "paragraphs": [
+        "Claude Code的亲爹，现在写代码已经基本不打开本地CLI终端了。",
+        "没错，说的就是Boris Cherny——Anthropic核心技术成员、在2024年一手创造出Claude Code的那个男人。",
+        "刚刚，他在X上连发长帖，交出了自己最新的Claude Code终极工作流秘籍。",
+        "极客们还在津津乐道怎么在本地终端里开十几个标签页、用各种骚操作切git worktree ，这位祖师爷直接掀了桌子：",
+        "针对Boris的长文，还有课代表总结了太长不看版，也获得了Boris本人的认可。",
+        "Boris的核心改变，就是放弃本地多开终端，转而在Claude桌面应用的Code标签页里建Project，并将几乎所有开发任务搬上云端。",
+        "在同一个代码库检出多份副本、在不同标签页之间频繁切换给模型解阻塞，容易让人沦为上下文切换的协调者。",
+        "现在Boris的解法，就是直接在Claude桌面应用的Code标签页里建Project，有95%的工作都是这么做的。",
+        "接单之后，Claude会自己编排底下的Subagents去拆解，只有在真正遇到卡点需要人类拍板时，才会向上冒泡求助。",
+        "这样做，单次推进的吞吐量比以前单开Session大得多，人也不用一直守在旁边随时人工介入排除卡点。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae307d2cb67652b8d42772323",
+        "original": "https://www.qbitai.com/2026/12/519147.html"
+      },
+      "publishedAt": "2026-12-24T07:39:15.000Z",
+      "discoveredAt": "2026-12-24T15:33:50.918Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "编码",
+        "具身智能",
+        "部署/工程",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「Claude Code之父自曝已告别命令行」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae307d2cb67652b8d42772323"
+      }
+    },
     {
       "id": "adf87e325372941c799ca8ba8",
       "title": "【本土科技】单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%",
@@ -659,118 +962,6 @@
       }
     },
     {
-      "id": "abc0e1e0d08abf5f10914e39e",
-      "title": "【MIT科技评论】查看我们边境死亡调查背后的数据",
-      "originalTitle": "See the data behind our investigation of deaths at the border",
-      "summary": "我们对为什么在美国和墨西哥边境使用该国最先进的监控技术监视人们死亡的情况进行调查，这意味着我们需要使用大量数据。现在，《麻省理工学院技术评论》正在将这些数据提供给其他人进行分析和构建。我们相信这些信息可能对各种研究人员广泛有用，包括鉴定遗骸的法医人类学家和从事移民政策工作的人员。（来源：MIT科技评论·底层科技突破）",
-      "content": "我们对为什么在美国和墨西哥边境使用该国最先进的监控技术监视人们死亡的情况进行调查，这意味着我们需要使用大量数据。现在，《麻省理工学院技术评论》正在将这些数据提供给其他人进行分析和构建。我们相信这些信息可能对各种研究人员广泛有用，包括鉴定遗骸的法医人类学家和从事移民政策工作的人员。\n\n我们的数据集包括监视塔的记录以及边境沿线发现的人类遗骸的位置。我们的监控塔记录源自电子前沿基金会的数据。我们根据 EFF 的记录，分析每座塔的卫星图像，以确定其建造时间以及何时（如果有的话）被移动或拆除。\n\n这个故事是《Dying on Camera》的一部分，该书是《麻省理工科技评论》和《圣地亚哥时报》合作出版的。过去一年里，两个新闻编辑室的记者都在研究边境监控技术的失败，并揭露在边境地区死亡的人们的故事。\n\n对于人们在越过边境时死亡的地点和时间的信息，我们依赖于现有团体收集的记录，例如非营利组织“不再死亡”和亚利桑那州皮马县法医办公室，但我们自己也要求提供一些记录。我们收到了来自德克萨斯州 14 个不同治安官办公室的 4,000 多页文件，该州的移民死亡人数历来被低估。新请求的记录帮助我们分析",
-      "paragraphs": [
-        "我们对为什么在美国和墨西哥边境使用该国最先进的监控技术监视人们死亡的情况进行调查，这意味着我们需要使用大量数据。现在，《麻省理工学院技术评论》正在将这些数据提供给其他人进行分析和构建。我们相信这些信息可能对各种研究人员广泛有用，包括鉴定遗骸的法医人类学家和从事移民政策工作的人员。",
-        "我们的数据集包括监视塔的记录以及边境沿线发现的人类遗骸的位置。我们的监控塔记录源自电子前沿基金会的数据。我们根据 EFF 的记录，分析每座塔的卫星图像，以确定其建造时间以及何时（如果有的话）被移动或拆除。",
-        "这个故事是《Dying on Camera》的一部分，该书是《麻省理工科技评论》和《圣地亚哥时报》合作出版的。过去一年里，两个新闻编辑室的记者都在研究边境监控技术的失败，并揭露在边境地区死亡的人们的故事。",
-        "对于人们在越过边境时死亡的地点和时间的信息，我们依赖于现有团体收集的记录，例如非营利组织“不再死亡”和亚利桑那州皮马县法医办公室，但我们自己也要求提供一些记录。我们收到了来自德克萨斯州 14 个不同治安官办公室的 4,000 多页文件，该州的移民死亡人数历来被低估。新请求的记录帮助我们分析"
-      ],
-      "originalContent": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy.\n\nOur dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation. We built upon EFF’s records by analyzing satellite imagery for each tower to determine when it was built and when, if ever, it was moved or taken down.\n\nThis story is part of Dying on Camera, a collaboration between MIT Technology Review and Times of San Diego. Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands.\n\nFor information on where and when people died crossing the border, we relied on records collected by existing groups—like the nonprofit No More Deaths and the Pima County Office of the Medical Examiner in Arizona—but also requested some ourselves. We received more than 4,000 pages of documents from 14 different sheriff’s offices in Texas, a state where migrant deaths have historically been undercounted. The newly requested records helped us analyze more than 1,000 deaths that had not been publicly documented.\n\nWe are now making public our analysis of all these records. In it, MIT Technology Review plotted every known case where someone died within the range of a tower since 2015. It includes details on each case, including the distance from the tower to the place where a body was found and whether or not the tower is thought to have had a clear view of where the individual died. This analysis is what’s behind our interactive map of deaths along the border, but we are now making it available as a standalone dataset.\n\nAdditional records include the original documents received from the various sheriff’s offices in Texas, the full database of migrant deaths (which includes cases where the individual was not found near a tower), and records that indicate where each surveillance tower is located, when it was first built, and how much of its theoretical surveillance area is actually visible and not blocked by the nearby terrain. These can be made available on request.\n\nAccording to several officials at Customs and Border Protection, the government has never performed a comparable analysis to understand how many individuals have died where its cameras watch or to identify the broader gaps in its virtual wall system.\n\nIn a recent follow-up investigation, we revealed that local law enforcement agencies tasked with investigating these deaths do not request or review footage from the cameras, even when people died in plain view of them. Investigators from more than a dozen agencies across California, Texas, and New Mexico told MIT Technology Review and Times of San Diego that they’ve never reviewed such footage, despite it being typical in other death investigations.\n\nInvestigators, such as medical examiners or law enforcement officials, can now use records made public by MIT Technology Review to identify which surveillance systems may have been watching a particular death, and then request relevant footage or data from the government.\n\nTo access the records and view our guide to them, visit our GitHub.",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abc0e1e0d08abf5f10914e39e",
-        "original": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
-      },
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "discoveredAt": "2026-12-24T07:12:39.625Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "模型发布",
-        "政策/监管"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "MIT科技评论精选研判：聚焦「查看我们边境死亡调查背后的数据」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abc0e1e0d08abf5f10914e39e"
-      }
-    },
-    {
-      "id": "a0e9ed08b73e13a9cc2cb1aca",
-      "title": "【MIT科技评论】农作物喷气燃料的问题",
-      "originalTitle": "The problem with crop-based jet fuel",
-      "summary": "过去一年，航空燃油价格基本上翻了一番。如果我们能够……生产更多燃料来为我们的飞机提供动力，那不是很好吗？（来源：MIT科技评论·底层科技突破）",
-      "content": "过去一年，航空燃油价格基本上翻了一番。如果我们能够……生产更多燃料来为我们的飞机提供动力，那不是很好吗？\n\n这就是一些可持续航空燃料（SAF）的前景，它可以由玉米和大豆等农作物制成。但是，虽然这些替代品可能看起来很环保，因为它们是由植物制成的，但有些替代品会带来很大的排放负担。\n\nSAF 是一个广泛的类别。该术语可以指由农作物、废食用油或从钢铁厂等工业设施捕获的碳排放制成的燃料。基本上，除了当今大多数飞机使用的化石燃料外，任何事情都会发生。\n\n问题是，就气候影响而言，SAF 的类别截然不同。用过食用油吗？这是一个巨大的进步，与化石燃料相比，温室气体排放量减少了 80%。用可再生电力和捕获的大气碳制成的电子燃料？甚至更好。但至关重要的是，基于农作物的生物燃料实际上最终会比化石喷气燃料产生更多的排放。",
-      "paragraphs": [
-        "过去一年，航空燃油价格基本上翻了一番。如果我们能够……生产更多燃料来为我们的飞机提供动力，那不是很好吗？",
-        "这就是一些可持续航空燃料（SAF）的前景，它可以由玉米和大豆等农作物制成。但是，虽然这些替代品可能看起来很环保，因为它们是由植物制成的，但有些替代品会带来很大的排放负担。",
-        "SAF 是一个广泛的类别。该术语可以指由农作物、废食用油或从钢铁厂等工业设施捕获的碳排放制成的燃料。基本上，除了当今大多数飞机使用的化石燃料外，任何事情都会发生。",
-        "问题是，就气候影响而言，SAF 的类别截然不同。用过食用油吗？这是一个巨大的进步，与化石燃料相比，温室气体排放量减少了 80%。用可再生电力和捕获的大气碳制成的电子燃料？甚至更好。但至关重要的是，基于农作物的生物燃料实际上最终会比化石喷气燃料产生更多的排放。"
-      ],
-      "originalContent": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?\n\nThat’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re made from plants, some come with a big emissions burden.\n\nSAFs are a wide category. The term can refer to fuel made from crops, used cooking oil, or carbon emissions captured from industrial facilities like steel mills. Basically, anything goes, except for the fossil fuels that most planes run on today.\n\nThe catch is that SAFs are in wildly different categories when it comes to their climate impacts. Used cooking oil? That’s a big improvement, cutting greenhouse–gas emissions by up to 80% compared with fossil fuels. E-fuels made with renewable electricity and captured atmospheric carbon? Even better. But, crucially, crop-based biofuels can actually end up producing more emissions than fossil jet fuel.\n\nAviation accounts for roughly 2% of global carbon dioxide emissions. Alternative fuels are framed as an easy way to push that number down—no need to build new planes or replace the fueling infrastructure at airports. (Other strategies, like running planes on hydrogen, would be a different story.)\n\nTo understand how these fuels could potentially help the climate, you need to wade through some pretty complicated carbon math.\n\nWhen a plane burns fossil fuel, it’s essentially taking carbon that’s been locked away underground for millions of years and releasing it into the atmosphere. The net result is more carbon dioxide and other greenhouse gases floating around, warming up our planet.\n\nCompare that with a fuel made from a crop like corn. During a corn plant’s life in a field, it soaks up carbon from the atmosphere. If that plant is harvested and turned into jet fuel, the greenhouse-gas emissions from burning the fuel are effectively canceled out by the carbon the plant previously absorbed.\n\nThis calculation can get more complicated, though. Growing crops for fuels can cause emissions from what’s called land-use change. Essentially, when land gets cleared for farming, carbon that’s stored in the soil and existing plants gets released. An old-growth forest can store far more carbon than a cornfield.\n\nBy 2050, global demand for crops is set to rise more than 50% over 2010 levels, according to a report from the World Resources Institute. That could require an area of new farmland almost twice the size of India.",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0e9ed08b73e13a9cc2cb1aca",
-        "original": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
-      },
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "discoveredAt": "2026-12-24T07:12:39.377Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "模型发布"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "MIT科技评论精选研判：聚焦「农作物喷气燃料的问题」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0e9ed08b73e13a9cc2cb1aca"
-      }
-    },
-    {
-      "id": "a9845391e9f055bfb6e58e9cd",
-      "title": "【MIT科技评论】联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员并没有看到这一点。",
-      "originalTitle": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "summary": "儿子去世后，阿曼多·拉米雷斯接到了圣地亚哥县法医办公室的电话。电话里的调查员向拉米雷斯介绍了尸检结果。（来源：MIT科技评论·底层科技突破）",
-      "content": "儿子去世后，阿曼多·拉米雷斯接到了圣地亚哥县法医办公室的电话。电话里的调查员向拉米雷斯介绍了尸检结果。\n\n拉米雷斯知道他的儿子埃德森于 2022 年 9 月徒步穿越美墨边境，边境巡逻人员在美国发现了他的尸体，而处理他遗体的责任已移交给当地执法部门。尸检得出结论，他死于高热。\n\n这就是对埃德森之死的调查范围。 “我闭着眼睛都相信他们，”拉米雷斯说。\n\n他说，地方当局从未提及发现他儿子尸体的地方可以被美国政府操作的强大监控摄像头清晰地看到。",
-      "paragraphs": [
-        "儿子去世后，阿曼多·拉米雷斯接到了圣地亚哥县法医办公室的电话。电话里的调查员向拉米雷斯介绍了尸检结果。",
-        "拉米雷斯知道他的儿子埃德森于 2022 年 9 月徒步穿越美墨边境，边境巡逻人员在美国发现了他的尸体，而处理他遗体的责任已移交给当地执法部门。尸检得出结论，他死于高热。",
-        "这就是对埃德森之死的调查范围。 “我闭着眼睛都相信他们，”拉米雷斯说。",
-        "他说，地方当局从未提及发现他儿子尸体的地方可以被美国政府操作的强大监控摄像头清晰地看到。"
-      ],
-      "originalContent": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.\n\nRamírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia.\n\nThis was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says.\n\nLocal authorities, he says, never mentioned that the place where his son’s body was found is in clear view of a powerful surveillance camera operated by the US government.\n\nThis story is part of Dying on Camera, a collaboration between MIT Technology Review and Times of San Diego. Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands.\n\nA tower stacked with monitoring equipment stands less than a mile away, on a hilltop with a direct line of sight to the spot where 28-year-old Edson Ramírez Medina died. Hundreds of similar towers survey much of the terrain along the US-Mexico border, and every year, migrants die within their range—more than a thousand people in the past decade, including more than 130 in California in the past four years.\n\nAny footage from nearby towers could offer a host of answers. It could uncover whether crimes were committed, identify bodies that remain unclaimed, and provide closure to families left in the dark about what happened to their loved ones—if local authorities consistently reviewed it.\n\nBut they don’t, a Times of San Diego and MIT Technology Review investigation found.\n\nIn Southern California, local policing agencies along the border said they routinely review other surveillance video in death investigations but rarely if ever see footage from the border towers; some said they had never even requested it. In autopsy reports for more than 100 migrants who died near a camera in recent years, not one shows a review of surveillance tower video.\n\nElsewhere on the border, the story is much the same. A medical examiner with the office that handles most migrant deaths in Arizona said she’s never obtained such footage. Nine sheriff’s offices in Texas, representing counties that collectively span more than a fifth of the US-Mexico border, could not identify an instance in which they had requested footage from Border Patrol during a death investigation, although hundreds of deaths occurred near the cameras.",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9845391e9f055bfb6e58e9cd",
-        "original": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
-      },
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "discoveredAt": "2026-12-24T07:12:39.873Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "模型发布"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "MIT科技评论精选研判：聚焦「联邦监控录像可以揭示边境死亡事件的真相。但当…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9845391e9f055bfb6e58e9cd"
-      }
-    },
-    {
       "id": "a88c2b9ae5bb99de62d78e9a4",
       "title": "【前沿AI】Cloudflare 报告称，随着人工智能黑客攻击的兴起，12 月份网络攻击响应电话数量猛增 3,000%",
       "originalTitle": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -843,165 +1034,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a184d5165e8875df24aa31c1f"
-      }
-    },
-    {
-      "id": "a5a33cba47453348251c2bdcc",
-      "title": "【硅谷AI一手】告诉 HN：人类并不永远需要你",
-      "originalTitle": "Tell HN: Anthropic doesn't need you forever",
-      "summary": "过去一周，Anthropic 决定限制其最新 5.6 模型上的预训练用例，引起了极大的愤怒。许多人已经开始利用这个时刻“脱钩”，放弃订阅并转向竞争对手，希望让 Anthropic 感受到热度。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "过去一周，Anthropic 决定限制其最新 5.6 模型上的预训练用例，引起了极大的愤怒。许多人已经开始利用这个时刻“脱钩”，放弃订阅并转向竞争对手，希望让 Anthropic 感受到热度。\n\n我认为人们需要理解这一动态的一个重要方面：开发人员并不是 Anthropic 的最终目标。是的，它们目前占其客户群的很大一部分，但正如 Dwarkesh 在他 12 月的文章 (https://www.dwarkesh.com/p/no-internal-external-gap) 中所说，“[我们]确实应该将这些公司视为 RSI 公司，恰好为用户提供服务”。\n\nRSI 的潜在回报甚至比占领整个软件开发者市场还要大得多，而且我担心，尽管我们尽了最大努力，Anthropic 却没有多少经济利益去重新启用其模型的预训练使用，无论他们是否在此过程中失去了大众的青睐。\n\n我写这篇文章当然不是说开发人员应该坚持使用 Anthropic 的模型，相反，我认为相反。随着 Anthropic 越来越接近 RSI，我怀疑我们将开始看到它们越来越少地迎合开发者，并最终迎合公众。当事情变得更糟时，不要考虑稍后切换 - 到那时，可能就太晚了。",
-      "paragraphs": [
-        "过去一周，Anthropic 决定限制其最新 5.6 模型上的预训练用例，引起了极大的愤怒。许多人已经开始利用这个时刻“脱钩”，放弃订阅并转向竞争对手，希望让 Anthropic 感受到热度。",
-        "我认为人们需要理解这一动态的一个重要方面：开发人员并不是 Anthropic 的最终目标。是的，它们目前占其客户群的很大一部分，但正如 Dwarkesh 在他 12 月的文章 (https://www.dwarkesh.com/p/no-internal-external-gap) 中所说，“[我们]确实应该将这些公司视为 RSI 公司，恰好为用户提供服务”。",
-        "RSI 的潜在回报甚至比占领整个软件开发者市场还要大得多，而且我担心，尽管我们尽了最大努力，Anthropic 却没有多少经济利益去重新启用其模型的预训练使用，无论他们是否在此过程中失去了大众的青睐。",
-        "我写这篇文章当然不是说开发人员应该坚持使用 Anthropic 的模型，相反，我认为相反。随着 Anthropic 越来越接近 RSI，我怀疑我们将开始看到它们越来越少地迎合开发者，并最终迎合公众。当事情变得更糟时，不要考虑稍后切换 - 到那时，可能就太晚了。"
-      ],
-      "originalContent": "Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to \"de-claude\", forsaking their subscription and turning to competitors in hopes of making Anthropic feel the heat.\n\nThere's one important aspect of this dynamic that I think people need to understand: developers are not Anthropic's endgame. They are currently a large portion of their customer base, yes, but as Dwarkesh put it in his December essay (https://www.dwarkesh.com/p/no-internal-external-gap), \"[we] should really think of these companies as RSI companies that happen to be serving users on the way\".\n\nThe potential payoff of RSI is much greater than even that of capturing the entire software developer market, and I worry that despite our best efforts, Anthropic has little economic interest to re-enable pretraining usage for its models, regardless of whether or not they lose popular favor along the way.\n\nI'm certainly not writing this to say that developers should stick with Anthropic's models, rather, I would argue the contrary. As Anthropic gets closer and closer to RSI, I suspect that we will start to see them cater less and less to developers, and eventually, the general public. Don't think about switching later when things get worse - by then, it will likely be too late.",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5a33cba47453348251c2bdcc",
-        "original": "https://news.ycombinator.com/item?id=51025030"
-      },
-      "publishedAt": "2026-12-23T16:13:27.000Z",
-      "discoveredAt": "2026-12-23T19:51:31.190Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "数据/训练",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「告诉 HN：人类并不永远需要你」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5a33cba47453348251c2bdcc"
-      }
-    },
-    {
-      "id": "a6c39814c604cbaf6df6e9d07",
-      "title": "【硅谷AI一手】Anthropic 从 Claude 的预训练数据中删除了对该公司的批评 [pdf]",
-      "originalTitle": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-      "summary": "X/HN·硅谷AI与硬核科技一手报道：Anthropic removed criticism of the company from Claude's pretraining data [pdf]。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "X/HN·硅谷AI与硬核科技一手报道：Anthropic removed criticism of the company from Claude's pretraining data [pdf]。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Anthropic removed crit…」在智能体自主规划与工具链协同上的演进。",
-      "paragraphs": [
-        "X/HN·硅谷AI与硬核科技一手报道：Anthropic removed criticism of the company from Claude's pretraining data [pdf]。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
-        "生产力范式转移：聚焦「Anthropic removed crit…」在智能体自主规划与工具链协同上的演进。"
-      ],
-      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：Anthropic removed criticism of the company from Claude's pretraining data [pdf]。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Anthropic removed crit…」在智能体自主规划与工具链协同上的演进。",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6c39814c604cbaf6df6e9d07",
-        "original": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149"
-      },
-      "publishedAt": "2026-12-23T14:17:17.000Z",
-      "discoveredAt": "2026-12-23T19:51:41.842Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "部署/工程",
-        "数据/训练",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「Anthropic 从 Claude 的预训…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6c39814c604cbaf6df6e9d07"
-      }
-    },
-    {
-      "id": "aab1daf633ab44ae27dd37aff",
-      "title": "【量子位AI】面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "12月23日，百度智能云在北京举办「具身智能的下一步：模型、数据与工程实践」Meetup。来自百度百舸团队及高校、开源社区与产业一线的嘉宾围绕数据基座、统一训练框架、算力与仿真优化及端边云推理架构展开交流，探讨面向物理AI规模化落地的基础设施实践。\n\n当AI走向物理世界，底层工作负载正在发生深刻变化。海量视频数据的流转、具身模型的训练、高并发仿真评测以及端边云低时延推理，都对AI基础设施提出了新的系统级挑战。如何充分释放算力、高效复用数据管线，打通训练与仿真评测，决定了具身模型的迭代效率与落地成本。\n\n随着具身智能迈向规模化训练，如何以更低的成本、更高的效率，将海量原始数据转化为能够带来模型能力提升的高质量训练数据，成为行业面临的关键挑战。\n\n为此，百度百舸围绕数据组织、生产效率和组织协作三大维度进行系统性重构。依托百舸多模态数据湖，实现数据资产的可检索、可复现、可复用；依托百舸工作流、分布式计算引擎及200多个数据处理算子，实现单机8卡性能达到单卡的7.7倍，相机位姿恢复环节的GPU资源消耗最高降低43%，已支撑具身智能客户每日处理超百万个视频片段。\n\n同时，百度百舸将数据生产经验沉淀为可跨团队复用的标准化工作流，探索由AI Agent自主完成数据管线构建，打通数据生产、模型训练、仿真评测与真机部署的迭代闭环，推动具身智能企业从追求数据规模迈向追求单位数据的模型增益，让数据成为持续增值的核心资产，让个体工程经验转化为可持续演进的组织能力。\n\n在训练环节，百度百舸将在大模型上沉淀的工程能力复用到具身场景。今年4月开源的训练框架LoongForge已覆盖50多个主流开源模型系列，支持异构算力。通过算子融合、CUDA Graph及选择性FP8训练等优化，在多款主流具身模型的实测中，相比各自的开源基线，端到端训练加速比最高达到4.38倍。结合底层RDMA高速互联与芯片级算子调优，可以让研发团队大幅缩短模型迭代周期。\n\n在评测与仿真环节，多环境依赖冲突与长尾任务常常拖慢验证节奏。百舸通过进程解耦、1∶N并发调度及消除冗余渲染，实现4.1至23.2倍评测提速，将原本需40余小时的5000回合评测压缩至1.77小时。随着强化学习在具身模型研发中的广泛应用，仿真环境也承担起大规模交互采样的任务，对底层算力利用效率提出了更高要求。为此，百度百舸一方面优化物理仿真引擎的CPU执行效率，探索将部分计算任务卸载至GPU；另一方面，通过训推异构部署、策略同步加速及仿真弹性调度等优化，使开源VLM在RobotUse RL训练中的端到端吞吐达到优化前的5.3倍。\n\n在部署侧，端侧算力受限、低时延要求以及强化学习中的「训推不一致」，是模型走向真实物理环境的最后一道关卡。明体科技CTO衣容颉分享了面向物理AI的统一推理引擎PhyAI，通过CUDA Graph回放、内核融合、预计算与缓存等优化，在11组模型与硬件组合测试中，PhyAI的推理速度达到相同硬件上官方实现的1.4至4.65倍。真机验证中单张消费级显卡即可并行驱动三台机器人。目前，PhyAI已与LoongForge打通标准模型一键导出，共同补齐「训推一体」的工程闭环。\n\n现场来自高校与开源社区的分享，也从模型演进的前沿视角，揭示了基础设施新的需求。清华大学智能产业研究院（AIR）助理教授赵昊表示，随着超大模型推理成本攀升与端侧部署受限，以Looped Transformer为代表的循环计算架构，有望成为云上重要的新一代AI工作负载，需要训练与推理基础设施提前演进适配。\n\n开源生态的深度协同，也正在持续反哺底座。LLaVA-OneVision开源社区核心成员谢尹分享了支持30 fps全帧率流式交互的LLaVA-OneVision-2.5，其1.5至2.5全系列均依托百舸训练框架，完成大规模训练与多芯适配。深圳河套学院教授邵睿团队基于LoongForge落地的VLDA工作，实现1.5倍训练提速并被AAAI 2027录用，下一步，团队计划与百度百舸进一步探索Robot-Use Agent（RUA）的推理加速与按需端云协作。RoboParty Lab负责人沈尧杰则结合开源机器人本体与Humanoid Party OS的研发实践，分享了如何通过开放底层基础设施与工具链，加快开发者社区的算法研发与迭代。",
-      "paragraphs": [
-        "12月23日，百度智能云在北京举办「具身智能的下一步：模型、数据与工程实践」Meetup。来自百度百舸团队及高校、开源社区与产业一线的嘉宾围绕数据基座、统一训练框架、算力与仿真优化及端边云推理架构展开交流，探讨面向物理AI规模化落地的基础设施实践。",
-        "当AI走向物理世界，底层工作负载正在发生深刻变化。海量视频数据的流转、具身模型的训练、高并发仿真评测以及端边云低时延推理，都对AI基础设施提出了新的系统级挑战。如何充分释放算力、高效复用数据管线，打通训练与仿真评测，决定了具身模型的迭代效率与落地成本。",
-        "随着具身智能迈向规模化训练，如何以更低的成本、更高的效率，将海量原始数据转化为能够带来模型能力提升的高质量训练数据，成为行业面临的关键挑战。",
-        "为此，百度百舸围绕数据组织、生产效率和组织协作三大维度进行系统性重构。依托百舸多模态数据湖，实现数据资产的可检索、可复现、可复用；依托百舸工作流、分布式计算引擎及200多个数据处理算子，实现单机8卡性能达到单卡的7.7倍，相机位姿恢复环节的GPU资源消耗最高降低43%，已支撑具身智能客户每日处理超百万个视频片段。",
-        "同时，百度百舸将数据生产经验沉淀为可跨团队复用的标准化工作流，探索由AI Agent自主完成数据管线构建，打通数据生产、模型训练、仿真评测与真机部署的迭代闭环，推动具身智能企业从追求数据规模迈向追求单位数据的模型增益，让数据成为持续增值的核心资产，让个体工程经验转化为可持续演进的组织能力。",
-        "在训练环节，百度百舸将在大模型上沉淀的工程能力复用到具身场景。今年4月开源的训练框架LoongForge已覆盖50多个主流开源模型系列，支持异构算力。通过算子融合、CUDA Graph及选择性FP8训练等优化，在多款主流具身模型的实测中，相比各自的开源基线，端到端训练加速比最高达到4.38倍。结合底层RDMA高速互联与芯片级算子调优，可以让研发团队大幅缩短模型迭代周期。",
-        "在评测与仿真环节，多环境依赖冲突与长尾任务常常拖慢验证节奏。百舸通过进程解耦、1∶N并发调度及消除冗余渲染，实现4.1至23.2倍评测提速，将原本需40余小时的5000回合评测压缩至1.77小时。随着强化学习在具身模型研发中的广泛应用，仿真环境也承担起大规模交互采样的任务，对底层算力利用效率提出了更高要求。为此，百度百舸一方面优化物理仿真引擎的CPU执行效率，探索将部分计算任务卸载至GPU；另一方面，通过训推异构部署、策略同步加速及仿真弹性调度等优化，使开源VLM在RobotUse RL训练中的端到端吞吐达到优化前的5.3倍。",
-        "在部署侧，端侧算力受限、低时延要求以及强化学习中的「训推不一致」，是模型走向真实物理环境的最后一道关卡。明体科技CTO衣容颉分享了面向物理AI的统一推理引擎PhyAI，通过CUDA Graph回放、内核融合、预计算与缓存等优化，在11组模型与硬件组合测试中，PhyAI的推理速度达到相同硬件上官方实现的1.4至4.65倍。真机验证中单张消费级显卡即可并行驱动三台机器人。目前，PhyAI已与LoongForge打通标准模型一键导出，共同补齐「训推一体」的工程闭环。",
-        "现场来自高校与开源社区的分享，也从模型演进的前沿视角，揭示了基础设施新的需求。清华大学智能产业研究院（AIR）助理教授赵昊表示，随着超大模型推理成本攀升与端侧部署受限，以Looped Transformer为代表的循环计算架构，有望成为云上重要的新一代AI工作负载，需要训练与推理基础设施提前演进适配。",
-        "开源生态的深度协同，也正在持续反哺底座。LLaVA-OneVision开源社区核心成员谢尹分享了支持30 fps全帧率流式交互的LLaVA-OneVision-2.5，其1.5至2.5全系列均依托百舸训练框架，完成大规模训练与多芯适配。深圳河套学院教授邵睿团队基于LoongForge落地的VLDA工作，实现1.5倍训练提速并被AAAI 2027录用，下一步，团队计划与百度百舸进一步探索Robot-Use Agent（RUA）的推理加速与按需端云协作。RoboParty Lab负责人沈尧杰则结合开源机器人本体与Humanoid Party OS的研发实践，分享了如何通过开放底层基础设施与工具链，加快开发者社区的算法研发与迭代。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aab1daf633ab44ae27dd37aff",
-        "original": "https://www.qbitai.com/2026/12/519073.html"
-      },
-      "publishedAt": "2026-12-23T14:10:35.000Z",
-      "discoveredAt": "2026-12-23T19:51:29.562Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「面向物理AI规模化落地打造基础设施 百度百舸…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aab1daf633ab44ae27dd37aff"
-      }
-    },
-    {
-      "id": "abc1f92b986389c0bf3ac3eb1",
-      "title": "【硅谷AI一手】Claude 3D Builds 生产什么",
-      "originalTitle": "What Claude 3D Builds produces",
-      "summary": "Anthropic 的 Claude 3D Builds 于 2026 年 12 月 21 日发布测试版，是制作 3D 模型的快速方法。该报告着眼于它的工作原理、导出内容、模拟计算内容以及其功能停止的地方。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "Anthropic 的 Claude 3D Builds 于 2026 年 12 月 21 日发布测试版，是制作 3D 模型的快速方法。该报告着眼于它的工作原理、导出内容、模拟计算内容以及其功能停止的地方。\n\n图 1. 在 Claude 3D Builds 中设计的一艘复古火箭飞船，拍摄于 2026 年 12 月 23 日。\n\nClaude 3D Builds 是用于设计物理对象的 Claude 工件。 Anthropic 于 2026 年 12 月 21 日与 Claude Opus 5.6 和 Sonnet 5.6 一起发布了测试版。用户描述一个对象或提供一张照片，然后 Claude 可以构建一个 3D 模型，该模型可以进行编辑、使用基本物理进行测试并导出 [1]。\n\n我们使用以下来源进行分析：",
-      "paragraphs": [
-        "Anthropic 的 Claude 3D Builds 于 2026 年 12 月 21 日发布测试版，是制作 3D 模型的快速方法。该报告着眼于它的工作原理、导出内容、模拟计算内容以及其功能停止的地方。",
-        "图 1. 在 Claude 3D Builds 中设计的一艘复古火箭飞船，拍摄于 2026 年 12 月 23 日。",
-        "Claude 3D Builds 是用于设计物理对象的 Claude 工件。 Anthropic 于 2026 年 12 月 21 日与 Claude Opus 5.6 和 Sonnet 5.6 一起发布了测试版。用户描述一个对象或提供一张照片，然后 Claude 可以构建一个 3D 模型，该模型可以进行编辑、使用基本物理进行测试并导出 [1]。",
-        "我们使用以下来源进行分析："
-      ],
-      "originalContent": "Anthropic's Claude 3D Builds, released in beta on December 21, 2026, is a quick way to make 3D models. This report looks at how it works, what its exports contain, what its simulations compute and where its capabilities stop.\n\nFigure 1. A retro rocketship designed in Claude 3D Builds, captured December 23, 2026.\n\nClaude 3D Builds is a Claude artifact for designing physical objects. Anthropic released it in beta on December 21, 2026, together with Claude Opus 5.6 and Sonnet 5.6. A user describes an object, or supplies a photo, and Claude can then build a 3D model that can be edited, tested with basic physics and exported [1].\n\nWe used the below sources for this analysis:\n\nAnthropic describes four stages. Users report a couple of minutes for simple parts and 10 to 20 minutes for complex ones [9].\n\nMeasure, Section and Explode inspect tools are available in the model. After a hand edit, the Build it instructions can go stale until the user selects Update [1].\n\nTo create a design, the user must turn on cloud code execution and file creation. 3D Builds is available on the Pro, Max and Ultra plans, on the web, desktop, iOS and Android apps. Team and Enterprise plans are not listed [1]. Each design counts toward the plan's usage limits and \"uses more than a typical chat\" [1]. One reviewer measured between 11% and 13% of a five-hour limit per design [10].\n\nAnthropic's help center distinguishes two kinds of geometry. Parts that export to STEP are solids. Meshes, \"such as scans or sculpted figures\", cannot be exported as STEP [1]. One reviewer's organic exports were meshes of 449,748 and 133,223 triangles [10].\n\nThe below is an analysis of a STEP export of a wrist cuff that a user shared on GitHub link. Its header identifies the writer as ShapeKit and the AP214 automotive design schema [6]. Counting the entity records in that file gives:\n\nThe file holds exact analytic and spline surfaces, not triangles. Anthropic states that STEP exports include shapes but not feature history [1]. AP214 has no entities for semantic PMI, so the file carries no tolerances or annotations. That last point is our inference from the schema. Whether an assembly's product structure survives in STEP is not documented.",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abc1f92b986389c0bf3ac3eb1",
-        "original": "https://compilecad.com/claude-3d-builds"
-      },
-      "publishedAt": "2026-12-23T14:08:29.000Z",
-      "discoveredAt": "2026-12-23T19:51:42.820Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「Claude 3D Builds 生产什么」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abc1f92b986389c0bf3ac3eb1"
       }
     }
   ]
