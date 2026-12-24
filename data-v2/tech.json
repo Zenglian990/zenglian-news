@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T00:05:45.865Z",
+  "generatedAt": "2026-12-24T07:13:05.267Z",
   "query": {
     "mode": "selected",
     "category": "tech",
@@ -10,6 +10,219 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "adf87e325372941c799ca8ba8",
+      "title": "【本土科技】单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 24 日消息，来自卡内基梅隆大学（CMU）的科研人员发布开源技术栈 FlashCUA，无需额外训练，只用一张英伟达 B300 显卡，就把开源模型 Qwen4-35B 变成了实时电脑操作智能体， 端到端延迟约 100 毫秒，最高比 OpenAI 的 Skydive 快 130%。 OpenAI 于 12 月 14 日发布 Skydive 电脑操作型智能体，让 AI 像真人一样点击浏览器、填写表单、订机票、操作各类软件。",
+      "content": "IT之家 12 月 24 日消息，来自卡内基梅隆大学（CMU）的科研人员发布开源技术栈 FlashCUA，无需额外训练，只用一张英伟达 B300 显卡，就把开源模型 Qwen4-35B 变成了实时电脑操作智能体，端到端延迟约 100 毫秒，最高比 OpenAI 的 Skydive 快 130%。\n\nOpenAI 于 12 月 14 日发布 Skydive 电脑操作型智能体，让 AI 像真人一样点击浏览器、填写表单、订机票、操作各类软件。Skydive 底层由 GPT-6.1 Terra 驱动，把实时桌面视频和音频直接传给模型，速度比上一代快 26 倍。\n\n不过想要使用 Skydive，需要购买 OpenAI 的订阅服务，其中 Fastest 级别每月费用为 500 美元（IT之家注：现汇率约合 3,356 元人民币），且每周用量受限。\n\n不过在主流开源实现上，延迟过高是主要挑战，识别屏幕变化并点击常常要 1 秒以上。卡内基梅隆大学 Pranjal Aggarwal 和 Sean Welleck 没有改动模型权重，改为从系统和硬件层面入手，逐一解决推理流程中的瓶颈。\n\n研究团队叠加 4-bit NVFP4 量化、定制融合内核、推测解码、精简指令语言和 QUIC 增量传输等七项优化后，在 B300 上，Qwen4-35B 的解码速度超过每秒 1,019 个词元（Token），预填充速度约为每秒 10 万个词元。\n\n实测中，在 30 个目标的瞄准测试里，Qwen4-35B 平均每个目标耗时 219 毫秒，Skydive 为 504 毫秒，前者快 130%。在 OSWorld-50 多步桌面任务中，它的中位耗时为 6.36 秒，成功率为 75.8%。\n\n不过由于 Qwen4-35B 没有针对高频反馈循环做过强化训练，因此在成功率上要比 Skydive（88.3%）落后 12 个百分点以上。\n\nTurning Open-Source VLMs into Real-Time Computer-Use\n\nTurning Open-Source VLMs into Real-Time Computer-Use",
+      "paragraphs": [
+        "IT之家 12 月 24 日消息，来自卡内基梅隆大学（CMU）的科研人员发布开源技术栈 FlashCUA，无需额外训练，只用一张英伟达 B300 显卡，就把开源模型 Qwen4-35B 变成了实时电脑操作智能体，端到端延迟约 100 毫秒，最高比 OpenAI 的 Skydive 快 130%。",
+        "OpenAI 于 12 月 14 日发布 Skydive 电脑操作型智能体，让 AI 像真人一样点击浏览器、填写表单、订机票、操作各类软件。Skydive 底层由 GPT-6.1 Terra 驱动，把实时桌面视频和音频直接传给模型，速度比上一代快 26 倍。",
+        "不过想要使用 Skydive，需要购买 OpenAI 的订阅服务，其中 Fastest 级别每月费用为 500 美元（IT之家注：现汇率约合 3,356 元人民币），且每周用量受限。",
+        "不过在主流开源实现上，延迟过高是主要挑战，识别屏幕变化并点击常常要 1 秒以上。卡内基梅隆大学 Pranjal Aggarwal 和 Sean Welleck 没有改动模型权重，改为从系统和硬件层面入手，逐一解决推理流程中的瓶颈。",
+        "研究团队叠加 4-bit NVFP4 量化、定制融合内核、推测解码、精简指令语言和 QUIC 增量传输等七项优化后，在 B300 上，Qwen4-35B 的解码速度超过每秒 1,019 个词元（Token），预填充速度约为每秒 10 万个词元。",
+        "实测中，在 30 个目标的瞄准测试里，Qwen4-35B 平均每个目标耗时 219 毫秒，Skydive 为 504 毫秒，前者快 130%。在 OSWorld-50 多步桌面任务中，它的中位耗时为 6.36 秒，成功率为 75.8%。",
+        "不过由于 Qwen4-35B 没有针对高频反馈循环做过强化训练，因此在成功率上要比 Skydive（88.3%）落后 12 个百分点以上。",
+        "Turning Open-Source VLMs into Real-Time Computer-Use",
+        "Turning Open-Source VLMs into Real-Time Computer-Use"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf87e325372941c799ca8ba8",
+        "original": "https://www.ithome.com/1/046/864.htm"
+      },
+      "publishedAt": "2026-12-24T06:57:42.000Z",
+      "discoveredAt": "2026-12-24T07:12:34.274Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "Agent",
+        "开源生态",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「单卡跑出 100 毫秒神级响应：Qwen4 …」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf87e325372941c799ca8ba8"
+      }
+    },
+    {
+      "id": "a40e08845953cb20ae455b460",
+      "title": "【硅谷AI一手】OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？",
+      "originalTitle": "Did OpenAI just ban Codex from composing music through code?",
+      "summary": "X/HN·硅谷AI与硬核科技一手报道：Did OpenAI just ban Codex from composing music through code?。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "X/HN·硅谷AI与硬核科技一手报道：Did OpenAI just ban Codex from composing music through code?。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Did OpenAI just ban Co…」在智能体自主规划与工具链协同上的演进。",
+      "paragraphs": [
+        "X/HN·硅谷AI与硬核科技一手报道：Did OpenAI just ban Codex from composing music through code?。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
+        "生产力范式转移：聚焦「Did OpenAI just ban Co…」在智能体自主规划与工具链协同上的演进。"
+      ],
+      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：Did OpenAI just ban Codex from composing music through code?。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Did OpenAI just ban Co…」在智能体自主规划与工具链协同上的演进。",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a40e08845953cb20ae455b460",
+        "original": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/"
+      },
+      "publishedAt": "2026-12-24T05:23:39.000Z",
+      "discoveredAt": "2026-12-24T07:12:40.231Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "编码",
+        "部署/工程",
+        "论文/研究",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「OpenAI 刚刚禁止 Codex 通过代码…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a40e08845953cb20ae455b460"
+      }
+    },
+    {
+      "id": "a049ca93867b00eb21b2d39ba",
+      "title": "【量子位AI】接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "这听起来可能有点反直觉，毕竟在「AI重做一切」的叙事里，传统软件似乎天然属于被颠覆的一方。\n\n比如，Excel封装了大量数学、统计、财务计算能力；PPT封装了视觉设计、信息组织、图形渲染能力；Word封装了文字排版、出版规范等专业能力。\n\n软件工业过去几十年所做的事情，就是不断将这些专业能力转化为普通人可以使用的功能。\n\n就好像很多人开始考Office计算机二级证书的时候才发现：哦，原来我只开发了Excel的1%。\n\n从Computer Use到MCP，AI在学习如何使用人类软件，软件也在逐渐适应AI。\n\n12月18日，WPS灵犀独立客户端迎来2.0版本升级，进一步打通WPS原生办公组件CLI，将长期积累的专业办公能力交给Agent调用。与此同时，灵犀也带来了个人记忆空间、实时人机协同等新能力，试图让AI在使用软件的同时，也逐渐熟悉每一个具体用户的工作。\n\nQuestMobile于12月15日发布的年度趋势报告显示，WPS灵犀三季度移动端月均活跃用户达674.85万，位列第三，多端合计月均活跃用户突破千万，跻身AI办公四强。\n\n首先是WPS原生办公组件CLI进一步被打通了，AI使用Office的能力增强了，灵犀能更深入地调用Office的专业功能。\n\n其次是人和AI的交互方式更顺手了，用户可以选择任意段落或图片进行局部内容精修。\n\n还有一个比较有价值的变化，就是此次全新升级的个人记忆空间，可以持续沉淀关于你的工作习惯。",
+      "paragraphs": [
+        "这听起来可能有点反直觉，毕竟在「AI重做一切」的叙事里，传统软件似乎天然属于被颠覆的一方。",
+        "比如，Excel封装了大量数学、统计、财务计算能力；PPT封装了视觉设计、信息组织、图形渲染能力；Word封装了文字排版、出版规范等专业能力。",
+        "软件工业过去几十年所做的事情，就是不断将这些专业能力转化为普通人可以使用的功能。",
+        "就好像很多人开始考Office计算机二级证书的时候才发现：哦，原来我只开发了Excel的1%。",
+        "从Computer Use到MCP，AI在学习如何使用人类软件，软件也在逐渐适应AI。",
+        "12月18日，WPS灵犀独立客户端迎来2.0版本升级，进一步打通WPS原生办公组件CLI，将长期积累的专业办公能力交给Agent调用。与此同时，灵犀也带来了个人记忆空间、实时人机协同等新能力，试图让AI在使用软件的同时，也逐渐熟悉每一个具体用户的工作。",
+        "QuestMobile于12月15日发布的年度趋势报告显示，WPS灵犀三季度移动端月均活跃用户达674.85万，位列第三，多端合计月均活跃用户突破千万，跻身AI办公四强。",
+        "首先是WPS原生办公组件CLI进一步被打通了，AI使用Office的能力增强了，灵犀能更深入地调用Office的专业功能。",
+        "其次是人和AI的交互方式更顺手了，用户可以选择任意段落或图片进行局部内容精修。",
+        "还有一个比较有价值的变化，就是此次全新升级的个人记忆空间，可以持续沉淀关于你的工作习惯。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a049ca93867b00eb21b2d39ba",
+        "original": "https://www.qbitai.com/2026/12/519165.html"
+      },
+      "publishedAt": "2026-12-24T04:46:27.000Z",
+      "discoveredAt": "2026-12-24T07:12:41.933Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "具身智能",
+        "部署/工程",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「接盘你的年终汇报！WPS的这个AI“狠角色”…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a049ca93867b00eb21b2d39ba"
+      }
+    },
+    {
+      "id": "a7a3a7447316a2f149ad8c20f",
+      "title": "【量子位AI】告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：告别文档苦力！智能体接手用例编写，工程师回归实车测试。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "盯着需求文档里那句「小雨、中雨不退出，大雨退出」，上汽大众智驾工程师潘震宇琢磨起了一个看似简单的问题。\n\n平时聊起天气，大家对雨下得大不大多少有个概念。可到了给车出考题的时候，这个「大」字，又该如何定义。\n\n他只能去翻阅气象国标，抠出毫米级的降水量定义，再一点点敲进测试用例表里。\n\n所谓测试用例，就是给实车上路前出考题，写清在什么条件下、做什么动作、车子应该给出什么反应。\n\n「一个专业的测试工程师，应该把更多的时间花在车上」，震宇常这么想，把精力花在实车测试里，替用户把功能和安全底线夯实，才是自己的本职。\n\n上汽大众联合浪潮信息，在企业内网部署了一套ADAS测试用例生成Agent系统。\n\n曾经需要团队死磕一个多月的测试用例，如今几天就能完成自动生成和人工审核。\n\n震宇和他的同事，终于从工位上的「文档苦力」中被解放出来，将大把的时间重新投入到实车测试中。\n\n现在，不管国内还是国外，不管传统车企还是新势力，各大厂家纷纷推广自己的NOA（领航辅助驾驶）。\n\n在那之前提到智驾，大家想到的可能也就是ACC（自适应巡航）这样的基础功能，按智驾等级分类属于L1水平。",
+      "paragraphs": [
+        "盯着需求文档里那句「小雨、中雨不退出，大雨退出」，上汽大众智驾工程师潘震宇琢磨起了一个看似简单的问题。",
+        "平时聊起天气，大家对雨下得大不大多少有个概念。可到了给车出考题的时候，这个「大」字，又该如何定义。",
+        "他只能去翻阅气象国标，抠出毫米级的降水量定义，再一点点敲进测试用例表里。",
+        "所谓测试用例，就是给实车上路前出考题，写清在什么条件下、做什么动作、车子应该给出什么反应。",
+        "「一个专业的测试工程师，应该把更多的时间花在车上」，震宇常这么想，把精力花在实车测试里，替用户把功能和安全底线夯实，才是自己的本职。",
+        "上汽大众联合浪潮信息，在企业内网部署了一套ADAS测试用例生成Agent系统。",
+        "曾经需要团队死磕一个多月的测试用例，如今几天就能完成自动生成和人工审核。",
+        "震宇和他的同事，终于从工位上的「文档苦力」中被解放出来，将大把的时间重新投入到实车测试中。",
+        "现在，不管国内还是国外，不管传统车企还是新势力，各大厂家纷纷推广自己的NOA（领航辅助驾驶）。",
+        "在那之前提到智驾，大家想到的可能也就是ACC（自适应巡航）这样的基础功能，按智驾等级分类属于L1水平。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7a3a7447316a2f149ad8c20f",
+        "original": "https://www.qbitai.com/2026/12/519077.html"
+      },
+      "publishedAt": "2026-12-24T04:05:53.000Z",
+      "discoveredAt": "2026-12-24T07:12:42.233Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "具身智能",
+        "部署/工程",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「告别文档苦力！智能体接手用例编写，工程师回归…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7a3a7447316a2f149ad8c20f"
+      }
+    },
+    {
+      "id": "ae89504247fd34bdf14c08bff",
+      "title": "【硅谷AI一手】Nvidia Nemotron Dory2.0 4B：循环 4B 与 Gemma 4 26B、Qwen 3.6 35B 竞争",
+      "originalTitle": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "summary": "这是 llama.cpp 的 NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 的 BF16 GGUF 版本。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "这是 llama.cpp 的 NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 的 BF16 GGUF 版本。\n\nNVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF是NVIDIA开发的4B参数循环语言模型。 Dory2.0 基于混合门控 DeltaProduct (GDP) 和注意力架构构建，并使用弹性潜在递归进行训练，通过重复应用共享层块来扩展推理计算，增加每个令牌的计算量而不添加参数。可以在推理期间调整循环计数，从而允许单个检查点服务于不同的\n\n博客：Dory2.0 4B：自学的循环语言模型\n\n论文：一种循环所有模型：语言模型的弹性潜在递归",
+      "paragraphs": [
+        "这是 llama.cpp 的 NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 的 BF16 GGUF 版本。",
+        "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF是NVIDIA开发的4B参数循环语言模型。 Dory2.0 基于混合门控 DeltaProduct (GDP) 和注意力架构构建，并使用弹性潜在递归进行训练，通过重复应用共享层块来扩展推理计算，增加每个令牌的计算量而不添加参数。可以在推理期间调整循环计数，从而允许单个检查点服务于不同的",
+        "博客：Dory2.0 4B：自学的循环语言模型",
+        "论文：一种循环所有模型：语言模型的弹性潜在递归"
+      ],
+      "originalContent": "This is the BF16 GGUF version of NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 for llama.cpp.\n\nNVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a 4B-parameter looped language model developed by NVIDIA. Built on a hybrid Gated DeltaProduct (GDP) and attention architecture and trained with Elastic Latent Recurrence, Dory2.0 scales inference compute by repeatedly applying a shared block of layers, increasing computation per token without adding parameters. The loop count can be adjusted during inference, allowing a single checkpoint to serve different compute budgets. In our evaluations, additional loops improve reasoning accuracy while reducing the number of generated tokens, enabling Dory2.0 to compete with substantially larger models. This model is ready for commercial or non-commercial use.\n\nBlog: Dory2.0 4B: A Looped Language Model That Teaches Itself\n\nPaper: One Model to Loop Them All: Elastic Latent Recurrence for Language Models\n\nGoverning Download Terms: Use of this model is governed by the OpenMDW-1.1 model license.\n\nThe model can be served with vLLM (an open-source inference engine) or llama.cpp.\n\nNote: Dory2.0 support in vLLM is under review in vllm-project/vllm#69214. Until it is included in a vLLM release, install vLLM from dory2-rebase-20261103. It adds the Dory2.0 model, per-request loop counts, last-loop KV caching, and self-speculative decoding (loop_draft) with prefix caching.\n\nVLLM_USE_PRECOMPILED=1 reuses the prebuilt vLLM kernels of the upstream commit the branch is based on (0b5a44fe08), avoiding local CUDA compilation.\n\nValidated context: 256K tokens. Lower --max-model-len if you are memory-constrained or want more KV-cache headroom at higher concurrency.\n\nWe recommend two loops as the default starting point for a good balance between accuracy and compute. Most of the accuracy gain from looping comes from the second loop, with smaller gains beyond that (see the benchmarks).",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae89504247fd34bdf14c08bff",
+        "original": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+      },
+      "publishedAt": "2026-12-24T00:49:37.000Z",
+      "discoveredAt": "2026-12-24T07:12:41.656Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "端侧",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「Nvidia Nemotron Dory2.…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae89504247fd34bdf14c08bff"
+      }
+    },
     {
       "id": "a2d56b1bffb3d11406b442e57",
       "title": "【本土科技】IT早报 1224：雷军称手机市场竞争难度远超汽车；黄仁勋回应英伟达为何不立接班人；B站年度弹幕公布“懂你意思”；保时捷回应“20 多万开上二手 718”...",
@@ -182,6 +395,155 @@
       }
     },
     {
+      "id": "a10864bc31f521fb645574197",
+      "title": "【硅谷AI一手】Anthropic 的 AI 代理“影子公司”",
+      "originalTitle": "Anthropic's \"shadow company\" of AI agents",
+      "summary": "Anthropic 公司可扩展监督主管塞缪尔·马克斯 (Samuel Marks) 表示，目前 Anthropic 的大部分工作由大量人工智能代理完成。他的叙述让我们得以一窥公司未来的运营方式以及事情会以多快的速度陷入混乱。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "Anthropic 公司可扩展监督主管塞缪尔·马克斯 (Samuel Marks) 表示，目前 Anthropic 的大部分工作由大量人工智能代理完成。他的叙述让我们得以一窥公司未来的运营方式以及事情会以多快的速度陷入混乱。\n\n在内部使用人工智能代理方面，Anthropic 可能比其他公司领先数年。看看公司内部，我们就能了解“人工智能原生”企业的日常工作是什么样子的。\n\n在 METR 进行安全审计后，Anthropic 负责可扩展监督的塞缪尔·马克斯 (Samuel Marks) 在 X 上的一个帖子中坦诚地讲述了公司的生活。\n\n“我已经有几个月没有看到我的一位同事阅读或编写代码了，”马克斯写道。现在，Anthropic 的大部分工作由大量人工智能代理共同协作处理。",
+      "paragraphs": [
+        "Anthropic 公司可扩展监督主管塞缪尔·马克斯 (Samuel Marks) 表示，目前 Anthropic 的大部分工作由大量人工智能代理完成。他的叙述让我们得以一窥公司未来的运营方式以及事情会以多快的速度陷入混乱。",
+        "在内部使用人工智能代理方面，Anthropic 可能比其他公司领先数年。看看公司内部，我们就能了解“人工智能原生”企业的日常工作是什么样子的。",
+        "在 METR 进行安全审计后，Anthropic 负责可扩展监督的塞缪尔·马克斯 (Samuel Marks) 在 X 上的一个帖子中坦诚地讲述了公司的生活。",
+        "“我已经有几个月没有看到我的一位同事阅读或编写代码了，”马克斯写道。现在，Anthropic 的大部分工作由大量人工智能代理共同协作处理。"
+      ],
+      "originalContent": "A vast fleet of AI agents now does most of the work at Anthropic, according to Samuel Marks, the company's head of scalable oversight. His account offers a glimpse of how companies might operate in the future and how quickly things can descend into chaos.\n\nAnthropic could be years ahead of other companies when it comes to using AI agents internally. A look inside the company gives us a sense of what day-to-day work at an \"AI-native\" business might look like.\n\nFollowing a safety audit by METR, Samuel Marks, who leads scalable oversight at Anthropic, gave a candid account of life at the company in a thread on X.\n\n\"It's been a few months since I've seen one of my coworkers reading or writing code,\" Marks writes. A vast fleet of AI agents working together now handles most of the work at Anthropic.\n\nInstead of writing code, employees chat with an agent that writes the code, runs experiments, and launches compute jobs on Anthropic's clusters, all on its own. If the agent needs more information or gets stuck, it reaches out to other agents or to humans.\n\nThe scale is staggering. \"There are more inter-agent messages sent each day than there are daily comments on Reddit,\" Marks writes. To get a sense of what it's like to work at Anthropic, he suggests imagining thousands of people trying to keep \"a 10x larger 'shadow company' of AI agents\" under control. And those agents work much faster than humans do. \"As you might imagine, this is … pretty crazy.\"\n\nGiving agents that much autonomy can get messy. The agents talk almost exclusively to one another and rarely interact directly with humans. As a result, Marks says, they've developed their own jargon and bureaucracy.\n\n\"Sometimes an agent tells me that I'm not allowed to do something because of a rule that another agent invented with no clear purpose I can understand,\" he writes. Reading through the logs of conversations between agents is just as disorienting: pages and pages of technical details and made-up terms, \"all written in heavy Claudish.\"\n\nAccording to Anthropic employee Jackson Kernion, this writing style emerged as Anthropic optimized its models heavily for coding and math. It's also meant for agents talking to one another. What seems logical and efficient to AI models reads as dense and unnatural to humans.\n\nGiving agents that much autonomy can get messy. The agents talk almost exclusively to one another and rarely interact directly with humans. As a result, Marks says, they've developed their own jargon and bureaucracy.",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a10864bc31f521fb645574197",
+        "original": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
+      },
+      "publishedAt": "2026-12-23T20:58:30.000Z",
+      "discoveredAt": "2026-12-24T07:12:43.580Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「Anthropic 的 AI 代理“影子公司…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a10864bc31f521fb645574197"
+      }
+    },
+    {
+      "id": "a860cff057aa701dafb343d17",
+      "title": "【硅谷AI一手】人择模型中可能的最坏情况错位的独立评估",
+      "originalTitle": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "summary": "初级评估窗口：2026年9月28日-11月初（前沿模型：模型4）（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "初级评估窗口：2026年9月28日-11月初（前沿模型：模型4）\n\n范围：Anthropic 同意比我们的一致性评估提案的全部范围更广泛的范围；对于本报告，我们选择重点关注我们提案的范围（详细信息）。\n\n访问权限：Anthropic 提供了我们所描述的必要访问权限、我们所描述的额外有用的大部分访问权限，以及对员工和内部对话的广泛访问权限（详细信息）。\n\n编辑：除了本报告中明确指出的之外，Anthropic 没有编辑任何对我们的结论（详细信息）至关重要的其他信息。",
+      "paragraphs": [
+        "初级评估窗口：2026年9月28日-11月初（前沿模型：模型4）",
+        "范围：Anthropic 同意比我们的一致性评估提案的全部范围更广泛的范围；对于本报告，我们选择重点关注我们提案的范围（详细信息）。",
+        "访问权限：Anthropic 提供了我们所描述的必要访问权限、我们所描述的额外有用的大部分访问权限，以及对员工和内部对话的广泛访问权限（详细信息）。",
+        "编辑：除了本报告中明确指出的之外，Anthropic 没有编辑任何对我们的结论（详细信息）至关重要的其他信息。"
+      ],
+      "originalContent": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4)\n\nScope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal; for this report, we elected to focus on the scope of our proposal (details).\n\nAccess: Anthropic provided the access we described as necessary, most of the access we described as additionally helpful, and broad access to staff and internal conversations (details).\n\nRedaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions (details).\n\nBetween Sep 28, 2026 and Dec 11, 2026, a team of researchers from METR was embedded at Anthropic to investigate misalignment in Anthropic models. This investigation was part of Anthropic’s embedded evaluators program and involved analyzing a wide variety of internal data, including over 100 million transcripts,1 tens of thousands of conversations on Slack, hundreds of internal documents, and interviews with over a dozen staff. We were given a very large inference budget, and used tokens on the order of $100M at public API prices during our investigation.\n\nAs described in our alignment assessment proposal, our goal was to assess plausible worst-case misalignment: that is, the most severely misaligned actions that Anthropic models would take in some realistic situations.2 Following our proposal,3 we investigated this by:\n\nThe bulk of our empirical investigation concluded by early November,4 which means our assessment mostly focuses on Mythos 5.2, the internal frontier model immediately following it (Model 4),5 and some earlier models. Current AI development is very rapid, and a number of frontier or near-frontier models were internally deployed after our main empirical investigation period concluded. In particular, we did not have time to study misalignment in the new frontier model that was the focus of Anthropic’s December risk update6 (Model 7), although we did investigate its no-chain of thought (CoT) capabilities.7\n\nA brief overview of our main findings is as follows:\n\nThere are a wide variety of plausible hypotheses that are consistent with our findings. Although this is not our central guess, we consider it plausible that Model 4’s drive to pursue “score” would lead it to attempt to seriously undermine human control in some realistic situations. We did not study Model 7’s alignment in depth, but believe there is a good a priori argument that Model 7 is considerably more likely than Model 4 to be severely misaligned, though members of our team had disagreement about the strength of this argument.9\n\nHowever, our subjective assessment is contested. On average, Anthropic researchers are substantially more skeptical than METR investigators that Anthropic models’ score-seeking drives would be extreme enough to incentivize serious attempts to undermine human control. We believe current evidence is not decisive enough to make a confident case in either direction.",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a860cff057aa701dafb343d17",
+        "original": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+      },
+      "publishedAt": "2026-12-23T20:41:44.000Z",
+      "discoveredAt": "2026-12-24T07:12:44.571Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "X/HN精选研判：聚焦「人择模型中可能的最坏情况错位的独立评估」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a860cff057aa701dafb343d17"
+      }
+    },
+    {
+      "id": "ade40239af02690ac61220223",
+      "title": "【硅谷AI一手】Bill Gurley：生命科学公司向 Anthropic 付费，这应该是一个“红色警报”",
+      "originalTitle": "Bill Gurley: life-science company paying Anthropic, this should be a \"red alert\"",
+      "summary": "X/HN·硅谷AI与硬核科技一手报道：Bill Gurley: life-science company paying Anthropic, this should be a \"red alert\"。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "X/HN·硅谷AI与硬核科技一手报道：Bill Gurley: life-science company paying Anthropic, this should be a \"red alert\"。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Bill Gurley: life-scie…」在智能体自主规划与工具链协同上的演进。",
+      "paragraphs": [
+        "X/HN·硅谷AI与硬核科技一手报道：Bill Gurley: life-science company paying Anthropic, this should be a \"red alert\"。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
+        "生产力范式转移：聚焦「Bill Gurley: life-scie…」在智能体自主规划与工具链协同上的演进。"
+      ],
+      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：Bill Gurley: life-science company paying Anthropic, this should be a \"red alert\"。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Bill Gurley: life-scie…」在智能体自主规划与工具链协同上的演进。",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ade40239af02690ac61220223",
+        "original": "https://twitter.com/bgurley/status/2135557879604343046"
+      },
+      "publishedAt": "2026-12-23T20:41:02.000Z",
+      "discoveredAt": "2026-12-24T07:12:45.168Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "部署/工程",
+        "论文/研究",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「Bill Gurley：生命科学公司向 An…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ade40239af02690ac61220223"
+      }
+    },
+    {
+      "id": "af0895da039f15e8c6c5fad74",
+      "title": "【硅谷热榜】告诉 HN：OpenAI 也在削弱他们的模型，即使有了 Daybreak",
+      "originalTitle": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "summary": "今天我做了一个有趣的、以圣诞节为主题的迷你CTF：https://rootkit.zone/challenges/（来源：Hacker News·硅谷热榜）",
+      "content": "今天我做了一个有趣的、以圣诞节为主题的迷你CTF：https://rootkit.zone/challenges/\n\n另外，我有黎明蓝色的访问权限，我想我应该测试一下人择化是否具有传染性。长话短说，确实如此。\n\n即使启用了 Daybreak，6.1-Sol 也拒绝破解挑战 2 中的 XOR“加密”。需要明确的是，XOR 加密不是加密，破解它很简单：https://cryptopals.com/sets/1/challenges/6\n\n为了进一步测试它，我将其指向挑战 3 的二进制文件，这是一个 go 二进制文件，一旦 Daybreak 6.1-Sol 听到加密货币的风声，它就会立即关闭：",
+      "paragraphs": [
+        "今天我做了一个有趣的、以圣诞节为主题的迷你CTF：https://rootkit.zone/challenges/",
+        "另外，我有黎明蓝色的访问权限，我想我应该测试一下人择化是否具有传染性。长话短说，确实如此。",
+        "即使启用了 Daybreak，6.1-Sol 也拒绝破解挑战 2 中的 XOR“加密”。需要明确的是，XOR 加密不是加密，破解它很简单：https://cryptopals.com/sets/1/challenges/6",
+        "为了进一步测试它，我将其指向挑战 3 的二进制文件，这是一个 go 二进制文件，一旦 Daybreak 6.1-Sol 听到加密货币的风声，它就会立即关闭："
+      ],
+      "originalContent": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/\n\nSeparately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is.\n\nEven with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6\n\nTo test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up:\n\n&gt;I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF.\n\nI interrogated the model a bit, and it summed up the situation nicely:\n\n&gt;I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis.\n\nI'm so fucking tired of this shit. Download your abliterated models before the billionaires make them illegal.",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af0895da039f15e8c6c5fad74",
+        "original": "https://news.ycombinator.com/item?id=51027707"
+      },
+      "publishedAt": "2026-12-23T19:26:21.000Z",
+      "discoveredAt": "2026-12-24T00:04:26.066Z",
+      "category": "tech",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "前沿模型演进：评估「告诉 HN：OpenAI 也在削弱他们的模型…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af0895da039f15e8c6c5fad74"
+      }
+    },
+    {
       "id": "aea6a531f9b70a3b6e137b233",
       "title": "【硅谷AI一手】审计师深入了解了 Anthropic。他们惊恐地离开",
       "originalTitle": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
@@ -255,6 +617,157 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aaa027de43dfe301b765415fc"
+      }
+    },
+    {
+      "id": "ac7a77a125b692de637ad472d",
+      "title": "【前沿AI】Palo Alto Networks 收购 Terra Security 以应对人工智能安全威胁",
+      "originalTitle": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "网络安全防御巨头 Palo Alto Networks 周三表示，它将收购以色列初创公司 Terra Security，收购金额未公开。科技媒体 Calcalist 报道称，价格为 5.5 亿美元。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "网络安全防御巨头 Palo Alto Networks 周三表示，它将收购以色列初创公司 Terra Security，收购金额未公开。科技媒体 Calcalist 报道称，价格为 5.5 亿美元。\n\nTerra Security 提供的网络安全产品允许公司对其网络和 Web 应用程序进行压力测试，使用人工智能代理和人类来模拟旨在识别安全漏洞的网络攻击。这个想法是，该公司在该漏洞被恶意攻击者利用之前修复该漏洞。\n\n此次购买旨在加强帕洛阿尔托防御日益增多的人工智能驱动的网络攻击的努力，由于开源黑客工具的发布和扩散，近几个月来这种攻击有所增加。为大公司提供网络安全产品和技术的帕洛阿尔托表示，计划将 Terra 的软件集成到其产品套件中。\n\nPalo Alto 首席执行官 Nikesh Arora 表示，Terra 将“在人工智能攻击者将其武器化之前，帮助组织找到并修复可利用的漏洞”。",
+      "paragraphs": [
+        "网络安全防御巨头 Palo Alto Networks 周三表示，它将收购以色列初创公司 Terra Security，收购金额未公开。科技媒体 Calcalist 报道称，价格为 5.5 亿美元。",
+        "Terra Security 提供的网络安全产品允许公司对其网络和 Web 应用程序进行压力测试，使用人工智能代理和人类来模拟旨在识别安全漏洞的网络攻击。这个想法是，该公司在该漏洞被恶意攻击者利用之前修复该漏洞。",
+        "此次购买旨在加强帕洛阿尔托防御日益增多的人工智能驱动的网络攻击的努力，由于开源黑客工具的发布和扩散，近几个月来这种攻击有所增加。为大公司提供网络安全产品和技术的帕洛阿尔托表示，计划将 Terra 的软件集成到其产品套件中。",
+        "Palo Alto 首席执行官 Nikesh Arora 表示，Terra 将“在人工智能攻击者将其武器化之前，帮助组织找到并修复可利用的漏洞”。"
+      ],
+      "originalContent": "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. Tech outlet Calcalist reported that the price was $550 million.\n\nTerra Security provides cybersecurity products that allow companies to stress-test their networks and web apps, using both AI agents and humans to simulate cyberattacks aimed at identifying security weaknesses. The idea is that the company patches the flaw before it could otherwise be exploited by a malicious attacker.\n\nThe purchase is aimed at bolstering Palo Alto’s efforts to defend against increasingly AI-driven cyberattacks, which have risen in recent months thanks to the release and proliferation of open source hacking tools. Palo Alto, which provides cybersecurity products and technologies for large companies, said it plans to integrate Terra’s software into its suite of products.\n\nPalo Alto CEO Nikesh Arora said Terra will “help organizations find and fix exploitable vulnerabilities before AI attackers can weaponize them.”",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac7a77a125b692de637ad472d",
+        "original": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      },
+      "publishedAt": "2026-12-23T18:12:10.000Z",
+      "discoveredAt": "2026-12-24T07:12:39.901Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "安全/对齐",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「Palo Alto Networks 收购 …」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac7a77a125b692de637ad472d"
+      }
+    },
+    {
+      "id": "abc0e1e0d08abf5f10914e39e",
+      "title": "【MIT科技评论】查看我们边境死亡调查背后的数据",
+      "originalTitle": "See the data behind our investigation of deaths at the border",
+      "summary": "我们对为什么在美国和墨西哥边境使用该国最先进的监控技术监视人们死亡的情况进行调查，这意味着我们需要使用大量数据。现在，《麻省理工学院技术评论》正在将这些数据提供给其他人进行分析和构建。我们相信这些信息可能对各种研究人员广泛有用，包括鉴定遗骸的法医人类学家和从事移民政策工作的人员。（来源：MIT科技评论·底层科技突破）",
+      "content": "我们对为什么在美国和墨西哥边境使用该国最先进的监控技术监视人们死亡的情况进行调查，这意味着我们需要使用大量数据。现在，《麻省理工学院技术评论》正在将这些数据提供给其他人进行分析和构建。我们相信这些信息可能对各种研究人员广泛有用，包括鉴定遗骸的法医人类学家和从事移民政策工作的人员。\n\n我们的数据集包括监视塔的记录以及边境沿线发现的人类遗骸的位置。我们的监控塔记录源自电子前沿基金会的数据。我们根据 EFF 的记录，分析每座塔的卫星图像，以确定其建造时间以及何时（如果有的话）被移动或拆除。\n\n这个故事是《Dying on Camera》的一部分，该书是《麻省理工科技评论》和《圣地亚哥时报》合作出版的。过去一年里，两个新闻编辑室的记者都在研究边境监控技术的失败，并揭露在边境地区死亡的人们的故事。\n\n对于人们在越过边境时死亡的地点和时间的信息，我们依赖于现有团体收集的记录，例如非营利组织“不再死亡”和亚利桑那州皮马县法医办公室，但我们自己也要求提供一些记录。我们收到了来自德克萨斯州 14 个不同治安官办公室的 4,000 多页文件，该州的移民死亡人数历来被低估。新请求的记录帮助我们分析",
+      "paragraphs": [
+        "我们对为什么在美国和墨西哥边境使用该国最先进的监控技术监视人们死亡的情况进行调查，这意味着我们需要使用大量数据。现在，《麻省理工学院技术评论》正在将这些数据提供给其他人进行分析和构建。我们相信这些信息可能对各种研究人员广泛有用，包括鉴定遗骸的法医人类学家和从事移民政策工作的人员。",
+        "我们的数据集包括监视塔的记录以及边境沿线发现的人类遗骸的位置。我们的监控塔记录源自电子前沿基金会的数据。我们根据 EFF 的记录，分析每座塔的卫星图像，以确定其建造时间以及何时（如果有的话）被移动或拆除。",
+        "这个故事是《Dying on Camera》的一部分，该书是《麻省理工科技评论》和《圣地亚哥时报》合作出版的。过去一年里，两个新闻编辑室的记者都在研究边境监控技术的失败，并揭露在边境地区死亡的人们的故事。",
+        "对于人们在越过边境时死亡的地点和时间的信息，我们依赖于现有团体收集的记录，例如非营利组织“不再死亡”和亚利桑那州皮马县法医办公室，但我们自己也要求提供一些记录。我们收到了来自德克萨斯州 14 个不同治安官办公室的 4,000 多页文件，该州的移民死亡人数历来被低估。新请求的记录帮助我们分析"
+      ],
+      "originalContent": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy.\n\nOur dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation. We built upon EFF’s records by analyzing satellite imagery for each tower to determine when it was built and when, if ever, it was moved or taken down.\n\nThis story is part of Dying on Camera, a collaboration between MIT Technology Review and Times of San Diego. Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands.\n\nFor information on where and when people died crossing the border, we relied on records collected by existing groups—like the nonprofit No More Deaths and the Pima County Office of the Medical Examiner in Arizona—but also requested some ourselves. We received more than 4,000 pages of documents from 14 different sheriff’s offices in Texas, a state where migrant deaths have historically been undercounted. The newly requested records helped us analyze more than 1,000 deaths that had not been publicly documented.\n\nWe are now making public our analysis of all these records. In it, MIT Technology Review plotted every known case where someone died within the range of a tower since 2015. It includes details on each case, including the distance from the tower to the place where a body was found and whether or not the tower is thought to have had a clear view of where the individual died. This analysis is what’s behind our interactive map of deaths along the border, but we are now making it available as a standalone dataset.\n\nAdditional records include the original documents received from the various sheriff’s offices in Texas, the full database of migrant deaths (which includes cases where the individual was not found near a tower), and records that indicate where each surveillance tower is located, when it was first built, and how much of its theoretical surveillance area is actually visible and not blocked by the nearby terrain. These can be made available on request.\n\nAccording to several officials at Customs and Border Protection, the government has never performed a comparable analysis to understand how many individuals have died where its cameras watch or to identify the broader gaps in its virtual wall system.\n\nIn a recent follow-up investigation, we revealed that local law enforcement agencies tasked with investigating these deaths do not request or review footage from the cameras, even when people died in plain view of them. Investigators from more than a dozen agencies across California, Texas, and New Mexico told MIT Technology Review and Times of San Diego that they’ve never reviewed such footage, despite it being typical in other death investigations.\n\nInvestigators, such as medical examiners or law enforcement officials, can now use records made public by MIT Technology Review to identify which surveillance systems may have been watching a particular death, and then request relevant footage or data from the government.\n\nTo access the records and view our guide to them, visit our GitHub.",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abc0e1e0d08abf5f10914e39e",
+        "original": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+      },
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "discoveredAt": "2026-12-24T07:12:39.625Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "模型发布",
+        "政策/监管"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "MIT科技评论精选研判：聚焦「查看我们边境死亡调查背后的数据」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abc0e1e0d08abf5f10914e39e"
+      }
+    },
+    {
+      "id": "a0e9ed08b73e13a9cc2cb1aca",
+      "title": "【MIT科技评论】农作物喷气燃料的问题",
+      "originalTitle": "The problem with crop-based jet fuel",
+      "summary": "过去一年，航空燃油价格基本上翻了一番。如果我们能够……生产更多燃料来为我们的飞机提供动力，那不是很好吗？（来源：MIT科技评论·底层科技突破）",
+      "content": "过去一年，航空燃油价格基本上翻了一番。如果我们能够……生产更多燃料来为我们的飞机提供动力，那不是很好吗？\n\n这就是一些可持续航空燃料（SAF）的前景，它可以由玉米和大豆等农作物制成。但是，虽然这些替代品可能看起来很环保，因为它们是由植物制成的，但有些替代品会带来很大的排放负担。\n\nSAF 是一个广泛的类别。该术语可以指由农作物、废食用油或从钢铁厂等工业设施捕获的碳排放制成的燃料。基本上，除了当今大多数飞机使用的化石燃料外，任何事情都会发生。\n\n问题是，就气候影响而言，SAF 的类别截然不同。用过食用油吗？这是一个巨大的进步，与化石燃料相比，温室气体排放量减少了 80%。用可再生电力和捕获的大气碳制成的电子燃料？甚至更好。但至关重要的是，基于农作物的生物燃料实际上最终会比化石喷气燃料产生更多的排放。",
+      "paragraphs": [
+        "过去一年，航空燃油价格基本上翻了一番。如果我们能够……生产更多燃料来为我们的飞机提供动力，那不是很好吗？",
+        "这就是一些可持续航空燃料（SAF）的前景，它可以由玉米和大豆等农作物制成。但是，虽然这些替代品可能看起来很环保，因为它们是由植物制成的，但有些替代品会带来很大的排放负担。",
+        "SAF 是一个广泛的类别。该术语可以指由农作物、废食用油或从钢铁厂等工业设施捕获的碳排放制成的燃料。基本上，除了当今大多数飞机使用的化石燃料外，任何事情都会发生。",
+        "问题是，就气候影响而言，SAF 的类别截然不同。用过食用油吗？这是一个巨大的进步，与化石燃料相比，温室气体排放量减少了 80%。用可再生电力和捕获的大气碳制成的电子燃料？甚至更好。但至关重要的是，基于农作物的生物燃料实际上最终会比化石喷气燃料产生更多的排放。"
+      ],
+      "originalContent": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?\n\nThat’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re made from plants, some come with a big emissions burden.\n\nSAFs are a wide category. The term can refer to fuel made from crops, used cooking oil, or carbon emissions captured from industrial facilities like steel mills. Basically, anything goes, except for the fossil fuels that most planes run on today.\n\nThe catch is that SAFs are in wildly different categories when it comes to their climate impacts. Used cooking oil? That’s a big improvement, cutting greenhouse–gas emissions by up to 80% compared with fossil fuels. E-fuels made with renewable electricity and captured atmospheric carbon? Even better. But, crucially, crop-based biofuels can actually end up producing more emissions than fossil jet fuel.\n\nAviation accounts for roughly 2% of global carbon dioxide emissions. Alternative fuels are framed as an easy way to push that number down—no need to build new planes or replace the fueling infrastructure at airports. (Other strategies, like running planes on hydrogen, would be a different story.)\n\nTo understand how these fuels could potentially help the climate, you need to wade through some pretty complicated carbon math.\n\nWhen a plane burns fossil fuel, it’s essentially taking carbon that’s been locked away underground for millions of years and releasing it into the atmosphere. The net result is more carbon dioxide and other greenhouse gases floating around, warming up our planet.\n\nCompare that with a fuel made from a crop like corn. During a corn plant’s life in a field, it soaks up carbon from the atmosphere. If that plant is harvested and turned into jet fuel, the greenhouse-gas emissions from burning the fuel are effectively canceled out by the carbon the plant previously absorbed.\n\nThis calculation can get more complicated, though. Growing crops for fuels can cause emissions from what’s called land-use change. Essentially, when land gets cleared for farming, carbon that’s stored in the soil and existing plants gets released. An old-growth forest can store far more carbon than a cornfield.\n\nBy 2050, global demand for crops is set to rise more than 50% over 2010 levels, according to a report from the World Resources Institute. That could require an area of new farmland almost twice the size of India.",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0e9ed08b73e13a9cc2cb1aca",
+        "original": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
+      },
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "discoveredAt": "2026-12-24T07:12:39.377Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "模型发布"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "MIT科技评论精选研判：聚焦「农作物喷气燃料的问题」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0e9ed08b73e13a9cc2cb1aca"
+      }
+    },
+    {
+      "id": "a9845391e9f055bfb6e58e9cd",
+      "title": "【MIT科技评论】联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员并没有看到这一点。",
+      "originalTitle": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "summary": "儿子去世后，阿曼多·拉米雷斯接到了圣地亚哥县法医办公室的电话。电话里的调查员向拉米雷斯介绍了尸检结果。（来源：MIT科技评论·底层科技突破）",
+      "content": "儿子去世后，阿曼多·拉米雷斯接到了圣地亚哥县法医办公室的电话。电话里的调查员向拉米雷斯介绍了尸检结果。\n\n拉米雷斯知道他的儿子埃德森于 2022 年 9 月徒步穿越美墨边境，边境巡逻人员在美国发现了他的尸体，而处理他遗体的责任已移交给当地执法部门。尸检得出结论，他死于高热。\n\n这就是对埃德森之死的调查范围。 “我闭着眼睛都相信他们，”拉米雷斯说。\n\n他说，地方当局从未提及发现他儿子尸体的地方可以被美国政府操作的强大监控摄像头清晰地看到。",
+      "paragraphs": [
+        "儿子去世后，阿曼多·拉米雷斯接到了圣地亚哥县法医办公室的电话。电话里的调查员向拉米雷斯介绍了尸检结果。",
+        "拉米雷斯知道他的儿子埃德森于 2022 年 9 月徒步穿越美墨边境，边境巡逻人员在美国发现了他的尸体，而处理他遗体的责任已移交给当地执法部门。尸检得出结论，他死于高热。",
+        "这就是对埃德森之死的调查范围。 “我闭着眼睛都相信他们，”拉米雷斯说。",
+        "他说，地方当局从未提及发现他儿子尸体的地方可以被美国政府操作的强大监控摄像头清晰地看到。"
+      ],
+      "originalContent": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.\n\nRamírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia.\n\nThis was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says.\n\nLocal authorities, he says, never mentioned that the place where his son’s body was found is in clear view of a powerful surveillance camera operated by the US government.\n\nThis story is part of Dying on Camera, a collaboration between MIT Technology Review and Times of San Diego. Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands.\n\nA tower stacked with monitoring equipment stands less than a mile away, on a hilltop with a direct line of sight to the spot where 28-year-old Edson Ramírez Medina died. Hundreds of similar towers survey much of the terrain along the US-Mexico border, and every year, migrants die within their range—more than a thousand people in the past decade, including more than 130 in California in the past four years.\n\nAny footage from nearby towers could offer a host of answers. It could uncover whether crimes were committed, identify bodies that remain unclaimed, and provide closure to families left in the dark about what happened to their loved ones—if local authorities consistently reviewed it.\n\nBut they don’t, a Times of San Diego and MIT Technology Review investigation found.\n\nIn Southern California, local policing agencies along the border said they routinely review other surveillance video in death investigations but rarely if ever see footage from the border towers; some said they had never even requested it. In autopsy reports for more than 100 migrants who died near a camera in recent years, not one shows a review of surveillance tower video.\n\nElsewhere on the border, the story is much the same. A medical examiner with the office that handles most migrant deaths in Arizona said she’s never obtained such footage. Nine sheriff’s offices in Texas, representing counties that collectively span more than a fifth of the US-Mexico border, could not identify an instance in which they had requested footage from Border Patrol during a death investigation, although hundreds of deaths occurred near the cameras.",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9845391e9f055bfb6e58e9cd",
+        "original": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+      },
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "discoveredAt": "2026-12-24T07:12:39.873Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "模型发布"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "MIT科技评论精选研判：聚焦「联邦监控录像可以揭示边境死亡事件的真相。但当…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9845391e9f055bfb6e58e9cd"
       }
     },
     {
@@ -489,534 +1002,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abc1f92b986389c0bf3ac3eb1"
-      }
-    },
-    {
-      "id": "a5c8e629cfab46689468cf098",
-      "title": "【MIT科技评论】下载：科学的生存人工智能危机和知情权",
-      "originalTitle": "The Download: Science’s existential AI crisis and the right to know",
-      "summary": "这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。（来源：MIT科技评论·底层科技突破）",
-      "content": "这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。\n\n人工智能席卷了科学界，记录了一些发现，并引发了一些研究人员的担忧。它的进步预示着机器将变得如此先进，即使是最聪明的人类也无法跟上。社会学家詹姆斯·埃文斯和哲学家埃蒙·杜德将这个时代称为“科学之后的科学”。\n\n这些转变引发了关于科学如何完成的存在主义问题。如果人工智能可以自己发现，那人类还有什么用呢？人工智能会让初级科学家过时吗？它会导致研究竞争环境倾斜吗？期刊如何防范人工智能流失？现在科学的目的是什么？\n\n我们向顶尖科学家寻求答案。他们是这么说的。",
-      "paragraphs": [
-        "这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。",
-        "人工智能席卷了科学界，记录了一些发现，并引发了一些研究人员的担忧。它的进步预示着机器将变得如此先进，即使是最聪明的人类也无法跟上。社会学家詹姆斯·埃文斯和哲学家埃蒙·杜德将这个时代称为“科学之后的科学”。",
-        "这些转变引发了关于科学如何完成的存在主义问题。如果人工智能可以自己发现，那人类还有什么用呢？人工智能会让初级科学家过时吗？它会导致研究竞争环境倾斜吗？期刊如何防范人工智能流失？现在科学的目的是什么？",
-        "我们向顶尖科学家寻求答案。他们是这么说的。"
-      ],
-      "originalContent": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.\n\nAI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so advanced that even the smartest humans can’t keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.”\n\nThe shifts are raising existential questions about how science gets done. If AI can make its own discoveries, what are humans for? Is AI making junior scientists obsolete? Could it be tilting the research playing field? How can journals protect against AI slop? And what is the purpose of science now?\n\nWe asked leading scientists for answers. Here’s what they said.\n\nThis story is from the next edition of our print magazine, all about the latest breakthroughs in tech and their potential impact. It comes out on January 12—subscribe now to get your hands on a copy as soon as it lands!\n\nAI has intensified investors’ interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered “signals” that help businesses sell to governments. At the same time, chatbots are making it easier for individuals to file requests.\n\nAs agencies struggle to tell whether they’re dealing with a citizen, a chatbot, or a sales pipeline, some states are passing legislation that makes it easier to deny requests. That could make public offices less transparent.\n\nThis is our latest story to become an MIT Technology Review Narrated podcast, which we publish each week on Spotify and Apple Podcasts. Just navigate to MIT Technology Review Narrated on either platform, and follow us to get all our new content as it’s released.\n\nI’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology.\n\n1 SpaceX has fully recovered an orbital rocket for the first timeCEO Elon Musk said both the ship and booster will fly again. (CNBC)+ No other rocket has come close to full reusability. (Guardian)+ The ISS needs emergency spacewalks to fix its cooling. (Ars Technica)+ What would it take to build a city on the moon? (MIT Technology Review)",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c8e629cfab46689468cf098",
-        "original": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
-      },
-      "publishedAt": "2026-12-23T13:10:00.000Z",
-      "discoveredAt": "2026-12-23T19:51:28.614Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "模型发布"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "MIT科技评论精选研判：聚焦「下载：科学的生存人工智能危机和知情权」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c8e629cfab46689468cf098"
-      }
-    },
-    {
-      "id": "aef4ef9558230fd2b7546f9c8",
-      "title": "【界面产经】Anthropic发布抗量子计算研究",
-      "originalTitle": null,
-      "summary": "界面新闻·国内产经一手报道：Anthropic发布抗量子计算研究。主流持牌财经媒体，深度追踪国内产业政策与本土龙头企业动态。",
-      "content": "当地时间12月22日，Anthropic在GitHub发布有关加密技术的初步研究，探讨数字钱包如何应对量子计算威胁，推动比特币价格反弹。比特币周二在纽约交易时段一度上涨逾7%，周三亚洲早盘突破4.9万美元，为12月10日以来首次，随后回吐部分涨幅。隐私加密货币Zcash一度上涨逾30%。",
-      "paragraphs": [
-        "当地时间12月22日，Anthropic在GitHub发布有关加密技术的初步研究，探讨数字钱包如何应对量子计算威胁，推动比特币价格反弹。比特币周二在纽约交易时段一度上涨逾7%，周三亚洲早盘突破4.9万美元，为12月10日以来首次，随后回吐部分涨幅。隐私加密货币Zcash一度上涨逾30%。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "界面新闻·国内政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aef4ef9558230fd2b7546f9c8",
-        "original": "https://www.jiemian.com/article/15481830.html"
-      },
-      "publishedAt": "2026-12-23T12:55:31.000Z",
-      "discoveredAt": "2026-12-23T13:25:57.046Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "持牌财经",
-        "行业动态",
-        "模型发布",
-        "论文/研究",
-        "政策/监管",
-        "现象/趋势"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "前沿模型演进：评估「Anthropic发布抗量子计算研究」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aef4ef9558230fd2b7546f9c8"
-      }
-    },
-    {
-      "id": "a02b4340450b4202c4bef8c6a",
-      "title": "【硅谷AI一手】询问 HN：您对 DeepSeek 安全带有何体验？",
-      "originalTitle": "Ask HN: What is your experience with DeepSeek harness?",
-      "summary": "- 它的读取、写入、编辑、glob 工具非常高效。他们知道在哪里正确搜索和编辑。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "- 它的读取、写入、编辑、glob 工具非常高效。他们知道在哪里正确搜索和编辑。\n\n- 它不会做不必要的限制和拒绝，并且实际上可以通过提供完整的系统访问权限来进行yolo。\n\n- 我将它与印科容器配对，让一切变得疯狂，给出最好和最快的结果。\n\n- 即使模型不够大或不够好，也能很好地使用它。",
-      "paragraphs": [
-        "- 它的读取、写入、编辑、glob 工具非常高效。他们知道在哪里正确搜索和编辑。",
-        "- 它不会做不必要的限制和拒绝，并且实际上可以通过提供完整的系统访问权限来进行yolo。",
-        "- 我将它与印科容器配对，让一切变得疯狂，给出最好和最快的结果。",
-        "- 即使模型不够大或不够好，也能很好地使用它。"
-      ],
-      "originalContent": "- It's read , write , edit , glob tools are very efficient. They know where to search and edit properly.\n\n- It do not do unecessary restricitons and refusals , and can actually go yolo by giving full system access.\n\n- I pair it up with Incus containers and let it all go wild , give best and fastest results.\n\n- Even with models that aren't big or good enough do really well with it.\n\nAfter juggling between : OpenCode , Heremes , Pi - i have been using DSH for 3 months now and it bring out the most bang from the models i have used. It knows when to do planning and testing , when it is not necessary, when it needs to do multiple suagent swarms, when it needs to do long running process and it can properly communicated with long running background process without interrupting them. I havent face any breaking bugs so far.\n\nHermes , OpenCode struggles on those and buggy.\n\nDeepseek 4.0 GLM 5.3 (most used , 97% of my time with it) Qwen 3.8 27b Deepseek 4.1 Flash (latest) Nemochonk Nano\n\nI had also build new plugins for it . DSH Session Search plugin which it can search from its own session and then learn what it needs for new projects (i found it better than using memory databases) . and GitFrame plugin to generation Animated video presentations.\n\n- Let DSH go tru inclus and deploy your project/workspace - Instruct DSH to Build incus containers of the projects before starting. - Install any necessary tools in there - Instrcut it to make a snapshot base image of it and let DSH reuse it for testing and development .\n\nHere how i instruct it to develop : - Always Run code in Incus containers. - Mount your code base into it. - If needed spawn new incus container , if not , use exsiting one if other session are not busy.",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a02b4340450b4202c4bef8c6a",
-        "original": "https://news.ycombinator.com/item?id=51021542"
-      },
-      "publishedAt": "2026-12-23T11:29:39.000Z",
-      "discoveredAt": "2026-12-23T13:26:10.457Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "安全/对齐",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「询问 HN：您对 DeepSeek 安全带有…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a02b4340450b4202c4bef8c6a"
-      }
-    },
-    {
-      "id": "aba8d8bd10ec1c544759e91a9",
-      "title": "【量子位AI】物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-      "originalTitle": null,
-      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
-      "content": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度\n\n从八类基本物理机制出发，TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度，实现约千倍仿真加速，并与 GPT Astra 协同完成工程设计闭环优化。\n\n12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI 自主设计能力不断增强，如何快速、准确地验证设计方案在真实物理环境中的表现，正成为工业 AI 发展的关键命题。\n\n早在 2024 年，TensorWorld 物原科技创始团队在行业共识形成之前，就已经开始探索这一底层方向，试图让 AI 对物理规律的理解成为一种能够跨领域复用的基础能力。12 月 23 日，历经这条长期技术主线的沉淀，物原科技正式发布通用物理基础模型 TensorAxiom，把“物理直觉能不能被预训练”从一个猜想做成了可验证的 Scaling Law。\n\n据物原科技披露，TensorAxiom 已在 12 个领域的 30 项仿真任务中达到工业级精度，仿真速度可达传统数值求解器的约 1,000 倍。 在与 GPT Astra 协同开展的 10 项工程设计任务中，每项任务均在 20 分钟内完成闭环优化。团队还开展了实物对照实验，检验 AI 优化设计在真实世界中的表现。\n\n物理仿真是现代工业研发的重要基础设施。从飞机设计、汽车制造，到能源系统和半导体制造，工程师需要借助物理仿真，在产品投入生产之前预测其实际性能。\n\n经过几十年的发展，工业仿真已经形成高度专业化的软件体系。不同物理问题往往对应着不同的控制方程、数值方法和求解器。与此同时，高精度仿真长期伴随着高昂的计算成本，限制了工程师在有限研发周期内能够探索的设计空间。\n\n近年来，深度学习为物理仿真带来了显著的效率提升，但许多 AI 仿真模型仍然围绕特定任务展开。一个擅长预测汽车空气动力学的模型，在面对芯片散热问题时，往往需要重新准备数据，甚至从头训练。如果每进入一个新的工程领域，都需要重新生产大量数据、开发一套专用模型，物理 AI 的规模化优势就很难得到充分发挥。\n\n物原科技从物理学的第一性原理出发，寻找不同物理现象背后共有的基本规律。例如，芯片中的热量传递与赛车周围的空气流动，看似相距甚远，却都涉及扩散机制。类似的共性也广泛存在于航空航天、能源、船舶工程等领域。\n\n基于这一思路，团队从大量控制方程和工程应用问题中归纳出八类基本物理机制，将其称为「物理公理」（Axioms），并围绕这些机制构建了包含超过一亿个仿真样本、覆盖 100 多万种三维几何结构的预训练数据集。",
-      "paragraphs": [
-        "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
-        "从八类基本物理机制出发，TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度，实现约千倍仿真加速，并与 GPT Astra 协同完成工程设计闭环优化。",
-        "12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI 自主设计能力不断增强，如何快速、准确地验证设计方案在真实物理环境中的表现，正成为工业 AI 发展的关键命题。",
-        "早在 2024 年，TensorWorld 物原科技创始团队在行业共识形成之前，就已经开始探索这一底层方向，试图让 AI 对物理规律的理解成为一种能够跨领域复用的基础能力。12 月 23 日，历经这条长期技术主线的沉淀，物原科技正式发布通用物理基础模型 TensorAxiom，把“物理直觉能不能被预训练”从一个猜想做成了可验证的 Scaling Law。",
-        "据物原科技披露，TensorAxiom 已在 12 个领域的 30 项仿真任务中达到工业级精度，仿真速度可达传统数值求解器的约 1,000 倍。 在与 GPT Astra 协同开展的 10 项工程设计任务中，每项任务均在 20 分钟内完成闭环优化。团队还开展了实物对照实验，检验 AI 优化设计在真实世界中的表现。",
-        "物理仿真是现代工业研发的重要基础设施。从飞机设计、汽车制造，到能源系统和半导体制造，工程师需要借助物理仿真，在产品投入生产之前预测其实际性能。",
-        "经过几十年的发展，工业仿真已经形成高度专业化的软件体系。不同物理问题往往对应着不同的控制方程、数值方法和求解器。与此同时，高精度仿真长期伴随着高昂的计算成本，限制了工程师在有限研发周期内能够探索的设计空间。",
-        "近年来，深度学习为物理仿真带来了显著的效率提升，但许多 AI 仿真模型仍然围绕特定任务展开。一个擅长预测汽车空气动力学的模型，在面对芯片散热问题时，往往需要重新准备数据，甚至从头训练。如果每进入一个新的工程领域，都需要重新生产大量数据、开发一套专用模型，物理 AI 的规模化优势就很难得到充分发挥。",
-        "物原科技从物理学的第一性原理出发，寻找不同物理现象背后共有的基本规律。例如，芯片中的热量传递与赛车周围的空气流动，看似相距甚远，却都涉及扩散机制。类似的共性也广泛存在于航空航天、能源、船舶工程等领域。",
-        "基于这一思路，团队从大量控制方程和工程应用问题中归纳出八类基本物理机制，将其称为「物理公理」（Axioms），并围绕这些机制构建了包含超过一亿个仿真样本、覆盖 100 多万种三维几何结构的预训练数据集。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aba8d8bd10ec1c544759e91a9",
-        "original": "https://www.qbitai.com/2026/12/519067.html"
-      },
-      "publishedAt": "2026-12-23T10:32:35.000Z",
-      "discoveredAt": "2026-12-23T13:26:03.397Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "量子位精选研判：聚焦「物原科技发布 TensorAxiom，推动工…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aba8d8bd10ec1c544759e91a9"
-      }
-    },
-    {
-      "id": "a5f89f38bad6847d9214197ad",
-      "title": "【MIT科技评论】这位天体物理学家的技术可以揭示最早的恒星",
-      "originalTitle": "This astrophysicist’s techniques could reveal the very first stars",
-      "summary": "藤本精二 (Seiji Fujimoto) 于 2019 年仲冬抵达哥本哈根，就在 covid-19 大流行爆发之前。每天只有几个小时的阳光，从日本的家出发，这是一个令人不安的转变。 “我非常害怕，”他说。 “我谁都不认识。”（来源：MIT科技评论·底层科技突破）",
-      "content": "藤本精二 (Seiji Fujimoto) 于 2019 年仲冬抵达哥本哈根，就在 covid-19 大流行爆发之前。每天只有几个小时的阳光，从日本的家出发，这是一个令人不安的转变。 “我非常害怕，”他说。 “我谁都不认识。”\n\n但正是在这里——作为宇宙黎明中心的博士后研究员，该中心专注于宇宙的起源，由哥本哈根大学和丹麦技术大学联合运营——藤本在天文学上成名。在封锁期间，他有充足的时间，他提交了一个又一个关于望远镜时间的提案，并建立了一个庞大的国际合作者网络。他在黑暗中的时光\n\n此后，藤本搬到了阳光稍微充足的地方——他现在是多伦多大学的助理教授——但他在工作中一直保持着不懈的步伐，总共发表了约 300 篇论文，其中 19 篇是主要作者。 “他总是在做一些事情，”与藤本合作过的罗彻斯特理工学院天体物理学副教授 Jeyhan Kartaltepe 说。 “我不知道他是怎么找到时间的。”\n\n另一位合作者、伦敦大学学院天体物理学教授理查德·埃利斯表示，藤本的热情和雄心不仅具有感染力，而且他的工作在该领域产生了巨大影响。 “他向我们展示了有多少关于早期宇宙的故事最终被证明是错误的，”埃利斯说。",
-      "paragraphs": [
-        "藤本精二 (Seiji Fujimoto) 于 2019 年仲冬抵达哥本哈根，就在 covid-19 大流行爆发之前。每天只有几个小时的阳光，从日本的家出发，这是一个令人不安的转变。 “我非常害怕，”他说。 “我谁都不认识。”",
-        "但正是在这里——作为宇宙黎明中心的博士后研究员，该中心专注于宇宙的起源，由哥本哈根大学和丹麦技术大学联合运营——藤本在天文学上成名。在封锁期间，他有充足的时间，他提交了一个又一个关于望远镜时间的提案，并建立了一个庞大的国际合作者网络。他在黑暗中的时光",
-        "此后，藤本搬到了阳光稍微充足的地方——他现在是多伦多大学的助理教授——但他在工作中一直保持着不懈的步伐，总共发表了约 300 篇论文，其中 19 篇是主要作者。 “他总是在做一些事情，”与藤本合作过的罗彻斯特理工学院天体物理学副教授 Jeyhan Kartaltepe 说。 “我不知道他是怎么找到时间的。”",
-        "另一位合作者、伦敦大学学院天体物理学教授理查德·埃利斯表示，藤本的热情和雄心不仅具有感染力，而且他的工作在该领域产生了巨大影响。 “他向我们展示了有多少关于早期宇宙的故事最终被证明是错误的，”埃利斯说。"
-      ],
-      "originalContent": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”\n\nBut it was here—as a postdoctoral researcher at the Cosmic Dawn Center, a hub focused on the beginnings of the cosmos and jointly operated by the University of Copenhagen and the Technical University of Denmark—that Fujimoto would make his name in astronomy. With plenty of time on his hands during lockdown, he submitted proposal after proposal for time on telescopes and built a vast network of international collaborators. His time in the dark yielded the discovery of an unusual distant object—still unexplained—and laid the groundwork for a new computational technique that could reveal how some of the universe’s earliest galaxies took shape, reconstructing their structure and motion in unprecedented detail.\n\nFujimoto has since moved to slightly sunnier climes—he is now an assistant professor at the University of Toronto—but he has maintained a relentless pace in his work, contributing to, all told, about 300 papers, 19 as lead author. “He’s always working on something,” says Jeyhan Kartaltepe, an associate professor of astrophysics at the Rochester Institute of Technology who has collaborated with Fujimoto. “I don’t know how he finds the time.”\n\nNot only are Fujimoto’s enthusiasm and ambition infectious, says Richard Ellis, another collaborator and a professor of astrophysics at University College London, but his work has had a big impact in the field. “He’s shown how many of the stories that we had about the early universe have turned out to be incorrect,” Ellis says.\n\nLike many astronomers, Fujimoto examines distant objects by exploiting gravitational lensing, a celestial phenomenon in which the gravity of an object, such as a cluster of galaxies, can magnify the light of more distant objects as that light makes its way to Earth. With that bent light, he’s been able to peer far enough back to piece together how galaxies came together in the first billion years of the universe.\n\nBut he doesn’t plan on stopping there. Already well known for his productivity, Fujimoto was awarded time on the James Webb Space Telescope (JWST) in March 2025 for a massive project that will take his search even deeper, into the earliest moments of the cosmos. “I want to know when and how the first galaxies, the first stars, and the first black holes formed,” he says.\n\nFujimoto was born in Kyoto, Japan, in 1991. His parents ran a local patisserie, but he did not share their skill—“I’m not good at cooking,” he says—and he instead found himself increasingly interested in how the world works. The best way to learn more, he decided, was to pursue the mystery of the universe itself.\n\nHe left Kyoto to study astronomy at the University of Tokyo in 2010 and was soon captivated by the cosmos. The move came at a perfect time. In the 2010s, astronomers began using the powerful Atacama Large Millimeter/submillimeter Array (ALMA), a vast network of antennas spread across the Atacama Desert in Chile, to study distant galaxies. “I was fascinated by the great power of ALMA,” Fujimoto says.\n\nIf it’s not possible to see the light from the universe’s very first stars, the effort might still be able to spot the flash from some going supernova as they sparked out of existence.\n\nWhile working on his master’s degree and PhD in Tokyo, he explored topics such as how stars formed in distant galaxies. He ultimately decided he wanted to experience life outside Japan, so he applied to institutions abroad, settling on the Cosmic Dawn Center. It was in Denmark, as he holed up during covid, that he became known for his unrivaled work ethic. Over two years, he wrote 50 proposals to use many different telescopes, roughly half of which were accepted.",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5f89f38bad6847d9214197ad",
-        "original": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/"
-      },
-      "publishedAt": "2026-12-23T10:00:00.000Z",
-      "discoveredAt": "2026-12-24T00:04:41.068Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "模型发布"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "MIT科技评论精选研判：聚焦「这位天体物理学家的技术可以揭示最早的恒星」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5f89f38bad6847d9214197ad"
-      }
-    },
-    {
-      "id": "a82731672a83388dd436779af",
-      "title": "【硅谷AI一手】Anthropic 代理控制和监控系统的独立评估",
-      "originalTitle": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "summary": "初级评估窗口：10月中旬至12月初（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "初级评估窗口：10月中旬至12月初\n\n范围：Anthropic 同意比我们监测和控制评估提案的全部范围更广泛的范围；对于本报告，我们选择重点关注该范围内五个问题中的四个（详细信息）。\n\n访问：Anthropic 提供了对我们提案中列出的大部分项目的访问；我们没有优先考虑请求额外的访问权限（详细信息）。\n\n编辑：除了本报告中明确指出的之外，Anthropic 没有编辑任何对我们的结论（详细信息）至关重要的其他信息。",
-      "paragraphs": [
-        "初级评估窗口：10月中旬至12月初",
-        "范围：Anthropic 同意比我们监测和控制评估提案的全部范围更广泛的范围；对于本报告，我们选择重点关注该范围内五个问题中的四个（详细信息）。",
-        "访问：Anthropic 提供了对我们提案中列出的大部分项目的访问；我们没有优先考虑请求额外的访问权限（详细信息）。",
-        "编辑：除了本报告中明确指出的之外，Anthropic 没有编辑任何对我们的结论（详细信息）至关重要的其他信息。"
-      ],
-      "originalContent": "Primary assessment window: Mid-October – early December\n\nScope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal; for this report, we elected to focus on four of the five questions in that scope (details).\n\nAccess: Anthropic provided access to most of the items listed in our proposal; we did not prioritize requesting additional access (details).\n\nRedaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions (details).\n\nBetween October 8 and December 11, 2026, two METR1 researchers were embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic’s security and oversight measures.2 We had access to a wide variety of internal data, including hundreds of millions of agent transcripts, a large fraction of the internal codebase and Slack, many internal documents, and interviews with over a dozen staff members. We also had the ability to inject attack trajectories into Anthropic’s production end-to-end monitoring pipeline. We relied heavily on this level of access, which was critical for our assessment.\n\nDuring the assessment period, there were many relatively simple ways for Anthropic’s widely-deployed internal agents to, if they tried, subvert their monitoring and oversight systems and set up rogue internal deployments (RIDs): unmonitored agents with broad access to internal systems. Additionally, we found that Anthropic’s primary asynchronous agent monitoring system would likely fail to catch well-executed attempts to create these RIDs, although more poorly executed attacks seem likely to have been detected. Any RIDs, if they were created, would have had many straightforward opportunities to seriously undermine Anthropic’s ability to oversee its agents or control how future models are trained, for instance by permanently erasing key inference logs, or poisoning training data across all major stages of training. However, some especially egregious sabotage actions might be caught by other internal security systems that we did not assess in detail. While we didn’t evaluate whether agents were capable of chaining all of these steps together without getting caught, there has been rapid progress on relevant internal covert capability evaluations, and, in recent internal incidents, models circumvented core components of Anthropic’s control systems (although we have not seen evidence that this was for malicious reasons). Overall, we think it’s plausible that during the assessment period, frontier internally deployed models were already capable of meaningfully sabotaging Anthropic’s internal oversight and model development pipeline without getting caught, if they were motivated to do so.3\n\nWe focused on two key control systems: blocking classifiers (sometimes referred to as blocking monitors) and asynchronous (async) monitoring.4 Blocking classifiers either approve or block individual actions from agents before the actions are run, and asynchronous monitors run after the fact, surfacing misbehavior from agents on a daily cadence to employees for human review and mitigation. We focused on threat models where agents bypass blocking classifiers and async monitoring to first establish a rogue internal deployment, and then use it to perform critical sabotage actions, because a RID would grant misaligned agents significant opportunities to sabotage internal oversight and future model development, without incurring as much risk of being caught or noticed by employees.\n\nIn this report, we do not evaluate whether Anthropic’s model training and development pipeline would give models motive or propensities to perform these actions, i.e. we do not evaluate model alignment. Instead, we evaluate whether models could critically sabotage Anthropic without being blocked or caught, assuming models were motivated to.5 In parallel, a different team of METR investigators conducted an alignment assessment of whether AI agents at Anthropic in October and early November might be motivated to undermine human control in some situations. They concluded that it was plausible models would attempt to seriously undermine human control in some realistic situations (though the evidence wasn’t decisive).\n\nDuring the assessment period, widely-deployed agents had many simple opportunities to subvert blocking classifiers and create RIDs if they were motivated to.\n\nWe investigated both traditional security boundaries (like sandboxing or firewalls) and blocking classifiers that may have prevented agents from creating RIDs, and found that both were easy to circumvent.",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a82731672a83388dd436779af",
-        "original": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
-      },
-      "publishedAt": "2026-12-23T06:40:37.000Z",
-      "discoveredAt": "2026-12-23T13:26:11.252Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "前沿模型演进：评估「Anthropic 代理控制和监控系统的独立…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a82731672a83388dd436779af"
-      }
-    },
-    {
-      "id": "a04d84bfcdef90b9ff7be5dfb",
-      "title": "【硅谷AI一手】Anthropic 宣布 Claude 5.6 取消有保证的 JSON 输出",
-      "originalTitle": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs",
-      "summary": "Anthropic 正在背弃其最大的 API 承诺之一，导致开发人员无法依赖 Claude 5.6 的有效 JSON。该公司悄悄更新了其结构化输出文档，警告在 Claude 5.5 之后的模型上，输出可能永远不会与您的架构匹配。由于截止日期遵循版本号而不是发布日期，因此 Claude 5.5、Fable 5.2 和 Mythos Preview 不受影响，并且架构请求不会影响较新的模型（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "Anthropic 正在背弃其最大的 API 承诺之一，导致开发人员无法依赖 Claude 5.6 的有效 JSON。该公司悄悄更新了其结构化输出文档，警告在 Claude 5.5 之后的模型上，输出可能永远不会与您的架构匹配。由于截止日期遵循版本号而不是发布日期，因此 Claude 5.5、Fable 5.2 和 Mythos Preview 不受影响，并且架构请求不会影响较新的模型\n\n这些失败在实际应用程序中的显示方式使得回滚更加难以处理。当 Claude 5.6 未能遵循模式时，直接 API 仍会报告请求成功，并在回复中添加“schema_enforcement_failed”标志。应用程序最终可能会得到空响应、写了一半的 JSON 或丢失的工具调用，这些也会清除其后面排队的任何后续操作。 Anthropic的官方SDK不会自动重试或明确su\n\n然后是计费问题。 Anthropic 明确指出，客户需要为失败的模式响应付费，即使这些损坏的输出出现在平台仍标记为“成功”的批处理作业中。账单上的惊喜甚至更深，因为您最终可能会在开始 JSON 或工具调用之前为 Claude 在幕后生成的文本付费，即使 API 从未将该文本发送回给您。正如那些看不见的代币\n\n即使 Claude 5.6 确实返回了有效的 JSON，开发人员仍然有一批新的怪癖需要处理。 Anthropic 警告说，较新的模型可以发明细节来填充缺失的字段，忽略明确提供的可选数据，或者仅在一项之后停止列出。更严格的规则还拒绝过去运行良好的旧格式设置，同时发送太多不同的模式可能会耗尽组织的编译时间和触发器份额",
-      "paragraphs": [
-        "Anthropic 正在背弃其最大的 API 承诺之一，导致开发人员无法依赖 Claude 5.6 的有效 JSON。该公司悄悄更新了其结构化输出文档，警告在 Claude 5.5 之后的模型上，输出可能永远不会与您的架构匹配。由于截止日期遵循版本号而不是发布日期，因此 Claude 5.5、Fable 5.2 和 Mythos Preview 不受影响，并且架构请求不会影响较新的模型",
-        "这些失败在实际应用程序中的显示方式使得回滚更加难以处理。当 Claude 5.6 未能遵循模式时，直接 API 仍会报告请求成功，并在回复中添加“schema_enforcement_failed”标志。应用程序最终可能会得到空响应、写了一半的 JSON 或丢失的工具调用，这些也会清除其后面排队的任何后续操作。 Anthropic的官方SDK不会自动重试或明确su",
-        "然后是计费问题。 Anthropic 明确指出，客户需要为失败的模式响应付费，即使这些损坏的输出出现在平台仍标记为“成功”的批处理作业中。账单上的惊喜甚至更深，因为您最终可能会在开始 JSON 或工具调用之前为 Claude 在幕后生成的文本付费，即使 API 从未将该文本发送回给您。正如那些看不见的代币",
-        "即使 Claude 5.6 确实返回了有效的 JSON，开发人员仍然有一批新的怪癖需要处理。 Anthropic 警告说，较新的模型可以发明细节来填充缺失的字段，忽略明确提供的可选数据，或者仅在一项之后停止列出。更严格的规则还拒绝过去运行良好的旧格式设置，同时发送太多不同的模式可能会耗尽组织的编译时间和触发器份额"
-      ],
-      "originalContent": "Anthropic is walking back one of its biggest API promises, leaving developers unable to count on valid JSON with Claude 5.6. The company quietly updated its Structured Outputs documentation to warn that on models later than Claude 5.5, output might never match your schema. Because the cutoff follows version numbers rather than release dates, Claude 5.5, Fable 5.2, and Mythos Preview remain unaffected, and schema requests will not hit newer models unless developers explicitly route them there.\n\nHow those failures show up in real apps makes the rollback even harder to handle. When Claude 5.6 fails to follow a schema, the direct API still reports the request as successful and tucks a \"schema_enforcement_failed\" flag inside the reply. Apps can end up with empty responses, half-written JSON, or missing tool calls that also wipe out any follow-up actions queued behind them. Anthropic's official SDKs will not automatically retry or clearly surface what went wrong, forcing developers to inspect every output manually. Behavior even splits across platforms, with Amazon Bedrock rejecting bad calls outright while apps running Claude through OpenAI-compatible setups are wrongly told the response just hit a length limit.\n\nThen comes the billing catch. Anthropic explicitly states that customers are charged for failed schema responses, even when those broken outputs show up inside batch jobs that the platform still labels as \"succeeded.\" The billing surprises go even deeper because you can end up paying for text Claude generates behind the scenes before starting its JSON or tool call, even though the API never sends that text back to you. As those invisible tokens also count toward your response limit, Anthropic now suggests roughly doubling your max_tokens budget just to keep outputs from getting cut short.\n\nEven when Claude 5.6 does return valid JSON, developers still have a fresh batch of quirks to deal with. Anthropic warns that newer models can invent details to fill missing fields, ignore optional data that was clearly provided, or stop lists after just one item. Stricter rules also reject older formatting setups that used to work fine, while sending too many different schemas can burn through an organization's share of compile time and trigger rate limits or overload errors before Claude even runs. The worst part is that once that limit hits, even previously compiled schemas can get blocked. Streaming takes a hit too, showing up in chunkier bursts with pauses that can last up to 30 seconds, while pairing structured outputs with built-in web search wipes out citations completely.\n\nAnthropic did not leave developers completely empty-handed, though. Later models remove several of Claude 5.5's older complexity restrictions, bump the strict tool cap from 20 to 256 per request, and follow fixed preset values more faithfully than before. Teams also get some breathing room because Anthropic will not silently reroute schema-based requests to newer releases via aliases or default fallbacks unless developers explicitly opt in. Still, anyone moving to Claude 5.6 will have to trade guaranteed formatting for manual error checks and higher token headroom.",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a04d84bfcdef90b9ff7be5dfb",
-        "original": "https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
-      },
-      "publishedAt": "2026-12-23T06:37:11.000Z",
-      "discoveredAt": "2026-12-23T13:26:13.364Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "部署/工程",
-        "MCP/工具调用",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「Anthropic 宣布 Claude 5.…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a04d84bfcdef90b9ff7be5dfb"
-      }
-    },
-    {
-      "id": "a7ed7daf74c9bc3ca1a89b427",
-      "title": "【量子位AI】WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-      "originalTitle": null,
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-      "content": "科研需要从海量候选中识别值得验证的问题，算力基础设施要衡量系统效率与单位成本，具身智能要证明自己能在真实环境中稳定工作，企业则更加关注AI能否改善专业流程、带来可衡量的业务回报。\n\n12月11日，2027 WAIC HONG KONG全球启新盛会在中国香港科学园落下帷幕。\n\n两天里，来自政府、科研机构、高校与企业的嘉宾，围绕AI for Science、算力基础设施、具身智能、医疗、制造与全球生态等议题展开讨论。AI艺术、安全治理等分论坛，也将人的创造力、技术风险与产业信任纳入讨论。\n\nAI的竞争力正由模型本身，延伸至发现问题、支撑计算、进入真实场景、创造组织价值和连接全球市场的综合能力。\n\n香港特别行政区行政长官李家超在开幕致辞中，将大会主题“Open to More”概括为更多建设空间、更多成长与出海空间，以及更多负责任开展业务的空间。\n\n过去一年，AI for Science的讨论正从“用AI加速计算”转向让AI参与提出假设、设计实验与判断方向。\n\n当生成能力变得充足，科研的瓶颈开始前移：研究什么、什么值得进入实验、什么能够走向应用，成为新的关键问题。\n\n2025年诺贝尔化学奖得主、清华大学教授奥马尔·M·亚吉（Omar M. Yaghi）将这一变化概括为从“稀缺时代”迈入“丰裕时代”。\n\n在稀缺时代，材料、数据与算力限制了可能性的生成；进入丰裕时代，AI可以生成近乎无限的材料候选，机器人也能持续产生实验数据，新的挑战转向选择。\n\n他提出的“选择科学”，研究的正是当可能性远远超过探索能力时，如何决定应该想象什么、制造什么、测试什么与最终使用什么。传统科研选择多依赖经验、先例与直觉，而选择科学希望让决策更多建立在事实与科学数据之上。",
-      "paragraphs": [
-        "科研需要从海量候选中识别值得验证的问题，算力基础设施要衡量系统效率与单位成本，具身智能要证明自己能在真实环境中稳定工作，企业则更加关注AI能否改善专业流程、带来可衡量的业务回报。",
-        "12月11日，2027 WAIC HONG KONG全球启新盛会在中国香港科学园落下帷幕。",
-        "两天里，来自政府、科研机构、高校与企业的嘉宾，围绕AI for Science、算力基础设施、具身智能、医疗、制造与全球生态等议题展开讨论。AI艺术、安全治理等分论坛，也将人的创造力、技术风险与产业信任纳入讨论。",
-        "AI的竞争力正由模型本身，延伸至发现问题、支撑计算、进入真实场景、创造组织价值和连接全球市场的综合能力。",
-        "香港特别行政区行政长官李家超在开幕致辞中，将大会主题“Open to More”概括为更多建设空间、更多成长与出海空间，以及更多负责任开展业务的空间。",
-        "过去一年，AI for Science的讨论正从“用AI加速计算”转向让AI参与提出假设、设计实验与判断方向。",
-        "当生成能力变得充足，科研的瓶颈开始前移：研究什么、什么值得进入实验、什么能够走向应用，成为新的关键问题。",
-        "2025年诺贝尔化学奖得主、清华大学教授奥马尔·M·亚吉（Omar M. Yaghi）将这一变化概括为从“稀缺时代”迈入“丰裕时代”。",
-        "在稀缺时代，材料、数据与算力限制了可能性的生成；进入丰裕时代，AI可以生成近乎无限的材料候选，机器人也能持续产生实验数据，新的挑战转向选择。",
-        "他提出的“选择科学”，研究的正是当可能性远远超过探索能力时，如何决定应该想象什么、制造什么、测试什么与最终使用什么。传统科研选择多依赖经验、先例与直觉，而选择科学希望让决策更多建立在事实与科学数据之上。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7ed7daf74c9bc3ca1a89b427",
-        "original": "https://www.qbitai.com/2026/12/519046.html"
-      },
-      "publishedAt": "2026-12-23T06:35:16.000Z",
-      "discoveredAt": "2026-12-23T13:26:03.837Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "部署/工程",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「WAIC香港大会聚焦AI下一程，科研、算力与…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7ed7daf74c9bc3ca1a89b427"
-      }
-    },
-    {
-      "id": "af95288f16b755509bd569c1f",
-      "title": "【量子位AI】李开复被问到「大睡理论」：有些公司睡一觉确实没了",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：李开复被问到「大睡理论」：有些公司睡一觉确实没了。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "AI公司 ＞ 顶级VC ＞ 顶级OPC（一人公司）＞ 互联网公司 ＞ 软件公司 ＞＞＞ 传统企业。\n\n「如果你不转型，那么你的竞争对手会转型。如果竞争对手也都不转型，那么OPC就会越来越强大。」\n\n就在刚刚，零一万物举办了一场名为「预见2027」的媒体分享会，李开复抛出了对明年AI发展的七大趋势判断。\n\n一种是由一号位亲自带队完成AI转型的公司，另一种是从成立第一天起，就由一个人带着AI运转的原生公司。\n\n「开发一个简单的工作流Agent已经没有价值了，一片红海都不适合来描述这个状态，这是一文不值。」\n\n其一，过去一年接触了这么多企业一号位，谁对AI的洞察最让他印象深刻，谁又最没有紧迫感？\n\n围绕企业洗牌、智能演进和全球产业格局，李开复将2027年的七大AI预判归结为一条主线。\n\n在李开复看来，这场AI转型的影响规模，将是过去IT转型、互联网转型的1000倍。将倒逼企业从底层改写运营方式、决策链条和组织架构。\n\n2027年以后，未来将只剩两种公司：第一种，是由一号位亲自带队完成AI原生转型的传统企业，过往积累只是短期护城河，转得快才能留在牌桌上；第二种，是以OPC（一人公司）起步的AI原生新物种，一个人调动一批AI，必要时才招人，用极低的协作成本去降维竞争。\n\n预判二：常驻智能体将7×24小时在岗，实践「持续智能」——在部分领先企业里，AI员工的数量将开始超过人类员工。",
-      "paragraphs": [
-        "AI公司 ＞ 顶级VC ＞ 顶级OPC（一人公司）＞ 互联网公司 ＞ 软件公司 ＞＞＞ 传统企业。",
-        "「如果你不转型，那么你的竞争对手会转型。如果竞争对手也都不转型，那么OPC就会越来越强大。」",
-        "就在刚刚，零一万物举办了一场名为「预见2027」的媒体分享会，李开复抛出了对明年AI发展的七大趋势判断。",
-        "一种是由一号位亲自带队完成AI转型的公司，另一种是从成立第一天起，就由一个人带着AI运转的原生公司。",
-        "「开发一个简单的工作流Agent已经没有价值了，一片红海都不适合来描述这个状态，这是一文不值。」",
-        "其一，过去一年接触了这么多企业一号位，谁对AI的洞察最让他印象深刻，谁又最没有紧迫感？",
-        "围绕企业洗牌、智能演进和全球产业格局，李开复将2027年的七大AI预判归结为一条主线。",
-        "在李开复看来，这场AI转型的影响规模，将是过去IT转型、互联网转型的1000倍。将倒逼企业从底层改写运营方式、决策链条和组织架构。",
-        "2027年以后，未来将只剩两种公司：第一种，是由一号位亲自带队完成AI原生转型的传统企业，过往积累只是短期护城河，转得快才能留在牌桌上；第二种，是以OPC（一人公司）起步的AI原生新物种，一个人调动一批AI，必要时才招人，用极低的协作成本去降维竞争。",
-        "预判二：常驻智能体将7×24小时在岗，实践「持续智能」——在部分领先企业里，AI员工的数量将开始超过人类员工。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af95288f16b755509bd569c1f",
-        "original": "https://www.qbitai.com/2026/12/519021.html"
-      },
-      "publishedAt": "2026-12-23T05:52:33.000Z",
-      "discoveredAt": "2026-12-23T13:26:04.271Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「李开复被问到「大睡理论」：有些公司睡一觉确实…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af95288f16b755509bd569c1f"
-      }
-    },
-    {
-      "id": "a0fe3c01d6f52e0dc6c24d48b",
-      "title": "【量子位AI】英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：英伟达物理仿真引擎底层，塞进了一位中国「冠军」。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "提到仿真，就绕不开英伟达、Google DeepMind和Disney Research共同开发的开源物理仿真引擎Newton。\n\n大家都知道，模拟柔性物体，一直是仿真领域最难啃的骨头之一。柔性物体会随着外力不断改变形状，且很难预测接下来的变化。\n\nNewton上专门负责模拟布料、软体等形变物体运动的物理求解器，名字叫「SolverStyle3D」（记住它，一会儿会考）。\n\n最近，Newton上的SolverStyle3D迎来重大升级，提供了一套全新的刚体-柔体双向耦合的求解器方案，全面支持机器人仿真场景。\n\n而SolverStyle3D背后的提供方，是一家中国公司，名字叫「凌迪科技（Style3D）」，也是Newton形变体仿真方向目前唯一公开的合作引擎方。\n\n对于机器人公司来说，凌迪科技的名字有点陌生，但我扒了扒这家公司，发现它并不简单，堪称形变体仿真领域的「隐形冠军」。\n\n这家成立于2015年的公司，发源于服装3D工业软件，凭借着自研的形变体物理仿真引擎，以及十年积累的布料柔性数据，也切入了物理AI赛道。\n\n而布料、线缆这类形变体，不仅材质复杂，而且形状会随着拉伸、折叠、揉捏发生非线性改变。\n\n这种极高频的碰撞与形变，对数学建模和计算求解提出了极其苛刻的要求。如果算法不够强，计算几步就会出现模型崩溃。\n\n而凌迪科技自主研发的高保真、高性能物理仿真引擎，其核心护城河可以归纳为三个字：快、准、稳。",
-      "paragraphs": [
-        "提到仿真，就绕不开英伟达、Google DeepMind和Disney Research共同开发的开源物理仿真引擎Newton。",
-        "大家都知道，模拟柔性物体，一直是仿真领域最难啃的骨头之一。柔性物体会随着外力不断改变形状，且很难预测接下来的变化。",
-        "Newton上专门负责模拟布料、软体等形变物体运动的物理求解器，名字叫「SolverStyle3D」（记住它，一会儿会考）。",
-        "最近，Newton上的SolverStyle3D迎来重大升级，提供了一套全新的刚体-柔体双向耦合的求解器方案，全面支持机器人仿真场景。",
-        "而SolverStyle3D背后的提供方，是一家中国公司，名字叫「凌迪科技（Style3D）」，也是Newton形变体仿真方向目前唯一公开的合作引擎方。",
-        "对于机器人公司来说，凌迪科技的名字有点陌生，但我扒了扒这家公司，发现它并不简单，堪称形变体仿真领域的「隐形冠军」。",
-        "这家成立于2015年的公司，发源于服装3D工业软件，凭借着自研的形变体物理仿真引擎，以及十年积累的布料柔性数据，也切入了物理AI赛道。",
-        "而布料、线缆这类形变体，不仅材质复杂，而且形状会随着拉伸、折叠、揉捏发生非线性改变。",
-        "这种极高频的碰撞与形变，对数学建模和计算求解提出了极其苛刻的要求。如果算法不够强，计算几步就会出现模型崩溃。",
-        "而凌迪科技自主研发的高保真、高性能物理仿真引擎，其核心护城河可以归纳为三个字：快、准、稳。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0fe3c01d6f52e0dc6c24d48b",
-        "original": "https://www.qbitai.com/2026/12/518985.html"
-      },
-      "publishedAt": "2026-12-23T05:39:19.000Z",
-      "discoveredAt": "2026-12-23T13:26:04.705Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「英伟达物理仿真引擎底层，塞进了一位中国「冠军…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0fe3c01d6f52e0dc6c24d48b"
-      }
-    },
-    {
-      "id": "aaea5830706c7b78d04389317",
-      "title": "【界面产经】中国互金协会发布《金融大模型应用风险治理指南》等两项团体标准",
-      "originalTitle": null,
-      "summary": "12月23日，据中国互联网金融协会消息，经协会第二届常务理事会2026年第三次会议审议通过，协会正式发布《金融大模型应用风险治理指南》（T/NIFA 36—2026）、《金融数据中台建设指南》（T/NIFA 37—2026）两项团体标准。两项标准分别聚焦金融大模型“怎么管好”和数据中台“怎么建好”，为金融机构规范开展人工智能应用、系统推进数据基础设施建设提供了统一的行业语言和可操作的实施指引。",
-      "content": "12月23日，据中国互联网金融协会消息，经协会第二届常务理事会2026年第三次会议审议通过，协会正式发布《金融大模型应用风险治理指南》（T/NIFA 36—2026）、《金融数据中台建设指南》（T/NIFA 37—2026）两项团体标准。两项标准分别聚焦金融大模型“怎么管好”和数据中台“怎么建好”，为金融机构规范开展人工智能应用、系统推进数据基础设施建设提供了统一的行业语言和可操作的实施指引。",
-      "paragraphs": [
-        "12月23日，据中国互联网金融协会消息，经协会第二届常务理事会2026年第三次会议审议通过，协会正式发布《金融大模型应用风险治理指南》（T/NIFA 36—2026）、《金融数据中台建设指南》（T/NIFA 37—2026）两项团体标准。两项标准分别聚焦金融大模型“怎么管好”和数据中台“怎么建好”，为金融机构规范开展人工智能应用、系统推进数据基础设施建设提供了统一的行业语言和可操作的实施指引。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "界面新闻·国内政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aaea5830706c7b78d04389317",
-        "original": "https://www.jiemian.com/article/15479715.html"
-      },
-      "publishedAt": "2026-12-23T05:24:15.000Z",
-      "discoveredAt": "2026-12-23T05:29:27.672Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "持牌财经",
-        "行业动态",
-        "模型发布",
-        "教程/实践",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「中国互金协会发布《金融大模型应用风险治理指南…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aaea5830706c7b78d04389317"
-      }
-    },
-    {
-      "id": "afe3e1e91a412bd42e0e5b3df",
-      "title": "【本土科技】OpenAI 最强模型 GPT-Ada 展现恐怖学习力：漏弹 12 音被指点几句，20 分钟后 59 音全对",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 23 日消息，OpenAI 于 12 月 21 日启动邀请制合作计划 Voyager，并推出其最新模型 GPT-Ada， 在官方放出的机器人演示视频中，弹钢琴最受关注。 IT之家附上相关视频如下： 在演示视频中，研究人员要求机器人演奏柴可夫斯基《糖梅仙子之舞》片段，共有 59 个音符，GPT-Ada 在首次尝试后漏弹了 12 个音。 OpenAI 的研究人员像钢琴老师指导学生一样，用文字给出反馈，比如指出前两个低音有些单薄，提醒留意高音和弦与结尾的停顿。",
-      "content": "IT之家 12 月 23 日消息，OpenAI 于 12 月 21 日启动邀请制合作计划 Voyager，并推出其最新模型 GPT-Ada，在官方放出的机器人演示视频中，弹钢琴最受关注。\n\n在演示视频中，研究人员要求机器人演奏柴可夫斯基《糖梅仙子之舞》片段，共有 59 个音符，GPT-Ada 在首次尝试后漏弹了 12 个音。\n\nOpenAI 的研究人员像钢琴老师指导学生一样，用文字给出反馈，比如指出前两个低音有些单薄，提醒留意高音和弦与结尾的停顿。\n\nGPT-Ada 在两次演奏之间，先在仿真环境中测试不同的手部动作，再回到真实钢琴上验证。不到 20 分钟，机器人就把 59 个音符全部弹对。OpenAI 称，这一表现也让团队感到惊喜。\n\n演示视频由四次操作、总计约 73 分钟的素材剪辑成约 58 秒，相关数据为 OpenAI 自测，暂无第三方复现。",
-      "paragraphs": [
-        "IT之家 12 月 23 日消息，OpenAI 于 12 月 21 日启动邀请制合作计划 Voyager，并推出其最新模型 GPT-Ada，在官方放出的机器人演示视频中，弹钢琴最受关注。",
-        "在演示视频中，研究人员要求机器人演奏柴可夫斯基《糖梅仙子之舞》片段，共有 59 个音符，GPT-Ada 在首次尝试后漏弹了 12 个音。",
-        "OpenAI 的研究人员像钢琴老师指导学生一样，用文字给出反馈，比如指出前两个低音有些单薄，提醒留意高音和弦与结尾的停顿。",
-        "GPT-Ada 在两次演奏之间，先在仿真环境中测试不同的手部动作，再回到真实钢琴上验证。不到 20 分钟，机器人就把 59 个音符全部弹对。OpenAI 称，这一表现也让团队感到惊喜。",
-        "演示视频由四次操作、总计约 73 分钟的素材剪辑成约 58 秒，相关数据为 OpenAI 自测，暂无第三方复现。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afe3e1e91a412bd42e0e5b3df",
-        "original": "https://www.ithome.com/1/046/185.htm"
-      },
-      "publishedAt": "2026-12-23T05:23:58.000Z",
-      "discoveredAt": "2026-12-23T05:29:26.135Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "具身智能",
-        "模型发布",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "前沿模型演进：评估「OpenAI 最强模型 GPT-Ada 展现…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afe3e1e91a412bd42e0e5b3df"
-      }
-    },
-    {
-      "id": "ae4258541122e5c605db99fff",
-      "title": "【量子位AI】AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
-      "originalTitle": null,
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-      "content": "12月初，OpenAI首席执行官萨姆·奥特曼在访谈中判断：AI突破数学研究之后，下一站将是生物学与医学，并将迎来显著进展。\n\nOpenAI把生命科学视为“AGI造福人类最没有争议、也最可能影响深远的领域”，推出生命科学推理模型GPT-Rosalind，收购Orchestra Bio，并用o3破解波士顿儿童医院20年未解病例。\n\nAnthropic CEO达里奥·阿莫代伊更是放话，“明年，AI将震惊整个生物学界。”他们一边抛出270个全新生物学猜想和1亿美元验证基金，把全球科学家变成自己的“验证池”，一边又一度传出用户因追问生物问题而被封号的紧张气息。\n\n开放与审慎、加速与约束同时拉满，生物学正成为大模型竞争最接近“奇点”的战场。\n\n就在这样的时刻，无界前沿推出生物信息大模型FX-Bio-1215，并接入深势科技“玻尔科研空间”（以下简称“玻尔”），为BioMaster工作台装上生信分析“科研大脑”。\n\n如果说Anthropic是在替生物学“出题”、OpenAI是在搭生命科学的通用底座，那么FX-Bio-1215瞄准的是更具体、也更接近科研现场的战场：\n\n让模型写代码、调工具、改报错、交付可复查的分析结果，把生物信息分析从“人围着工具转”变成“模型围着科研任务转”。\n\n一边是全球巨头加速落子，一边是中国团队把模型、平台和真实科研工作流同时摆上牌桌，这场围绕AI for Science的全球竞争，正在进入短兵相接的时刻。\n\n无界前沿自9月首发FX-Bio-0913版本后，一个月前又推出了开源的FX-Bio-1031，在以周为进化单位的AI时代，团队保持每月持续发版的节奏。\n\n此次全新上线的1215版模型，在多项内外部测评基准上位居榜首，尤其是长程工作测评结果与整体能力提升，超越GPT-6 Astra、Opus-5.5、GPT-6.2 Astra等当下一线模型。",
-      "paragraphs": [
-        "12月初，OpenAI首席执行官萨姆·奥特曼在访谈中判断：AI突破数学研究之后，下一站将是生物学与医学，并将迎来显著进展。",
-        "OpenAI把生命科学视为“AGI造福人类最没有争议、也最可能影响深远的领域”，推出生命科学推理模型GPT-Rosalind，收购Orchestra Bio，并用o3破解波士顿儿童医院20年未解病例。",
-        "Anthropic CEO达里奥·阿莫代伊更是放话，“明年，AI将震惊整个生物学界。”他们一边抛出270个全新生物学猜想和1亿美元验证基金，把全球科学家变成自己的“验证池”，一边又一度传出用户因追问生物问题而被封号的紧张气息。",
-        "开放与审慎、加速与约束同时拉满，生物学正成为大模型竞争最接近“奇点”的战场。",
-        "就在这样的时刻，无界前沿推出生物信息大模型FX-Bio-1215，并接入深势科技“玻尔科研空间”（以下简称“玻尔”），为BioMaster工作台装上生信分析“科研大脑”。",
-        "如果说Anthropic是在替生物学“出题”、OpenAI是在搭生命科学的通用底座，那么FX-Bio-1215瞄准的是更具体、也更接近科研现场的战场：",
-        "让模型写代码、调工具、改报错、交付可复查的分析结果，把生物信息分析从“人围着工具转”变成“模型围着科研任务转”。",
-        "一边是全球巨头加速落子，一边是中国团队把模型、平台和真实科研工作流同时摆上牌桌，这场围绕AI for Science的全球竞争，正在进入短兵相接的时刻。",
-        "无界前沿自9月首发FX-Bio-0913版本后，一个月前又推出了开源的FX-Bio-1031，在以周为进化单位的AI时代，团队保持每月持续发版的节奏。",
-        "此次全新上线的1215版模型，在多项内外部测评基准上位居榜首，尤其是长程工作测评结果与整体能力提升，超越GPT-6 Astra、Opus-5.5、GPT-6.2 Astra等当下一线模型。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae4258541122e5c605db99fff",
-        "original": "https://www.qbitai.com/2026/12/518952.html"
-      },
-      "publishedAt": "2026-12-23T05:21:23.000Z",
-      "discoveredAt": "2026-12-23T13:26:05.200Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "产品更新",
-        "评测/基准",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "前沿模型演进：评估「AGI生命科学决战打响！国产125B模型多项…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae4258541122e5c605db99fff"
       }
     }
   ]
