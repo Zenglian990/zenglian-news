@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T10:03:08.830Z",
+  "generatedAt": "2026-12-25T17:33:39.321Z",
   "query": {
     "mode": "selected",
     "category": "tech",
@@ -10,6 +10,158 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "a46f59cfba50847ea569b73d3",
+      "title": "【硅谷AI一手】询问 HN：Anthropic 是否使用选择退出的 Claude 轨迹来构建 RL 环境？",
+      "originalTitle": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "summary": "只需阅读 Anthropic 的隐私政策（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "只需阅读 Anthropic 的隐私政策\n\n第 10 节介绍了我的投入和产出：改进服务并进行研究（不包括模型训练）\n\n第 2 节说：……训练和改进 Anthropic AI 模型，除非您通过帐户设置选择退出。",
+      "paragraphs": [
+        "只需阅读 Anthropic 的隐私政策",
+        "第 10 节介绍了我的投入和产出：改进服务并进行研究（不包括模型训练）",
+        "第 2 节说：……训练和改进 Anthropic AI 模型，除非您通过帐户设置选择退出。"
+      ],
+      "originalContent": "Just read through Anthropic’s privacy policy\n\nhttps://www.anthropic.com/legal/privacy\n\nSection 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training)\n\nSection 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings.\n\nQ: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine?\n\nThat would explain these subsidized $20/$200 subscriptions.",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a46f59cfba50847ea569b73d3",
+        "original": "https://news.ycombinator.com/item?id=51050528"
+      },
+      "publishedAt": "2026-12-25T15:34:21.000Z",
+      "discoveredAt": "2026-12-25T17:32:59.914Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "安全/对齐",
+        "政策/监管",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「询问 HN：Anthropic 是否使用选择…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a46f59cfba50847ea569b73d3"
+      }
+    },
+    {
+      "id": "a6148e5480f9e2a1ded82e132",
+      "title": "【硅谷AI一手】Grug Brained AI 开发人员：法学硕士附录（2025 年）",
+      "originalTitle": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "summary": "前言：本附录是对原始 Grug Brained 开发人员指南的非官方补充。最初的智慧是由开明的 grug 大脑开发者自己分享的。这个对法学硕士工具的谦虚补充是由一位经历过人工智能革命并幸存下来的家伙提供的。原始的咕噜声值得所有的赞誉，因为它展示了咕噜声的方式。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "前言：本附录是对原始 Grug Brained 开发人员指南的非官方补充。最初的智慧是由开明的 grug 大脑开发者自己分享的。这个对法学硕士工具的谦虚补充是由一位经历过人工智能革命并幸存下来的家伙提供的。原始的咕噜声值得所有的赞誉，因为它展示了咕噜声的方式。\n\ngrug 在开发者洞里听到了很多关于新神奇工具：LLM 助手的讨论！\n\n大脑袋说“LLM 让你的编码速度提高 10 倍！取代所有初级笨蛋！”\n\ngrug 尝试 github copilot，尝试光标，尝试克劳德代码，尝试许多神奇的工具",
+      "paragraphs": [
+        "前言：本附录是对原始 Grug Brained 开发人员指南的非官方补充。最初的智慧是由开明的 grug 大脑开发者自己分享的。这个对法学硕士工具的谦虚补充是由一位经历过人工智能革命并幸存下来的家伙提供的。原始的咕噜声值得所有的赞誉，因为它展示了咕噜声的方式。",
+        "grug 在开发者洞里听到了很多关于新神奇工具：LLM 助手的讨论！",
+        "大脑袋说“LLM 让你的编码速度提高 10 倍！取代所有初级笨蛋！”",
+        "grug 尝试 github copilot，尝试光标，尝试克劳德代码，尝试许多神奇的工具"
+      ],
+      "originalContent": "Preface: This appendix is an unofficial addition to the original Grug Brained Developer guide. The original wisdom was shared by the enlightened grug brain developer themselves. This humble addition on LLM tools is offered by a fellow grug who has suffered through the AI revolution and lived to tell the tale. Original grug deserves all credit for showing the way of the grug.\n\ngrug hear much talk in developer cave about new magic tool: LLM assistant!\n\nbig brain say \"LLM make you code 10x faster! replace all junior grug!\"\n\ngrug try github copilot, try cursor, try claude code, try many magic tool\n\nremember complexity demon? worst enemy of grug?\n\nwell, complexity demon very excited about LLM! why?\n\nbecause LLM make very easy create LOTS of code very fast! code everywhere! files everywhere!\n\nbefore LLM: junior grug write 100 line bad code, take week\n\nafter LLM: junior grug generate 10,000 line bad code, take day\n\ncomplexity demon rubbing hands together, very happy",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6148e5480f9e2a1ded82e132",
+        "original": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
+      },
+      "publishedAt": "2026-12-25T14:59:14.000Z",
+      "discoveredAt": "2026-12-25T17:33:00.490Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "编码",
+        "产品更新",
+        "教程/实践",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "X/HN精选研判：聚焦「Grug Brained AI 开发人员：法…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6148e5480f9e2a1ded82e132"
+      }
+    },
+    {
+      "id": "ae561df8383fade3f7841c824",
+      "title": "【硅谷AI一手】美国参议员警告 Meta、谷歌、OpenAI、SpaceX 切勿对举报人进行报复",
+      "originalTitle": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+      "summary": "X/HN·硅谷AI与硬核科技一手报道：US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "X/HN·硅谷AI与硬核科技一手报道：US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「US senator warns Meta,…」在智能体自主规划与工具链协同上的演进。",
+      "paragraphs": [
+        "X/HN·硅谷AI与硬核科技一手报道：US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
+        "生产力范式转移：聚焦「US senator warns Meta,…」在智能体自主规划与工具链协同上的演进。"
+      ],
+      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「US senator warns Meta,…」在智能体自主规划与工具链协同上的演进。",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae561df8383fade3f7841c824",
+        "original": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/"
+      },
+      "publishedAt": "2026-12-25T14:17:42.000Z",
+      "discoveredAt": "2026-12-25T17:33:01.054Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "部署/工程",
+        "论文/研究",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「美国参议员警告 Meta、谷歌、OpenAI…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae561df8383fade3f7841c824"
+      }
+    },
+    {
+      "id": "adf59389826d012c3af788fd7",
+      "title": "【MIT科技评论】微型追踪器正在解开昆虫的生活",
+      "originalTitle": "Tiny trackers are unlocking the lives of insects",
+      "summary": "在贾雷特·丹尼尔斯手机上的应用程序中，他可以看到从佛罗里达州中部向北延伸的小蓝点线。他们从盖恩斯维尔附近开始，再次出现在田纳西州东部的亚特兰大附近，最后到达俄亥俄州东南部。佛罗里达大学的昆虫学家丹尼尔斯正在观察一只帝王蝶向北迁徙，距离墨西哥数百英里。（来源：MIT科技评论·底层科技突破）",
+      "content": "在贾雷特·丹尼尔斯手机上的应用程序中，他可以看到从佛罗里达州中部向北延伸的小蓝点线。他们从盖恩斯维尔附近开始，再次出现在田纳西州东部的亚特兰大附近，最后到达俄亥俄州东南部。佛罗里达大学的昆虫学家丹尼尔斯正在观察一只帝王蝶向北迁徙，距离墨西哥数百英里。\n\n丹尼尔斯是越来越多的研究人员之一，他们正在构建一种昆虫网络，该网络由附着在蝴蝶和大黄蜂等生物身上的微型追踪器网络提供动力。在栖息地破坏和气候变化导致传粉昆虫数量急剧下降的时代，即使是这些生物体如何移动的最小细节也可能为关键的保护决策提供信息。\n\n尽管无线电项圈和 GPS 标签几十年来一直跟踪着迁徙的哺乳动物和鸟类在野外的长途跋涉，但到目前为止，这些设备对于昆虫来说太大太重了。丹尼尔斯的团队正在测试一种名为 BluMorpho 的新型发射器，它的重量不到一粒米，配有小型太阳能电池板和两英寸的天线。美国鱼类和野生动物管理局 (USFWS) 正在使用相同的标签来追踪保护区附近的大黄蜂\n\n建立这个网络已经引起了轰动。美国鱼类和野生动物管理局的生物学家观察到一只大黄蜂在四天内跨越密西西比河 30 次，这表明它在河的一侧觅食并在另一侧筑巢。另一个人一天行驶了 14 英里，相当于一个人行驶了 1,000 多英里。",
+      "paragraphs": [
+        "在贾雷特·丹尼尔斯手机上的应用程序中，他可以看到从佛罗里达州中部向北延伸的小蓝点线。他们从盖恩斯维尔附近开始，再次出现在田纳西州东部的亚特兰大附近，最后到达俄亥俄州东南部。佛罗里达大学的昆虫学家丹尼尔斯正在观察一只帝王蝶向北迁徙，距离墨西哥数百英里。",
+        "丹尼尔斯是越来越多的研究人员之一，他们正在构建一种昆虫网络，该网络由附着在蝴蝶和大黄蜂等生物身上的微型追踪器网络提供动力。在栖息地破坏和气候变化导致传粉昆虫数量急剧下降的时代，即使是这些生物体如何移动的最小细节也可能为关键的保护决策提供信息。",
+        "尽管无线电项圈和 GPS 标签几十年来一直跟踪着迁徙的哺乳动物和鸟类在野外的长途跋涉，但到目前为止，这些设备对于昆虫来说太大太重了。丹尼尔斯的团队正在测试一种名为 BluMorpho 的新型发射器，它的重量不到一粒米，配有小型太阳能电池板和两英寸的天线。美国鱼类和野生动物管理局 (USFWS) 正在使用相同的标签来追踪保护区附近的大黄蜂",
+        "建立这个网络已经引起了轰动。美国鱼类和野生动物管理局的生物学家观察到一只大黄蜂在四天内跨越密西西比河 30 次，这表明它在河的一侧觅食并在另一侧筑巢。另一个人一天行驶了 14 英里，相当于一个人行驶了 1,000 多英里。"
+      ],
+      "originalContent": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north, traveling several hundred miles from Mexico.\n\nDaniels is among a growing number of researchers building a kind of internet of insects, powered by networks of tiny trackers attached to critters like butterflies and bumblebees. In an era when pollinator numbers are plummeting amid habitat destruction and climate change, even the smallest detail about how these organisms move could inform crucial conservation decisions.\n\nAlthough radio collars and GPS tags have followed migrating mammals and birds on their long treks through the wild for decades, until now the devices have simply been too large and heavy for insects. Daniels’s team is testing a new transmitter called BluMorpho, which weighs less than a grain of rice and sports a small solar panel and a two-inch antenna. The US Fish and Wildlife Service (USFWS) is using the same tags to track bumblebees near a recently restored prairie in Illinois.\n\nBuilding out this network has already created buzz. Biologists with the USFWS watched a bumblebee cross the Mississippi River 30 times in four days, which hints that it forages on one side of the river and nests on the other. Another traveled 14 miles in one day, the equivalent of a human traveling over 1,000 miles.\n\nStill, the devices aren’t perfect. BluMorpho trackers work like Apple AirTags, which means there has to be a Bluetooth-enabled smartphone nearby to capture an insect’s location. That makes following them through unpopulated areas difficult. And at $200 a pop, the tags aren’t cheap. The University of Florida has only 20 trackers, and the USFWS deploys just 18. That’s scant given the quadrillions of bugs in the US alone, but it’s enough to glean insights. “We didn’t get any locations from these animals before, and now we’re getting thousands,” says Ryan Norris, a movement ecologist at the University of Guelph in Canada who studies dragonflies and monarchs.\n\nAs prices come down and access to the devices grows, Daniels is looking forward to a new era of big bug data. The insights it uncovers could allow scientists to track the journeys that pollinate plants and form the basis of our food webs, bolstering efforts to save beleaguered pollinators.\n\nCarrie Arnold is a freelance science journalist who lives in Virginia.",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf59389826d012c3af788fd7",
+        "original": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+      },
+      "publishedAt": "2026-12-25T10:00:00.000Z",
+      "discoveredAt": "2026-12-25T17:32:58.520Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "模型发布"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "MIT科技评论精选研判：聚焦「微型追踪器正在解开昆虫的生活」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf59389826d012c3af788fd7"
+      }
+    },
     {
       "id": "a88f032068470249cf1030d81",
       "title": "【国内财经】中国国家算力互联互通科研行业节点工程建设启动",
@@ -281,6 +433,99 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa009748394c9928190a30b9e"
+      }
+    },
+    {
+      "id": "a545e3890e31cace35bfb0898",
+      "title": "【量子位AI】范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "originalTitle": null,
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "content": "近日，范式智能团队发布并开源端侧机器人规划模型 Phai-E1。该模型接入 PhanthyMotus 具身 Agent 框架运行，参数量 4B，定位为机器人系统推理与规划层模型，主打本地部署、快速响应与无网环境下的长程任务规划。\n\nPhanthyMotus 为范式智能此前发布的跨本体通用具身 Agent 框架，提供多模态感知、技能库、长程规划、执行反馈与异常重规划等模块，并通过卡片式接口连接通用模型、专用小模型与机器人本体。\n\n官方介绍，Phai-E1 后训练数据覆盖 100,000+ 条多类机器人真机与仿真轨迹，训练目标包括规划、任务分解、tool calling 与失败重规划；运行中接入 Agent Loop、MCP 总线与技能库，形成“感知—思考—执行—反馈—重规划”闭环。\n\n评测方面，官方在 LIBERO 及扰动增强版 LIBERO-Pro 基准中给出对照：在 VLA 模型 Pi0.5 不做微调的情况下，将其接入 PhanthyMotus 并由 Phai-E1 担任规划层，Goal、Spatial、Object、10 四项子任务整体平均表现由 0.53 提升至 0.75，高于 Pi0.5 直驱。官方称，该组合在跨场景通用性与异常恢复上亦优于纯 VLA 直驱，并在指定任务上逼近 GPT-6.3 Astra 级云端大模型直驱方案的规划表现。\n\n真机验证中，团队在 Franka 机械臂上完成“拼单词”任务：面对五块朝向不一的字母积木，系统完成朝向判断、排序、逐块放置、偏差自纠与成词校验，全程无云端依赖与人工介入。\n\n目前，Phai-E1 已作为可选 Planner 接入 PhanthyMotus，开发者可选择 Phai-E1 或自选通用大模型作为 Planner，并通过 PhanthyMotus SDK 在端侧部署运行。Phai-E1 权重已同步上线 Hugging Face 与魔搭社区。\n\nPhai-E1 官网：https://phai.phanthy.com/e1 PhanthyMotus 体验入口：https://motus.phanthy.com/zh/updates/phai-e1 Hugging Face：https://huggingface.co/PhaiModelLab/Phai-E1 ModelScope：https://www.modelscope.cn/models/PhaiModelLab/Phai-E1\n\n近日，范式正式举办 PhanthyMotus 生态社区共建计划发布会，宣布其首个通用具身Agent底座从“开源”迈入“多方共建”新阶段。\n\n范式智能技术集团有限公司联合北京睿思智联科技有限公司宣布，一站式生产级 AI 部署平台“模域”正式上线。\n\n范式成为《中国AI算力管理平台技术能力评估，2026》综合评分位列第一的厂商。",
+      "paragraphs": [
+        "近日，范式智能团队发布并开源端侧机器人规划模型 Phai-E1。该模型接入 PhanthyMotus 具身 Agent 框架运行，参数量 4B，定位为机器人系统推理与规划层模型，主打本地部署、快速响应与无网环境下的长程任务规划。",
+        "PhanthyMotus 为范式智能此前发布的跨本体通用具身 Agent 框架，提供多模态感知、技能库、长程规划、执行反馈与异常重规划等模块，并通过卡片式接口连接通用模型、专用小模型与机器人本体。",
+        "官方介绍，Phai-E1 后训练数据覆盖 100,000+ 条多类机器人真机与仿真轨迹，训练目标包括规划、任务分解、tool calling 与失败重规划；运行中接入 Agent Loop、MCP 总线与技能库，形成“感知—思考—执行—反馈—重规划”闭环。",
+        "评测方面，官方在 LIBERO 及扰动增强版 LIBERO-Pro 基准中给出对照：在 VLA 模型 Pi0.5 不做微调的情况下，将其接入 PhanthyMotus 并由 Phai-E1 担任规划层，Goal、Spatial、Object、10 四项子任务整体平均表现由 0.53 提升至 0.75，高于 Pi0.5 直驱。官方称，该组合在跨场景通用性与异常恢复上亦优于纯 VLA 直驱，并在指定任务上逼近 GPT-6.3 Astra 级云端大模型直驱方案的规划表现。",
+        "真机验证中，团队在 Franka 机械臂上完成“拼单词”任务：面对五块朝向不一的字母积木，系统完成朝向判断、排序、逐块放置、偏差自纠与成词校验，全程无云端依赖与人工介入。",
+        "目前，Phai-E1 已作为可选 Planner 接入 PhanthyMotus，开发者可选择 Phai-E1 或自选通用大模型作为 Planner，并通过 PhanthyMotus SDK 在端侧部署运行。Phai-E1 权重已同步上线 Hugging Face 与魔搭社区。",
+        "Phai-E1 官网：https://phai.phanthy.com/e1 PhanthyMotus 体验入口：https://motus.phanthy.com/zh/updates/phai-e1 Hugging Face：https://huggingface.co/PhaiModelLab/Phai-E1 ModelScope：https://www.modelscope.cn/models/PhaiModelLab/Phai-E1",
+        "近日，范式正式举办 PhanthyMotus 生态社区共建计划发布会，宣布其首个通用具身Agent底座从“开源”迈入“多方共建”新阶段。",
+        "范式智能技术集团有限公司联合北京睿思智联科技有限公司宣布，一站式生产级 AI 部署平台“模域”正式上线。",
+        "范式成为《中国AI算力管理平台技术能力评估，2026》综合评分位列第一的厂商。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a545e3890e31cace35bfb0898",
+        "original": "https://www.qbitai.com/2026/12/519396.html"
+      },
+      "publishedAt": "2026-12-25T03:44:33.000Z",
+      "discoveredAt": "2026-12-25T17:32:59.384Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "具身智能",
+        "端侧",
+        "开源生态",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "开源工程价值：「范式智能PhanthyMotus接入4B端侧…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a545e3890e31cace35bfb0898"
+      }
+    },
+    {
+      "id": "ae633d31f81d13eb33f81cc79",
+      "title": "【量子位AI】语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "也是治好了AI圈的一个坏毛病。平时说句话恨不得往里塞八个英文名词，Skill、Token、Harness……每次来回切中英文键盘，简直反人类。\n\n不过，意料之内的是，像「人名」这种高度个人化的语料，豆包输入法一开始依然没能正确识别。\n\n现在豆包输入法就可以做到，你手动纠正过的词，它能记进个人词库里，下次再说，便能优先识别出来。\n\n语音识别很厉害，可一回到其他功能，还是旧逻辑，总感觉像是在传统输入法上套了个ASR。\n\n这也是为什么，除了Vibe Coding之外，我日常使用语音输入的频率并不高。\n\n一些太技术的参数就不过多赘述，作为语音输入法，豆包的识别准确率是有目共睹的。\n\n但这有个悖论，办公室安安静静的，旁边还坐着一排同事，你好意思突然对着电脑一顿嚷嚷吗？\n\n结果刚打开麦克风，左右两侧的同事不约而同地看向了我，给我带宽干蒙了，磕磕巴巴说了一堆毫无逻辑的车轱辘话，脚趾头都差点给地板抠烂😭。\n\n自此以后我便暗暗发誓，除非哪天公司给每个工位都发个隔音罩罩起来，我再也不会在公司尝试语音输入！！\n\n就挺难受的，最近一直在高频率搜索各类语音输入硬件（静音口罩、耳机、麦克风……），但感觉都不太成熟。",
+      "paragraphs": [
+        "也是治好了AI圈的一个坏毛病。平时说句话恨不得往里塞八个英文名词，Skill、Token、Harness……每次来回切中英文键盘，简直反人类。",
+        "不过，意料之内的是，像「人名」这种高度个人化的语料，豆包输入法一开始依然没能正确识别。",
+        "现在豆包输入法就可以做到，你手动纠正过的词，它能记进个人词库里，下次再说，便能优先识别出来。",
+        "语音识别很厉害，可一回到其他功能，还是旧逻辑，总感觉像是在传统输入法上套了个ASR。",
+        "这也是为什么，除了Vibe Coding之外，我日常使用语音输入的频率并不高。",
+        "一些太技术的参数就不过多赘述，作为语音输入法，豆包的识别准确率是有目共睹的。",
+        "但这有个悖论，办公室安安静静的，旁边还坐着一排同事，你好意思突然对着电脑一顿嚷嚷吗？",
+        "结果刚打开麦克风，左右两侧的同事不约而同地看向了我，给我带宽干蒙了，磕磕巴巴说了一堆毫无逻辑的车轱辘话，脚趾头都差点给地板抠烂😭。",
+        "自此以后我便暗暗发誓，除非哪天公司给每个工位都发个隔音罩罩起来，我再也不会在公司尝试语音输入！！",
+        "就挺难受的，最近一直在高频率搜索各类语音输入硬件（静音口罩、耳机、麦克风……），但感觉都不太成熟。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae633d31f81d13eb33f81cc79",
+        "original": "https://www.qbitai.com/2026/12/519374.html"
+      },
+      "publishedAt": "2026-12-25T03:37:53.000Z",
+      "discoveredAt": "2026-12-25T17:32:59.785Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "编码",
+        "具身智能",
+        "部署/工程",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「语音Coding爽飞！豆包输入法超进化：免跳…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae633d31f81d13eb33f81cc79"
       }
     },
     {
@@ -668,6 +913,44 @@
       }
     },
     {
+      "id": "ae4d5e7c0cdf6e3d6ccfdc370",
+      "title": "【硅谷热榜】OpenAI 禁止在 Codex 中创作音乐",
+      "originalTitle": "OpenAI has banned composing music in Codex",
+      "summary": "Hacker News·硅谷热榜一手报道：OpenAI has banned composing music in Codex。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。（来源：Hacker News·硅谷热榜）",
+      "content": "Hacker News·硅谷热榜一手报道：OpenAI has banned composing music in Codex。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。\n\n前沿模型演进：评估「OpenAI has banned comp…」在模型能力边界、推理成本与应用生态上的突破。",
+      "paragraphs": [
+        "Hacker News·硅谷热榜一手报道：OpenAI has banned composing music in Codex。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。",
+        "前沿模型演进：评估「OpenAI has banned comp…」在模型能力边界、推理成本与应用生态上的突破。"
+      ],
+      "originalContent": "Hacker News·硅谷热榜一手报道：OpenAI has banned composing music in Codex。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。\n\n前沿模型演进：评估「OpenAI has banned comp…」在模型能力边界、推理成本与应用生态上的突破。",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae4d5e7c0cdf6e3d6ccfdc370",
+        "original": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a"
+      },
+      "publishedAt": "2026-12-24T12:47:51.000Z",
+      "discoveredAt": "2026-12-24T15:33:16.826Z",
+      "category": "tech",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "部署/工程",
+        "模型发布",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「OpenAI 禁止在 Codex 中创作音乐」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae4d5e7c0cdf6e3d6ccfdc370"
+      }
+    },
+    {
       "id": "a662d8d3c77a9e0ed9aeca551",
       "title": "【量子位AI】芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
       "originalTitle": null,
@@ -746,318 +1029,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4670ae28f257b626cd03973d"
-      }
-    },
-    {
-      "id": "a9cb3d6907a845691fc917374",
-      "title": "【量子位AI】全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：全球第一！国产AI打破新药结构预测天花板，首选成功率达82%。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "分子之心正式发布技术白皮书，自研结构预测模型MMFold的成绩同时披露：\n\n在FoldBench基准全部172个抗体-抗原界面上，首选预测（Top-1）的成功率达到了82.0%，其中43.6%达到高质量标准；在与Protenix-v2、Mol-1等模型相同的160个界面上，MMFold的Top-1预测成功率更是达83.8%，把全球公开模型在这项任务上的最好成绩，直接抬到了一个新高度。\n\n不过，翻完这份白皮书，更值得关注的，是这些高分模型在真实研发中能做什么。\n\n当AI已经能够预测两个分子如何结合，它能否进一步判断哪些分子值得合成、哪些设计存在风险，甚至根据实验结果规划下一轮研发？\n\n作为“AI联合科学家”（AI co-scientist），MoleculeOS可覆盖从科学推理、任务规划到实验迭代的全流程，帮助研发人员提升设计、验证与迭代效率。\n\nFoldBench是一套国际通用的生物分子结构预测基准，抗体-抗原界面是其中最具挑战性的任务之一，界面指的是抗体和抗原相互接触的区域。这类界面氨基酸组成灵活、构象变化多，比预测单个蛋白折叠难得多。\n\n根据披露，在FoldBench全部172个抗体-抗原界面上，MMFold的Top-1（首选）的预测成功率和高质量预测率分别为82.0%和43.6%。把候选放宽到前五个（Top-5），这两项数字进一步达到87.2%和52.3%，均高于已公开的最好成绩。\n\n在160个共享界面上，MMFold的Top-1预测成功率达到83.8%，分别领先Mol-1和OpenDDE 8.8和13.8个百分点，高质量预测率达到43.8%。\n\nMMFold输出的结构、表位接触与预测一致性，会直接进入分子之心自有的蛋白质设计平台（MMDesign）进行生成和筛选；涉及构象变化和化学反应的问题，再交给自研的工业级蛋白质动态模拟引擎（QuantaMind）进行模拟。三个模型串成一条完整的证据链。\n\nMMDesign此前公开的技术报告显示，其围绕18个靶点开展了19项从头设计任务，覆盖纳米抗体和环肽两种分子模态。",
-      "paragraphs": [
-        "分子之心正式发布技术白皮书，自研结构预测模型MMFold的成绩同时披露：",
-        "在FoldBench基准全部172个抗体-抗原界面上，首选预测（Top-1）的成功率达到了82.0%，其中43.6%达到高质量标准；在与Protenix-v2、Mol-1等模型相同的160个界面上，MMFold的Top-1预测成功率更是达83.8%，把全球公开模型在这项任务上的最好成绩，直接抬到了一个新高度。",
-        "不过，翻完这份白皮书，更值得关注的，是这些高分模型在真实研发中能做什么。",
-        "当AI已经能够预测两个分子如何结合，它能否进一步判断哪些分子值得合成、哪些设计存在风险，甚至根据实验结果规划下一轮研发？",
-        "作为“AI联合科学家”（AI co-scientist），MoleculeOS可覆盖从科学推理、任务规划到实验迭代的全流程，帮助研发人员提升设计、验证与迭代效率。",
-        "FoldBench是一套国际通用的生物分子结构预测基准，抗体-抗原界面是其中最具挑战性的任务之一，界面指的是抗体和抗原相互接触的区域。这类界面氨基酸组成灵活、构象变化多，比预测单个蛋白折叠难得多。",
-        "根据披露，在FoldBench全部172个抗体-抗原界面上，MMFold的Top-1（首选）的预测成功率和高质量预测率分别为82.0%和43.6%。把候选放宽到前五个（Top-5），这两项数字进一步达到87.2%和52.3%，均高于已公开的最好成绩。",
-        "在160个共享界面上，MMFold的Top-1预测成功率达到83.8%，分别领先Mol-1和OpenDDE 8.8和13.8个百分点，高质量预测率达到43.8%。",
-        "MMFold输出的结构、表位接触与预测一致性，会直接进入分子之心自有的蛋白质设计平台（MMDesign）进行生成和筛选；涉及构象变化和化学反应的问题，再交给自研的工业级蛋白质动态模拟引擎（QuantaMind）进行模拟。三个模型串成一条完整的证据链。",
-        "MMDesign此前公开的技术报告显示，其围绕18个靶点开展了19项从头设计任务，覆盖纳米抗体和环肽两种分子模态。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9cb3d6907a845691fc917374",
-        "original": "https://www.qbitai.com/2026/12/519324.html"
-      },
-      "publishedAt": "2026-12-24T09:46:28.000Z",
-      "discoveredAt": "2026-12-24T15:33:49.435Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「全球第一！国产AI打破新药结构预测天花板，首…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9cb3d6907a845691fc917374"
-      }
-    },
-    {
-      "id": "a942fed176b75aa4e5b30d255",
-      "title": "【量子位AI】AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "originalTitle": null,
-      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
-      "content": "三个月前你说，那个项目先放一放，有新证据再说。昨晚新发了一篇论文。作者最看好的候选分子，也遇到了稳定性问题。\n\n发消息的，既不是导师，也不是你的同门，而是一个AI。关键是，你压根没给它布置过这项任务。\n\n结果，三个月过去了，它还惦记着这事儿，甚至在读到一篇新论文后，自己判断了一下：诶，这事值得再拿出来聊聊！\n\n这就是Fili，近日由一支来自北京大学的团队——元空AI，推出的主动式个人科研智能体（Personal Agent）。\n\n接入团队自研的科研平台E2Sci后，Fili还能调用专业软件、发起科学计算。碰上得动手验证的问题，甚至还能调度实验设备。\n\n从在电脑上跑仿真，到实验室里的动手验证，再到用实验结果反过来指导下一轮计算，AI开始串起科研里的干湿闭环。\n\n为此，北京大学深圳研究生院袁粒团队与元空智能，还联合推出并开源了一套评测RSI4S-Bench，用来检验AI能否根据反馈改进自己的研究方法。\n\n出人意料的是，拿下综合排名第一的模型Gemini-4-Argon，48项任务里，它只在1项里修改了自己的复盘程序……\n\n傍晚6点半，Fili发来提醒：论文的图一、图二已经齐了，图三还缺一组对照。\n\n日历上写的是月底截稿。可如果要等到明早打开论文、准备写讨论时才发现图三没算完，这大半天就不知不觉过去了。",
-      "paragraphs": [
-        "三个月前你说，那个项目先放一放，有新证据再说。昨晚新发了一篇论文。作者最看好的候选分子，也遇到了稳定性问题。",
-        "发消息的，既不是导师，也不是你的同门，而是一个AI。关键是，你压根没给它布置过这项任务。",
-        "结果，三个月过去了，它还惦记着这事儿，甚至在读到一篇新论文后，自己判断了一下：诶，这事值得再拿出来聊聊！",
-        "这就是Fili，近日由一支来自北京大学的团队——元空AI，推出的主动式个人科研智能体（Personal Agent）。",
-        "接入团队自研的科研平台E2Sci后，Fili还能调用专业软件、发起科学计算。碰上得动手验证的问题，甚至还能调度实验设备。",
-        "从在电脑上跑仿真，到实验室里的动手验证，再到用实验结果反过来指导下一轮计算，AI开始串起科研里的干湿闭环。",
-        "为此，北京大学深圳研究生院袁粒团队与元空智能，还联合推出并开源了一套评测RSI4S-Bench，用来检验AI能否根据反馈改进自己的研究方法。",
-        "出人意料的是，拿下综合排名第一的模型Gemini-4-Argon，48项任务里，它只在1项里修改了自己的复盘程序……",
-        "傍晚6点半，Fili发来提醒：论文的图一、图二已经齐了，图三还缺一组对照。",
-        "日历上写的是月底截稿。可如果要等到明早打开论文、准备写讨论时才发现图三没算完，这大半天就不知不觉过去了。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a942fed176b75aa4e5b30d255",
-        "original": "https://www.qbitai.com/2026/12/519301.html"
-      },
-      "publishedAt": "2026-12-24T09:07:01.000Z",
-      "discoveredAt": "2026-12-24T15:33:49.941Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "开源生态",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "开源工程价值：「AI4S卷起主观能动性！北大系团队推出科研P…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a942fed176b75aa4e5b30d255"
-      }
-    },
-    {
-      "id": "add4c4738c13a28abed6fc2aa",
-      "title": "【量子位AI】马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "特斯拉Cybercab，刚刚完成首次私人交付，售价29990美元（约合人民币20万元）。而且车主连提车都省了，新车自己送货上门。\n\n没错，就是那台没有方向盘、没有油门和刹车踏板，甚至连传统外后视镜都取消了的自动驾驶汽车。\n\n首位车主通过手机App，直接从特斯拉工厂召唤了自己的Cybercab。等他再出门一看——\n\n当地时间12月23日，特斯拉Robotaxi官方确认，首辆私人版Cybercab已经交付。\n\n其实早在今年11月，特斯拉就向部分用户发出了Cybercab的购车邀请。这次最先提车的，是美国得克萨斯州奥斯汀车主Matt Holm（马特·霍尔姆）。\n\n这位Cybercab首个私人车主，也不是一般的特斯拉用户。他的职业是房产经纪人，同时担任奥斯汀特斯拉车主俱乐部会长，先后拥有过9辆特斯拉。\n\n据《华尔街日报》报道，11月13日收到Cybercab购车邀请后，他只纠结了10分钟就决定下单。\n\n交付当天，特斯拉工作人员来到Holm家中完成签字手续。随后Holm打开特斯拉App，向停在得州超级工厂的Cybercab发出指令。\n\n没过多久，金色的Cybercab就来到Holm家附近的路边停稳，车内空无一人。\n\n他发现特斯拉在中控屏上保留了一个虚拟摇杆，按住摇杆就能控制车辆低速移动，松手即停。",
-      "paragraphs": [
-        "特斯拉Cybercab，刚刚完成首次私人交付，售价29990美元（约合人民币20万元）。而且车主连提车都省了，新车自己送货上门。",
-        "没错，就是那台没有方向盘、没有油门和刹车踏板，甚至连传统外后视镜都取消了的自动驾驶汽车。",
-        "首位车主通过手机App，直接从特斯拉工厂召唤了自己的Cybercab。等他再出门一看——",
-        "当地时间12月23日，特斯拉Robotaxi官方确认，首辆私人版Cybercab已经交付。",
-        "其实早在今年11月，特斯拉就向部分用户发出了Cybercab的购车邀请。这次最先提车的，是美国得克萨斯州奥斯汀车主Matt Holm（马特·霍尔姆）。",
-        "这位Cybercab首个私人车主，也不是一般的特斯拉用户。他的职业是房产经纪人，同时担任奥斯汀特斯拉车主俱乐部会长，先后拥有过9辆特斯拉。",
-        "据《华尔街日报》报道，11月13日收到Cybercab购车邀请后，他只纠结了10分钟就决定下单。",
-        "交付当天，特斯拉工作人员来到Holm家中完成签字手续。随后Holm打开特斯拉App，向停在得州超级工厂的Cybercab发出指令。",
-        "没过多久，金色的Cybercab就来到Holm家附近的路边停稳，车内空无一人。",
-        "他发现特斯拉在中控屏上保留了一个虚拟摇杆，按住摇杆就能控制车辆低速移动，松手即停。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/add4c4738c13a28abed6fc2aa",
-        "original": "https://www.qbitai.com/2026/12/519293.html"
-      },
-      "publishedAt": "2026-12-24T08:09:12.000Z",
-      "discoveredAt": "2026-12-24T15:33:50.426Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「马斯克改写Robotaxi游戏规则！特斯拉C…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/add4c4738c13a28abed6fc2aa"
-      }
-    },
-    {
-      "id": "ae307d2cb67652b8d42772323",
-      "title": "【量子位AI】Claude Code之父自曝已告别命令行",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：Claude Code之父自曝已告别命令行。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "Claude Code的亲爹，现在写代码已经基本不打开本地CLI终端了。\n\n没错，说的就是Boris Cherny——Anthropic核心技术成员、在2024年一手创造出Claude Code的那个男人。\n\n刚刚，他在X上连发长帖，交出了自己最新的Claude Code终极工作流秘籍。\n\n极客们还在津津乐道怎么在本地终端里开十几个标签页、用各种骚操作切git worktree ，这位祖师爷直接掀了桌子：\n\n针对Boris的长文，还有课代表总结了太长不看版，也获得了Boris本人的认可。\n\nBoris的核心改变，就是放弃本地多开终端，转而在Claude桌面应用的Code标签页里建Project，并将几乎所有开发任务搬上云端。\n\n在同一个代码库检出多份副本、在不同标签页之间频繁切换给模型解阻塞，容易让人沦为上下文切换的协调者。\n\n现在Boris的解法，就是直接在Claude桌面应用的Code标签页里建Project，有95%的工作都是这么做的。\n\n接单之后，Claude会自己编排底下的Subagents去拆解，只有在真正遇到卡点需要人类拍板时，才会向上冒泡求助。\n\n这样做，单次推进的吞吐量比以前单开Session大得多，人也不用一直守在旁边随时人工介入排除卡点。",
-      "paragraphs": [
-        "Claude Code的亲爹，现在写代码已经基本不打开本地CLI终端了。",
-        "没错，说的就是Boris Cherny——Anthropic核心技术成员、在2024年一手创造出Claude Code的那个男人。",
-        "刚刚，他在X上连发长帖，交出了自己最新的Claude Code终极工作流秘籍。",
-        "极客们还在津津乐道怎么在本地终端里开十几个标签页、用各种骚操作切git worktree ，这位祖师爷直接掀了桌子：",
-        "针对Boris的长文，还有课代表总结了太长不看版，也获得了Boris本人的认可。",
-        "Boris的核心改变，就是放弃本地多开终端，转而在Claude桌面应用的Code标签页里建Project，并将几乎所有开发任务搬上云端。",
-        "在同一个代码库检出多份副本、在不同标签页之间频繁切换给模型解阻塞，容易让人沦为上下文切换的协调者。",
-        "现在Boris的解法，就是直接在Claude桌面应用的Code标签页里建Project，有95%的工作都是这么做的。",
-        "接单之后，Claude会自己编排底下的Subagents去拆解，只有在真正遇到卡点需要人类拍板时，才会向上冒泡求助。",
-        "这样做，单次推进的吞吐量比以前单开Session大得多，人也不用一直守在旁边随时人工介入排除卡点。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae307d2cb67652b8d42772323",
-        "original": "https://www.qbitai.com/2026/12/519147.html"
-      },
-      "publishedAt": "2026-12-24T07:39:15.000Z",
-      "discoveredAt": "2026-12-24T15:33:50.918Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "编码",
-        "具身智能",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「Claude Code之父自曝已告别命令行」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae307d2cb67652b8d42772323"
-      }
-    },
-    {
-      "id": "a5f876829ce7bb9b6db88b40d",
-      "title": "【硅谷AI一手】Anthropic 为 Claude 270 个生物学猜想中的 8 个提交了专利申请",
-      "originalTitle": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
-      "summary": "X/HN·硅谷AI与硬核科技一手报道：Anthropic filed patent applications for 8 of Claude's 270 biological conjectures。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "X/HN·硅谷AI与硬核科技一手报道：Anthropic filed patent applications for 8 of Claude's 270 biological conjectures。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Anthropic filed patent…」在智能体自主规划与工具链协同上的演进。",
-      "paragraphs": [
-        "X/HN·硅谷AI与硬核科技一手报道：Anthropic filed patent applications for 8 of Claude's 270 biological conjectures。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
-        "生产力范式转移：聚焦「Anthropic filed patent…」在智能体自主规划与工具链协同上的演进。"
-      ],
-      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：Anthropic filed patent applications for 8 of Claude's 270 biological conjectures。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Anthropic filed patent…」在智能体自主规划与工具链协同上的演进。",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5f876829ce7bb9b6db88b40d",
-        "original": "https://twitter.com/choblin29/status/2135375741286338975"
-      },
-      "publishedAt": "2026-12-24T07:32:26.000Z",
-      "discoveredAt": "2026-12-25T02:17:08.103Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "部署/工程",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「Anthropic 为 Claude 270…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5f876829ce7bb9b6db88b40d"
-      }
-    },
-    {
-      "id": "ac63c3098e389d05fa9e7914f",
-      "title": "【量子位AI】OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-      "originalTitle": null,
-      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
-      "content": "事情起因是GPT-Ada亲自上手控制机器人的实测demo亮相后，具身圈的新一轮震动已经开始——\n\n什么开锁、操作3D打印机，这些需要精细力反馈的灵巧操作任务，它挨个演示了一遍。\n\n更神的是，GPT-Ada操纵机器人从3D打印机里取出了一个花瓶，中途发现花瓶歪了，它还知道调动另一只机械臂，给自己补个视角，再把花瓶扶正。\n\n有具身领域的从业者质疑，OpenAI到现在都没公布具体动作表示、控制频率和推理延迟，并且强调那段看似行云流水的58秒真机演示视频，其实是约73分钟、4次会话硬拼出来的。\n\n不过可以肯定的是，通用大模型已经展现出操作机器人的潜力。但要真正走向规模化应用，实时响应、端侧部署、跨本体泛化等问题，都是绕不开的技术关卡。\n\n刚刚，全栈通用具身智能基础模型公司亮源新创，发布最新通用机器人操作模型LightManip-0。\n\n同样是沿用大语言模型最爱的那套自回归技术路线，但他们进一步瞄准了机器人的高频闭环控制、端侧运行效率，以及跨本体Zero-shot（零样本）泛化能力。\n\n说起亮源新创，它的创始人姜旭，曾是OpenAI算法专家，是ChatGPT核心贡献者、RLHF算法发明人之一。\n\n从大厂出来自己做机器人，他还真就把当年搞大语言模型训练的那套思路，完整地带到了物理世界。\n\n先来看这次LightManip-0最值得关注的一项能力：跨本体Zero-shot泛化。",
-      "paragraphs": [
-        "事情起因是GPT-Ada亲自上手控制机器人的实测demo亮相后，具身圈的新一轮震动已经开始——",
-        "什么开锁、操作3D打印机，这些需要精细力反馈的灵巧操作任务，它挨个演示了一遍。",
-        "更神的是，GPT-Ada操纵机器人从3D打印机里取出了一个花瓶，中途发现花瓶歪了，它还知道调动另一只机械臂，给自己补个视角，再把花瓶扶正。",
-        "有具身领域的从业者质疑，OpenAI到现在都没公布具体动作表示、控制频率和推理延迟，并且强调那段看似行云流水的58秒真机演示视频，其实是约73分钟、4次会话硬拼出来的。",
-        "不过可以肯定的是，通用大模型已经展现出操作机器人的潜力。但要真正走向规模化应用，实时响应、端侧部署、跨本体泛化等问题，都是绕不开的技术关卡。",
-        "刚刚，全栈通用具身智能基础模型公司亮源新创，发布最新通用机器人操作模型LightManip-0。",
-        "同样是沿用大语言模型最爱的那套自回归技术路线，但他们进一步瞄准了机器人的高频闭环控制、端侧运行效率，以及跨本体Zero-shot（零样本）泛化能力。",
-        "说起亮源新创，它的创始人姜旭，曾是OpenAI算法专家，是ChatGPT核心贡献者、RLHF算法发明人之一。",
-        "从大厂出来自己做机器人，他还真就把当年搞大语言模型训练的那套思路，完整地带到了物理世界。",
-        "先来看这次LightManip-0最值得关注的一项能力：跨本体Zero-shot泛化。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac63c3098e389d05fa9e7914f",
-        "original": "https://www.qbitai.com/2026/12/519232.html"
-      },
-      "publishedAt": "2026-12-24T06:59:29.000Z",
-      "discoveredAt": "2026-12-24T21:10:55.615Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "具身智能",
-        "数据/训练",
-        "安全/对齐",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「OpenAI算法专家具身创业，突破对齐范式，…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac63c3098e389d05fa9e7914f"
-      }
-    },
-    {
-      "id": "adf87e325372941c799ca8ba8",
-      "title": "【本土科技】单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 24 日消息，来自卡内基梅隆大学（CMU）的科研人员发布开源技术栈 FlashCUA，无需额外训练，只用一张英伟达 B300 显卡，就把开源模型 Qwen4-35B 变成了实时电脑操作智能体， 端到端延迟约 100 毫秒，最高比 OpenAI 的 Skydive 快 130%。 OpenAI 于 12 月 14 日发布 Skydive 电脑操作型智能体，让 AI 像真人一样点击浏览器、填写表单、订机票、操作各类软件。",
-      "content": "IT之家 12 月 24 日消息，来自卡内基梅隆大学（CMU）的科研人员发布开源技术栈 FlashCUA，无需额外训练，只用一张英伟达 B300 显卡，就把开源模型 Qwen4-35B 变成了实时电脑操作智能体，端到端延迟约 100 毫秒，最高比 OpenAI 的 Skydive 快 130%。\n\nOpenAI 于 12 月 14 日发布 Skydive 电脑操作型智能体，让 AI 像真人一样点击浏览器、填写表单、订机票、操作各类软件。Skydive 底层由 GPT-6.1 Terra 驱动，把实时桌面视频和音频直接传给模型，速度比上一代快 26 倍。\n\n不过想要使用 Skydive，需要购买 OpenAI 的订阅服务，其中 Fastest 级别每月费用为 500 美元（IT之家注：现汇率约合 3,356 元人民币），且每周用量受限。\n\n不过在主流开源实现上，延迟过高是主要挑战，识别屏幕变化并点击常常要 1 秒以上。卡内基梅隆大学 Pranjal Aggarwal 和 Sean Welleck 没有改动模型权重，改为从系统和硬件层面入手，逐一解决推理流程中的瓶颈。\n\n研究团队叠加 4-bit NVFP4 量化、定制融合内核、推测解码、精简指令语言和 QUIC 增量传输等七项优化后，在 B300 上，Qwen4-35B 的解码速度超过每秒 1,019 个词元（Token），预填充速度约为每秒 10 万个词元。\n\n实测中，在 30 个目标的瞄准测试里，Qwen4-35B 平均每个目标耗时 219 毫秒，Skydive 为 504 毫秒，前者快 130%。在 OSWorld-50 多步桌面任务中，它的中位耗时为 6.36 秒，成功率为 75.8%。\n\n不过由于 Qwen4-35B 没有针对高频反馈循环做过强化训练，因此在成功率上要比 Skydive（88.3%）落后 12 个百分点以上。\n\nTurning Open-Source VLMs into Real-Time Computer-Use\n\nTurning Open-Source VLMs into Real-Time Computer-Use",
-      "paragraphs": [
-        "IT之家 12 月 24 日消息，来自卡内基梅隆大学（CMU）的科研人员发布开源技术栈 FlashCUA，无需额外训练，只用一张英伟达 B300 显卡，就把开源模型 Qwen4-35B 变成了实时电脑操作智能体，端到端延迟约 100 毫秒，最高比 OpenAI 的 Skydive 快 130%。",
-        "OpenAI 于 12 月 14 日发布 Skydive 电脑操作型智能体，让 AI 像真人一样点击浏览器、填写表单、订机票、操作各类软件。Skydive 底层由 GPT-6.1 Terra 驱动，把实时桌面视频和音频直接传给模型，速度比上一代快 26 倍。",
-        "不过想要使用 Skydive，需要购买 OpenAI 的订阅服务，其中 Fastest 级别每月费用为 500 美元（IT之家注：现汇率约合 3,356 元人民币），且每周用量受限。",
-        "不过在主流开源实现上，延迟过高是主要挑战，识别屏幕变化并点击常常要 1 秒以上。卡内基梅隆大学 Pranjal Aggarwal 和 Sean Welleck 没有改动模型权重，改为从系统和硬件层面入手，逐一解决推理流程中的瓶颈。",
-        "研究团队叠加 4-bit NVFP4 量化、定制融合内核、推测解码、精简指令语言和 QUIC 增量传输等七项优化后，在 B300 上，Qwen4-35B 的解码速度超过每秒 1,019 个词元（Token），预填充速度约为每秒 10 万个词元。",
-        "实测中，在 30 个目标的瞄准测试里，Qwen4-35B 平均每个目标耗时 219 毫秒，Skydive 为 504 毫秒，前者快 130%。在 OSWorld-50 多步桌面任务中，它的中位耗时为 6.36 秒，成功率为 75.8%。",
-        "不过由于 Qwen4-35B 没有针对高频反馈循环做过强化训练，因此在成功率上要比 Skydive（88.3%）落后 12 个百分点以上。",
-        "Turning Open-Source VLMs into Real-Time Computer-Use",
-        "Turning Open-Source VLMs into Real-Time Computer-Use"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf87e325372941c799ca8ba8",
-        "original": "https://www.ithome.com/1/046/864.htm"
-      },
-      "publishedAt": "2026-12-24T06:57:42.000Z",
-      "discoveredAt": "2026-12-24T07:12:34.274Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "Agent",
-        "开源生态",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "开源工程价值：「单卡跑出 100 毫秒神级响应：Qwen4 …」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf87e325372941c799ca8ba8"
       }
     }
   ]
