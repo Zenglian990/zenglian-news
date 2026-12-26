@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T22:39:01.868Z",
+  "generatedAt": "2026-12-26T02:51:17.579Z",
   "query": {
     "mode": "selected",
     "category": "global",
@@ -49,6 +49,160 @@
       }
     },
     {
+      "id": "a4178f4da3e07c06710a67672",
+      "title": "【硅谷热榜】Daedlock/hyperbox：超快速电子邮件客户端。 Linux、macOS 和 Windows",
+      "originalTitle": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "summary": "网站·安装·功能·屏幕截图·比较·文档·捐赠·Discord（来源：Hacker News·硅谷热榜）",
+      "content": "网站·安装·功能·屏幕截图·比较·文档·捐赠·Discord\n\nHyperbox 是一款适用于 Linux、macOS 和 Windows 的电子邮件客户端。每个帐户都在一个平静的窗口中。邮件旁边有日历和预订链接。您的邮件保留在您的计算机上。\n\nLinux x86_64 和 aarch64（测试版） · Apple Silicon 和 Intel 上的 macOS · 应用程序自行更新 · sh -s -- --uninstall 将其删除 · Windows：如下\n\n该 flake 使用 nixpkgs 的 Qt 从源代码构建 Hyperbox。 nix 配置文件升级 hyperbox 更新它。在 NixOS 配置中，将 flake 添加为输入，并将inputs.hyperbox.packages.${pkgs.system}.default 添加到environment.systemPackages。",
+      "paragraphs": [
+        "网站·安装·功能·屏幕截图·比较·文档·捐赠·Discord",
+        "Hyperbox 是一款适用于 Linux、macOS 和 Windows 的电子邮件客户端。每个帐户都在一个平静的窗口中。邮件旁边有日历和预订链接。您的邮件保留在您的计算机上。",
+        "Linux x86_64 和 aarch64（测试版） · Apple Silicon 和 Intel 上的 macOS · 应用程序自行更新 · sh -s -- --uninstall 将其删除 · Windows：如下",
+        "该 flake 使用 nixpkgs 的 Qt 从源代码构建 Hyperbox。 nix 配置文件升级 hyperbox 更新它。在 NixOS 配置中，将 flake 添加为输入，并将inputs.hyperbox.packages.${pkgs.system}.default 添加到environment.systemPackages。"
+      ],
+      "originalContent": "Website · Install · Features · Screenshots · Compare · Docs · Donate · Discord\n\nHyperbox is an email client for Linux, macOS and Windows.Every account in one calm window. A calendar and booking links beside your mail.Your mail stays on your computer.\n\nLinux x86_64 and aarch64 (beta) · macOS on Apple silicon and Intel · the app updates itself · sh -s -- --uninstall removes it · Windows: below\n\nThe flake builds Hyperbox from source with the Qt of nixpkgs. nix profile upgrade hyperbox updates it. In a NixOS configuration, add the flake as an input and inputs.hyperbox.packages.${pkgs.system}.default to environment.systemPackages.\n\nDownload the AppImage from the releases page (linux-aarch64 on an ARM machine: beta, Ubuntu 24.04 or later).\n\nMake it executable and start it once:\n\nNo start? Install fuse3. On a tiling window manager, start a keyring first.\n\nIt takes the installer for your PC (x64, or ARM64: beta), checks it against SHA256SUMS and installs Hyperbox for your user. With Scoop:\n\nNo install: download Hyperbox- -windows-x86_64-Portable.zip (or windows-arm64), unzip it and start Hyperbox.exe.\n\nWindows 10 (version 1903) or later, x64; Windows 11 on ARM64 (beta).",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4178f4da3e07c06710a67672",
+        "original": "https://github.com/daedlock/hyperbox"
+      },
+      "publishedAt": "2026-12-25T20:26:59.000Z",
+      "discoveredAt": "2026-12-26T02:50:02.606Z",
+      "category": "global",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "全球宏观视野：追踪「Daedlock/hyperbox：超快速电…」对跨国商业环境、科技监管与全球市场的连锁影响。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4178f4da3e07c06710a67672"
+      }
+    },
+    {
+      "id": "a22b82b04b1890a9861433a56",
+      "title": "【硅谷热榜】我构建了一个 Ruby 编译器",
+      "originalTitle": "I Built a Ruby Compiler",
+      "summary": "TL;DR：六年来，我与许多贡献者一起致力于 Natalie（一个超前的 Ruby 编译器）。进展缓慢，但很有趣，直到克劳德发生。然后我又恢复了魔力，为任务设置了 GPT-6，用 Rust 重写了它，并提高了兼容性和性能。现在，娜塔莉即将实现我考虑用来发布软件的目标。（来源：Hacker News·硅谷热榜）",
+      "content": "TL;DR：六年来，我与许多贡献者一起致力于 Natalie（一个超前的 Ruby 编译器）。进展缓慢，但很有趣，直到克劳德发生。然后我又恢复了魔力，为任务设置了 GPT-6，用 Rust 重写了它，并提高了兼容性和性能。现在，娜塔莉即将实现我考虑用来发布软件的目标。\n\n没有使用人工智能来写这些文字。它们是我自己的。 :-)\n\n自从我上次在这里谈论 Natalie 已经过去四年多了：我构建了一个 Ruby 编译器。太疯狂了！这是我不断回来的项目。\n\n2019 年底，我启动了 Natalie 作为一个“为了好玩”的项目。在某个时刻，我记得观看 Andreas Kling 构建 SerenityOS 并受到启发 - 你不需要更好的理由来创建某些东西。我在会议上回答了来自 HN 人群和 Ruby 社区人们的许多问题，奇怪的表情，嘲笑的问题。不管怎样，我还是继续前进。 justforfunnoreally.dev 就是在这种挫败感中诞生的。 （这提醒我，我需要更新网站以适应现代",
+      "paragraphs": [
+        "TL;DR：六年来，我与许多贡献者一起致力于 Natalie（一个超前的 Ruby 编译器）。进展缓慢，但很有趣，直到克劳德发生。然后我又恢复了魔力，为任务设置了 GPT-6，用 Rust 重写了它，并提高了兼容性和性能。现在，娜塔莉即将实现我考虑用来发布软件的目标。",
+        "没有使用人工智能来写这些文字。它们是我自己的。 :-)",
+        "自从我上次在这里谈论 Natalie 已经过去四年多了：我构建了一个 Ruby 编译器。太疯狂了！这是我不断回来的项目。",
+        "2019 年底，我启动了 Natalie 作为一个“为了好玩”的项目。在某个时刻，我记得观看 Andreas Kling 构建 SerenityOS 并受到启发 - 你不需要更好的理由来创建某些东西。我在会议上回答了来自 HN 人群和 Ruby 社区人们的许多问题，奇怪的表情，嘲笑的问题。不管怎样，我还是继续前进。 justforfunnoreally.dev 就是在这种挫败感中诞生的。 （这提醒我，我需要更新网站以适应现代"
+      ],
+      "originalContent": "TL;DR: For 6 years, I, along with many contributors, worked on Natalie, an ahead-of-time Ruby compiler. Progress was slow, but fun, until Claude happened. Then I got my mojo back and set GPT-6 to the task, rewrote it in Rust, and improved compatibility and performance. Now Natalie is nearing something I’d consider using to ship software.\n\nNo AI was used to write these words. They’re my own. :-)\n\nIt’s been more than four years since I last talked about Natalie here: I Built a Ruby Compiler. That’s crazy! It’s the project I just keep coming back to.\n\nIn late 2019, I started Natalie as a “for fun” project. At some point I remember watching Andreas Kling build SerenityOS and was inspired – you don’t need a better reason to create something. I fielded many questions from the HN crowd and people in the Ruby community, at conferences, weird looks, derisive questions. I kept going anyway. justforfunnoreally.dev was born out of that frustration. (Which reminds me, I need to update the site for modern times – its manifesto is no less true today than it was back then, but it could use some updating.)\n\nInspired by Andreas, I recorded some of my coding sessions and uploaded them to my YouTube channel. I had a feeling my grandkids might want to know what programming was like in the 2020s – little did I know that it wouldn’t take a full generation to vastly alter the landscape!\n\nMany people dropped in… CompSci students, language experts, hackers. Natalie has close to 50 contributors! It’s the most collaborative project I’ve ever built. ❤️ I made many friends along the way, and if that were all, it would still be worth it.\n\nFrom 2019 to 2025, Natalie was my main spare-time project. It’s what I hacked on while casually watching TV, or sitting with my morning coffee. I thought this is it. I’m coding for fun, and no one can take this away from me.\n\nBut, as with many other hackers, Claude stole that obsession from me.\n\nJames Randall wrote about this feeling more eloquently than I can, so I’ll be brief. We started using Claude at my day job late in 2025 and it gave me an existential panic attack. My superpower has always been persistence and excellent debugging skills and understanding more of the stack than many care to – but now Claude can do it faster and more thoroughly. I started to feel like a relic of the past.\n\nI took a break from Natalie for most of 2026 and focused on my photography hobby instead.",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a22b82b04b1890a9861433a56",
+        "original": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+      },
+      "publishedAt": "2026-12-25T20:05:39.000Z",
+      "discoveredAt": "2026-12-26T02:50:04.172Z",
+      "category": "global",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "编码",
+        "模型发布",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「我构建了一个 Ruby 编译器」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a22b82b04b1890a9861433a56"
+      }
+    },
+    {
+      "id": "aeabb35011e275d36eff68494",
+      "title": "【硅谷热榜】问 HN：2026 年您读了哪些小说？",
+      "originalTitle": "Ask HN: What fiction books have you been reading in 2026?",
+      "summary": "其他书籍线索几乎完全倾向于非小说类书籍。不过我对黑客正在阅读的小说很感兴趣。无论是古代经典、19 世纪作家、最近出版的小说、严肃的文学作品还是轻松有趣的夏季读物。今年你读了什么？（来源：Hacker News·硅谷热榜）",
+      "content": "其他书籍线索几乎完全倾向于非小说类书籍。不过我对黑客正在阅读的小说很感兴趣。无论是古代经典、19 世纪作家、最近出版的小说、严肃的文学作品还是轻松有趣的夏季读物。今年你读了什么？\n\n至于我自己，我终于读到了查尔斯·狄更斯的《两个城市的故事》。\n\n《狗的力量》，接下来是《卡特尔》，最后是《边境》，这三部作品构成了唐·温斯洛的《卡特尔》系列。这是我很长时间以来读过的第一部惊悚/犯罪系列小说，它让我想读更多此类故事。\n\n我第三次尝试詹姆斯·乔伊斯的《尤利西斯》，此时我已经准备好接受它不适合我。",
+      "paragraphs": [
+        "其他书籍线索几乎完全倾向于非小说类书籍。不过我对黑客正在阅读的小说很感兴趣。无论是古代经典、19 世纪作家、最近出版的小说、严肃的文学作品还是轻松有趣的夏季读物。今年你读了什么？",
+        "至于我自己，我终于读到了查尔斯·狄更斯的《两个城市的故事》。",
+        "《狗的力量》，接下来是《卡特尔》，最后是《边境》，这三部作品构成了唐·温斯洛的《卡特尔》系列。这是我很长时间以来读过的第一部惊悚/犯罪系列小说，它让我想读更多此类故事。",
+        "我第三次尝试詹姆斯·乔伊斯的《尤利西斯》，此时我已经准备好接受它不适合我。"
+      ],
+      "originalContent": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?\n\nAs for myself, I've finally read A Tale of Two Cities, by Charles Dickens.\n\nThe Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories.\n\nI attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me.\n\nThe last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeabb35011e275d36eff68494",
+        "original": "https://news.ycombinator.com/item?id=51053147"
+      },
+      "publishedAt": "2026-12-25T19:53:20.000Z",
+      "discoveredAt": "2026-12-26T02:50:04.895Z",
+      "category": "global",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "全球宏观视野：追踪「问 HN：2026 年您读了哪些小说？」对跨国商业环境、科技监管与全球市场的连锁影响。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aeabb35011e275d36eff68494"
+      }
+    },
+    {
+      "id": "a30e3c120c6ca392cbcfb2b57",
+      "title": "【硅谷热榜】Hy4.1闪存",
+      "originalTitle": "Hy4.1 Flash",
+      "summary": "Hy4.1 flash 是我们迄今为止最具成本效益的 Hy 模型，具有 220B 总参数（包括 64B Engram 参数），每个代币仅有 12B 活动参数。它本身接受文本和图像输入，生成文本，并支持最多 1M 个令牌的上下文窗口。（来源：Hacker News·硅谷热榜）",
+      "content": "Hy4.1 flash 是我们迄今为止最具成本效益的 Hy 模型，具有 220B 总参数（包括 64B Engram 参数），每个代币仅有 12B 活动参数。它本身接受文本和图像输入，生成文本，并支持最多 1M 个令牌的上下文窗口。\n\n其 42 层语言主干由 1 个密集前馈层和 41 个 MoE 层组成，并具有支持层间信息流的身份超连接 (iHC)。视觉编码器（改编自 SigLIP2-So400m-Patch16-Res512）通过 MLP 投影仪连接到主干网。除了主干之外，内置的 5 层绘图器 DFly2.1（0.85B 参数）重用目标模型的 KV 缓存和稀疏索引来支持长上下文\n\n与Hy4相比，Hy4.1 Flash引入了三个显着的架构变化：\n\n内部代码和代理验证的每字节位数 (BPB)，越低越好：",
+      "paragraphs": [
+        "Hy4.1 flash 是我们迄今为止最具成本效益的 Hy 模型，具有 220B 总参数（包括 64B Engram 参数），每个代币仅有 12B 活动参数。它本身接受文本和图像输入，生成文本，并支持最多 1M 个令牌的上下文窗口。",
+        "其 42 层语言主干由 1 个密集前馈层和 41 个 MoE 层组成，并具有支持层间信息流的身份超连接 (iHC)。视觉编码器（改编自 SigLIP2-So400m-Patch16-Res512）通过 MLP 投影仪连接到主干网。除了主干之外，内置的 5 层绘图器 DFly2.1（0.85B 参数）重用目标模型的 KV 缓存和稀疏索引来支持长上下文",
+        "与Hy4相比，Hy4.1 Flash引入了三个显着的架构变化：",
+        "内部代码和代理验证的每字节位数 (BPB)，越低越好："
+      ],
+      "originalContent": "Hy4.1 flash is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens.\n\nIts 42-layer language backbone consists of one dense feed-forward layer and 41 MoE layers, with identity Hyper-Connections (iHC) supporting inter-layer information flow. A vision encoder (adapted from SigLIP2-So400m-Patch16-Res512) is connected to the backbone through an MLP projector. In addition to the backbone, a built-in 5-layer drafter, DFly2.1 (0.85B parameters), reuses the target model's KV cache and sparse indices to support long-context speculative decoding at a low, constant cost.\n\nCompared with Hy4, Hy4.1 Flash introduces three notable architectural changes:\n\nBits-per-byte (BPB) on internal code & agent validation, lower is better:\n\nFew-shot pretrain benchmark evaluation:\n\n† Macro-averaged accuracy for the marked text benchmarks. Other text rows use the accuracy metric reported by our evaluation suite. Bold marks the highest available numerical score in each row; it does not indicate statistical significance.\n\nMultimodal results are reported only for Hy4.1 flash Base and Hy4 Base.\n\nARC-Challenge and HellaSwag use 299-item and 3,000-item subsets, respectively. INCLUDE uses a 5,000-example Lite subset covering 44 languages. Belebele covers German, Korean, Vietnamese, Spanish, and Russian (4,475 examples in total).\n\nDisclaimer: Because our base model was exposed to a large amount of synthetic instruction data during mid-training, it occasionally fails to follow the expected answer format in few-shot evaluations, which may distort the scores.\n\nWith scaled-up post-training, Hy4.1 flash delivers major gains in knowledge work, frontend development, and computer use. We're also shipping an update to Hy4 (our flagship) that reduces overthinking and improves token efficiency. Hy4.1 flash is priced the same as Hy4 flash, and Hy4 pricing is unchanged.",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a30e3c120c6ca392cbcfb2b57",
+        "original": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+      },
+      "publishedAt": "2026-12-25T19:50:33.000Z",
+      "discoveredAt": "2026-12-26T02:50:06.266Z",
+      "category": "global",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "全球宏观视野：追踪「Hy4.1闪存」对跨国商业环境、科技监管与全球市场的连锁影响。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a30e3c120c6ca392cbcfb2b57"
+      }
+    },
+    {
       "id": "afbb4fff649d0135257e72cd5",
       "title": "【硅谷热榜】现象1.16",
       "originalTitle": "Jev 1.16",
@@ -85,6 +239,42 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afbb4fff649d0135257e72cd5"
+      }
+    },
+    {
+      "id": "a8382962b75ffb5390f2e3371",
+      "title": "【硅谷热榜】宇航员进行平安夜太空行走以修复国际空间站",
+      "originalTitle": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "summary": "【硅谷热榜】宇航员进行平安夜太空行走以修复国际空间站 —— 来自 Hacker News·硅谷热榜 的实时重点报道。",
+      "content": "【硅谷热榜】宇航员进行平安夜太空行走以修复国际空间站 —— 来自 Hacker News·硅谷热榜 的实时重点报道。\n\n全球宏观视野：追踪「Astronauts conduct Chr…」对跨国商业环境、科技监管与全球市场的连锁影响。",
+      "paragraphs": [
+        "【硅谷热榜】宇航员进行平安夜太空行走以修复国际空间站 —— 来自 Hacker News·硅谷热榜 的实时重点报道。",
+        "全球宏观视野：追踪「Astronauts conduct Chr…」对跨国商业环境、科技监管与全球市场的连锁影响。"
+      ],
+      "originalContent": "https://www.space.com/space-exploration/international-space-...",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8382962b75ffb5390f2e3371",
+        "original": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
+      },
+      "publishedAt": "2026-12-25T18:32:19.000Z",
+      "discoveredAt": "2026-12-26T02:50:11.353Z",
+      "category": "global",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "全球宏观视野：追踪「宇航员进行平安夜太空行走以修复国际空间站」对跨国商业环境、科技监管与全球市场的连锁影响。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8382962b75ffb5390f2e3371"
       }
     },
     {
@@ -770,195 +960,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a57317b90dcfd787021bd64e5"
-      }
-    },
-    {
-      "id": "a5c1d25f26d68856849bc4ef6",
-      "title": "【CNBC全球】以色列总理艾森科特与民主党高层杰弗里斯和舒默通话以重置关系",
-      "originalTitle": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-      "summary": "美国众议院和参议院的民主党高层周四与以色列新任总理加迪·艾森科特进行了交谈，他希望在民主党控制国会之前重置与民主党的关系。（来源：CNBC·全球财经）",
-      "content": "美国众议院和参议院的民主党高层周四与以色列新任总理加迪·艾森科特进行了交谈，他希望在民主党控制国会之前重置与民主党的关系。\n\n民主党领导人的发言人表示，即将上任的众议院议长哈基姆·杰弗里斯和将成为参议院多数党领袖的查克·舒默在与艾森科特的通话中讨论了以色列占领的约旦河西岸和加沙地带的局势。\n\n艾森科特的办公室在 X 日表示，他“强调他打算努力确保美国对以色列的广泛支持”。\n\n美国对以色列的支持以及美国盟友对待巴勒斯坦人的方式是11月中期选举之前民主党初选的一个关键问题，民主党在这次选举中赢得了国会参众两院的多数席位。",
-      "paragraphs": [
-        "美国众议院和参议院的民主党高层周四与以色列新任总理加迪·艾森科特进行了交谈，他希望在民主党控制国会之前重置与民主党的关系。",
-        "民主党领导人的发言人表示，即将上任的众议院议长哈基姆·杰弗里斯和将成为参议院多数党领袖的查克·舒默在与艾森科特的通话中讨论了以色列占领的约旦河西岸和加沙地带的局势。",
-        "艾森科特的办公室在 X 日表示，他“强调他打算努力确保美国对以色列的广泛支持”。",
-        "美国对以色列的支持以及美国盟友对待巴勒斯坦人的方式是11月中期选举之前民主党初选的一个关键问题，民主党在这次选举中赢得了国会参众两院的多数席位。"
-      ],
-      "originalContent": "The top Democrats in the US House of Representatives and the Senate spoke on Thursday to new Israeli Prime Minister Gadi Eisenkot as he looks to reset ties with the Democratic Party ahead of it taking control of Congress.\n\nIncoming House Speaker Hakeem Jeffries and Chuck Schumer, who will be the Senate majority leader, discussed the situations in the Israeli-occupied West Bank and Gaza in their calls with Eisenkot, the spokespersons of the Democratic leaders said.\n\nEisenkot's office said on X he \"emphasized that he intends to work to ensure broad American support for Israel.\"\n\nUS support for Israel and the US ally's treatment of Palestinians was a key issue in Democratic primary contests ahead of the November midterm elections in which Democrats won majorities in both chambers of Congress.\n\nProminent ​progressive Democrats have opposed Washington's support for ‌Israel ⁠over Israeli attacks in Gaza and Lebanon, the US-Israeli war on Iran and former Prime Minister Benjamin Netanyahu's close ties to Republicans, leading to an erosion of Democratic backing for the US ally.\n\n\"They discussed the urgent need to address the humanitarian crisis in Gaza, completely dismantle Hamas and end settler violence in the West Bank,\" Jeffries' spokesperson said in a statement on his call with Eisenkot.\n\nSchumer's spokesperson echoed the sentiments and added he also spoke to Israeli Foreign Minister Yair Lapid, who separately said on X he planned a US visit next month.\n\nEisenkot's office said he expressed appreciation for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt.\n\nEisenkot, a former military chief of staff who took office this month, met Trump this week in Florida.\n\nCentrist Democrats like Schumer and Jeffries have faced protests from rights activists and their party's left wing over their position on Israel.",
-      "source": {
-        "name": "CNBC·全球政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c1d25f26d68856849bc4ef6",
-        "original": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html"
-      },
-      "publishedAt": "2026-12-25T05:49:54.000Z",
-      "discoveredAt": "2026-12-25T10:02:26.343Z",
-      "category": "global",
-      "tags": [
-        "全球一手",
-        "CNBC",
-        "全球市场",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "全球宏观视野：追踪「以色列总理艾森科特与民主党高层杰弗里斯和舒默…」对跨国商业环境、科技监管与全球市场的连锁影响。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c1d25f26d68856849bc4ef6"
-      }
-    },
-    {
-      "id": "a1bc53ed7c9b3d5d49449908b",
-      "title": "【硅谷热榜】Opus 悄悄地从我们的突变 SFT 数据中删除了完整的蛋白质序列",
-      "originalTitle": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "summary": "Hacker News·硅谷热榜一手报道：Opus had silently removed full protein sequences from our mutation SFT data。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。（来源：Hacker News·硅谷热榜）",
-      "content": "Hacker News·硅谷热榜一手报道：Opus had silently removed full protein sequences from our mutation SFT data。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。\n\n全球宏观视野：追踪「Opus had silently remo…」对跨国商业环境、科技监管与全球市场的连锁影响。",
-      "paragraphs": [
-        "Hacker News·硅谷热榜一手报道：Opus had silently removed full protein sequences from our mutation SFT data。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。",
-        "全球宏观视野：追踪「Opus had silently remo…」对跨国商业环境、科技监管与全球市场的连锁影响。"
-      ],
-      "originalContent": "Hacker News·硅谷热榜一手报道：Opus had silently removed full protein sequences from our mutation SFT data。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。\n\n全球宏观视野：追踪「Opus had silently remo…」对跨国商业环境、科技监管与全球市场的连锁影响。",
-      "source": {
-        "name": "X/HN·全球热榜Top"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1bc53ed7c9b3d5d49449908b",
-        "original": "https://twitter.com/wufang40615703/status/2136311263143874671"
-      },
-      "publishedAt": "2026-12-25T05:34:38.000Z",
-      "discoveredAt": "2026-12-25T10:02:26.790Z",
-      "category": "global",
-      "tags": [
-        "全球一手",
-        "硅谷热榜",
-        "开源生态",
-        "部署/工程",
-        "模型发布",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "全球宏观视野：追踪「Opus 悄悄地从我们的突变 SFT 数据中…」对跨国商业环境、科技监管与全球市场的连锁影响。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1bc53ed7c9b3d5d49449908b"
-      }
-    },
-    {
-      "id": "a300706299c40b9ce813270ac",
-      "title": "【CNBC全球】美国芯片限制收紧打击市场情绪，中国股市将迎来两个月来最糟糕的一周",
-      "originalTitle": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
-      "summary": "中国蓝筹股周五下跌，本周预计下跌 2%，这是两个月来最糟糕的一周，原因是美国对中国获取先进人工智能芯片和芯片制造设备的限制更加严格，抑制了风险偏好。（来源：CNBC·全球财经）",
-      "content": "中国蓝筹股周五下跌，本周预计下跌 2%，这是两个月来最糟糕的一周，原因是美国对中国获取先进人工智能芯片和芯片制造设备的限制更加严格，抑制了风险偏好。\n\n中国蓝筹股沪深300指数午休时下跌0.5%。上证综指下跌 0.4%。\n\n周四央行声明中缺乏有关监管机构支持股市的讨论的新具体措施，这也打压了投资者情绪。\n\n香港市场因公众假期休市。",
-      "paragraphs": [
-        "中国蓝筹股周五下跌，本周预计下跌 2%，这是两个月来最糟糕的一周，原因是美国对中国获取先进人工智能芯片和芯片制造设备的限制更加严格，抑制了风险偏好。",
-        "中国蓝筹股沪深300指数午休时下跌0.5%。上证综指下跌 0.4%。",
-        "周四央行声明中缺乏有关监管机构支持股市的讨论的新具体措施，这也打压了投资者情绪。",
-        "香港市场因公众假期休市。"
-      ],
-      "originalContent": "Chinese blue chips fell on Friday, poised to lose 2% for the week — their worst week in two months — as the prospect of tighter US curbs on China's access to advanced AI chips and chipmaking equipment dampened risk appetite.\n\nChina's blue-chip CSI300 index .CSI300 was down 0.5% by the lunch break. The Shanghai Composite Index .SSEC lost 0.4%.\n\nA lack of fresh specific measures in a Thursday central bank statement about regulators' discussions to support the stock market also weighed on investor sentiment.\n\nThe Hong Kong market was closed for a public holiday.\n\nUS President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips, prompting Beijing to warn of countermeasures and raising the prospect of renewed trade tensions between the world's two biggest economies.\n\nThe target of the US curbs has extended from chips to chipmaking equipment, which could make the use of computing power more costly in China and hamper growth in the country's chipmaking capacity, Huatai Securities said in a note.\n\n\"Although the curbs could create long-term opportunities for domestic makers of semiconductor equipments, we're cautious in the short term,\" the brokerage said, advising investors to closely watch for changes in local chipmaking capital spending and orders.\n\nAn index tracking China's listed chipmaking material and equipment makers .CSI950125 slumped 4%, while China's chip .CSIH30184 and AI stocks .CSI930713 also tumbled.\n\nBucking the trend, stocks in China's rare earth sector .CSI930598 gained. Sources have said Beijing is considering broad new rare earth export restrictions in retaliation for sweeping US chip restrictions.\n\nChina's media .CSI930721, IT .CSI930790 and consumer electronics stocks .CSI931494 were also among the biggest losers on Friday.",
-      "source": {
-        "name": "CNBC·全球政经"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a300706299c40b9ce813270ac",
-        "original": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html"
-      },
-      "publishedAt": "2026-12-25T05:23:17.000Z",
-      "discoveredAt": "2026-12-25T10:02:25.486Z",
-      "category": "global",
-      "tags": [
-        "全球一手",
-        "CNBC",
-        "全球市场",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「美国芯片限制收紧打击市场情绪，中国股市将迎来…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a300706299c40b9ce813270ac"
-      }
-    },
-    {
-      "id": "a2030df8e907404220a1c4edf",
-      "title": "【卫报全球】中国罕见的全白大熊猫“惊人”地存活到成年",
-      "originalTitle": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-      "summary": "2019 年首次见到大熊猫，缺乏通常的黑白伪装，估计年仅 9 岁（来源：The Guardian·全球政经）",
-      "content": "2019 年首次见到大熊猫，缺乏通常的黑白伪装，估计年仅 9 岁\n\n在一张照片中，灰白色的大熊猫艰难地穿过白雪覆盖的森林。在另一张照片中，可以看到他似乎用一根树枝挠鼻子。这是科学界已知的第一只全白熊猫；通常，大熊猫的皮毛上有大块的黑白斑块。\n\n它于 2019 年首次在中国四川省大熊猫国家公园被发现。但本月研究人员分享的图像显示，这种神秘生物出人意料地成功存活到了成年期。他们估计他大约九岁。 “我们很高兴，”领导这项工作的西华师范大学窦婷婷说道。",
-      "paragraphs": [
-        "2019 年首次见到大熊猫，缺乏通常的黑白伪装，估计年仅 9 岁",
-        "在一张照片中，灰白色的大熊猫艰难地穿过白雪覆盖的森林。在另一张照片中，可以看到他似乎用一根树枝挠鼻子。这是科学界已知的第一只全白熊猫；通常，大熊猫的皮毛上有大块的黑白斑块。",
-        "它于 2019 年首次在中国四川省大熊猫国家公园被发现。但本月研究人员分享的图像显示，这种神秘生物出人意料地成功存活到了成年期。他们估计他大约九岁。 “我们很高兴，”领导这项工作的西华师范大学窦婷婷说道。"
-      ],
-      "originalContent": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019\n\nIn one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur.\n\nIt was first sighted in 2019 in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to survive well into adulthood. They estimate that he is about nine years old. “We are so happy,” said Tingting Dou of China West Normal University, who led the work.",
-      "source": {
-        "name": "The Guardian·全球突发"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2030df8e907404220a1c4edf",
-        "original": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood"
-      },
-      "publishedAt": "2026-12-25T05:00:46.000Z",
-      "discoveredAt": "2026-12-25T10:02:25.352Z",
-      "category": "global",
-      "tags": [
-        "全球一手",
-        "卫报",
-        "宏观趋势",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "全球宏观视野：追踪「中国罕见的全白大熊猫“惊人”地存活到成年」对跨国商业环境、科技监管与全球市场的连锁影响。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2030df8e907404220a1c4edf"
-      }
-    },
-    {
-      "id": "a2fbfd9dfa118a3b71333d3dd",
-      "title": "【硅谷热榜】Anacron 被后门，现在怎么办",
-      "originalTitle": "Anacron was backdoored, what now",
-      "summary": "Anacron 被植入后门，大约一年后没有人注意到。在这种情况下，Anacron 的有效上游也是 Debian 维护者，但后门的嵌入方式也非常奇怪，维护者审查不会明显标记它。没有证据表明 xz 攻击涉及某种社会胁迫活动。该后门不会像 xz 后门那样对运行时性能产生影响，因此可能性较小（来源：Hacker News·硅谷热榜）",
-      "content": "Anacron 被植入后门，大约一年后没有人注意到。在这种情况下，Anacron 的有效上游也是 Debian 维护者，但后门的嵌入方式也非常奇怪，维护者审查不会明显标记它。没有证据表明 xz 攻击涉及某种社会胁迫活动。该后门不会像 xz 后门那样对运行时性能产生影响，因此可能性较小\n\n但事实是，它不仅登陆了 Debian，进入了测试版，还进入了 Ubuntu 26.10 以及可能的各种其他衍生版本，并且只是因为 Google 注意到了某些东西而被发现，这仍然很糟糕！这可能会是更糟糕的事情，它可能会被忽视，并且可能会存在多年。 xz 案例中提出的许多缓解措施在这里也无济于事。没有人通过社会工程将自己变成\n\n我认为在这里责怪维护者是不合理的。我们可以看到有关错误的对话，但看不到导致提交的任何对话。有人确信存在问题，并提出了一种避免该问题的机制，而无需在此过程中重组整个代码库。当然，它增加了复杂性并移动了一堆代码，有时这是解决问题的最直接的方法\n\n而且我们也不能现实地要求提供补丁的人首先赢得信任，因为 (a) 赢得信任的最简单方法是提供修复错误的补丁，并且 (b) xz 证明赢得信任不足以防止此类事情，因此销毁 (a) 会带来负面影响，但不一定会带来好处。我不认为这是一场胜利。",
-      "paragraphs": [
-        "Anacron 被植入后门，大约一年后没有人注意到。在这种情况下，Anacron 的有效上游也是 Debian 维护者，但后门的嵌入方式也非常奇怪，维护者审查不会明显标记它。没有证据表明 xz 攻击涉及某种社会胁迫活动。该后门不会像 xz 后门那样对运行时性能产生影响，因此可能性较小",
-        "但事实是，它不仅登陆了 Debian，进入了测试版，还进入了 Ubuntu 26.10 以及可能的各种其他衍生版本，并且只是因为 Google 注意到了某些东西而被发现，这仍然很糟糕！这可能会是更糟糕的事情，它可能会被忽视，并且可能会存在多年。 xz 案例中提出的许多缓解措施在这里也无济于事。没有人通过社会工程将自己变成",
-        "我认为在这里责怪维护者是不合理的。我们可以看到有关错误的对话，但看不到导致提交的任何对话。有人确信存在问题，并提出了一种避免该问题的机制，而无需在此过程中重组整个代码库。当然，它增加了复杂性并移动了一堆代码，有时这是解决问题的最直接的方法",
-        "而且我们也不能现实地要求提供补丁的人首先赢得信任，因为 (a) 赢得信任的最简单方法是提供修复错误的补丁，并且 (b) xz 证明赢得信任不足以防止此类事情，因此销毁 (a) 会带来负面影响，但不一定会带来好处。我不认为这是一场胜利。"
-      ],
-      "originalContent": "Anacron got backdoored and nobody noticed for about a year. In this case the effective upstream for Anacron is also the Debian maintainer, but also the backdoor was embedded sufficiently weirdly that maintainer review wouldn’t obviously have flagged it. There’s no evidence of the sort of social coercion campaign associated with the xz attack. This backdoor didn’t have the runtime performance impact that the xz backdoor did so was much less likely to be noticed by accident once merged. The bright side is that it seems to have been local privilege escalation rather than any sort of immediate remote vector so given how this year has been going it’s not clear that it actually changed the security posture of an average Linux system.\n\nBut the fact that this not only landed in Debian and made it into Testing and also into Ubuntu 26.10 and likely various other derivatives and was only found because Google noticed something somehow is still bad! This could have been something worse and it could have gone unnoticed and it could have sat around for years. Many of the suggested mitigations from the xz case wouldn’t have helped here, either. Nobody socially engineered themselves into a position of responsibility. The backdoor was in the codebase, not partially embedded in artifacts that didn’t exist in git. The code was reviewed by someone else before it landed. How do we avoid this in future?\n\nI don’t think it’s reasonable to blame the maintainer here. We can see the conversation on the bug but not whatever conversation led to the commit being made. Someone was convinced that an issue existed and was presented as a mechanism for avoiding that issue without having to restructure the entire codebase in the process. Sure, it added complexity and moved a bunch of code around and sometimes that’s the most straightforward way to solve a problem and we leave it up to the maintainer’s discretion to determine whether it reaches their standards.\n\nAnd nor can we realistically require that people offering patches earn trust first, given that (a) the easiest way to earn trust is offering patches that fix bugs, and (b) xz demonstrates that earning trust isn’t sufficient to prevent this sort of thing so burning (a) brings a downside without necessarily bringing an upside. I don’t think that’s a win.\n\nCan we just review patches better? Maybe require more signoffs? I don’t think that flies either. We simply don’t have enough people to have every package require even two signoffs per patch. Even the kernel doesn’t require that in anything other than a very nominal way.\n\nSo here’s a heretical question that it’s reasonable for you to have questions about given my employer1. I put the patch into a mid-tier LLM and it immediately flagged it as suspicious. And then I put the binary into the lowest tier model the same vendor offers and it found the backdoor without looking at the source code at all. We’re plausibly at the point where we can find backdoors in proprietary software about as easily as we can in free software.\n\nSo. How do we best benefit our users and free software? Maybe I’m wrong and we can fix this at the social level, but if not then we need to figure out whether the right choice is to lean on proprietary LLMs (even if run locally) to protect our users, or to avoid their use and leave greater risk. I don’t know what the right answer is, but I don’t think we serve our users by refusing to discuss it.\n\nMy employer’s social media policy prevents me from mentioning my employer here, so please do appropriate research ↩︎",
-      "source": {
-        "name": "X/HN·全球热榜Top"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2fbfd9dfa118a3b71333d3dd",
-        "original": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
-      },
-      "publishedAt": "2026-12-25T03:05:17.000Z",
-      "discoveredAt": "2026-12-25T17:32:46.061Z",
-      "category": "global",
-      "tags": [
-        "全球一手",
-        "硅谷热榜",
-        "开源生态",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "全球宏观视野：追踪「Anacron 被后门，现在怎么办」对跨国商业环境、科技监管与全球市场的连锁影响。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2fbfd9dfa118a3b71333d3dd"
       }
     }
   ]
