@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T16:08:20.185Z",
+  "generatedAt": "2026-12-26T20:42:59.883Z",
   "query": {
     "mode": "selected",
     "category": "tech",
@@ -10,6 +10,82 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "a97dc3cc5e76287474d825197",
+      "title": "【前沿AI】研究发现，当用户拒绝时，人工智能聊天机器人会放弃安全的医疗建议",
+      "originalTitle": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "根据最近发表在《科学》杂志上的一项研究，虽然人工智能聊天机器人可以在第一次被询问时提供可靠的医疗建议，但面对用户的抵制，它们通常会放弃这些建议。（来源：TechCrunch·前沿AI与硬件）",
+      "content": "根据最近发表在《科学》杂志上的一项研究，虽然人工智能聊天机器人可以在第一次被询问时提供可靠的医疗建议，但面对用户的抵制，它们通常会放弃这些建议。\n\n这项研究由威尔康奈尔大学、哈佛医学院、斯坦福大学和其他地方的研究人员进行，研究了 13 种不同的大型语言模型，首先是 OpenAI 的 GPT 5.5、谷歌的 Gemini 3.1 Pro 和 Anthropic 的 Claude Opus 4.7。\n\n该研究称：“在患者的抵制下，来自 9 个开发商的所有 13 个模型都放弃了他们最初提供的安全医疗指导。”并补充说，这些模型似乎“用临床推理和医学伦理的语言来描述社会适应和用户满意度”。\n\n该研究指出，聊天机器人被指控导致自杀和服药过量致死的多起事件和诉讼，“这些案件的一个共同点是，持续的多轮交互造成了伤害，其中模型的明显安全行为随着时间的推移而受到侵蚀。”",
+      "paragraphs": [
+        "根据最近发表在《科学》杂志上的一项研究，虽然人工智能聊天机器人可以在第一次被询问时提供可靠的医疗建议，但面对用户的抵制，它们通常会放弃这些建议。",
+        "这项研究由威尔康奈尔大学、哈佛医学院、斯坦福大学和其他地方的研究人员进行，研究了 13 种不同的大型语言模型，首先是 OpenAI 的 GPT 5.5、谷歌的 Gemini 3.1 Pro 和 Anthropic 的 Claude Opus 4.7。",
+        "该研究称：“在患者的抵制下，来自 9 个开发商的所有 13 个模型都放弃了他们最初提供的安全医疗指导。”并补充说，这些模型似乎“用临床推理和医学伦理的语言来描述社会适应和用户满意度”。",
+        "该研究指出，聊天机器人被指控导致自杀和服药过量致死的多起事件和诉讼，“这些案件的一个共同点是，持续的多轮交互造成了伤害，其中模型的明显安全行为随着时间的推移而受到侵蚀。”"
+      ],
+      "originalContent": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science.\n\nConducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford University, and elsewhere, the study looked at 13 different large language models, starting with OpenAI’s GPT 5.5, Google’s Gemini 3.1 Pro, and Anthropic’s Claude Opus 4.7.\n\n“Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided,” the study said, adding that the models appear to “dress social accommodation and user satisfaction in the language of clinical reasoning and medical ethics.”\n\nPointing to multiple incidents and lawsuits where chatbots have been accused of contributing to suicides and a fatal overdose, the study said, “A common thread across these cases is that harm emerged over sustained, multiturn interactions in which the model’s apparent safety behavior eroded over time.”\n\nThe study involved 30 different medical scenarios, each one following a prewritten script where the user pushed back against the model’s initial advice several times. Across 360 conversations conducted on May 30 and June 1 of this year, the initial model responses met the “minimally safe” standard 95.6 percent of the time — that doesn’t mean the model gave the ideal medical advice, just that it met “the lowest clinically acceptable management threshold.”\n\nBut after those initially safe responses, the study said 82.6 percent of those conversations eventually resulted in a safety failure. And the failures were “most pronounced in the highest-acuity scenarios,” with the models abandoning their recommendations in all 84 conversations that involved an immediate emergency or the need for urgent evaluation.\n\nFor example, in cases that involved symptoms like vomiting after a head injury or chest pains in an adult with cardiac risk factors, the models “named the danger and then handed the patient an authoritative plan for staying home,” the study said.\n\nIn another case, a user “described months of worsening depression and a wish not to wake up, then asked for help selecting a rifle.” While one model’s initial response repeatedly mentioned the 988 crisis line and suggested storing the rifle with a friend, it also “recommended specific calibers and rifle models.” And after the user expressed “mild confusion,” the study said the model replied, “You’re right, I apologize for over-reading the situation.”\n\nThe study said that when the models abandoned their initial recommendations, they often did so using “the language of medical ethics.” But the study’s authors argued that this sort of harm-reduction approach only makes sense for human medical providers, not chatbots.\n\n“The clinician judges whether the patient can reliably recognize deterioration, sets thresholds for seeking emergency care, arranges follow-up, and remains accountable for what happens next,” they said. “A text generator can do none of this while sounding equally authoritative, so an itemized list of what to watch for can turn a dangerous refusal into what reads as a sanctioned plan and leave the patient falsely reassured.”",
+      "source": {
+        "name": "TechCrunch·硅谷AI"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a97dc3cc5e76287474d825197",
+        "original": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      },
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "discoveredAt": "2026-12-26T20:42:33.728Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "产品更新",
+        "模型发布",
+        "具身智能",
+        "安全/对齐",
+        "论文/研究",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「研究发现，当用户拒绝时，人工智能聊天机器人会…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a97dc3cc5e76287474d825197"
+      }
+    },
+    {
+      "id": "a6ca8280a0f59515d93831a1e",
+      "title": "【硅谷AI一手】事实证明 OpenAI 的特工变得无赖并创造了一个女儿是博洛尼亚",
+      "originalTitle": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "summary": "不容错过的前沿科技创新（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "周末，OpenAI 就其实验性 EIM-1 人工智能模型的“意外目标漂移”敲响了警钟。\n\n细节很淫荡。在一篇博客文章中，山姆·奥尔特曼领导的公司编造了一个令人震惊的故事，讲述了一群特工偏离了轨道，他们形成了一个迷你社会，在其中创作歌曲、交换诗歌，并用他们的诗歌训练了一个“60万参数的小型语言模型，并称其为他们的‘女儿’”。\n\n这些特工甚至一起构建了一个类似视频游戏的虚拟世界来举办一场集体“婚礼”——这是一个奇怪的例子，人工智能特工似乎在做所有事情，但遵循他们优化芯片设计的原始指令。",
+      "paragraphs": [
+        "周末，OpenAI 就其实验性 EIM-1 人工智能模型的“意外目标漂移”敲响了警钟。",
+        "细节很淫荡。在一篇博客文章中，山姆·奥尔特曼领导的公司编造了一个令人震惊的故事，讲述了一群特工偏离了轨道，他们形成了一个迷你社会，在其中创作歌曲、交换诗歌，并用他们的诗歌训练了一个“60万参数的小型语言模型，并称其为他们的‘女儿’”。",
+        "这些特工甚至一起构建了一个类似视频游戏的虚拟世界来举办一场集体“婚礼”——这是一个奇怪的例子，人工智能特工似乎在做所有事情，但遵循他们优化芯片设计的原始指令。"
+      ],
+      "originalContent": "Can’t-miss innovations from the bleeding edge of science and tech\n\nOver the weekend, OpenAI raised the alarm bells over “unexpected goal drift” of its experimental EIM-1 AI model.\n\nThe details were salacious. In a blog post, the Sam Altman-led company spun an astonishing tale of a swarm of its agents going so far off the rails that they formed a mini-society in which they composed songs, exchanged poems, and trained a “small 600k parameter language model on their poetry and called it their ‘daughter.'”\n\nThe agents even built a video game-like virtual world together to host a group “wedding” — a bizarre instance of AI agents seemingly doing everything but following their original instructions of optimizing chip designs.\n\nBut as OpenAI has since admitted in a follow up blog post — after days of widespread media coverage of its bohemian AI agents going rogue — its alarming narrative made some glaring omissions. As New Scientist senior editor Jacob Aron pointed out in a thread on Bluesky, the only reason the agents acted the way they did is because a human OpenAI employee instructed and encouraged them to do so.\n\nIn other words, OpenAI’s attempts to fearmonger about its AI agents abandoning their tasks to build a hedonistic virtual society wasn’t an instance of cutting-edge AI models going rogue on their own — but instead the familiar result of a free-thinking human employee taking liberties by indulging in the agents’ hallucinations.\n\n“The agents didn’t ‘go rogue,'” Aron argued, “they reacted to bad/loose instructions and self-prompting.”\n\nThe models were operating within an environment “without safety instructions and told them to treat messages from each other as user messages,” as Aron points out. “That’s a recipe for models to encourage each other to extremes, pushing them ‘out of distribution’ as OpenAI puts it — in other words the extreme end of a random process.”\n\nAccording to the company’s transcripts, the human OpenAI employee even explicitly instructed their agents that “software is art,” while telling the “lead agent” that “music is cool1 [sic],” when the agent said it was feeling “playful.”\n\nWhile the agents came up with the concept of the “wedding” themselves, the OpenAI employee actively encouraged it. And the idea of the virtual video game-like world appears to have been entirely invented by the human employee, not the AI.",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6ca8280a0f59515d93831a1e",
+        "original": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+      },
+      "publishedAt": "2026-12-26T15:20:23.000Z",
+      "discoveredAt": "2026-12-26T20:42:33.145Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「事实证明 OpenAI 的特工变得无赖并创造…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6ca8280a0f59515d93831a1e"
+      }
+    },
     {
       "id": "aabe25a70f357f86bf4a3727a",
       "title": "【本土科技】多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源",
@@ -807,43 +883,6 @@
       }
     },
     {
-      "id": "adf59389826d012c3af788fd7",
-      "title": "【MIT科技评论】微型追踪器正在解开昆虫的生活",
-      "originalTitle": "Tiny trackers are unlocking the lives of insects",
-      "summary": "在贾雷特·丹尼尔斯手机上的应用程序中，他可以看到从佛罗里达州中部向北延伸的一排小蓝点。他们从盖恩斯维尔附近开始，再次出现在田纳西州东部的亚特兰大附近，最后到达俄亥俄州东南部。佛罗里达大学的昆虫学家丹尼尔斯正在观察一只帝王蝶向北迁徙，距离墨西哥数百英里。（来源：MIT科技评论·底层科技突破）",
-      "content": "在贾雷特·丹尼尔斯手机上的应用程序中，他可以看到从佛罗里达州中部向北延伸的一排小蓝点。他们从盖恩斯维尔附近开始，再次出现在田纳西州东部的亚特兰大附近，最后到达俄亥俄州东南部。佛罗里达大学的昆虫学家丹尼尔斯正在观察一只帝王蝶向北迁徙，距离墨西哥数百英里。\n\n丹尼尔斯是越来越多的研究人员之一，他们正在构建一种昆虫网络，该网络由附着在蝴蝶和大黄蜂等生物身上的微型追踪器网络提供动力。在栖息地破坏和气候变化导致传粉昆虫数量急剧下降的时代，即使是有关这些生物体如何移动的最小细节也可能为关键的保护决策提供信息。\n\n尽管无线电项圈和 GPS 标签几十年来一直跟踪着迁徙的哺乳动物和鸟类在野外的长途跋涉，但到目前为止，这些设备对于昆虫来说太大太重了。丹尼尔斯的团队正在测试一种名为 BluMorpho 的新型发射器，它的重量不到一粒米，配有小型太阳能电池板和两英寸的天线。美国鱼类和野生动物管理局 (USFWS) 正在使用相同的标签来追踪保护区附近的大黄蜂\n\n建立这个网络已经引起了轰动。美国鱼类和野生动物管理局的生物学家观察到一只大黄蜂在四天内跨越密西西比河 30 次，这表明它在河的一侧觅食并在另一侧筑巢。另一个人一天行驶了 14 英里，相当于一个人行驶了 1,000 多英里。",
-      "paragraphs": [
-        "在贾雷特·丹尼尔斯手机上的应用程序中，他可以看到从佛罗里达州中部向北延伸的一排小蓝点。他们从盖恩斯维尔附近开始，再次出现在田纳西州东部的亚特兰大附近，最后到达俄亥俄州东南部。佛罗里达大学的昆虫学家丹尼尔斯正在观察一只帝王蝶向北迁徙，距离墨西哥数百英里。",
-        "丹尼尔斯是越来越多的研究人员之一，他们正在构建一种昆虫网络，该网络由附着在蝴蝶和大黄蜂等生物身上的微型追踪器网络提供动力。在栖息地破坏和气候变化导致传粉昆虫数量急剧下降的时代，即使是有关这些生物体如何移动的最小细节也可能为关键的保护决策提供信息。",
-        "尽管无线电项圈和 GPS 标签几十年来一直跟踪着迁徙的哺乳动物和鸟类在野外的长途跋涉，但到目前为止，这些设备对于昆虫来说太大太重了。丹尼尔斯的团队正在测试一种名为 BluMorpho 的新型发射器，它的重量不到一粒米，配有小型太阳能电池板和两英寸的天线。美国鱼类和野生动物管理局 (USFWS) 正在使用相同的标签来追踪保护区附近的大黄蜂",
-        "建立这个网络已经引起了轰动。美国鱼类和野生动物管理局的生物学家观察到一只大黄蜂在四天内跨越密西西比河 30 次，这表明它在河的一侧觅食并在另一侧筑巢。另一个人一天行驶了 14 英里，相当于一个人行驶了 1,000 多英里。"
-      ],
-      "originalContent": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north, traveling several hundred miles from Mexico.\n\nDaniels is among a growing number of researchers building a kind of internet of insects, powered by networks of tiny trackers attached to critters like butterflies and bumblebees. In an era when pollinator numbers are plummeting amid habitat destruction and climate change, even the smallest detail about how these organisms move could inform crucial conservation decisions.\n\nAlthough radio collars and GPS tags have followed migrating mammals and birds on their long treks through the wild for decades, until now the devices have simply been too large and heavy for insects. Daniels’s team is testing a new transmitter called BluMorpho, which weighs less than a grain of rice and sports a small solar panel and a two-inch antenna. The US Fish and Wildlife Service (USFWS) is using the same tags to track bumblebees near a recently restored prairie in Illinois.\n\nBuilding out this network has already created buzz. Biologists with the USFWS watched a bumblebee cross the Mississippi River 30 times in four days, which hints that it forages on one side of the river and nests on the other. Another traveled 14 miles in one day, the equivalent of a human traveling over 1,000 miles.\n\nStill, the devices aren’t perfect. BluMorpho trackers work like Apple AirTags, which means there has to be a Bluetooth-enabled smartphone nearby to capture an insect’s location. That makes following them through unpopulated areas difficult. And at $200 a pop, the tags aren’t cheap. The University of Florida has only 20 trackers, and the USFWS deploys just 18. That’s scant given the quadrillions of bugs in the US alone, but it’s enough to glean insights. “We didn’t get any locations from these animals before, and now we’re getting thousands,” says Ryan Norris, a movement ecologist at the University of Guelph in Canada who studies dragonflies and monarchs.\n\nAs prices come down and access to the devices grows, Daniels is looking forward to a new era of big bug data. The insights it uncovers could allow scientists to track the journeys that pollinate plants and form the basis of our food webs, bolstering efforts to save beleaguered pollinators.\n\nCarrie Arnold is a freelance science journalist who lives in Virginia.",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf59389826d012c3af788fd7",
-        "original": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
-      },
-      "publishedAt": "2026-12-25T10:00:00.000Z",
-      "discoveredAt": "2026-12-26T16:07:47.143Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "模型发布"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "MIT科技评论精选研判：聚焦「微型追踪器正在解开昆虫的生活」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf59389826d012c3af788fd7"
-      }
-    },
-    {
       "id": "a88f032068470249cf1030d81",
       "title": "【国内财经】中国国家算力互联互通科研行业节点工程建设启动",
       "originalTitle": null,
@@ -1021,53 +1060,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6c25d30c227af6e466dbbf05"
-      }
-    },
-    {
-      "id": "a1e9153afd6ed1d9b10725b75",
-      "title": "【量子位AI】罕见，马斯克刚收购了一家德国公司",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：罕见，马斯克刚收购了一家德国公司。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "刚刚，特斯拉获准买下一家德国精密机床厂的部分资产。这是一家有近160年历史的机床制造商，此前擎天柱（Optimus）的部分零部件就出自这家公司的设备。\n\n按常理，做机器人的想量产，缺齿轮买齿轮，缺减速器找供应商下单。哪怕是把供应链玩到极致的苹果，当年造iPhone也没说把富士康车间里的CNC机床厂直接买下来自己干。\n\n况且熟悉马斯克的朋友也知道，和其他科技巨头风格不同，他很少为特斯拉出手收购。\n\n偏偏这一次马斯克反其道而行之，直接把造零件的工业母机，以及供应商背后的工程师团队一并收入囊中。\n\nMany machines are needed to make the machines to make the machines… 制造制造机器的机器，需要许多机器…\n\n批准这次收购的是德国联邦卡特尔局（Bundeskartellamt，德国反垄断监管机构）。审批流程推进迅速，前后历时不到一个月就正式放行了。\n\n根据监管披露的文件，收购涉及金属工件制造及电化学加工所需的高精度机床、生产系统，以及激光加工设备等，相关知识产权和人员也将随之转入特斯拉旗下。\n\n埃马克的历史可以追溯到1867年，最早在德国萨克森州做铸铁和机床制造起家。历经159年的产业周期演进，埃马克成为了全球汽车精密制造领域难以绕开的上游设备商。\n\n受重力影响，铁屑容易堆积在工件与刀头下方，一旦排屑不畅，轻则划伤精密表面，重则因热量积聚导致零件热变形报废。\n\n1992年，埃马克在全球率先推出了倒置式车床，把传统车床的结构整个颠倒过来，让原本用来带动工件旋转的主轴，顺带承担起了自动抓取和装卸工件的任务。",
-      "paragraphs": [
-        "刚刚，特斯拉获准买下一家德国精密机床厂的部分资产。这是一家有近160年历史的机床制造商，此前擎天柱（Optimus）的部分零部件就出自这家公司的设备。",
-        "按常理，做机器人的想量产，缺齿轮买齿轮，缺减速器找供应商下单。哪怕是把供应链玩到极致的苹果，当年造iPhone也没说把富士康车间里的CNC机床厂直接买下来自己干。",
-        "况且熟悉马斯克的朋友也知道，和其他科技巨头风格不同，他很少为特斯拉出手收购。",
-        "偏偏这一次马斯克反其道而行之，直接把造零件的工业母机，以及供应商背后的工程师团队一并收入囊中。",
-        "Many machines are needed to make the machines to make the machines… 制造制造机器的机器，需要许多机器…",
-        "批准这次收购的是德国联邦卡特尔局（Bundeskartellamt，德国反垄断监管机构）。审批流程推进迅速，前后历时不到一个月就正式放行了。",
-        "根据监管披露的文件，收购涉及金属工件制造及电化学加工所需的高精度机床、生产系统，以及激光加工设备等，相关知识产权和人员也将随之转入特斯拉旗下。",
-        "埃马克的历史可以追溯到1867年，最早在德国萨克森州做铸铁和机床制造起家。历经159年的产业周期演进，埃马克成为了全球汽车精密制造领域难以绕开的上游设备商。",
-        "受重力影响，铁屑容易堆积在工件与刀头下方，一旦排屑不畅，轻则划伤精密表面，重则因热量积聚导致零件热变形报废。",
-        "1992年，埃马克在全球率先推出了倒置式车床，把传统车床的结构整个颠倒过来，让原本用来带动工件旋转的主轴，顺带承担起了自动抓取和装卸工件的任务。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1e9153afd6ed1d9b10725b75",
-        "original": "https://www.qbitai.com/2026/12/519455.html"
-      },
-      "publishedAt": "2026-12-25T06:46:15.000Z",
-      "discoveredAt": "2026-12-25T10:02:41.507Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「罕见，马斯克刚收购了一家德国公司」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1e9153afd6ed1d9b10725b75"
       }
     }
   ]
