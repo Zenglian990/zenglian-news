@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T02:51:17.581Z",
+  "generatedAt": "2026-12-26T09:36:45.823Z",
   "query": {
     "mode": "selected",
     "category": "tech",
@@ -10,6 +10,191 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "aabe25a70f357f86bf4a3727a",
+      "title": "【本土科技】多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 26 日消息，近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。 中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。 此次争议与 Anthropic 近期调整 Claude 模型使用政策有关。",
+      "content": "IT之家 12 月 26 日消息，近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。\n\n中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。\n\n此次争议与 Anthropic 近期调整 Claude 模型使用政策有关。该公司宣布限制外部用户利用新一代 Opus 模型开展大语言模型预训练相关研究，涉及训练数据、模型架构和优化技术等方向。这一政策引发部分开源社区和 AI 开发者不满，相关抵制行动也逐渐扩展至国内科技行业。\n\n12 月 22 日，声湃发布公告，宣布在音频下载分发链接以及平台 API、MCP 接口层面，定向限制 Claude 相关 User-Agent 访问。声湃表示，此举主要针对 Anthropic 旗下自动化爬虫，并非全面禁止 AI 产品访问其内容。\n\n声湃在公告中透露，过去一年，其后台记录到 ClaudeBot 和 Claude-SearchBot 共发起 11857 次音频抓取，较 2025 年全年的 6364 次增长超过 86%，涉及 207 档播客、7567 期独立单集。上述请求全部来自美国数据中心出口 IP。\n\n声湃称，过去一年，Claude 真实终端用户侧的音频请求仅有 96 次，其中由用户主动要求 Claude 读取链接触发的请求只有 1 次。平台认为，自动化爬虫大量获取中文播客音频、节目摘要和章节时间轴，却没有为创作者带来相应的听众流量，因此决定实施定向限制。\n\n声湃创始人朱峰向香港《南华早报》表示，平台并不反对 AI 读取内容，也欢迎能够帮助播客被发现、为创作者带来新听众的合法访问，但 Anthropic 的抓取行为已经超出了他所认定的合理使用范围。\n\n同样是 12 月 22 日，蚂蚁集团旗下 AI 团队 inclusionAI 也调整了表格基础模型 RefineICL-2 的授权协议，将其更新为 MITNC-1.0，即“MIT + NO CLAUDE License”。\n\n根据该项目在 Hugging Face 发布的许可证文件，限制范围覆盖原始代码、模型权重、技术报告、文档及相关评测结果，Anthropic 及其关联方、代表其工作的人员，以及为其服务的 Claude、Claude Code、ClaudeBot 等产品和自动化系统均被列入排除对象。\n\n这份许可证明确规定，Anthropic 及其关联方不得访问、复制、抓取、索引或使用相关代码、模型权重、数据集和技术文档，也不得将其用于预训练、微调、知识蒸馏、模型评测及内部研究等用途。",
+      "paragraphs": [
+        "IT之家 12 月 26 日消息，近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。",
+        "中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。",
+        "此次争议与 Anthropic 近期调整 Claude 模型使用政策有关。该公司宣布限制外部用户利用新一代 Opus 模型开展大语言模型预训练相关研究，涉及训练数据、模型架构和优化技术等方向。这一政策引发部分开源社区和 AI 开发者不满，相关抵制行动也逐渐扩展至国内科技行业。",
+        "12 月 22 日，声湃发布公告，宣布在音频下载分发链接以及平台 API、MCP 接口层面，定向限制 Claude 相关 User-Agent 访问。声湃表示，此举主要针对 Anthropic 旗下自动化爬虫，并非全面禁止 AI 产品访问其内容。",
+        "声湃在公告中透露，过去一年，其后台记录到 ClaudeBot 和 Claude-SearchBot 共发起 11857 次音频抓取，较 2025 年全年的 6364 次增长超过 86%，涉及 207 档播客、7567 期独立单集。上述请求全部来自美国数据中心出口 IP。",
+        "声湃称，过去一年，Claude 真实终端用户侧的音频请求仅有 96 次，其中由用户主动要求 Claude 读取链接触发的请求只有 1 次。平台认为，自动化爬虫大量获取中文播客音频、节目摘要和章节时间轴，却没有为创作者带来相应的听众流量，因此决定实施定向限制。",
+        "声湃创始人朱峰向香港《南华早报》表示，平台并不反对 AI 读取内容，也欢迎能够帮助播客被发现、为创作者带来新听众的合法访问，但 Anthropic 的抓取行为已经超出了他所认定的合理使用范围。",
+        "同样是 12 月 22 日，蚂蚁集团旗下 AI 团队 inclusionAI 也调整了表格基础模型 RefineICL-2 的授权协议，将其更新为 MITNC-1.0，即“MIT + NO CLAUDE License”。",
+        "根据该项目在 Hugging Face 发布的许可证文件，限制范围覆盖原始代码、模型权重、技术报告、文档及相关评测结果，Anthropic 及其关联方、代表其工作的人员，以及为其服务的 Claude、Claude Code、ClaudeBot 等产品和自动化系统均被列入排除对象。",
+        "这份许可证明确规定，Anthropic 及其关联方不得访问、复制、抓取、索引或使用相关代码、模型权重、数据集和技术文档，也不得将其用于预训练、微调、知识蒸馏、模型评测及内部研究等用途。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aabe25a70f357f86bf4a3727a",
+        "original": "https://www.ithome.com/1/047/928.htm"
+      },
+      "publishedAt": "2026-12-26T09:02:29.000Z",
+      "discoveredAt": "2026-12-26T09:36:05.267Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "语音",
+        "开源生态",
+        "政策/监管",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "开源工程价值：「多家中国企业反制 Anthropic：声湃、…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aabe25a70f357f86bf4a3727a"
+      }
+    },
+    {
+      "id": "a98f0ceeedaa7cdbf0fc72d30",
+      "title": "【量子位AI】让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "在openJiuwen提出的HyperAgent架构中，自演进引擎（RSI Engine）以任务轨迹和反馈为输入，持续提出改进并验证效果。\n\n可一次长任务往往包含海量消息、工具调用和返回结果，靠人工翻查很难快速定位。更棘手的是，报错的步骤可能已经重试成功，看似正常的调用也可能读错了文件——要厘清因果，必须逐一核对参数、返回值与后续数据的流向。\n\n为此，openJiuwen的RSI原生AgentOS正式上线轨迹诊断能力，让沉睡在日志里的执行轨迹真正做到能归因、会思考。选定一段轨迹后，系统会自动评估交付、捕捉异常并回查原始步骤，输出带证据的归因结论与可落地的改进建议——既能直接修正当前交付，也能沉淀为后续的Skill改进与可复用经验。\n\n轨迹诊断包括轨迹摘要、任务解析、诊断分析、归因分析四个核心阶段，如下图所示。\n\n前两个阶段把长轨迹与任务目标梳理清楚：轨迹摘要整理执行过程并保留回查入口，任务解析明确用户要求和实际交付物。后两个阶段让轨迹真正「能归因、会思考」：诊断分析检查执行异常并主动评估交付物，提取问题线索；归因分析回查原始记录，精准定位相关步骤并提炼出可复用的改进建议。\n\n长任务的消息和工具记录散落在不同Agent、不同轮次里，系统先把它们整理成一份能逐层展开的摘要。\n\n排查问题时，可以先看整段任务的摘要，找到相关的Agent和轮次，再按需展开，回查具体步骤。\n\n按执行边界切分。系统先按运行时记录的Agent和轮次组织轨迹，再把较长的轮次切成片段。遇到工具调用和返回结果分落在两个片段时，系统会调整切分边界或补齐上下文，让调用参数和返回结果可以对照查看。\n\n从片段逐层汇总。片段摘要记录主要动作、异常线索和原始步骤范围。系统再依次汇总出轮次摘要、Agent摘要和整段轨迹摘要。向上汇总时，每一层读取下一层的摘要。后续需要核对细节时，可以按片段的起止步骤找到原始记录。\n\n轨迹摘要梳理了Agent做过什么。要判断任务完成得怎么样，还需要弄清用户原本要什么，以及Agent最终交付了什么。",
+      "paragraphs": [
+        "在openJiuwen提出的HyperAgent架构中，自演进引擎（RSI Engine）以任务轨迹和反馈为输入，持续提出改进并验证效果。",
+        "可一次长任务往往包含海量消息、工具调用和返回结果，靠人工翻查很难快速定位。更棘手的是，报错的步骤可能已经重试成功，看似正常的调用也可能读错了文件——要厘清因果，必须逐一核对参数、返回值与后续数据的流向。",
+        "为此，openJiuwen的RSI原生AgentOS正式上线轨迹诊断能力，让沉睡在日志里的执行轨迹真正做到能归因、会思考。选定一段轨迹后，系统会自动评估交付、捕捉异常并回查原始步骤，输出带证据的归因结论与可落地的改进建议——既能直接修正当前交付，也能沉淀为后续的Skill改进与可复用经验。",
+        "轨迹诊断包括轨迹摘要、任务解析、诊断分析、归因分析四个核心阶段，如下图所示。",
+        "前两个阶段把长轨迹与任务目标梳理清楚：轨迹摘要整理执行过程并保留回查入口，任务解析明确用户要求和实际交付物。后两个阶段让轨迹真正「能归因、会思考」：诊断分析检查执行异常并主动评估交付物，提取问题线索；归因分析回查原始记录，精准定位相关步骤并提炼出可复用的改进建议。",
+        "长任务的消息和工具记录散落在不同Agent、不同轮次里，系统先把它们整理成一份能逐层展开的摘要。",
+        "排查问题时，可以先看整段任务的摘要，找到相关的Agent和轮次，再按需展开，回查具体步骤。",
+        "按执行边界切分。系统先按运行时记录的Agent和轮次组织轨迹，再把较长的轮次切成片段。遇到工具调用和返回结果分落在两个片段时，系统会调整切分边界或补齐上下文，让调用参数和返回结果可以对照查看。",
+        "从片段逐层汇总。片段摘要记录主要动作、异常线索和原始步骤范围。系统再依次汇总出轮次摘要、Agent摘要和整段轨迹摘要。向上汇总时，每一层读取下一层的摘要。后续需要核对细节时，可以按片段的起止步骤找到原始记录。",
+        "轨迹摘要梳理了Agent做过什么。要判断任务完成得怎么样，还需要弄清用户原本要什么，以及Agent最终交付了什么。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a98f0ceeedaa7cdbf0fc72d30",
+        "original": "https://www.qbitai.com/2026/12/519664.html"
+      },
+      "publishedAt": "2026-12-26T06:31:51.000Z",
+      "discoveredAt": "2026-12-26T09:36:14.074Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "具身智能",
+        "部署/工程",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「让RSI告别盲目试错，openJiuwen让…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a98f0ceeedaa7cdbf0fc72d30"
+      }
+    },
+    {
+      "id": "a3fd617ecd635dccdd9718479",
+      "title": "【量子位AI】“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "originalTitle": null,
+      "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "content": "2025年11月，Claude Opus 4.5发布，后来被视作Vibe Coding能力跨过临界点的分水岭。\n\n「2027年，AI for Chips会像Vibe Coding一样爆发。」\n\n做出这个预测的，是北坡的CEO颜航。他曾担任上海人工智能实验室InternLM模型预训练负责人，现任上海创智学院的产业导师，2022年获得国内自然语言处理领域最高奖项「钱伟长中文信息处理科学技术奖一等奖」。\n\n几天前，上海创智学院联合北坡及多个半导体产业合作伙伴，发布并开源了Nex-IC系列半导体行业模型，包括Nex-IC和Nex-IC-Flash。\n\n许多人对北坡这个名字可能有些陌生。他们行事低调，早期以「奇绩智峰」的名字对外活动，专注大模型后训练与持续学习，曾参与上海创智学院Nex系列多款模型联合研发。\n\n过去半年，国内AI for Chips领域开始起势，创业公司密集涌现，资本也在卡位加码。这个原本极度硬核的行业，突然迎来巨变。\n\n芯片产业链很长，环节之间壁垒深厚、数据彼此隔绝，过去绝大多数半导体模型只能切进某一个单点工程环节。\n\n而北坡这次试图做的，是尽可能覆盖半导体的全链条工程环节——在他们划分的11个工程环节（不含晶圆制造本身）中，智能体任务验证已覆盖了其中9个。\n\n具体能力覆盖范围包括：模拟IC设计、数字IC设计与验证、布局布线、计算光刻（OPC）及芯片测试（CP/FT）等。\n\n为什么AI for Chips突然爆发？明年半导体行业会变成什么样？能留在牌桌上的玩家究竟需要什么能力？",
+      "paragraphs": [
+        "2025年11月，Claude Opus 4.5发布，后来被视作Vibe Coding能力跨过临界点的分水岭。",
+        "「2027年，AI for Chips会像Vibe Coding一样爆发。」",
+        "做出这个预测的，是北坡的CEO颜航。他曾担任上海人工智能实验室InternLM模型预训练负责人，现任上海创智学院的产业导师，2022年获得国内自然语言处理领域最高奖项「钱伟长中文信息处理科学技术奖一等奖」。",
+        "几天前，上海创智学院联合北坡及多个半导体产业合作伙伴，发布并开源了Nex-IC系列半导体行业模型，包括Nex-IC和Nex-IC-Flash。",
+        "许多人对北坡这个名字可能有些陌生。他们行事低调，早期以「奇绩智峰」的名字对外活动，专注大模型后训练与持续学习，曾参与上海创智学院Nex系列多款模型联合研发。",
+        "过去半年，国内AI for Chips领域开始起势，创业公司密集涌现，资本也在卡位加码。这个原本极度硬核的行业，突然迎来巨变。",
+        "芯片产业链很长，环节之间壁垒深厚、数据彼此隔绝，过去绝大多数半导体模型只能切进某一个单点工程环节。",
+        "而北坡这次试图做的，是尽可能覆盖半导体的全链条工程环节——在他们划分的11个工程环节（不含晶圆制造本身）中，智能体任务验证已覆盖了其中9个。",
+        "具体能力覆盖范围包括：模拟IC设计、数字IC设计与验证、布局布线、计算光刻（OPC）及芯片测试（CP/FT）等。",
+        "为什么AI for Chips突然爆发？明年半导体行业会变成什么样？能留在牌桌上的玩家究竟需要什么能力？"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3fd617ecd635dccdd9718479",
+        "original": "https://www.qbitai.com/2026/12/519644.html"
+      },
+      "publishedAt": "2026-12-26T06:25:13.000Z",
+      "discoveredAt": "2026-12-26T09:36:14.774Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "编码",
+        "大佬观点",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「“2027年AI+芯片会像Vibe Codi…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3fd617ecd635dccdd9718479"
+      }
+    },
+    {
+      "id": "ac2a1c49b60976e0ed54be397",
+      "title": "【量子位AI】千次才5元！DeepSeek开放图片搜索API",
+      "originalTitle": null,
+      "summary": "量子位·AI与具身智能智库一手报道：千次才5元！DeepSeek开放图片搜索API。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
+      "content": "着急上市的OpenAI、每年11月左右的谷歌、以及一到节假日的DeepSeek……有没有懂的。\n\n圣诞节当天（12月25日），DeepSeek更新API文档，其自研搜索引擎驱动的Search API正式支持图片搜索，覆盖以文搜图、以图搜图与指定局部区域搜图。\n\n值得注意的是，距离DeepSeek上一次重点强化CUA（Computer Use Agent）能力，仅仅过去了11天。\n\n上一次更新，DeepSeek着重提升了模型自主操作电脑、执行长程复杂任务的能力。\n\n除了常规的以文搜图、以图搜图，开发者还可以指定图片中的某个区域，单独拿出来搜。\n\n而这种局部搜图的能力，天然适合以屏幕截图为输入的Computer Use Agent。\n\n现在，屏幕上看到什么，就能直接拿什么去搜，连中间费劲巴拉把图片描述成文字的过程都省了。\n\n就像评论区一位网友提到的，有了这项能力，Agent就能直接从一张图里圈出某个零件，上网找同款。\n\n而且，一次最多可以返回50条搜索结果，搜出1条和50条一个价，啥也没搜着还不收钱。\n\n虽说最近OpenAI的Skydive看得人头晕目眩，但咱DeepSeek在Computer Use这件事上，绝对是稳扎稳打，一步一个脚印。",
+      "paragraphs": [
+        "着急上市的OpenAI、每年11月左右的谷歌、以及一到节假日的DeepSeek……有没有懂的。",
+        "圣诞节当天（12月25日），DeepSeek更新API文档，其自研搜索引擎驱动的Search API正式支持图片搜索，覆盖以文搜图、以图搜图与指定局部区域搜图。",
+        "值得注意的是，距离DeepSeek上一次重点强化CUA（Computer Use Agent）能力，仅仅过去了11天。",
+        "上一次更新，DeepSeek着重提升了模型自主操作电脑、执行长程复杂任务的能力。",
+        "除了常规的以文搜图、以图搜图，开发者还可以指定图片中的某个区域，单独拿出来搜。",
+        "而这种局部搜图的能力，天然适合以屏幕截图为输入的Computer Use Agent。",
+        "现在，屏幕上看到什么，就能直接拿什么去搜，连中间费劲巴拉把图片描述成文字的过程都省了。",
+        "就像评论区一位网友提到的，有了这项能力，Agent就能直接从一张图里圈出某个零件，上网找同款。",
+        "而且，一次最多可以返回50条搜索结果，搜出1条和50条一个价，啥也没搜着还不收钱。",
+        "虽说最近OpenAI的Skydive看得人头晕目眩，但咱DeepSeek在Computer Use这件事上，绝对是稳扎稳打，一步一个脚印。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "量子位·AI大模型智库"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac2a1c49b60976e0ed54be397",
+        "original": "https://www.qbitai.com/2026/12/519626.html"
+      },
+      "publishedAt": "2026-12-26T06:14:29.000Z",
+      "discoveredAt": "2026-12-26T09:36:15.261Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "模型发布",
+        "论文/研究",
+        "Agent",
+        "具身智能",
+        "部署/工程",
+        "MCP/工具调用",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「千次才5元！DeepSeek开放图片搜索AP…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac2a1c49b60976e0ed54be397"
+      }
+    },
     {
       "id": "a9231f5c5d6944c8b28fdedb0",
       "title": "【本土科技】未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”",
@@ -380,6 +565,49 @@
       }
     },
     {
+      "id": "a5afe9aa1f285881585e43f2d",
+      "title": "【硅谷AI一手】Show HN：“全权重”DeepSeek v4.1 闪存，2x M5 Ultra 256GB，张量并行",
+      "originalTitle": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+      "summary": "Leo 在两台通过 Thunderbolt 5 RDMA 连接的 Mac Studio M5 Ultra（64 核 GPU）上提供 DeepSeek-V4.1-Flash-1214。它是一个在 MLX 上用 Rust 编写的张量并行推理服务器，具有自己的 Metal 内核、推测性解码以及用于文本和图像的 OpenAI 兼容 HTTP API。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "Leo 在两台通过 Thunderbolt 5 RDMA 连接的 Mac Studio M5 Ultra（64 核 GPU）上提供 DeepSeek-V4.1-Flash-1214。它是一个在 MLX 上用 Rust 编写的张量并行推理服务器，具有自己的 Metal 内核、推测性解码以及用于文本和图像的 OpenAI 兼容 HTTP API。\n\n它在该硬件上支持该模型，仅此而已。没有预先构建的二进制文件：您可以从源代码构建它。\n\n在两台 Mac Studio M5 Ultra（每台配备 64 核 GPU 和 256 GB 内存）、macOS 27.3 上测量，系统设置如下，无功率限制。解码是通过考虑温度 1.0 和 top_p 1.0 来测量的，包括推测解码。\n\n该文档将 Mac 称为 host-a（等级 0：运行 HTTP 服务器，保存下载）和 host-b（等级 1：构建并协调两者）。",
+      "paragraphs": [
+        "Leo 在两台通过 Thunderbolt 5 RDMA 连接的 Mac Studio M5 Ultra（64 核 GPU）上提供 DeepSeek-V4.1-Flash-1214。它是一个在 MLX 上用 Rust 编写的张量并行推理服务器，具有自己的 Metal 内核、推测性解码以及用于文本和图像的 OpenAI 兼容 HTTP API。",
+        "它在该硬件上支持该模型，仅此而已。没有预先构建的二进制文件：您可以从源代码构建它。",
+        "在两台 Mac Studio M5 Ultra（每台配备 64 核 GPU 和 256 GB 内存）、macOS 27.3 上测量，系统设置如下，无功率限制。解码是通过考虑温度 1.0 和 top_p 1.0 来测量的，包括推测解码。",
+        "该文档将 Mac 称为 host-a（等级 0：运行 HTTP 服务器，保存下载）和 host-b（等级 1：构建并协调两者）。"
+      ],
+      "originalContent": "Leo serves DeepSeek-V4.1-Flash-1214 on two Mac Studio M5 Ultra (64-core GPU) connected by Thunderbolt 5 RDMA. It is a tensor-parallel inference server written in Rust on MLX, with its own Metal kernels, speculative decoding and an OpenAI-compatible HTTP API for text and images.\n\nIt supports this model on this hardware and nothing else. There are no prebuilt binaries: you build it from source.\n\nMeasured on two Mac Studio M5 Ultra, each with a 64-core GPU and 256 GB of memory, on macOS 27.3 with the system settings below and no power limit. Decode is measured with thinking on, temperature 1.0 and top_p 1.0, speculative decoding included.\n\nThe documentation calls the Macs host-a (rank 0: runs the HTTP server, holds the download) and host-b (rank 1: builds, and coordinates the two).\n\nEnable RDMA over Thunderbolt. Start each Mac in Recovery, open Utilities → Terminal, run rdma_ctl enable and restart. Afterwards ibv_devices lists rdma_en4 and rdma_en3. See also MLX's guide.\n\nGive each link an address on both Macs, one /30 network per cable:\n\nChange two GPU memory settings on both:\n\nSet up SSH from host-b to host-a with a key and without a password prompt, over the en4 address. Connect once by hand and accept the host key: Leo refuses unknown ones.\n\nThe test machines also never sleep: sudo pmset -a sleep 0 disksleep 0 displaysleep 0 powernap 0.\n\nAfter a restart, the addresses from step 2 and both settings from step 3 are gone. Set them again, or let macOS apply the settings at every start. For that, save this as /Library/LaunchDaemons/local.leo.sysctl.plist on both Macs:",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5afe9aa1f285881585e43f2d",
+        "original": "https://github.com/cr0sh/leo-public"
+      },
+      "publishedAt": "2026-12-25T16:15:17.000Z",
+      "discoveredAt": "2026-12-25T22:38:36.465Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "编码",
+        "端侧",
+        "开源生态",
+        "部署/工程",
+        "MCP/工具调用",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "开源工程价值：「Show HN：“全权重”DeepSeek …」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5afe9aa1f285881585e43f2d"
+      }
+    },
+    {
       "id": "afa3936849c2651a0a0d6893b",
       "title": "【硅谷AI一手】Claude Opus 5.6 为 Threejs、C64、286 和 Atari STE 编写了 Synthwave 演示",
       "originalTitle": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
@@ -576,43 +804,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae561df8383fade3f7841c824"
-      }
-    },
-    {
-      "id": "adf59389826d012c3af788fd7",
-      "title": "【MIT科技评论】微型追踪器正在解开昆虫的生活",
-      "originalTitle": "Tiny trackers are unlocking the lives of insects",
-      "summary": "在贾雷特·丹尼尔斯手机上的应用程序中，他可以看到从佛罗里达州中部向北延伸的一排小蓝点。他们从盖恩斯维尔附近开始，再次出现在田纳西州东部的亚特兰大附近，最后到达俄亥俄州东南部。佛罗里达大学的昆虫学家丹尼尔斯正在观察一只帝王蝶向北迁徙，距离墨西哥数百英里。（来源：MIT科技评论·底层科技突破）",
-      "content": "在贾雷特·丹尼尔斯手机上的应用程序中，他可以看到从佛罗里达州中部向北延伸的一排小蓝点。他们从盖恩斯维尔附近开始，再次出现在田纳西州东部的亚特兰大附近，最后到达俄亥俄州东南部。佛罗里达大学的昆虫学家丹尼尔斯正在观察一只帝王蝶向北迁徙，距离墨西哥数百英里。\n\n丹尼尔斯是越来越多的研究人员之一，他们正在构建一种昆虫网络，该网络由附着在蝴蝶和大黄蜂等生物身上的微型追踪器网络提供动力。在栖息地破坏和气候变化导致传粉昆虫数量急剧下降的时代，即使是这些生物体如何移动的最小细节也可能为关键的保护决策提供信息。\n\n尽管无线电项圈和 GPS 标签几十年来一直跟踪着迁徙的哺乳动物和鸟类在野外的长途跋涉，但到目前为止，这些设备对于昆虫来说太大太重了。丹尼尔斯的团队正在测试一种名为 BluMorpho 的新型发射器，它的重量不到一粒米，配有小型太阳能电池板和两英寸的天线。美国鱼类和野生动物管理局 (USFWS) 正在使用相同的标签来追踪保护区附近的大黄蜂\n\n建立这个网络已经引起了轰动。美国鱼类和野生动物管理局的生物学家观察到一只大黄蜂在四天内跨越密西西比河 30 次，这表明它在河的一侧觅食并在另一侧筑巢。另一个人一天行驶了 14 英里，相当于一个人行驶了 1,000 多英里。",
-      "paragraphs": [
-        "在贾雷特·丹尼尔斯手机上的应用程序中，他可以看到从佛罗里达州中部向北延伸的一排小蓝点。他们从盖恩斯维尔附近开始，再次出现在田纳西州东部的亚特兰大附近，最后到达俄亥俄州东南部。佛罗里达大学的昆虫学家丹尼尔斯正在观察一只帝王蝶向北迁徙，距离墨西哥数百英里。",
-        "丹尼尔斯是越来越多的研究人员之一，他们正在构建一种昆虫网络，该网络由附着在蝴蝶和大黄蜂等生物身上的微型追踪器网络提供动力。在栖息地破坏和气候变化导致传粉昆虫数量急剧下降的时代，即使是这些生物体如何移动的最小细节也可能为关键的保护决策提供信息。",
-        "尽管无线电项圈和 GPS 标签几十年来一直跟踪着迁徙的哺乳动物和鸟类在野外的长途跋涉，但到目前为止，这些设备对于昆虫来说太大太重了。丹尼尔斯的团队正在测试一种名为 BluMorpho 的新型发射器，它的重量不到一粒米，配有小型太阳能电池板和两英寸的天线。美国鱼类和野生动物管理局 (USFWS) 正在使用相同的标签来追踪保护区附近的大黄蜂",
-        "建立这个网络已经引起了轰动。美国鱼类和野生动物管理局的生物学家观察到一只大黄蜂在四天内跨越密西西比河 30 次，这表明它在河的一侧觅食并在另一侧筑巢。另一个人一天行驶了 14 英里，相当于一个人行驶了 1,000 多英里。"
-      ],
-      "originalContent": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north, traveling several hundred miles from Mexico.\n\nDaniels is among a growing number of researchers building a kind of internet of insects, powered by networks of tiny trackers attached to critters like butterflies and bumblebees. In an era when pollinator numbers are plummeting amid habitat destruction and climate change, even the smallest detail about how these organisms move could inform crucial conservation decisions.\n\nAlthough radio collars and GPS tags have followed migrating mammals and birds on their long treks through the wild for decades, until now the devices have simply been too large and heavy for insects. Daniels’s team is testing a new transmitter called BluMorpho, which weighs less than a grain of rice and sports a small solar panel and a two-inch antenna. The US Fish and Wildlife Service (USFWS) is using the same tags to track bumblebees near a recently restored prairie in Illinois.\n\nBuilding out this network has already created buzz. Biologists with the USFWS watched a bumblebee cross the Mississippi River 30 times in four days, which hints that it forages on one side of the river and nests on the other. Another traveled 14 miles in one day, the equivalent of a human traveling over 1,000 miles.\n\nStill, the devices aren’t perfect. BluMorpho trackers work like Apple AirTags, which means there has to be a Bluetooth-enabled smartphone nearby to capture an insect’s location. That makes following them through unpopulated areas difficult. And at $200 a pop, the tags aren’t cheap. The University of Florida has only 20 trackers, and the USFWS deploys just 18. That’s scant given the quadrillions of bugs in the US alone, but it’s enough to glean insights. “We didn’t get any locations from these animals before, and now we’re getting thousands,” says Ryan Norris, a movement ecologist at the University of Guelph in Canada who studies dragonflies and monarchs.\n\nAs prices come down and access to the devices grows, Daniels is looking forward to a new era of big bug data. The insights it uncovers could allow scientists to track the journeys that pollinate plants and form the basis of our food webs, bolstering efforts to save beleaguered pollinators.\n\nCarrie Arnold is a freelance science journalist who lives in Virginia.",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf59389826d012c3af788fd7",
-        "original": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
-      },
-      "publishedAt": "2026-12-25T10:00:00.000Z",
-      "discoveredAt": "2026-12-26T02:50:20.681Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "模型发布"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "MIT科技评论精选研判：聚焦「微型追踪器正在解开昆虫的生活」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adf59389826d012c3af788fd7"
       }
     },
     {
@@ -886,177 +1077,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa009748394c9928190a30b9e"
-      }
-    },
-    {
-      "id": "a545e3890e31cace35bfb0898",
-      "title": "【量子位AI】范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-      "originalTitle": null,
-      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-      "content": "近日，范式智能团队发布并开源端侧机器人规划模型 Phai-E1。该模型接入 PhanthyMotus 具身 Agent 框架运行，参数量 4B，定位为机器人系统推理与规划层模型，主打本地部署、快速响应与无网环境下的长程任务规划。\n\nPhanthyMotus 为范式智能此前发布的跨本体通用具身 Agent 框架，提供多模态感知、技能库、长程规划、执行反馈与异常重规划等模块，并通过卡片式接口连接通用模型、专用小模型与机器人本体。\n\n官方介绍，Phai-E1 后训练数据覆盖 100,000+ 条多类机器人真机与仿真轨迹，训练目标包括规划、任务分解、tool calling 与失败重规划；运行中接入 Agent Loop、MCP 总线与技能库，形成“感知—思考—执行—反馈—重规划”闭环。\n\n评测方面，官方在 LIBERO 及扰动增强版 LIBERO-Pro 基准中给出对照：在 VLA 模型 Pi0.5 不做微调的情况下，将其接入 PhanthyMotus 并由 Phai-E1 担任规划层，Goal、Spatial、Object、10 四项子任务整体平均表现由 0.53 提升至 0.75，高于 Pi0.5 直驱。官方称，该组合在跨场景通用性与异常恢复上亦优于纯 VLA 直驱，并在指定任务上逼近 GPT-6.3 Astra 级云端大模型直驱方案的规划表现。\n\n真机验证中，团队在 Franka 机械臂上完成“拼单词”任务：面对五块朝向不一的字母积木，系统完成朝向判断、排序、逐块放置、偏差自纠与成词校验，全程无云端依赖与人工介入。\n\n目前，Phai-E1 已作为可选 Planner 接入 PhanthyMotus，开发者可选择 Phai-E1 或自选通用大模型作为 Planner，并通过 PhanthyMotus SDK 在端侧部署运行。Phai-E1 权重已同步上线 Hugging Face 与魔搭社区。\n\nPhai-E1 官网：https://phai.phanthy.com/e1 PhanthyMotus 体验入口：https://motus.phanthy.com/zh/updates/phai-e1 Hugging Face：https://huggingface.co/PhaiModelLab/Phai-E1 ModelScope：https://www.modelscope.cn/models/PhaiModelLab/Phai-E1\n\n近日，范式正式举办 PhanthyMotus 生态社区共建计划发布会，宣布其首个通用具身Agent底座从“开源”迈入“多方共建”新阶段。\n\n范式智能技术集团有限公司联合北京睿思智联科技有限公司宣布，一站式生产级 AI 部署平台“模域”正式上线。\n\n范式成为《中国AI算力管理平台技术能力评估，2026》综合评分位列第一的厂商。",
-      "paragraphs": [
-        "近日，范式智能团队发布并开源端侧机器人规划模型 Phai-E1。该模型接入 PhanthyMotus 具身 Agent 框架运行，参数量 4B，定位为机器人系统推理与规划层模型，主打本地部署、快速响应与无网环境下的长程任务规划。",
-        "PhanthyMotus 为范式智能此前发布的跨本体通用具身 Agent 框架，提供多模态感知、技能库、长程规划、执行反馈与异常重规划等模块，并通过卡片式接口连接通用模型、专用小模型与机器人本体。",
-        "官方介绍，Phai-E1 后训练数据覆盖 100,000+ 条多类机器人真机与仿真轨迹，训练目标包括规划、任务分解、tool calling 与失败重规划；运行中接入 Agent Loop、MCP 总线与技能库，形成“感知—思考—执行—反馈—重规划”闭环。",
-        "评测方面，官方在 LIBERO 及扰动增强版 LIBERO-Pro 基准中给出对照：在 VLA 模型 Pi0.5 不做微调的情况下，将其接入 PhanthyMotus 并由 Phai-E1 担任规划层，Goal、Spatial、Object、10 四项子任务整体平均表现由 0.53 提升至 0.75，高于 Pi0.5 直驱。官方称，该组合在跨场景通用性与异常恢复上亦优于纯 VLA 直驱，并在指定任务上逼近 GPT-6.3 Astra 级云端大模型直驱方案的规划表现。",
-        "真机验证中，团队在 Franka 机械臂上完成“拼单词”任务：面对五块朝向不一的字母积木，系统完成朝向判断、排序、逐块放置、偏差自纠与成词校验，全程无云端依赖与人工介入。",
-        "目前，Phai-E1 已作为可选 Planner 接入 PhanthyMotus，开发者可选择 Phai-E1 或自选通用大模型作为 Planner，并通过 PhanthyMotus SDK 在端侧部署运行。Phai-E1 权重已同步上线 Hugging Face 与魔搭社区。",
-        "Phai-E1 官网：https://phai.phanthy.com/e1 PhanthyMotus 体验入口：https://motus.phanthy.com/zh/updates/phai-e1 Hugging Face：https://huggingface.co/PhaiModelLab/Phai-E1 ModelScope：https://www.modelscope.cn/models/PhaiModelLab/Phai-E1",
-        "近日，范式正式举办 PhanthyMotus 生态社区共建计划发布会，宣布其首个通用具身Agent底座从“开源”迈入“多方共建”新阶段。",
-        "范式智能技术集团有限公司联合北京睿思智联科技有限公司宣布，一站式生产级 AI 部署平台“模域”正式上线。",
-        "范式成为《中国AI算力管理平台技术能力评估，2026》综合评分位列第一的厂商。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a545e3890e31cace35bfb0898",
-        "original": "https://www.qbitai.com/2026/12/519396.html"
-      },
-      "publishedAt": "2026-12-25T03:44:33.000Z",
-      "discoveredAt": "2026-12-25T17:32:59.384Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "具身智能",
-        "端侧",
-        "开源生态",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "开源工程价值：「范式智能PhanthyMotus接入4B端侧…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a545e3890e31cace35bfb0898"
-      }
-    },
-    {
-      "id": "ae633d31f81d13eb33f81cc79",
-      "title": "【量子位AI】语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "也是治好了AI圈的一个坏毛病。平时说句话恨不得往里塞八个英文名词，Skill、Token、Harness……每次来回切中英文键盘，简直反人类。\n\n不过，意料之内的是，像「人名」这种高度个人化的语料，豆包输入法一开始依然没能正确识别。\n\n现在豆包输入法就可以做到，你手动纠正过的词，它能记进个人词库里，下次再说，便能优先识别出来。\n\n语音识别很厉害，可一回到其他功能，还是旧逻辑，总感觉像是在传统输入法上套了个ASR。\n\n这也是为什么，除了Vibe Coding之外，我日常使用语音输入的频率并不高。\n\n一些太技术的参数就不过多赘述，作为语音输入法，豆包的识别准确率是有目共睹的。\n\n但这有个悖论，办公室安安静静的，旁边还坐着一排同事，你好意思突然对着电脑一顿嚷嚷吗？\n\n结果刚打开麦克风，左右两侧的同事不约而同地看向了我，给我带宽干蒙了，磕磕巴巴说了一堆毫无逻辑的车轱辘话，脚趾头都差点给地板抠烂😭。\n\n自此以后我便暗暗发誓，除非哪天公司给每个工位都发个隔音罩罩起来，我再也不会在公司尝试语音输入！！\n\n就挺难受的，最近一直在高频率搜索各类语音输入硬件（静音口罩、耳机、麦克风……），但感觉都不太成熟。",
-      "paragraphs": [
-        "也是治好了AI圈的一个坏毛病。平时说句话恨不得往里塞八个英文名词，Skill、Token、Harness……每次来回切中英文键盘，简直反人类。",
-        "不过，意料之内的是，像「人名」这种高度个人化的语料，豆包输入法一开始依然没能正确识别。",
-        "现在豆包输入法就可以做到，你手动纠正过的词，它能记进个人词库里，下次再说，便能优先识别出来。",
-        "语音识别很厉害，可一回到其他功能，还是旧逻辑，总感觉像是在传统输入法上套了个ASR。",
-        "这也是为什么，除了Vibe Coding之外，我日常使用语音输入的频率并不高。",
-        "一些太技术的参数就不过多赘述，作为语音输入法，豆包的识别准确率是有目共睹的。",
-        "但这有个悖论，办公室安安静静的，旁边还坐着一排同事，你好意思突然对着电脑一顿嚷嚷吗？",
-        "结果刚打开麦克风，左右两侧的同事不约而同地看向了我，给我带宽干蒙了，磕磕巴巴说了一堆毫无逻辑的车轱辘话，脚趾头都差点给地板抠烂😭。",
-        "自此以后我便暗暗发誓，除非哪天公司给每个工位都发个隔音罩罩起来，我再也不会在公司尝试语音输入！！",
-        "就挺难受的，最近一直在高频率搜索各类语音输入硬件（静音口罩、耳机、麦克风……），但感觉都不太成熟。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae633d31f81d13eb33f81cc79",
-        "original": "https://www.qbitai.com/2026/12/519374.html"
-      },
-      "publishedAt": "2026-12-25T03:37:53.000Z",
-      "discoveredAt": "2026-12-25T17:32:59.785Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "编码",
-        "具身智能",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「语音Coding爽飞！豆包输入法超进化：免跳…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae633d31f81d13eb33f81cc79"
-      }
-    },
-    {
-      "id": "a6fc12f33151bbfba24d83883",
-      "title": "【本土科技】不挑显卡：英特尔光追降噪 OIDN 3.0 开测，计划明年支持 AMD / 英伟达 GPU",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 25 日消息，英特尔首席工程师阿提拉 · 阿弗拉（Attila Áfra）昨日（12 月 24 日）在 X 平台发布推文， 宣布推出开源光线追踪降噪库 Open Image Denoise 3.0（以下简称 OIDN 3）的首个 Alpha 版本。 IT之家援引推文内容介绍，新版为了更快、更高质量地完成光追图像的空间与时间重建，升级采用全新的内核预测神经网络架构。 在技术实现上，新架构保留了 U-Net 设计，不过预测方式由直接预测图像转为预测内核。",
-      "content": "IT之家 12 月 25 日消息，英特尔首席工程师阿提拉 · 阿弗拉（Attila Áfra）昨日（12 月 24 日）在 X 平台发布推文，宣布推出开源光线追踪降噪库 Open Image Denoise 3.0（以下简称 OIDN 3）的首个 Alpha 版本。\n\nIT之家援引推文内容介绍，新版为了更快、更高质量地完成光追图像的空间与时间重建，升级采用全新的内核预测神经网络架构。\n\n在技术实现上，新架构保留了 U-Net 设计，不过预测方式由直接预测图像转为预测内核。实时时间重建则利用上一帧的降噪结果、运动矢量和深度信息来重建当前帧。\n\n不同传统空间降噪只处理单帧画面，时间降噪会利用多帧累积的信息。它能在保留细节的同时提升时间稳定性，减少运动画面中的闪烁。\n\n此外模型的输入包括带噪颜色、漫反射与镜面反射反照率、表面法线、粗糙度、深度以及 2.5D 运动矢量，并支持最高 3 倍的 AI 超采样。\n\n首个 Alpha 版本支持时间降噪加超采样，以及空间降噪两种实时视口滤镜，目前二者都要求使用配备 XMX（Xe 矩阵扩展）AI 加速单元的英特尔 GPU。\n\n按照 GitHub 路线图，覆盖英特尔、NVIDIA、AMD、苹果 GPU，以及支持 AMX-FP16 的 x86 CPU 的时间降噪与超采样，目标在 2027 年 3 月 31 日前完成。\n\n最终帧时间降噪计划随 OIDN 3.1 于 2027 年 6 月 30 日推出。此外，Vulkan 和 Direct3D 12 后端也已列入计划。\n\nOIDN 以 Apache 2.0 协议开源，源代码已在 GitHub 上线。它目前主要面向 Blender 等专业渲染场景，实际游戏表现仍有待验证。",
-      "paragraphs": [
-        "IT之家 12 月 25 日消息，英特尔首席工程师阿提拉 · 阿弗拉（Attila Áfra）昨日（12 月 24 日）在 X 平台发布推文，宣布推出开源光线追踪降噪库 Open Image Denoise 3.0（以下简称 OIDN 3）的首个 Alpha 版本。",
-        "IT之家援引推文内容介绍，新版为了更快、更高质量地完成光追图像的空间与时间重建，升级采用全新的内核预测神经网络架构。",
-        "在技术实现上，新架构保留了 U-Net 设计，不过预测方式由直接预测图像转为预测内核。实时时间重建则利用上一帧的降噪结果、运动矢量和深度信息来重建当前帧。",
-        "不同传统空间降噪只处理单帧画面，时间降噪会利用多帧累积的信息。它能在保留细节的同时提升时间稳定性，减少运动画面中的闪烁。",
-        "此外模型的输入包括带噪颜色、漫反射与镜面反射反照率、表面法线、粗糙度、深度以及 2.5D 运动矢量，并支持最高 3 倍的 AI 超采样。",
-        "首个 Alpha 版本支持时间降噪加超采样，以及空间降噪两种实时视口滤镜，目前二者都要求使用配备 XMX（Xe 矩阵扩展）AI 加速单元的英特尔 GPU。",
-        "按照 GitHub 路线图，覆盖英特尔、NVIDIA、AMD、苹果 GPU，以及支持 AMX-FP16 的 x86 CPU 的时间降噪与超采样，目标在 2027 年 3 月 31 日前完成。",
-        "最终帧时间降噪计划随 OIDN 3.1 于 2027 年 6 月 30 日推出。此外，Vulkan 和 Direct3D 12 后端也已列入计划。",
-        "OIDN 以 Apache 2.0 协议开源，源代码已在 GitHub 上线。它目前主要面向 Blender 等专业渲染场景，实际游戏表现仍有待验证。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6fc12f33151bbfba24d83883",
-        "original": "https://www.ithome.com/1/047/305.htm"
-      },
-      "publishedAt": "2026-12-25T02:12:54.000Z",
-      "discoveredAt": "2026-12-25T02:16:56.565Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "开源生态",
-        "部署/工程",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "开源工程价值：「不挑显卡：英特尔光追降噪 OIDN 3.0 …」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6fc12f33151bbfba24d83883"
-      }
-    },
-    {
-      "id": "a290fb94624f28c641192a7dd",
-      "title": "两名主播用语音指令让 OpenAI 旗下 Skydive 代打《堡垒之夜》，Epic 紧急发布公告封杀此类行为",
-      "originalTitle": "两名主播用语音指令让 OpenAI 旗下 Skydive 代打《堡垒之夜》，Epic 紧急发布公告封杀此类行为",
-      "summary": "IT之家 12 月 25 日消息，《堡垒之夜》开发商 Epic Games 在 X 平台发布声明，警告“玩家不得使用 AI 在公开岛屿中与其他玩家对战，否则相关账号可能面临封禁”，不过相应公告引起了一定争议。 回顾前情，OpenAI 于 12 月 14 推出了 Skydive 功能，该功能可以监控用户屏幕，并根据语音指令自动操作键盘和鼠标。 因此有主播 Lacy 和 StableRonaldo 很快想到在游戏中测试这项功能，尝试实现仅通...",
-      "content": "IT之家 12 月 25 日消息，《堡垒之夜》开发商 Epic Games 在 X 平台发布声明，警告“玩家不得使用 AI 在公开岛屿中与其他玩家对战，否则相关账号可能面临封禁”，不过相应公告引起了一定争议。 回顾前情，OpenAI 于 12 月 14 推出了 Skydive 功能，该功能可以监控用户屏幕，并根据语音指令自动操作键盘和鼠标。 因此有主播 Lacy 和 StableRonaldo 很快想到在游戏中测试这项功能，尝试实现仅通...",
-      "paragraphs": [
-        "IT之家 12 月 25 日消息，《堡垒之夜》开发商 Epic Games 在 X 平台发布声明，警告“玩家不得使用 AI 在公开岛屿中与其他玩家对战，否则相关账号可能面临封禁”，不过相应公告引起了一定争议。 回顾前情，OpenAI 于 12 月 14 推出了 Skydive 功能，该功能可以监控用户屏幕，并根据语音指令自动操作键盘和鼠标。 因此有主播 Lacy 和 StableRonaldo 很快想到在游戏中测试这项功能，尝试实现仅通..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a290fb94624f28c641192a7dd",
-        "original": "https://www.ithome.com/1/047/299.htm"
-      },
-      "publishedAt": "2026-12-25T01:58:47.000Z",
-      "discoveredAt": "2026-12-25T02:18:49.624Z",
-      "category": "tech",
-      "tags": [
-        "Top20",
-        "国内Top20",
-        "本土科技"
-      ],
-      "score": 9.7,
-      "selected": true,
-      "reason": "国内科技产业、新能源汽车与本土数码巨头重大发布一手快讯。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a290fb94624f28c641192a7dd"
       }
     }
   ]
