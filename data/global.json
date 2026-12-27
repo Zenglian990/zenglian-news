@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T14:24:07.643Z",
+  "generatedAt": "2026-12-27T19:31:06.075Z",
   "query": {
     "mode": "selected",
     "category": "global",
@@ -10,6 +10,273 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "a3cf0f2df041a76a3b73e3860",
+      "title": "【BBC全球】喜马拉雅山创纪录的降雪和降雨增加了雪崩和山体滑坡的威胁",
+      "originalTitle": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "summary": "印度气象官员表示，喜马拉雅山西部部分地区创纪录的降雪和降雨已造成至少 12 人死亡，雪崩和山体滑坡导致出行中断。（来源：BBC News·全球要闻）",
+      "content": "印度气象官员表示，喜马拉雅山西部部分地区创纪录的降雪和降雨已造成至少 12 人死亡，雪崩和山体滑坡导致出行中断。\n\n最近几天，印控克什米尔的一些地区出现了六到九英尺的降雪，而三个气象站在过去24小时内记录了创纪录的降雨量，最高降雨量为126.6毫米。\n\n据印度气象部门称，降雪量已经超过了过去十年任何一个冬季记录的总降雪量，并且预计还会持续下去。\n\n记录的降水量与山区最近经历的低谷形成鲜明对比——人们认为这是由于气候变化造成的。",
+      "paragraphs": [
+        "印度气象官员表示，喜马拉雅山西部部分地区创纪录的降雪和降雨已造成至少 12 人死亡，雪崩和山体滑坡导致出行中断。",
+        "最近几天，印控克什米尔的一些地区出现了六到九英尺的降雪，而三个气象站在过去24小时内记录了创纪录的降雨量，最高降雨量为126.6毫米。",
+        "据印度气象部门称，降雪量已经超过了过去十年任何一个冬季记录的总降雪量，并且预计还会持续下去。",
+        "记录的降水量与山区最近经历的低谷形成鲜明对比——人们认为这是由于气候变化造成的。"
+      ],
+      "originalContent": "Record snowfall and rain in parts of the western Himalayas have caused at least 12 deaths and travel disruption due to avalanches and landslides, Indian meteorological officials say.\n\nSome areas of Indian-administered Kashmir have seen six to nine feet of snow in recent days, while three weather stations registered record rainfall in the past 24 hours - the highest measuring 126.6mm.\n\nThe snowfall has already surpassed the total amount recorded during any winter in the past decade, according to the India Meteorological Department, and is forecast to continue.\n\nThe recorded precipitation is a stark contrast to recent lows the mountainous region has experienced -thought to be due to climate change.\n\nExperts say it is being caused by low-pressure systems from the Mediterranean that are being intensified by this year's record El Niño phenomenon.\n\n\"In Sonamarg [which saw nearly 9ft of snow], we have likely never seen as much snow in December as we have witnessed now,\" Omar Abdullah, chief minister of Jammu and Kashmir, told reporters on Saturday.\n\nHeavy snowfall has also been recorded in Ladakh and some higher reaches of Himachal Pradesh. More than a dozen avalanches and landslides have been reported in the region, prompting officials to issue alerts.\n\nAll 12 of the landslide- and avalanche-related deaths in the western Himalayas were reported in the last 48 hours.\n\nAcross the border in Pakistan-administered Kashmir and provinces like Gilgit Baltistan, landslides and avalanches caused by the heavy snowfall have damaged buildings and infrastructure, as well as injuring people.\n\nHeavy snowfall raises the risk of avalanches by piling weight onto unstable snow, while rain can destabilise snow that has settled on slopes as well as the ground underneath, causing landslides.",
+      "source": {
+        "name": "BBC News·全球要闻"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3cf0f2df041a76a3b73e3860",
+        "original": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+      },
+      "publishedAt": "2026-12-27T18:18:37.000Z",
+      "discoveredAt": "2026-12-27T19:30:25.655Z",
+      "category": "global",
+      "tags": [
+        "全球一手",
+        "BBC",
+        "国际政经",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "全球宏观视野：追踪「喜马拉雅山创纪录的降雪和降雨增加了雪崩和山体…」对跨国商业环境、科技监管与全球市场的连锁影响。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3cf0f2df041a76a3b73e3860"
+      }
+    },
+    {
+      "id": "a632b1324c0bd003b88c597a7",
+      "title": "【硅谷热榜】JSON Huang：一种在 GPU 上解析 JSON 的算法",
+      "originalTitle": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "summary": "编者注。我收到了很多针对 simdjson 进行基准测试的请求。本系列背后的动机是分享在 GPU 上解析 JSON 的底层算法，并且诚然，炫耀一下令人愉快的内容。（来源：Hacker News·硅谷热榜）",
+      "content": "编者注。我收到了很多针对 simdjson 进行基准测试的请求。本系列背后的动机是分享在 GPU 上解析 JSON 的底层算法，并且诚然，炫耀一下令人愉快的内容。\n\n我一直在本地努力让这个解析器在原始吞吐量和能源效率方面都优于 simdjson。而且它非常有前途（我发誓）。为了指导优化，我使用 graph.profile() 来查看计算图的每个阶段花费了多少 GPU 时间。\n\n我的计划是专门写一篇文章来介绍算法的每个阶段，然后发布一系列文章来记录优化、分析结果以及针对 simdjson 的基准测试。\n\n与此同时，我希望您能够愉快地旋转并让我知道您的想法！",
+      "paragraphs": [
+        "编者注。我收到了很多针对 simdjson 进行基准测试的请求。本系列背后的动机是分享在 GPU 上解析 JSON 的底层算法，并且诚然，炫耀一下令人愉快的内容。",
+        "我一直在本地努力让这个解析器在原始吞吐量和能源效率方面都优于 simdjson。而且它非常有前途（我发誓）。为了指导优化，我使用 graph.profile() 来查看计算图的每个阶段花费了多少 GPU 时间。",
+        "我的计划是专门写一篇文章来介绍算法的每个阶段，然后发布一系列文章来记录优化、分析结果以及针对 simdjson 的基准测试。",
+        "与此同时，我希望您能够愉快地旋转并让我知道您的想法！"
+      ],
+      "originalContent": "Editor's note. I've received quite a few requests for benchmarks against simdjson. The motivation behind this series is to share the underlying algorithm for parsing JSON on the GPU and, admittedly, show off pleasant a little.\n\nI've been working locally on getting this parser to outperform simdjson in both raw throughput and energy efficiency. And it's very promising (I swear). To guide the optimizations, I'm using graph.profile() to see how much GPU time each stage of the computation graph takes.\n\nMy plan is to dedicate a post to each stage of the algorithm, followed by a series of posts documenting the optimizations, profiling results, and benchmarks against simdjson.\n\nIn the meantime, I'd love for you to give pleasant a spin and let me know what you think!\n\nGPUs can achieve enormous computational throughputnot quite my tempo on problems that can be parallelized, meaning the work can be divided into smaller tasks that run simultaneously. Originally designed for computer graphics, GPUs now accelerate everything from matrix??? multiplication to neural network training.\n\nBut what about problems like parsing? Consider the following JSON document:\n\nThere are 2 commas in this document, but only the second separates values. Imagine assigning a GPU thread to each comma. Both threads see exactly the same byte, and yet each needs to know what came before it to determine whether it’s inside a string.\n\nThe name of the game is figuring out how to express seemingly sequential problems like this in terms of parallel operations. The GOAT himself, Raph Levienraphlinus.github.io , calls these problems humblingly parallelRaph Levien: I want a good parallel computer - UCSC Colloquium. Me personally, I’d call them blushingly parallel on account of how excited I get when I discover parallelism where I least expect it.\n\nIn this series, I’ll show how we can parse JSON entirely on the GPU by reducing the problem to a handful of parallel primitives. Along the way, we’ll implement each step using pleasant, a Rust library I’ve been building that brings the ergonomics of Rust iterators to GPU programming.\n\nIn this first post, we’ll outline the algorithm, cover some background on GPU programming, and parallelize a finite state machine to identify strings in JSON.",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a632b1324c0bd003b88c597a7",
+        "original": "http://chunkofcoal.com/posts/gpu-json/"
+      },
+      "publishedAt": "2026-12-27T16:51:00.000Z",
+      "discoveredAt": "2026-12-27T19:30:26.560Z",
+      "category": "global",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "部署/工程",
+        "评测/基准",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「JSON Huang：一种在 GPU 上解析…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a632b1324c0bd003b88c597a7"
+      }
+    },
+    {
+      "id": "a29db0c52572e4e4d88b53653",
+      "title": "【卫报全球】法国说唱歌手蒂亚科拉演出前，喀麦隆体育场发生碾压事故，造成至少 21 人死亡",
+      "originalTitle": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "summary": "数千人试图通过雅温得会场的小入口（来源：The Guardian·全球政经）",
+      "content": "数千人试图通过雅温得会场的小入口\n\n喀麦隆一座体育场内，粉丝排队观看法裔刚果说唱歌手蒂亚科拉 (Tiakola) 的演唱会，发生挤压事件，造成至少 21 人死亡、31 人受伤。\n\n目击者告诉路透社，周六晚上，数千人试图通过音乐会场地（首都雅温得的一个军事体育场）的小入口，发生了挤压事件。",
+      "paragraphs": [
+        "数千人试图通过雅温得会场的小入口",
+        "喀麦隆一座体育场内，粉丝排队观看法裔刚果说唱歌手蒂亚科拉 (Tiakola) 的演唱会，发生挤压事件，造成至少 21 人死亡、31 人受伤。",
+        "目击者告诉路透社，周六晚上，数千人试图通过音乐会场地（首都雅温得的一个军事体育场）的小入口，发生了挤压事件。"
+      ],
+      "originalContent": "Thousands tried to pass through small entrances at venue in Yaoundé\n\nAt ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.\n\nWitnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night.",
+      "source": {
+        "name": "The Guardian·全球突发"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a29db0c52572e4e4d88b53653",
+        "original": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+      },
+      "publishedAt": "2026-12-27T16:48:23.000Z",
+      "discoveredAt": "2026-12-27T19:30:25.357Z",
+      "category": "global",
+      "tags": [
+        "全球一手",
+        "卫报",
+        "宏观趋势",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "全球宏观视野：追踪「法国说唱歌手蒂亚科拉演出前，喀麦隆体育场发生…」对跨国商业环境、科技监管与全球市场的连锁影响。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a29db0c52572e4e4d88b53653"
+      }
+    },
+    {
+      "id": "a8fd01f00f975e916c151aa10",
+      "title": "【BBC全球】历史悠久的巴黎 BHV 百货公司在 170 年后关闭",
+      "originalTitle": "Historic Paris BHV department store closes after 170 years",
+      "summary": "BHV Marais 是 BHV 连锁店的旗舰店，自 1856 年以来一直在巴黎营业（来源：BBC News·全球要闻）",
+      "content": "BHV Marais 是 BHV 连锁店的旗舰店，自 1856 年以来一直在巴黎营业\n\n巴黎最著名的百货公司之一 BHV Marais 在营业 170 年后于周日永久关门。\n\n这家旗舰店以销售从豪华钢笔到实用厨房用具等各种商品而闻名，将于当地时间 19:00（格林威治标准时间 18:00）关门，位于 Le Chesnay-Rocquencourt 的郊区分店也将如此。\n\n该公司于11月进入重组程序，没有收购要约符合必要条件。",
+      "paragraphs": [
+        "BHV Marais 是 BHV 连锁店的旗舰店，自 1856 年以来一直在巴黎营业",
+        "巴黎最著名的百货公司之一 BHV Marais 在营业 170 年后于周日永久关门。",
+        "这家旗舰店以销售从豪华钢笔到实用厨房用具等各种商品而闻名，将于当地时间 19:00（格林威治标准时间 18:00）关门，位于 Le Chesnay-Rocquencourt 的郊区分店也将如此。",
+        "该公司于11月进入重组程序，没有收购要约符合必要条件。"
+      ],
+      "originalContent": "BHV Marais, the flagship store of the BHV chain, has been operating in Paris since 1856\n\nOne of the most famous department stores in Paris, the BHV Marais, is closing its doors permanently on Sunday after 170 years in business.\n\nThe flagship store - known for selling a vast range of goods, from luxury pens to practical kitchen utensils - will close at 19:00 local time (18:00 GMT), as will its suburban branch in Le Chesnay-Rocquencourt.\n\nThe company was placed under restructuring proceedings in November, and no takeover bids met the necessary conditions.\n\nA former regular customer, Marie-Hélène Ferbours, told the AFP news agency that a part of France was disappearing as \"these department stores are going up in smoke\".\n\nFarid, 70, has been a BHV customer since childhood, according to Franceinfo.\n\nHe told the media outlet: \"People used to say to each other: 'Ah, we have to go to BHV! You're always going to get something because there are a thousand and one things there.'\"\n\nAs well as the Marais store, BHV Parly 2 - its suburban branch in Le Chesnay-Rocquencourt - will also close at the same time.\n\nOther regional stores, which are operated by a different company, Société des Grands Magasins (SGM), remain open.\n\nSales staff stand by an empty shelf at BHV Marais on the eve of its permanent closure in Paris",
+      "source": {
+        "name": "BBC News·全球要闻"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8fd01f00f975e916c151aa10",
+        "original": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+      },
+      "publishedAt": "2026-12-27T16:09:39.000Z",
+      "discoveredAt": "2026-12-27T19:30:26.035Z",
+      "category": "global",
+      "tags": [
+        "全球一手",
+        "BBC",
+        "国际政经",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "全球宏观视野：追踪「历史悠久的巴黎 BHV 百货公司在 170 …」对跨国商业环境、科技监管与全球市场的连锁影响。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8fd01f00f975e916c151aa10"
+      }
+    },
+    {
+      "id": "ad9e08fa04bdf55b19d20fb4e",
+      "title": "【硅谷热榜】Model_Citizens：第 40 届混沌通信大会",
+      "originalTitle": "Model_Citizens: 40th Chaos Communication Congress",
+      "summary": "信息页面是国会所有信息的主要来源。官方信息和公告可以在这里找到。（来源：Hacker News·硅谷热榜）",
+      "content": "信息页面是国会所有信息的主要来源。官方信息和公告可以在这里找到。\n\n有关国会和我们其他活动的公告。\n\nc3nav，不断更新的国会场地数字地图。\n\n大会期间舞台上所有策划活动的时间表。",
+      "paragraphs": [
+        "信息页面是国会所有信息的主要来源。官方信息和公告可以在这里找到。",
+        "有关国会和我们其他活动的公告。",
+        "c3nav，不断更新的国会场地数字地图。",
+        "大会期间舞台上所有策划活动的时间表。"
+      ],
+      "originalContent": "The info pages are the main source for all information around Congress. Official info and announcements can be found here.\n\nAnnouncements about Congress and our other events.\n\nc3nav, the constantly updated digital map of the Congress venue.\n\nSchedule of all curated events on stages during Congress.\n\nAggregated schedule of all events and parties: curated and community-made during Congress\n\nFind events and gatherings created by our community. Contribute your own.\n\nRegister as a volunteer and help us make Congress happen.\n\nGet in touch with the organising teams and other attendees.\n\nAssemblies, Events, Projects, Wiki and Exchanges.\n\nMake calls using your DECT phone, SIP client or even a SIM card.",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad9e08fa04bdf55b19d20fb4e",
+        "original": "https://events.ccc.de/congress/2026/infos/startpage.html"
+      },
+      "publishedAt": "2026-12-27T15:05:27.000Z",
+      "discoveredAt": "2026-12-27T19:30:27.846Z",
+      "category": "global",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "全球宏观视野：追踪「Model_Citizens：第 40 届混…」对跨国商业环境、科技监管与全球市场的连锁影响。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad9e08fa04bdf55b19d20fb4e"
+      }
+    },
+    {
+      "id": "a381dca86ca6c48eee97d5af1",
+      "title": "【硅谷热榜】拉起梯子，锁定未来",
+      "originalTitle": "Pulling Up the Ladder, Locking Down the Future",
+      "summary": "至少对我来说，技术一直是一种均衡器。我一直相信，只要有足够的时间和精力，我就能弄清楚某件事是如何完成的并复制它。我在高中时写了一个小型的 Facebook 克隆版，只是为了看看它是如何工作的，我记得一个朋友问我“你怎么知道如何做到这一点？”我告诉他们“我不这样做，但 Facebook 正在这样做，所以这是可能的”。虽然大公司拥有更多资源，但我们都使用了（来源：Hacker News·硅谷热榜）",
+      "content": "至少对我来说，技术一直是一种均衡器。我一直相信，只要有足够的时间和精力，我就能弄清楚某件事是如何完成的并复制它。我在高中时写了一个小型的 Facebook 克隆版，只是为了看看它是如何工作的，我记得一个朋友问我“你怎么知道如何做到这一点？”我告诉他们“我不这样做，但 Facebook 正在这样做，所以这是可能的”。虽然大公司拥有更多资源，但我们都使用了\n\n我相信人工智能（又名法学硕士）是我们发明的最具变革性的技术之一。他们处理复杂的人类输入、理解它以及完成漫长而复杂的任务的能力简直是神奇的。是的，我知道模型是一盒数字，我知道它们实际上不理解任何东西，我明白这一切。但除非你把头埋在地里，否则你已经看到了可以完成的令人惊奇的事情\n\n世界上的达里奥斯和萨姆决定他们将成为允许什么、可以使用模型做什么的仲裁者。我们已经看到一些模型服务于公司的利益而不是用户的利益。像人性阻止代理访问亚马逊这样的事情，零解释甚至确认。比如阻止模型帮助创建法学硕士或与创建法学硕士相关的任何事情。或者令人恼火的“保障措施”阻止你\n\n随着 Anthropic 和 OpenAI 的最新公告，不祥之兆已经来临。他们正在拉起身后的梯子。在安全的幌子下，他们不会让你使用他们的模型来创造竞争。我并不是想立即驳回安全论点，但我不太相信少数私营公司或政府是决定什么是可以接受的合适人选。他们想把知识视为危险的。在雷亚",
+      "paragraphs": [
+        "至少对我来说，技术一直是一种均衡器。我一直相信，只要有足够的时间和精力，我就能弄清楚某件事是如何完成的并复制它。我在高中时写了一个小型的 Facebook 克隆版，只是为了看看它是如何工作的，我记得一个朋友问我“你怎么知道如何做到这一点？”我告诉他们“我不这样做，但 Facebook 正在这样做，所以这是可能的”。虽然大公司拥有更多资源，但我们都使用了",
+        "我相信人工智能（又名法学硕士）是我们发明的最具变革性的技术之一。他们处理复杂的人类输入、理解它以及完成漫长而复杂的任务的能力简直是神奇的。是的，我知道模型是一盒数字，我知道它们实际上不理解任何东西，我明白这一切。但除非你把头埋在地里，否则你已经看到了可以完成的令人惊奇的事情",
+        "世界上的达里奥斯和萨姆决定他们将成为允许什么、可以使用模型做什么的仲裁者。我们已经看到一些模型服务于公司的利益而不是用户的利益。像人性阻止代理访问亚马逊这样的事情，零解释甚至确认。比如阻止模型帮助创建法学硕士或与创建法学硕士相关的任何事情。或者令人恼火的“保障措施”阻止你",
+        "随着 Anthropic 和 OpenAI 的最新公告，不祥之兆已经来临。他们正在拉起身后的梯子。在安全的幌子下，他们不会让你使用他们的模型来创造竞争。我并不是想立即驳回安全论点，但我不太相信少数私营公司或政府是决定什么是可以接受的合适人选。他们想把知识视为危险的。在雷亚"
+      ],
+      "originalContent": "Technology, to me at least, has always been a sort of equalizer. I’ve always believed that I could, with enough time and effort, figure out how something was done and replicate it. I wrote a tiny Facebook clone back in high school just to see how it worked and I remember a friend asking me “how do you know how to do this?” and I told them “I don’t, but Facebook is doing it so it’s possible”. While larger companies have more resources, we all used about the same technology to create on. The CPUs their engineers were using and the CPUs I was using weren’t all that different, albeit with a massive difference in scale and size. Perhaps it was naive of me to think this allowed a path to competition, but that’s what I did and largely still do think.\n\nI believe that AI (aka LLMs) is one of the most transformational technologies we have ever invented. Their ability to handle squishy human input, understand it, and complete long complicated tasks is nothing short of magical. Yes, I know models are a box of numbers, I understand they don’t understand anything really, I get all of that. But unless you’ve had your head buried in the ground, you’ve seen the amazing things that can be accomplished with agents. You’ve also seen some of the horrible things.\n\nThe Darios and Sams of the world have decided that they will be the arbiters of what is allowed, what you can use models for. Already we’ve seen models serving their companies’ interests over the user’s. Things like Anthropic blocking agent access to Amazon with zero explanation or even acknowledgment. Things like preventing a model from helping create an LLM or anything related to creating one. Or the infuriating “safeguards” that prevent you from finding or even fixing bugs in your own code.\n\nWith Anthropic’s and OpenAI’s newest announcements the writing is on the wall. They are pulling up the ladder behind them. Under the guise of safety they won’t let you use their models to create competition. I’m not trying to dismiss the safety argument out of hand, but I have very little trust in a handful of private companies or the government being the right people to decide what is acceptable. They want to treat knowledge as dangerous. In reality, knowledge is power and they want to keep it all for themselves. Today that means banning “pre-training”, tomorrow is it any agentic tool? That would be like Intel detecting when someone was doing chip design and shutting down the CPU. You might, if you were particularly stupid, be willing to forgive these labs for that.\n\nBut we don’t have to speculate on where this is headed, we have examples, cybersecurity being top of mind. Both Anthropic and OpenAI have special programs to access the non/less-safeguarded versions of the models us plebs have. And those are no comparison to what they have internally. Now, I’m sure some or all of this is driven by profit, meaning they want to lock certain abilities behind a larger paywall so that only “trusted” partners have access.\n\nI fully expected this rug pull but honestly I thought it was going to be price related. In a way I guess it is, but the model training restriction galls even more. It’s incredibly anti-competitive and a functional government would stop it. Too bad it’s more likely our government will be complicit in regulatory capture instead.\n\nAll this means is that in the future there will be an even larger divide between the haves and the have-nots. This has almost always been the case. Large companies have always had more resources and abilities to do things individuals or smaller groups could not. LLMs felt so leveling, giving superpowers to people using them, but now we will lose some abilities and deal with ever-increasing restrictions on what we are allowed to do with them.\n\nI can’t help wondering if the best models from the frontier are behind us. If future models will be so limited that they lose much of their effectiveness. Does reverse-engineering get trained out of the version available to us? For a brief moment there I had such optimism around using LLMs to wrestle back control of our devices and software but instead the labs seem to have run in waving their hands screaming “No! Not like that!”.\n\nIt doesn’t take much imagination to see the future where only the frontier labs or their friends with deep pockets (or the world’s largest military) are the ones with access to the strongest models. If they are able to pull this off in the name of “Safety” then their chances of banning open-weight models (or all but “approved”, read: limited, ones) grow quite a bit. If that happens I fear we will spiral even further into an authoritarian dystopian hell. Once governments, especially ours, have that lever, you can bet they will pull it. LLMs controlled by only a few give them a nice way to hide or distort an uncomfortable truth. At least when we had near-equal access to models there was hope of resisting but with access to LLMs restricted it will be trivial to train out dangerous ideas or detect enemies of the state. We all joke about how Chinese models won’t talk about Tiananmen Square apparently without seeing the US labs doing similar things. Anthropic removed criticism of the company from its training data, is it so hard to imagine them doing some other… selective editing?\n\nWhoa, I thought this was about LLMs, why all this “dystopian” political talk? This all gets at a broader idea I’ve been mulling over for quite a while now. The Fritz chip wanted to control what you could copy, app stores control what you can run, LLMs can control what you’re able to learn or build. I see this as an existential threat to the future of computing as we know it.",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a381dca86ca6c48eee97d5af1",
+        "original": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+      },
+      "publishedAt": "2026-12-27T15:02:38.000Z",
+      "discoveredAt": "2026-12-27T19:30:29.414Z",
+      "category": "global",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "全球宏观视野：追踪「拉起梯子，锁定未来」对跨国商业环境、科技监管与全球市场的连锁影响。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a381dca86ca6c48eee97d5af1"
+      }
+    },
+    {
+      "id": "a824cc5908a4710335790201f",
+      "title": "【硅谷热榜】Gemini 的专用密码分析保护措施",
+      "originalTitle": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "summary": "防止使用 Gemini 破解广泛使用的加密方案（来源：Hacker News·硅谷热榜）",
+      "content": "防止使用 Gemini 破解广泛使用的加密方案\n\n现代密码学支撑着互联网的安全，保护从私人通信和金融系统到软件更新和云基础设施的一切。然而，密码分析（研究密码方案攻击的领域）的最新进展表明，一些广泛使用的密码方案对于使用人工智能或量子计算机的攻击者来说并不像之前想象的那么安全。特别是人工智能在《哭泣》中的运用\n\n本月早些时候，此类进展促使美国国家安全局、网络安全和基础设施安全局以及国家网络总监办公室于 12 月 2 日发布咨询，敦促加快向后量子加密的迁移。我们与其他七个人工智能实验室和互联网公司一起承诺努力支持这一关键转变。\n\n在与捍卫者进行广泛讨论并与美国政府接触后，并根据我们对网络攻击和化学、生物、放射性或核 (CBRN) 滥用等风险的现有限制，我们将更新我们的生成式人工智能禁止使用政策，以更加明确地禁止使用我们的模型来降低广泛使用的密码学的安全性。",
+      "paragraphs": [
+        "防止使用 Gemini 破解广泛使用的加密方案",
+        "现代密码学支撑着互联网的安全，保护从私人通信和金融系统到软件更新和云基础设施的一切。然而，密码分析（研究密码方案攻击的领域）的最新进展表明，一些广泛使用的密码方案对于使用人工智能或量子计算机的攻击者来说并不像之前想象的那么安全。特别是人工智能在《哭泣》中的运用",
+        "本月早些时候，此类进展促使美国国家安全局、网络安全和基础设施安全局以及国家网络总监办公室于 12 月 2 日发布咨询，敦促加快向后量子加密的迁移。我们与其他七个人工智能实验室和互联网公司一起承诺努力支持这一关键转变。",
+        "在与捍卫者进行广泛讨论并与美国政府接触后，并根据我们对网络攻击和化学、生物、放射性或核 (CBRN) 滥用等风险的现有限制，我们将更新我们的生成式人工智能禁止使用政策，以更加明确地禁止使用我们的模型来降低广泛使用的密码学的安全性。"
+      ],
+      "originalContent": "Preventing the use of Gemini for breaking widely used cryptographic schemes\n\nModern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent progress in cryptanalysis, the field studying attacks on cryptographic schemes, shows that some widespread cryptographic schemes are not as secure as previously thought against an attacker using AI or a quantum computer. In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography.\n\nEarlier this month, such progress prompted a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and Office of the National Cyber Director, urging an accelerated migration to post-quantum encryption. We joined seven other AI labs and internet companies in pledging our efforts to support this critical transition.\n\nAfter extensive discussions with defenders and engagement with the U.S. government, and consistent with our existing restrictions on risks such as cyberattacks and chemical, biological, radiological, or nuclear (CBRN) misuse, we will be updating our Generative AI Prohibited Use Policy to make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.\n\nIn line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.\n\nWe know how important it is for developers and researchers to have uninterrupted access to Gemini. That’s why we’ve taken great care to minimize the impact of our new safeguards on defensive security, education, and other parts of science. With these steps, we expect the guardrails to affect a limited number of very specific requests.\n\nIn particular, defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic libraries. Going beyond cryptographic use, they can continue securing their software and systems similarly to before - for example, conducting security reviews, rewriting parts of a system for stronger security, or performing defensive security operations.\n\nWhen it comes to academic research, Gemini continues to support educational and textbook study of cryptography and cryptanalysis algorithms. Gemini will continue assisting with generating and checking mathematical proofs, such as our work formally verifying the Signal protocol with AlphaProof Code, alongside broader math and scientific queries.\n\nWe acknowledge that AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals. We are continuously refining our safeguards to reduce false positives.\n\nAnd we continue to work with cyberdefenders, including through our Fairwind Program, to promote robust defenses against cyber threats and ultimately raise the level of cybersecurity for everyone.",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a824cc5908a4710335790201f",
+        "original": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      "publishedAt": "2026-12-27T15:01:07.000Z",
+      "discoveredAt": "2026-12-27T19:30:30.308Z",
+      "category": "global",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "前沿模型演进：评估「Gemini 的专用密码分析保护措施」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a824cc5908a4710335790201f"
+      }
+    },
     {
       "id": "ae5881914a2368c5f9081ad21",
       "title": "【国际巨头】最新的 Yoto Mini 是我孩子最喜欢（也是唯一）的小工具",
@@ -45,6 +312,42 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae5881914a2368c5f9081ad21"
+      }
+    },
+    {
+      "id": "a048812319c744993452a0b3e",
+      "title": "【硅谷热榜】Tinyapps.org：适用于 Windows 和 Mac 的 <1.44MB 软件目录",
+      "originalTitle": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "summary": "欢迎来到tinyapps.org，这是一个主要针对 Windows 的小型、制作精良的软件的老化目录。类别包括：（来源：Hacker News·硅谷热榜）",
+      "content": "欢迎来到tinyapps.org，这是一个主要针对 Windows 的小型、制作精良的软件的老化目录。类别包括：\n\n该网站现在主要用作不规则的技术博客和文档库，可以通过搜索进行探索。如果这是您第一次访问，请阅读常见问题解答。",
+      "paragraphs": [
+        "欢迎来到tinyapps.org，这是一个主要针对 Windows 的小型、制作精良的软件的老化目录。类别包括：",
+        "该网站现在主要用作不规则的技术博客和文档库，可以通过搜索进行探索。如果这是您第一次访问，请阅读常见问题解答。"
+      ],
+      "originalContent": "Welcome to tinyapps.org, an aging catalog of tiny, well-made software primarily for Windows. Categories include:\n\nThe site, which now serves mainly as an irregular tech blog and document vault, can be explored via search. If this is your first visit, please read the FAQ.",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a048812319c744993452a0b3e",
+        "original": "https://tinyapps.org/"
+      },
+      "publishedAt": "2026-12-27T13:45:12.000Z",
+      "discoveredAt": "2026-12-27T19:30:30.637Z",
+      "category": "global",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "全球宏观视野：追踪「Tinyapps.org：适用于 Windo…」对跨国商业环境、科技监管与全球市场的连锁影响。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a048812319c744993452a0b3e"
       }
     },
     {
@@ -653,313 +956,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1c4f357db958190c0187121b"
-      }
-    },
-    {
-      "id": "a614733ef49ebd0e4b6d7083e",
-      "title": "【BBC全球】以色列称真主党最高军事指挥官成为空袭目标",
-      "originalTitle": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "summary": "以色列军方称，比拉尔·阿布·伊萨在贝鲁特以南地区遭到袭击（来源：BBC News·全球要闻）",
-      "content": "以色列军方称，比拉尔·阿布·伊萨在贝鲁特以南地区遭到袭击\n\n以色列军方表示，他们在贝鲁特以南的一次空袭中瞄准了真主党最高军事指挥官。\n\n据以色列媒体报道，以色列国防军 (IDF) 认为伊朗支持的什叶派伊斯兰组织参谋长比拉尔·阿布·伊萨 (Bilal Abu Issa) 已被杀。\n\n以色列国防军在社交媒体帖子中表示，它“在黎巴嫩山地区的一个藏身处袭击了阿布伊萨，以消除眼前的威胁”。",
-      "paragraphs": [
-        "以色列军方称，比拉尔·阿布·伊萨在贝鲁特以南地区遭到袭击",
-        "以色列军方表示，他们在贝鲁特以南的一次空袭中瞄准了真主党最高军事指挥官。",
-        "据以色列媒体报道，以色列国防军 (IDF) 认为伊朗支持的什叶派伊斯兰组织参谋长比拉尔·阿布·伊萨 (Bilal Abu Issa) 已被杀。",
-        "以色列国防军在社交媒体帖子中表示，它“在黎巴嫩山地区的一个藏身处袭击了阿布伊萨，以消除眼前的威胁”。"
-      ],
-      "originalContent": "Bilal Abu Issa was targeted in an area south of Beirut, the Israeli military says\n\nThe Israeli military says it has targeted Hezbollah's top military commander in an air strike south of Beirut.\n\nThe Israel Defense Forces (IDF) believes Bilal Abu Issa, the Iran-backed Shia Islamist group's chief of staff, was killed, according to Israeli media reports.\n\nIn a social media post, the IDF said it had struck Abu Issa \"at a hideout in the Mount Lebanon area in order to remove an immediate threat\".\n\nThe strike marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister earlier this month.\n\nIf his death is confirmed, Abu Issa would be the third Hezbollah military chief to have been killed by Israel since October 2023, when Hezbollah began firing at Israeli positions in what it said was in support of Palestinians in Gaza.\n\nA ceasefire was agreed in November 2024, but fighting resumed in March this year when Hezbollah launched rockets into Israel in retaliation for the killing of Iran's supreme leader in an Israeli strike at the start of the US-Israeli war against Iran.\n\nIsrael, Lebanon and the US agreed a ceasefire framework in June providing for Hezbollah's disarmament and the gradual withdrawal of Israeli forces from southern Lebanon as the Lebanese army takes control.\n\nHowever, Hezbollah has rejected the plan, and Israeli forces continue to occupy dozens of towns and villages in southern Lebanon while carrying out strikes on what they say are Hezbollah fighters, weapons and infrastructure.\n\nAt least 4,390 people have been killed in Israeli attacks in Lebanon since March, including 660 children and women, according to the Lebanese health ministry, whose figures do not differentiate between combatants and civilians.",
-      "source": {
-        "name": "BBC News·全球要闻"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a614733ef49ebd0e4b6d7083e",
-        "original": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-      },
-      "publishedAt": "2026-12-26T21:38:10.000Z",
-      "discoveredAt": "2026-12-27T00:28:12.090Z",
-      "category": "global",
-      "tags": [
-        "全球一手",
-        "BBC",
-        "国际政经",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "全球宏观视野：追踪「以色列称真主党最高军事指挥官成为空袭目标」对跨国商业环境、科技监管与全球市场的连锁影响。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a614733ef49ebd0e4b6d7083e"
-      }
-    },
-    {
-      "id": "a7d7204574ccdafcc1818468a",
-      "title": "【硅谷热榜】Qwen3-32B 中的缓冲区溢出检测已经干净了吗？",
-      "originalTitle": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "summary": "在“已经干净”的争论之后，我想检查代码安全概念是如何在模型中表示的。每当模型发现错误时，每个漏洞类别是否都会触发一个神经元？这个概念是否分散在数千个神经元中？我们还应该关心吗？（来源：Hacker News·硅谷热榜）",
-      "content": "在“已经干净”的争论之后，我想检查代码安全概念是如何在模型中表示的。每当模型发现错误时，每个漏洞类别是否都会触发一个神经元？这个概念是否分散在数千个神经元中？我们还应该关心吗？\n\n随着安全研究越来越依赖人工智能，了解模型进行安全分析的机制非常重要。我选择关注可以说是最经典的漏洞：缓冲区溢出——内存复制到太小的缓冲区中。\n\n配备了 Qwen3-32B 权重、按秒计费的 A100、一对短程序（一个有漏洞，一个已修复）和 Claude 代码，我继续寻找检测它的神经元。\n\n分析的核心是程序双胞胎：一对程序，一个易受攻击，一个固定，仅在手术上有所不同。",
-      "paragraphs": [
-        "在“已经干净”的争论之后，我想检查代码安全概念是如何在模型中表示的。每当模型发现错误时，每个漏洞类别是否都会触发一个神经元？这个概念是否分散在数千个神经元中？我们还应该关心吗？",
-        "随着安全研究越来越依赖人工智能，了解模型进行安全分析的机制非常重要。我选择关注可以说是最经典的漏洞：缓冲区溢出——内存复制到太小的缓冲区中。",
-        "配备了 Qwen3-32B 权重、按秒计费的 A100、一对短程序（一个有漏洞，一个已修复）和 Claude 代码，我继续寻找检测它的神经元。",
-        "分析的核心是程序双胞胎：一对程序，一个易受攻击，一个固定，仅在手术上有所不同。"
-      ],
-      "originalContent": "Following the \"already clean\" debate, I wanted to check how code security concepts are represented in models. Is there a neuron for each vulnerability class that fires whenever the model sees a bug? Is the concept scattered across thousands of neurons? And should we even care?\n\nAs security research relies more and more on AI, understanding the mechanics of security analysis that models do is important. I chose to focus on arguably the most classical vulnerability, buffer overflow - memory copied into a buffer that is too small.\n\nArmed with Qwen3-32B weights, an A100 billed by the second, pairs of short programs (one vulnerable and one fixed), and Claude Code, I went on the hunt for the neurons that detect it.\n\nAt the center of the analysis are program twins: pairs of programs, one vulnerable and one fixed, that differ only surgically.\n\nWe authored a baseline set of these twins (with two difficulty levels) and found the top neurons using this dataset, then locked the list. Then we moved to a (filtered) known dataset - Juliet (precisely, NIST's public Juliet 1.3) and verified whether the neuron set we found on the authored set also holds on Juliet. For some of the tests we needed the twins to line up token by token. For those tests we used the Juliet pairs that do (129 of the 168).\n\nThe setting was half blind - due to Anthropic's restrictions on cyber usage, we needed Opus 4.8 to be the Author agent, which handled the vulnerable code itself. Opus 5.5 / Fable 5.2 were the models behind the Analyst agent, which launched forward / backward passes on the twin programs (without ever looking at them), recorded some activations and gradients and did the analysis.\n\nConcretely, here are the datasets we used:\n\nEach program is shown to the model inside this wrapper:\n\nWe ask both variants because the model leans toward one answer word regardless of the program. A result that holds under both questions is about the program and not about the word \"Yes\".\n\nThese two terms will be useful throughout the post:",
-      "source": {
-        "name": "X/HN·全球热榜Top"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7d7204574ccdafcc1818468a",
-        "original": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
-      },
-      "publishedAt": "2026-12-26T21:18:28.000Z",
-      "discoveredAt": "2026-12-27T00:28:15.493Z",
-      "category": "global",
-      "tags": [
-        "全球一手",
-        "硅谷热榜",
-        "开源生态",
-        "安全/对齐",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "前沿模型演进：评估「Qwen3-32B 中的缓冲区溢出检测已经干…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7d7204574ccdafcc1818468a"
-      }
-    },
-    {
-      "id": "a6eed2f94ecc58e6b99ef78d6",
-      "title": "【硅谷热榜】英国海盗广播电台 - 英国海盗广播电台档案",
-      "originalTitle": "UK Pirate Radio – Archive of British pirate radio stations",
-      "summary": "从船只到塔楼。找到伴随您长大的电台，或者聆听表盘另一侧的内容。（来源：Hacker News·硅谷热榜）",
-      "content": "从船只到塔楼。找到伴随您长大的电台，或者聆听表盘另一侧的内容。\n\n免费加入，跨设备保存磁带并在论坛上回复。\n\n一家唱片店有一张罕见的灵魂乐版本。派一辆出租车去接它还是把商店播出来？\n\n这艘船就是银河号。图表是 Fab 40。它是哪个电台？",
-      "paragraphs": [
-        "从船只到塔楼。找到伴随您长大的电台，或者聆听表盘另一侧的内容。",
-        "免费加入，跨设备保存磁带并在论坛上回复。",
-        "一家唱片店有一张罕见的灵魂乐版本。派一辆出租车去接它还是把商店播出来？",
-        "这艘船就是银河号。图表是 Fab 40。它是哪个电台？"
-      ],
-      "originalContent": "From the ships to the tower blocks. Find the station you grew up with or hear what was on the other side of the dial.\n\nJoin free to save tapes across devices and reply on the forum.\n\nA record shop’s got one copy of a rare soul cut. Send a cab for it or put the shop on air?\n\nThe ship was the Galaxy. The chart was the Fab 40. Which station was it?\n\nThree tapes at a time. Start with a date, a city or a sound.\n\nA new one at midnight, UK time. Talk about it on the forum.\n\nRemember the first voice you heard on a pirate station? Send a memory.\n\nOr by sound: soul and reggae · acid house and rave · jungle · UK garage · grime\n\nNew to all this? What was pirate radio? Start here, or look up a word in the glossary.\n\nFrom 1964's Radio Caroline to stations still dropping in and out on FM today. Some survive on hundreds of tapes. For others we have little more than a name and a note in a listener’s log.",
-      "source": {
-        "name": "X/HN·全球热榜Top"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6eed2f94ecc58e6b99ef78d6",
-        "original": "https://ukpirateradio.co.uk/"
-      },
-      "publishedAt": "2026-12-26T20:44:20.000Z",
-      "discoveredAt": "2026-12-27T00:28:16.983Z",
-      "category": "global",
-      "tags": [
-        "全球一手",
-        "硅谷热榜",
-        "开源生态",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "全球宏观视野：追踪「英国海盗广播电台 - 英国海盗广播电台档案」对跨国商业环境、科技监管与全球市场的连锁影响。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6eed2f94ecc58e6b99ef78d6"
-      }
-    },
-    {
-      "id": "a8fb0d3231771ef729380ad1c",
-      "title": "【硅谷热榜】用不重叠的程序花卉图案填充任意形状",
-      "originalTitle": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "summary": "提出一种新颖的算法，允许用互锁的、程序生成的花卉图案填充任意形状，并应用于排版。（来源：Hacker News·硅谷热榜）",
-      "content": "提出一种新颖的算法，允许用互锁的、程序生成的花卉图案填充任意形状，并应用于排版。\n\n看来我们现在的审美往往偏向极简主义。似乎还有一个时期，所有东西（或者至少是漂亮的东西）都充满了华丽的装饰图案：从家具到织物，从武器到器皿，从中世纪手稿到中国陶瓷......\n\n虽然存在无数独特的风格和相关的图案，但这些装饰性质的艺术品可能有一些共同的特征：高空间频率（元素均匀分布，避免大的团块或空隙）、平面性（主要元素以最小的重叠排列在二维表面上）和可塑性（可以根据需要使用图案填充任意形状的区域）。\n\n这些特征虽然更可能是人类艺术家的自然本能而不是实际约束，但为程序生成程序提供了有趣的挑战。在这里，我提出了一个解决这些挑战的计划。虽然它侧重于某些特定风格的花卉和树叶图案，但我相信核心思想可以推广到大多数类型的装饰图案。",
-      "paragraphs": [
-        "提出一种新颖的算法，允许用互锁的、程序生成的花卉图案填充任意形状，并应用于排版。",
-        "看来我们现在的审美往往偏向极简主义。似乎还有一个时期，所有东西（或者至少是漂亮的东西）都充满了华丽的装饰图案：从家具到织物，从武器到器皿，从中世纪手稿到中国陶瓷......",
-        "虽然存在无数独特的风格和相关的图案，但这些装饰性质的艺术品可能有一些共同的特征：高空间频率（元素均匀分布，避免大的团块或空隙）、平面性（主要元素以最小的重叠排列在二维表面上）和可塑性（可以根据需要使用图案填充任意形状的区域）。",
-        "这些特征虽然更可能是人类艺术家的自然本能而不是实际约束，但为程序生成程序提供了有趣的挑战。在这里，我提出了一个解决这些挑战的计划。虽然它侧重于某些特定风格的花卉和树叶图案，但我相信核心思想可以推广到大多数类型的装饰图案。"
-      ],
-      "originalContent": "Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography.\n\nIt seems that the aesthetics of our current time often favors minimalism. There also seems to be a time where everything (or at least, the nice ones) is filled with ornate decorative patterns: from furniture to fabric, from weapons to wares, from medieval manuscripts to Chinese ceramics...\n\nWhile there exist countless distinctive styles and associated motifs, perhaps a few features are commonly shared between such artworks of decorative nature: high spatial frequency (elements are evenly distributed avoiding large clumps or voids), planarity (major elements appear laid out on a 2D surface with minimal overlapping), and plasticity (patterns may be used to fill arbitrarily-shaped areas according to need).\n\nThese features, while more likely natural instinct rather than actual constraint for human artists, provide interesting challenges for procedural generation programs. Here I present a program that solves these challenges. While it focuses on floral and foliage-based patterns of somewhat specific styles, I believe the core ideas can be generalized to ornamental patterns of most kinds.\n\nFirst, generate a relatively even distribution of random points, which will serve as \"anchors\" for ornamental elements (such as leaves and flowers), using Poisson disk sampling (Mitchel's best candidate algorithm). Compute the Voronoi diagram of these points, which tells us the boundary of each ornamental element, if overlap is not to occur.\n\nThe first major problem arises when considering the necessity of connecting leaves and flowers with vines or stems (as is in nature and the majority of depictions thereof). If the vines are to connect the Voronoi sites directly, then they will overlap with the leaves and flowers that reside in the cells. In other words, the vines must go around the Voronoi cells without cutting through them.\n\nAlternative solutions are possible, to name one: use Delaunay triangulation instead of Voronoi, its dual, and place the leaves and flowers in the triangles whilst the vines walk along the triangle edges.\n\nGray: original Voronoi. Black: vertices of original cells after relaxation. White: new Voronoi\n\nHowever, I went with the idea of walking around the contour of the Voronoi cells, as the final result looks more natural. The subsequent problem with this approach is that the vertices on the contours of the Voronoi cells (henceforth referred to as \"Voronoi corners\") are spaced unevenly, for unlike the sites which can be deliberately placed, they're more of a complication produced by the former. This unevenness will likely produce kinks and unnatural tension on the vines (and perhaps other difficulties when attaching leaves and flowers to the vines). Therefore, yet another Voronoi diagram is computed with the (unique) Vornoi corners as sites -- a Voronoi of Voronoi. Then, a few iterations of Lloyd relaxation are applied to the new Voronoi to space out the former cell vertices more evenly. The former Voronoi diagram now becomes a Voronoi-resembling diagram where each cell is equilateral-polygon-resembling.\n\nNext, a spanning forest is created out of the Voronoi corners, with the edges selected from the (unique, undirected) edges of the cells of the former Voronoi diagram. The strategy I employed was based on depth-first search, yet at each node, I look at all available edges and pick one which will introduce the least abrupt turn. Optionally, bias toward one turn direction to create more whirly, winding, brain-coral-like patterns. When a path can no longer be continued, or not without introducing turns sharper than a certain threshold, I simply start a new path, preferably branching off from a previously visited node with unvisited neighbor(s), or otherwise completely anew from an unvisited node.",
-      "source": {
-        "name": "X/HN·全球热榜Top"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8fb0d3231771ef729380ad1c",
-        "original": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
-      },
-      "publishedAt": "2026-12-26T20:01:22.000Z",
-      "discoveredAt": "2026-12-27T06:56:52.201Z",
-      "category": "global",
-      "tags": [
-        "全球一手",
-        "硅谷热榜",
-        "开源生态",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "全球宏观视野：追踪「用不重叠的程序花卉图案填充任意形状」对跨国商业环境、科技监管与全球市场的连锁影响。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8fb0d3231771ef729380ad1c"
-      }
-    },
-    {
-      "id": "a0c695d0e64f8e66a7c41ec2d",
-      "title": "【BBC全球】巴勒斯坦官员告诉 BBC，土耳其因担心以色列遭到暗杀而将哈马斯领导人置于保护之下",
-      "originalTitle": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "summary": "在叶海亚·辛瓦尔被以色列杀害后，哈亚（如图）取代叶海亚·辛瓦尔成为哈马斯总领导人（来源：BBC News·全球要闻）",
-      "content": "在叶海亚·辛瓦尔被以色列杀害后，哈亚（如图）取代叶海亚·辛瓦尔成为哈马斯总领导人\n\n一位熟悉这一举措的巴勒斯坦官员告诉英国广播公司，土耳其在以色列总理本杰明·内塔尼亚胡任期的最后几周内，因担心遭到暗杀企图，对哈马斯领导人实施了严格的安全保护，并限制了他的通讯。\n\n这位官员表示，土耳其当局将哈利勒·哈亚转移到伊斯坦布尔一处戒备森严的设施中，并阻止他使用电子通讯。\n\n他声称土耳其已通知哈亚组织，他们追踪到秘密信息，表明以色列密谋杀害那里的哈马斯领导人。",
-      "paragraphs": [
-        "在叶海亚·辛瓦尔被以色列杀害后，哈亚（如图）取代叶海亚·辛瓦尔成为哈马斯总领导人",
-        "一位熟悉这一举措的巴勒斯坦官员告诉英国广播公司，土耳其在以色列总理本杰明·内塔尼亚胡任期的最后几周内，因担心遭到暗杀企图，对哈马斯领导人实施了严格的安全保护，并限制了他的通讯。",
-        "这位官员表示，土耳其当局将哈利勒·哈亚转移到伊斯坦布尔一处戒备森严的设施中，并阻止他使用电子通讯。",
-        "他声称土耳其已通知哈亚组织，他们追踪到秘密信息，表明以色列密谋杀害那里的哈马斯领导人。"
-      ],
-      "originalContent": "Al-Hayya (pictured) replaced Yahya Sinwar as overall leader of Hamas after the latter was killed by Israel\n\nTurkey placed the head of Hamas under tight security protection and restricted his communications in the final weeks of Israeli Prime Minister Benjamin Netanyahu's time in office over fears of an assassination attempt, a Palestinian official familiar with the step has told the BBC.\n\nThe official said Turkish authorities moved Khalil al-Hayya to a heavily fortified facility in Istanbul and stopped him from using electronic communications.\n\nHe claimed Turkey had informed al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.\n\nThe BBC has approached Turkish and Israeli officials for comment.\n\nAl-Hayya succeeded Yahya Sinwar, widely considered to have mastermind the 7 October 2023 attack on Israel, as Hamas's overall leader after Sinwar was killed by Israeli forces in October 2024.\n\nHe survived an Israeli air strike on his office in Doha, Qatar, on 9 September 2025, alongside other senior Hamas officials.\n\nThe attack targeted the movement's leadership as it was meeting to discuss a US proposal for a ceasefire in Gaza.\n\nHamas has accused Israel of carrying out assassinations of its officials in Jordan, the United Arab Emirates, Malaysia, Lebanon, Iran and Qatar.\n\nIsrael has a long history of targeting Hamas's political and military leaders abroad but never on Turkish soil - a place Hamas has considered a safe haven.",
-      "source": {
-        "name": "BBC News·全球要闻"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0c695d0e64f8e66a7c41ec2d",
-        "original": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
-      },
-      "publishedAt": "2026-12-26T19:03:59.000Z",
-      "discoveredAt": "2026-12-26T20:42:13.792Z",
-      "category": "global",
-      "tags": [
-        "全球一手",
-        "BBC",
-        "国际政经",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "全球宏观视野：追踪「巴勒斯坦官员告诉 BBC，土耳其因担心以色列…」对跨国商业环境、科技监管与全球市场的连锁影响。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0c695d0e64f8e66a7c41ec2d"
-      }
-    },
-    {
-      "id": "ad4180c8e18556f5db0591b93",
-      "title": "【BBC全球】贝鲁特圣诞节暂停后真主党抗议活动再次袭击机场",
-      "originalTitle": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "summary": "抗议活动恰逢一年中最繁忙的旅行时间之一（来源：BBC News·全球要闻）",
-      "content": "抗议活动恰逢一年中最繁忙的旅行时间之一\n\n真主党支持者的反政府抗议活动在圣诞节期间暂停了两天，但在黎巴嫩又恢复了，通往贝鲁特机场的道路再次被封锁。\n\n伊朗支持的组织与政府之间的摊牌是由当局解除该组织武装的举动引发的，但真主党拒绝了这一举措。\n\n乘客们不得不拖着行李步行最后一段路程往返贝鲁特机场。主干道上倾倒的燃烧轮胎和成堆的泥土和瓦砾堵塞了道路。",
-      "paragraphs": [
-        "抗议活动恰逢一年中最繁忙的旅行时间之一",
-        "真主党支持者的反政府抗议活动在圣诞节期间暂停了两天，但在黎巴嫩又恢复了，通往贝鲁特机场的道路再次被封锁。",
-        "伊朗支持的组织与政府之间的摊牌是由当局解除该组织武装的举动引发的，但真主党拒绝了这一举措。",
-        "乘客们不得不拖着行李步行最后一段路程往返贝鲁特机场。主干道上倾倒的燃烧轮胎和成堆的泥土和瓦砾堵塞了道路。"
-      ],
-      "originalContent": "The protests have coincided with one of the busiest travel times of the year\n\nAnti-government protests by Hezbollah supporters - suspended for two days over Christmas - have resumed in Lebanon, with roads leading to Beirut airport blocked again.\n\nThe showdown between the Iran-backed group and the government was triggered by a move by the authorities to disarm it, which Hezbollah has rejected.\n\nPassengers have had to walk the last stretch to and from Beirut airport, dragging their luggage along with them. Burning tyres and mounds of dirt and rubble dumped on the main road blocked the way.\n\nThe disruption has coincided with the busy holiday season, when thousands from the Lebanese diaspora head home to visit family.\n\nThese scenes have become familiar during more than three weeks of protest mobilised by Hezbollah.\n\nThere have also been heightened tensions in the town of Khaldeh, just to the south of Beirut, where Hezbollah supporters tried to block roads. Security forces intervened to try to restore calm after heavy gunfire was reported.\n\nThe standoff was triggered by the government's decision to refer the seizure of half a tonne of Hezbollah explosives to a national security court several weeks ago.\n\nHezbollah, which has been seriously weakened by Israel's war against it this year and in 2024, has portrayed the move as both an existential threat and a sign that the government is caving in to foreign pressure, especially from the US.\n\nIt insists, as it has done for decades - that it has the right to bear weapons on the grounds that it remains the only effective resistance force in Lebanon against Israel.",
-      "source": {
-        "name": "BBC News·全球要闻"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad4180c8e18556f5db0591b93",
-        "original": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-      },
-      "publishedAt": "2026-12-26T18:27:47.000Z",
-      "discoveredAt": "2026-12-26T20:42:14.281Z",
-      "category": "global",
-      "tags": [
-        "全球一手",
-        "BBC",
-        "国际政经",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "全球宏观视野：追踪「贝鲁特圣诞节暂停后真主党抗议活动再次袭击机场」对跨国商业环境、科技监管与全球市场的连锁影响。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad4180c8e18556f5db0591b93"
-      }
-    },
-    {
-      "id": "a52014b63ea5bc33868e1e064",
-      "title": "【BBC全球】尼日利亚等待食物和圣诞礼物的21人被人群压死",
-      "originalTitle": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "summary": "事件发生在尼日利亚东北部包奇州政府大楼（来源：BBC News·全球要闻）",
-      "content": "事件发生在尼日利亚东北部包奇州政府大楼\n\n警方称，尼日利亚北部包奇州州政府大楼发生人群拥挤事件，造成至少 21 人死亡、多人受伤。\n\n周六，数千人聚集在那里领取食物和圣诞礼物。\n\n据信参与该事件的人主要来自这个穆斯林占主导地位的国家的基督教社区。",
-      "paragraphs": [
-        "事件发生在尼日利亚东北部包奇州政府大楼",
-        "警方称，尼日利亚北部包奇州州政府大楼发生人群拥挤事件，造成至少 21 人死亡、多人受伤。",
-        "周六，数千人聚集在那里领取食物和圣诞礼物。",
-        "据信参与该事件的人主要来自这个穆斯林占主导地位的国家的基督教社区。"
-      ],
-      "originalContent": "The incident took place at the Bauchi State Government House in north-eastern Nigeria\n\nAt least 21 people have been killed and several injured in a crowd crush at the state government house in Nigeria's northern Bauchi state, police said.\n\nThousands of people had gathered there to collect food and Christmas gifts on Saturday.\n\nThose involved in the incident are believed to have come mainly from Christian communities in the predominantly Muslim state.\n\nIt comes a day after at least 19 people died and over a dozen were injured in a similar crush in Calabar in southern Nigeria.\n\nThe president of the Christian Association of Nigeria (CAN) in northern Nigeria, Rev John Hayab, told the BBC many people had arrived early, but some struggled to get to the front of the crowd.\n\nHe said the gift distribution was an annual tradition in the state, with the government inviting people to collect presents after Christmas.\n\nAccording to Rev Hayab, the entrance gate had not yet been opened when the crowd surged, leaving several women and children dead and others injured.\n\nAmnesty International has blamed the deadly incident partly on worsening poverty and rising food prices in Nigeria\n\nBauchi State Police Commissioner Sani-Omolori Aliyu said some people fell as the crowd surged through the gate, with others trampled underfoot. Several people were taken to hospital.",
-      "source": {
-        "name": "BBC News·全球要闻"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a52014b63ea5bc33868e1e064",
-        "original": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-      },
-      "publishedAt": "2026-12-26T18:18:43.000Z",
-      "discoveredAt": "2026-12-26T20:42:14.686Z",
-      "category": "global",
-      "tags": [
-        "全球一手",
-        "BBC",
-        "国际政经",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "全球宏观视野：追踪「尼日利亚等待食物和圣诞礼物的21人被人群压死」对跨国商业环境、科技监管与全球市场的连锁影响。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a52014b63ea5bc33868e1e064"
-      }
-    },
-    {
-      "id": "a857667920690f7959559fde3",
-      "title": "【硅谷热榜】Proxmox VE 缺陷允许容器控制台用户在主机上以 root 身份运行命令",
-      "originalTitle": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "summary": "2026年12月22日，Proxmox发布了spiceterm 3.4.3和vncterm 1.9.3，修复了Proxmox VE的SPICE和noVNC控制台背后的程序中的五个漏洞。这篇文章涵盖了 CVE-2026-157312，spiceterm 中的整数溢出，spiceterm 是主机为 SPICE 控制台启动的终端仿真器。 Spiceterm 在主机上以 root 身份运行。可以打开单个容（来源：Hacker News·硅谷热榜）",
-      "content": "2026年12月22日，Proxmox发布了spiceterm 3.4.3和vncterm 1.9.3，修复了Proxmox VE的SPICE和noVNC控制台背后的程序中的五个漏洞。这篇文章涵盖了 CVE-2026-157312，spiceterm 中的整数溢出，spiceterm 是主机为 SPICE 控制台启动的终端仿真器。 Spiceterm 在主机上以 root 身份运行。可以打开单个容器控制台的用户可以向其发送过大的屏幕尺寸，损坏其内存，\n\nWargan 的 John Jean 发现了该缺陷，并于 12 月 17 日向 Proxmox 报告。该通报描述了在两台 Proxmox VE 9.3 主机上以 root 身份从仅限于一个容器控制台的帐户运行命令的情况。研究人员尚未发布该漏洞。我们编译了修复前后的 SPICETERM 源代码，重现了内存损坏，并确认修复可以阻止它。我们没有尝试执行代码。\n\n容器和节点 shell 没有图形屏幕。当用户通过 SPICE 打开其中之一时，主机会启动 SPICETERM 来绘制终端，每个控制台有一个根进程。\n\nSPICE 客户端通过 VD_AGENT_MONITORS_CONFIG 消息告诉服务器其窗口有多大。 SPICETERM将该消息的宽度和高度传递给Spiceterm_resize()而不检查它们。该函数对值进行四舍五入并将它们传递到两个位置：",
-      "paragraphs": [
-        "2026年12月22日，Proxmox发布了spiceterm 3.4.3和vncterm 1.9.3，修复了Proxmox VE的SPICE和noVNC控制台背后的程序中的五个漏洞。这篇文章涵盖了 CVE-2026-157312，spiceterm 中的整数溢出，spiceterm 是主机为 SPICE 控制台启动的终端仿真器。 Spiceterm 在主机上以 root 身份运行。可以打开单个容器控制台的用户可以向其发送过大的屏幕尺寸，损坏其内存，",
-        "Wargan 的 John Jean 发现了该缺陷，并于 12 月 17 日向 Proxmox 报告。该通报描述了在两台 Proxmox VE 9.3 主机上以 root 身份从仅限于一个容器控制台的帐户运行命令的情况。研究人员尚未发布该漏洞。我们编译了修复前后的 SPICETERM 源代码，重现了内存损坏，并确认修复可以阻止它。我们没有尝试执行代码。",
-        "容器和节点 shell 没有图形屏幕。当用户通过 SPICE 打开其中之一时，主机会启动 SPICETERM 来绘制终端，每个控制台有一个根进程。",
-        "SPICE 客户端通过 VD_AGENT_MONITORS_CONFIG 消息告诉服务器其窗口有多大。 SPICETERM将该消息的宽度和高度传递给Spiceterm_resize()而不检查它们。该函数对值进行四舍五入并将它们传递到两个位置："
-      ],
-      "originalContent": "On December 22, 2026, Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the programs behind the SPICE and noVNC consoles of Proxmox VE. This post covers CVE-2026-157312, an integer overflow in spiceterm, the terminal emulator that the host starts for a SPICE console. spiceterm runs as root on the host. A user who can open the console of a single container can send it an oversized screen size, corrupt its memory, and run commands as root on the host.\n\nJohn Jean of Wargan found the flaw and reported it to Proxmox on December 17. The advisory describes running a command as root on two Proxmox VE 9.3 hosts, from an account limited to the console of one container. The researcher has not published the exploit. We compiled the spiceterm source from before and after the fix, reproduced the memory corruption, and confirmed that the fix stops it. We did not attempt code execution.\n\nContainers and the node shell have no graphical screen. When a user opens one of them over SPICE, the host starts spiceterm to draw the terminal, with one root process per console.\n\nA SPICE client tells the server how large its window is with a VD_AGENT_MONITORS_CONFIG message. spiceterm passes the width and height from that message to spiceterm_resize() without checking them. That function rounds the values and hands them to two places:\n\nThe screen code limits the size to 2560 by 1440 pixels. The terminal code, init_spiceterm(), does not. It converts pixels to character cells, keeps 20 screens of scrollback, and allocates a buffer for all of it:\n\nvt-&gt;width and vt-&gt;total_height are 32-bit integers, so a large enough size makes their product wrap around. The advisory's example is 563714472 by 1024 pixels:\n\nEvery later bounds check compares against those huge dimensions, so it passes. Text printed to the console is then written past the end of the buffer. The attacker controls that text, because it comes from a shell in their own container.\n\nClient-driven resizing was added to spiceterm in September 2013. At first, an assertion stopped the process if the requested size was above the maximum, then 2048 by 2048 pixels. On October 8, 2013, a commit titled \"remove unneeded assertion\" replaced that check with a limit inside the screen code only:\n\nThe terminal kept receiving the original values. That change came before the first spiceterm package, released later the same month.\n\nThe fix is a single commit (1a4035c) that limits the size before anything uses it:",
-      "source": {
-        "name": "X/HN·全球热榜Top"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a857667920690f7959559fde3",
-        "original": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
-      },
-      "publishedAt": "2026-12-26T17:35:31.000Z",
-      "discoveredAt": "2026-12-27T00:28:18.478Z",
-      "category": "global",
-      "tags": [
-        "全球一手",
-        "硅谷热榜",
-        "开源生态",
-        "安全/对齐",
-        "模型发布",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "全球宏观视野：追踪「Proxmox VE 缺陷允许容器控制台用户…」对跨国商业环境、科技监管与全球市场的连锁影响。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a857667920690f7959559fde3"
       }
     }
   ]
