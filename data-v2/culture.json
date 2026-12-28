@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T05:36:01.257Z",
+  "generatedAt": "2026-12-28T15:58:42.759Z",
   "query": {
     "mode": "selected",
     "category": "culture",
@@ -11,33 +11,906 @@
   },
   "items": [
     {
-      "id": "a1115a6b1db4ae10b7127e502",
-      "title": "【少数派效率】一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
-      "originalTitle": null,
-      "summary": "少数派·数字生活与效率工具一手报道：一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势。高品质数字消费指南，深度分享生产力工具、AI 工作流与软硬件效率实践。",
-      "content": "Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。\n\n桌面上同时摆着一台 MacBook Air 和一台 Mac Mini，开启苹果的通用控制后，光标从笔记本屏幕边缘一滑就能无缝进入台式机屏幕，打字、滚动、拖拽文件都很顺滑。\n\n但对 BetterTouchTool 重度用户来说，这种顺滑会在三指手势上瞬间卡壳：平时在笔记本上习惯了三指关标签页、三指左右滑切标签，光标一滑到 Mac Mini 上，肌肉记忆照常一划——屏幕毫无反应。\n\n原因很直接：苹果没有给通用控制开放第三方接口，跨屏时系统只转发基础的指针移动、点击和键盘输入，不会把多指触控板手势传给另一台 Mac。\n\n既然系统不转发手势，我们就自己搭一条局域网「传话筒」。整个方案只有一句话：主控端识别手势并判断光标位置，光标在本地就本地执行，光标跨屏了就发一条局域网指令让另一台 Mac 执行。\n\n核心判断依据是 macOS 的一个特性：只要光标通过通用控制滑到另一台 Mac 上，主控端的前台进程就会自动变成 com.apple.universalcontrol。利用这个状态，就能把两台设备的控制权彻底隔离开，互不误触。\n\n打开 Mac Mini 的 BTT Settings → Web Server：\n\n进入 Mac Mini 的 Automations & Named & Other Triggers，新建三个 Named Trigger。\n\n为了让快捷键精准落在光标指向的窗口上，每个 Trigger 都按顺序配置这三步动作：\n\nActivate/Bring to Front Window Under Cursor（先激活光标下的窗口）",
+      "id": "a945bdbf4aee132e417befc91",
+      "title": "【流媒体巨制】《黄石公园》和《老无所依》的演员马林“靴子”萨瑟兰去世，享年 80 岁",
+      "originalTitle": "Marlin ‘Boots’ Southerland, ‘Yellowstone’ and ‘No Country for Old Men’ Actor, Dies at 80",
+      "summary": "马林·“布茨”·萨瑟兰 (Marlin “Boots” Southerland) 是一位演员，曾出演《黄石》系列片等许多西部故事以及《怀亚特·厄普》和《老无所依》等电影，于圣诞节当天去世，享年 80 岁。他的女儿塔拉在他的脸书页面上证实了这一消息。（来源：Variety·全球流媒体与影视商业）",
+      "content": "马林·“布茨”·萨瑟兰 (Marlin “Boots” Southerland) 是一位演员，曾出演《黄石》系列片等许多西部故事以及《怀亚特·厄普》和《老无所依》等电影，于圣诞节当天去世，享年 80 岁。他的女儿塔拉在他的脸书页面上证实了这一消息。\n\n没有给出死亡原因或地点。 “今天，圣诞节[...]",
       "paragraphs": [
-        "Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。",
-        "桌面上同时摆着一台 MacBook Air 和一台 Mac Mini，开启苹果的通用控制后，光标从笔记本屏幕边缘一滑就能无缝进入台式机屏幕，打字、滚动、拖拽文件都很顺滑。",
-        "但对 BetterTouchTool 重度用户来说，这种顺滑会在三指手势上瞬间卡壳：平时在笔记本上习惯了三指关标签页、三指左右滑切标签，光标一滑到 Mac Mini 上，肌肉记忆照常一划——屏幕毫无反应。",
-        "原因很直接：苹果没有给通用控制开放第三方接口，跨屏时系统只转发基础的指针移动、点击和键盘输入，不会把多指触控板手势传给另一台 Mac。",
-        "既然系统不转发手势，我们就自己搭一条局域网「传话筒」。整个方案只有一句话：主控端识别手势并判断光标位置，光标在本地就本地执行，光标跨屏了就发一条局域网指令让另一台 Mac 执行。",
-        "核心判断依据是 macOS 的一个特性：只要光标通过通用控制滑到另一台 Mac 上，主控端的前台进程就会自动变成 com.apple.universalcontrol。利用这个状态，就能把两台设备的控制权彻底隔离开，互不误触。",
-        "打开 Mac Mini 的 BTT Settings → Web Server：",
-        "进入 Mac Mini 的 Automations & Named & Other Triggers，新建三个 Named Trigger。",
-        "为了让快捷键精准落在光标指向的窗口上，每个 Trigger 都按顺序配置这三步动作：",
-        "Activate/Bring to Front Window Under Cursor（先激活光标下的窗口）"
+        "马林·“布茨”·萨瑟兰 (Marlin “Boots” Southerland) 是一位演员，曾出演《黄石》系列片等许多西部故事以及《怀亚特·厄普》和《老无所依》等电影，于圣诞节当天去世，享年 80 岁。他的女儿塔拉在他的脸书页面上证实了这一消息。",
+        "没有给出死亡原因或地点。 “今天，圣诞节[...]"
+      ],
+      "originalContent": "Marlin “Boots” Southerland, an actor who starred in many Western tales like the series “Yellowstone” and films such as “Wyatt Earp” and “No Country for Old Men,” died on Christmas Day at 80 years old. His daughter Tara confirmed the news on his Facebook page.\n\nNo cause of death or location was given. “Today, Christmas [&#8230;]",
+      "source": {
+        "name": "Variety·好莱坞影视"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a945bdbf4aee132e417befc91",
+        "original": "https://variety.com/2026/tv/news/marlin-boots-southerland-dead-dies-yellowstone-1236985137/"
+      },
+      "publishedAt": "2026-12-28T15:57:55.000Z",
+      "discoveredAt": "2026-12-28T15:58:14.735Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "流媒体",
+        "视频",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「《黄石公园》和《老无所依》的演员马林“靴子”…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a945bdbf4aee132e417befc91"
+      }
+    },
+    {
+      "id": "a1b8132380e97c203adc2cdc2",
+      "title": "【全球票房】唐纳德·特朗普坚称美国对古巴的空袭是对“直接威胁”的回应，并警告“我们还没有完成”",
+      "originalTitle": "Donald Trump Insists U.S. Airstrikes On Cuba Were In Response To “Direct Threat” And Warns “We’re Not Finished”",
+      "summary": "唐纳德·特朗普坚称，美国周一早些时候对古巴进行的空袭是为了应对威胁，因为该国正在增强无人机能力，并警告说，如果与古巴政权的谈判失败，“我们还没有完成”。（来源：Deadline·全球票房与影视工业）",
+      "content": "唐纳德·特朗普坚称，美国周一早些时候对古巴进行的空袭是为了应对威胁，因为该国正在增强无人机能力，并警告说，如果与古巴政权的谈判失败，“我们还没有完成”。\n\n但总统对外国的最新攻击遭到了民主党人和一些共和党人的怀疑 [...]",
+      "paragraphs": [
+        "唐纳德·特朗普坚称，美国周一早些时候对古巴进行的空袭是为了应对威胁，因为该国正在增强无人机能力，并警告说，如果与古巴政权的谈判失败，“我们还没有完成”。",
+        "但总统对外国的最新攻击遭到了民主党人和一些共和党人的怀疑 [...]"
+      ],
+      "originalContent": "Donald Trump insisted that the U.S. airstrikes on Cuba early Monday were in response to a threat as the country built up drone capability and warned, \"We’re not finished,\" if talks with the regime fail.\n\nBut the president’s latest attack on a foreign country was met with skepticism from Democrats and some Republicans on the [&#8230;]",
+      "source": {
+        "name": "Deadline·全球票房与新片"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1b8132380e97c203adc2cdc2",
+        "original": "https://deadline.com/2026/12/trump-cuba-press-conference-1237259187/"
+      },
+      "publishedAt": "2026-12-28T15:52:20.000Z",
+      "discoveredAt": "2026-12-28T15:58:15.303Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "全球票房",
+        "视频",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「唐纳德·特朗普坚称美国对古巴的空袭是对“直接…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1b8132380e97c203adc2cdc2"
+      }
+    },
+    {
+      "id": "a20e67b70893693ee0f94dfb0",
+      "title": "【流媒体巨制】基特·哈灵顿称詹姆斯·邦德选角搜索为“令人震惊的白人”，但表示罗伯特·帕丁森是“合适人选”：“名单上有很多白人演员”",
+      "originalTitle": "Kit Harington Calls Out James Bond Casting Search as ‘Shockingly White’ but Says Robert Pattinson Is the ‘Right Fit’: ‘There Were a Lot of White Actors on That List’",
+      "summary": "《权力的游戏》演员基特·哈灵顿在接受《独立报》采访时证实，他并没有成为下一个詹姆斯·邦德的候选人，但他确实发现整个搜索过程缺乏多样性。罗伯特·帕丁森最终被选为丹尼斯·维伦纽瓦导演和亚马逊米高梅影业即将上映的电影中的 007 演员。据报道，他击败了包括卡勒姆·特纳、詹姆斯·劳登、尼古拉斯·霍尔特等在内的一组决赛入围者。哈（来源：Variety·全球流媒体与影视商业）",
+      "content": "《权力的游戏》演员基特·哈灵顿在接受《独立报》采访时证实，他并没有成为下一个詹姆斯·邦德的候选人，但他确实发现整个搜索过程缺乏多样性。罗伯特·帕丁森最终被选为丹尼斯·维伦纽瓦导演和亚马逊米高梅影业即将上映的电影中的 007 演员。据报道，他击败了包括卡勒姆·特纳、詹姆斯·劳登、尼古拉斯·霍尔特等在内的一组决赛入围者。哈\n\n“我认为名单中有很多白人演员，我希望看到一些非白人演员，”哈灵顿说。 “但这对罗伯特·帕丁森来说并不算什么，他非常适合这个角色，并且会用这个角色做一些非常有趣的事情。谁知道这些谣言是否还有其他人支持，但我认为演员名单上的白人有点令人震惊。”\n\n哈灵顿仍然支持帕丁森，称《蝙蝠侠》明星是扮演 007 的“绝佳选择”，并补充道：“我已经做好了准备。他是一位出色的演员，他值得这个称号。这些年来他做了一些令人惊叹的工作。我认为他是合适的人选。”\n\n帕丁森的邦德电影预计将于 2027 年投入制作。这位演员在宣布 007 选角时发表了一份声明，其中部分内容如下：“詹姆斯·邦德是电影界最具传奇色彩的角色之一，被委托出演 007 是一生的荣幸……说这个角色是梦想成真是轻描淡写的。我对这次合作以及与这个出色的团队一起开展的工作感到非常兴奋。”",
+      "paragraphs": [
+        "《权力的游戏》演员基特·哈灵顿在接受《独立报》采访时证实，他并没有成为下一个詹姆斯·邦德的候选人，但他确实发现整个搜索过程缺乏多样性。罗伯特·帕丁森最终被选为丹尼斯·维伦纽瓦导演和亚马逊米高梅影业即将上映的电影中的 007 演员。据报道，他击败了包括卡勒姆·特纳、詹姆斯·劳登、尼古拉斯·霍尔特等在内的一组决赛入围者。哈",
+        "“我认为名单中有很多白人演员，我希望看到一些非白人演员，”哈灵顿说。 “但这对罗伯特·帕丁森来说并不算什么，他非常适合这个角色，并且会用这个角色做一些非常有趣的事情。谁知道这些谣言是否还有其他人支持，但我认为演员名单上的白人有点令人震惊。”",
+        "哈灵顿仍然支持帕丁森，称《蝙蝠侠》明星是扮演 007 的“绝佳选择”，并补充道：“我已经做好了准备。他是一位出色的演员，他值得这个称号。这些年来他做了一些令人惊叹的工作。我认为他是合适的人选。”",
+        "帕丁森的邦德电影预计将于 2027 年投入制作。这位演员在宣布 007 选角时发表了一份声明，其中部分内容如下：“詹姆斯·邦德是电影界最具传奇色彩的角色之一，被委托出演 007 是一生的荣幸……说这个角色是梦想成真是轻描淡写的。我对这次合作以及与这个出色的团队一起开展的工作感到非常兴奋。”"
+      ],
+      "originalContent": "Kit Harington was not in the running to become the next James Bond, the “Game of Thrones” actor confirmed in a new interview with The Independent, but he did find the whole search to be lacking in diversity. Robert Pattinson was ultimately selected to be 007 in the upcoming movie from director Denis Villeneuve and Amazon MGM Studios. He reportedly beat out a group of finalists that included Callum Turner, James Lowden, Nicholas Hoult and more. Harington called the lack of diversity amongst the Bond contenders “dispiriting.”\n\n“I thought there were a lot of white actors in that list, and I would have liked to have seen some non-white actors,” Harington said. “But that’s nothing against Robert Pattinson, who is perfect for the role, and will do something really interesting with it. And who knows with these rumors, if there were other people up for it, but I thought the list of actors was slightly shockingly white.”\n\nHarington is still on board with Pattinson, calling “The Batman” star a “great choice” to play 007 and adding: “I’m well up for it. He’s a fantastic actor, and he more than deserves it. He has done some astonishing work over the years. I think he’s the right fit.”\n\nPattinson’s Bond movie is expected to go into production in 2027. The actor released a statement upon the announcement of his 007 casting that read in part: “James Bond is one of the most legendary characters in cinema, and to be entrusted with 007 is the honor of a lifetime… To say this role is a dream come true is an understatement. I couldn’t be more excited about this partnership and the work ahead with this fantastic team.”\n\nVilleneuve later told the BBC while promoting “Dune: Part Three” (which also stars Pattinson) that he selected the actor because he’s “someone that will be extremely magnetic and someone that will have that inner darkness and ambiguity inside him. But he will have also the hint of humor in his eyes that I love.”\n\n“He’s going to be more of the rock and roll star,” Villeneuve added about what Pattinson’s Bond will be.",
+      "source": {
+        "name": "Variety·好莱坞影视"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a20e67b70893693ee0f94dfb0",
+        "original": "https://variety.com/2026/film/news/kit-harington-james-bond-search-white-robert-pattinson-1236985132/"
+      },
+      "publishedAt": "2026-12-28T15:32:42.000Z",
+      "discoveredAt": "2026-12-28T15:58:16.318Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "流媒体",
+        "视频",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「基特·哈灵顿称詹姆斯·邦德选角搜索为“令人震…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a20e67b70893693ee0f94dfb0"
+      }
+    },
+    {
+      "id": "a45afd2fa05e9ff598982ab5b",
+      "title": "【流媒体巨制】《狼人杀》主演亚伦·泰勒-约翰逊谈赤身裸体奔跑，为什么他对罗伯特·帕丁森饰演的詹姆斯·邦德感到“超级兴奋”，以及与汤姆·福特在《向天堂哭泣》中重聚",
+      "originalTitle": "‘Werwulf’ Star Aaron Taylor-Johnson on Running Naked on All Fours, Why He’s ‘Super Excited’ for Robert Pattinson’s James Bond and Reuniting With Tom Ford for ‘Cry to Heaven’",
+      "summary": "亚伦·泰勒-约翰逊圣诞快乐！多年来，这位英国出生的演员的名字一直位于或接近所有詹姆斯·邦德名单的榜首。（来源：Variety·全球流媒体与影视商业）",
+      "content": "亚伦·泰勒-约翰逊圣诞快乐！多年来，这位英国出生的演员的名字一直位于或接近所有詹姆斯·邦德名单的榜首。\n\n现在，这件燕尾服将送给他的老朋友罗伯特·帕丁森，他希望每个人都知道，他没有任何怨恨。 “我为罗布和丹尼斯感到非常兴奋。",
+      "paragraphs": [
+        "亚伦·泰勒-约翰逊圣诞快乐！多年来，这位英国出生的演员的名字一直位于或接近所有詹姆斯·邦德名单的榜首。",
+        "现在，这件燕尾服将送给他的老朋友罗伯特·帕丁森，他希望每个人都知道，他没有任何怨恨。 “我为罗布和丹尼斯感到非常兴奋。"
+      ],
+      "originalContent": "Merry Christmas from Aaron Taylor-Johnson! For years, the England-born actor's name sat at or near the top of every James Bond list.\n\nNow that the tuxedo is going to his old pal Robert Pattinson, he'd like everyone to know there are no hard feelings. “I'm super excited for Rob and Denis.\n\nI think the pairing [&#8230;]",
+      "source": {
+        "name": "Variety·好莱坞影视"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a45afd2fa05e9ff598982ab5b",
+        "original": "https://variety.com/2026/film/awards/aaron-taylor-johnson-werwulf-robert-pattinson-james-bond-1236984091/"
+      },
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "discoveredAt": "2026-12-28T15:58:17.336Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "流媒体",
+        "视频",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「《狼人杀》主演亚伦·泰勒-约翰逊谈赤身裸体奔…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a45afd2fa05e9ff598982ab5b"
+      }
+    },
+    {
+      "id": "a0d0b3fdcccb9522587e97ec3",
+      "title": "【机核数字文化】世界末日了，得先找把螺丝刀：后院科幻美学，当下正热门的游戏母题",
+      "originalTitle": null,
+      "summary": "本期时间轴制作：佟和 我们聊一个科幻分类亚型：后院科幻。这是一个用改锥、胶带、锤子、扳手就可以在车库里拯救世界的奇妙类型，在这些故事里，整个宇宙、任何末日，都比不上自己的小小堡垒里，奇思妙想的终极产物。让我们从《大灾变：暗黑之日》的极限拟真主义引发的争论开始，一路冲向《瑞克和莫蒂》，体会《亲爱的我把孩子变小了》、《禁闭求生》、《超自然车旅》、《辐射4》和《非生物因素》中的某种共同趣味——原来在当下火热的电子游戏市场中，“后院科幻”依然存在其中许久，带着它标志性的不屑一顾和轻松…",
+      "content": "我们聊一个科幻分类亚型：后院科幻。这是一个用改锥、胶带、锤子、扳手就可以在车库里拯救世界的奇妙类型，在这些故事里，整个宇宙、任何末日，都比不上自己的小小堡垒里，奇思妙想的终极产物。让我们从《大灾变：暗黑之日》的极限拟真主义引发的争论开始，一路冲向《瑞克和莫蒂》，体会《亲爱的我把孩子变小了》、《禁闭求生》、《超自然车旅》、《辐射4》和《非生物因素》中的某种共同趣味——原来在当下火热的电子游戏市场中，“后院科幻”依然存在其中许久，带着它标志性的不屑一顾和轻松幽默，为游戏玩法注入源源不断的活力。",
+      "paragraphs": [
+        "我们聊一个科幻分类亚型：后院科幻。这是一个用改锥、胶带、锤子、扳手就可以在车库里拯救世界的奇妙类型，在这些故事里，整个宇宙、任何末日，都比不上自己的小小堡垒里，奇思妙想的终极产物。让我们从《大灾变：暗黑之日》的极限拟真主义引发的争论开始，一路冲向《瑞克和莫蒂》，体会《亲爱的我把孩子变小了》、《禁闭求生》、《超自然车旅》、《辐射4》和《非生物因素》中的某种共同趣味——原来在当下火热的电子游戏市场中，“后院科幻”依然存在其中许久，带着它标志性的不屑一顾和轻松幽默，为游戏玩法注入源源不断的活力。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "机核网·影漫与游戏"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0d0b3fdcccb9522587e97ec3",
+        "original": "https://www.gcores.com/radios/224004"
+      },
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "discoveredAt": "2026-12-28T15:58:14.922Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "游戏动漫",
+        "现象/趋势",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「世界末日了，得先找把螺丝刀：后院科幻美学，当…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0d0b3fdcccb9522587e97ec3"
+      }
+    },
+    {
+      "id": "a04bb660e0fe19f7a3a25cc8c",
+      "title": "【流媒体巨制】半个多世纪后，皮尔·保罗·帕索里尼谋杀案新调查有望在 2027 年揭开曙光",
+      "originalTitle": "Pier Paolo Pasolini Murder Case New Investigation Prompts Hope Light Will Be Shed in 2027 After More Than Half a Century",
+      "summary": "1975 年意大利电影制片人、诗人和小说家的悬案最终会得到解决吗？（来源：Variety·全球流媒体与影视商业）",
+      "content": "1975 年意大利电影制片人、诗人和小说家的悬案最终会得到解决吗？\n\n2027 年，1975 年意大利电影制片人、诗人兼小说家皮埃尔·保罗·帕索里尼 (Pier Paolo Pasolini) 遇害案仍然神秘莫测，最终会得到解决吗？\n\n帕索里尼被认为是当代欧洲电影界的杰出人物，以《马太福音》和《萨罗——或所多玛的 120 天》等作品而闻名。1975 年 11 月 2 日万灵节，他在罗马附近的奥斯蒂亚海滩上被自己的汽车碾死，享年 53 岁。\n\n17 岁的男妓朱塞佩·佩洛西 (Giuseppe Pelosi) 承认自己被谋杀，但在 2005 年又收回了说法，这引发了人们的猜测，即这位标志性的左翼同性恋有远见的意大利文化人物是出于政治原因被暗杀的。",
+      "paragraphs": [
+        "1975 年意大利电影制片人、诗人和小说家的悬案最终会得到解决吗？",
+        "2027 年，1975 年意大利电影制片人、诗人兼小说家皮埃尔·保罗·帕索里尼 (Pier Paolo Pasolini) 遇害案仍然神秘莫测，最终会得到解决吗？",
+        "帕索里尼被认为是当代欧洲电影界的杰出人物，以《马太福音》和《萨罗——或所多玛的 120 天》等作品而闻名。1975 年 11 月 2 日万灵节，他在罗马附近的奥斯蒂亚海滩上被自己的汽车碾死，享年 53 岁。",
+        "17 岁的男妓朱塞佩·佩洛西 (Giuseppe Pelosi) 承认自己被谋杀，但在 2005 年又收回了说法，这引发了人们的猜测，即这位标志性的左翼同性恋有远见的意大利文化人物是出于政治原因被暗杀的。"
+      ],
+      "originalContent": "Will the 1975 cold case of the Italian filmmaker, poet and novelist finally be solved?\n\nWill 2027 be the year in which the still-mysterious 1975 murder of Italian filmmaker, poet and novelist Pier Paolo Pasolini finally gets solved?\n\nPasolini, who is considered a towering figure of contemporary European cinema – known for “The Gospel According to Matthew” and “Salò – or the 120 Days of Sodom,” among other works – was murdered at age 53 on All Soul’s Day Nov. 2, 1975, when he was run over by his own car on the beach of Ostia, near Rome.\n\nGiuseppe Pelosi, a 17-year-old male escort, confessed to his murder but retracted in 2005, fuelling theories that the iconic leftist gay visionary Italian cultural figure was instead assassinated for political reasons.\n\nNow, after lingering in legal limbo for more than half a century, the Pasolini cold case was reopened in November of this year by Rome’s public prosecutor’s office. Italian courts had previously rejected attempts to do so in 2016 and 2023. A previous 2010 probe into Pasolini’s murder was closed inconclusively in 2015. But thanks to the dogged determination of Italian criminal lawyer Stefano Maccioni, who has worked on the case for nearly two decades, there is a new investigation underway that reportedly points to an individual with knowledge of the events, who has never been questioned, as well as previously unseen documents held in Italy’s state archives, and footage from state broadcaster RAI’s newscast at the time.\n\nAccording to a statement made by Maccioni to Italian media, Pelosi was not alone on the night of the murder, so it’s crucial to find out who was with him on that evening. “We trust that the Public Prosecutor’s Office in Rome will finally be able to provide the answers we have been seeking for too many years,” the lawyer stated, urging “all those who, until now, have chosen to remain silent about what they know to come forward and speak.”\n\nPasolini was a fierce critic of Italy’s political establishment, neofascist violence and state corruption. At the time of his death, he was writing “Petrolio,” an unfinished exposé investigating corruption at the state oil giant ENI and the 1962 death of its president, Enrico Mattei.\n\nPasolini’s filmography spans from neorealist titles such as “Accattone” (1962) and “Mamma Roma” (1962) to depictions of the depravity of European society with “Teorema” (1968) and “Porcile” (1969) and adaptations of medieval literature masterpieces such as Giovanni Boccaccio’s “The Decameron” (1971), Geoffrey Chaucer’s “The Canterbury Tales” (1972) and “The Thousand and One Nights” (1974), which are considered his boldest works, all designed by Oscar-winning production designer Dante Ferretti and featuring evocative Ennio Morricone soundtracks.\n\nHis final film, “Salò – or the 120 Days of Sodom,” an incendiary condemnation of the Italian upper classes, was released in Italy just a few weeks after his murder.\n\nThe death of Pasolini has been depicted on screen in several feature films, most notably Abel Ferrara‘s 2014 drama “Pasolini,” starring Willem Dafoe in the title role; preceded by Italian director Marco Tullio Giordana’s “Pasolini: An Italian Crime” (1995), which also posits that Pelosi did not act alone; and David Grieco’s “The Ploy” (“La Macchinazione”) (2016), which hypothesizes that Pasolini and Pelosi knew each other before that fatal night and that the director was ambushed on the Ostia beach after the negative of his “Salò” film was stolen from the Technicolor laboratory in Rome and he has gone there to retrieve his film.",
+      "source": {
+        "name": "Variety·好莱坞影视"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a04bb660e0fe19f7a3a25cc8c",
+        "original": "https://variety.com/2026/film/global/pier-paolo-pasolini-murder-investigation-2027-1236984931/"
+      },
+      "publishedAt": "2026-12-28T14:58:44.000Z",
+      "discoveredAt": "2026-12-28T15:58:18.152Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "流媒体",
+        "视频",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「半个多世纪后，皮尔·保罗·帕索里尼谋杀案新调…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a04bb660e0fe19f7a3a25cc8c"
+      }
+    },
+    {
+      "id": "ab690f9aa1e4e7b6ea051c2b9",
+      "title": "【文化消费】青海高原古村迎“於菟”",
+      "originalTitle": null,
+      "summary": "中新社青海同仁12月28日电 (记者 孙睿)12月28日农历十一月二十，传承数百年的国家级非物质文化遗产代表性项目“土族於菟”在青海省黄南藏族自治州同仁市年都乎乡年都乎村上演。",
+      "content": "中新社青海同仁12月28日电 (记者 孙睿)12月28日农历十一月二十，传承数百年的国家级非物质文化遗产代表性项目“土族於菟”在青海省黄南藏族自治州同仁市年都乎乡年都乎村上演。\n\n土族於菟是当地特有的一种民俗文化形态，包含念平安经、人神共娱、祛疫逐邪等仪式。於菟又是舞者的称谓。仪式开始时，名为於菟的舞者在赤裸的上身绘上虎豹图案沿村进行表演，挨家挨户跳舞。土族於菟舞流传至今已有数百年历史。\n\n当日14时，等待观看仪式的人群已聚集在年都乎村二郎神庙前。七名男子挽起裤腿、脱去上衣，用煨桑台里的香灰涂抹全身，画师用墨汁顺着男子的肩背快速绘出虎豹纹路，红布往腰间一束，柏树杆握在手中。仪式于15时正式开始，七只“於菟”在鞭炮声中冲向山下的年都乎古屯。\n\n村里有老规矩：“於菟”不能从庄廓大门入户，只能翻墙登上房顶。土墙边上，“於菟”手脚发力向上攀爬，墙顶等候的村民探身一把拉住他们。大家把空心烤馍“看子”插到“於菟”手里的柏树杆上。\n\n从深圳赶来的谭建文第一次看“於菟”。“难得，传统留下来了，这是很特别的生活仪式，也让我读懂了这片土地的风俗。”\n\n来自浙江的单依帆专程和同学们来看“於菟”。她说：“我们跟着‘於菟’跑进村子，村民们都很激动，我也跟着沉浸进去。我想记录的，不只是仪式画面，还有这份代代相传的文化情绪和记忆。”\n\n2004年出生的旦正多杰第二次扮演“於菟”。他告诉中新社记者，村里各家轮流参与。\n\n日落时分，“於菟”走完各家各户，来到村外河边，凿冰取水洗去身上的斑纹。回村路上，麦草火堆燃起，“於菟”们率先跃过，村民和游客排成一列，一个接一个跨过火堆，祈愿新年平安。火光映着暮色，鼓声、笑声和鞭炮余响混在一起。(完)",
+      "paragraphs": [
+        "中新社青海同仁12月28日电 (记者 孙睿)12月28日农历十一月二十，传承数百年的国家级非物质文化遗产代表性项目“土族於菟”在青海省黄南藏族自治州同仁市年都乎乡年都乎村上演。",
+        "土族於菟是当地特有的一种民俗文化形态，包含念平安经、人神共娱、祛疫逐邪等仪式。於菟又是舞者的称谓。仪式开始时，名为於菟的舞者在赤裸的上身绘上虎豹图案沿村进行表演，挨家挨户跳舞。土族於菟舞流传至今已有数百年历史。",
+        "当日14时，等待观看仪式的人群已聚集在年都乎村二郎神庙前。七名男子挽起裤腿、脱去上衣，用煨桑台里的香灰涂抹全身，画师用墨汁顺着男子的肩背快速绘出虎豹纹路，红布往腰间一束，柏树杆握在手中。仪式于15时正式开始，七只“於菟”在鞭炮声中冲向山下的年都乎古屯。",
+        "村里有老规矩：“於菟”不能从庄廓大门入户，只能翻墙登上房顶。土墙边上，“於菟”手脚发力向上攀爬，墙顶等候的村民探身一把拉住他们。大家把空心烤馍“看子”插到“於菟”手里的柏树杆上。",
+        "从深圳赶来的谭建文第一次看“於菟”。“难得，传统留下来了，这是很特别的生活仪式，也让我读懂了这片土地的风俗。”",
+        "来自浙江的单依帆专程和同学们来看“於菟”。她说：“我们跟着‘於菟’跑进村子，村民们都很激动，我也跟着沉浸进去。我想记录的，不只是仪式画面，还有这份代代相传的文化情绪和记忆。”",
+        "2004年出生的旦正多杰第二次扮演“於菟”。他告诉中新社记者，村里各家轮流参与。",
+        "日落时分，“於菟”走完各家各户，来到村外河边，凿冰取水洗去身上的斑纹。回村路上，麦草火堆燃起，“於菟”们率先跃过，村民和游客排成一列，一个接一个跨过火堆，祈愿新年平安。火光映着暮色，鼓声、笑声和鞭炮余响混在一起。(完)"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·影视文娱"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab690f9aa1e4e7b6ea051c2b9",
+        "original": "https://www.chinanews.com.cn/cul/2026/12-28/10756312.shtml"
+      },
+      "publishedAt": "2026-12-28T14:45:51.000Z",
+      "discoveredAt": "2026-12-28T15:58:13.672Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "文化消费",
+        "现象/趋势",
+        "产品更新"
+      ],
+      "score": 91,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「青海高原古村迎“於菟”」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab690f9aa1e4e7b6ea051c2b9"
+      }
+    },
+    {
+      "id": "aa419870996c17e86a6fbf3c0",
+      "title": "【机核数字文化】别致舒适音质好，Bose Ultra 开放式耳机 II 值得推荐",
+      "originalTitle": null,
+      "summary": "用了将近一个月，终于可以说说了。手里的这款 Bose Ultra 开放式耳机 II，真的比想象中的还要好，不管是佩戴还是听感都超级满意。这篇小文也更多的是从自己日常的使用场景和大家简单分享，如果你日常也喜欢一些数码小物，那或许这篇分享能对你有些帮助。 Bose Ultra 开放式耳机系列产品的外观非常有辨识度——这也是吸引我的一大原因。充电盒小小的很低调，打开之后就不一样了，这独特的造型真是招我喜欢，金属侧边还有按钮的质感也是很精致的。",
+      "content": "用了将近一个月，终于可以说说了。手里的这款 Bose Ultra 开放式耳机 II，真的比想象中的还要好，不管是佩戴还是听感都超级满意。这篇小文也更多的是从自己日常的使用场景和大家简单分享，如果你日常也喜欢一些数码小物，那或许这篇分享能对你有些帮助。\n\nBose Ultra 开放式耳机系列产品的外观非常有辨识度——这也是吸引我的一大原因。充电盒小小的很低调，打开之后就不一样了，这独特的造型真是招我喜欢，金属侧边还有按钮的质感也是很精致的。\n\n耳夹的充电触点其实是在控制区的侧面，两个耳夹躺着放在盒子中，与我们印象中的其他耳夹产品不太一样，不过令人安心的是触点的磁吸还挺紧的，平时打开合上都不会掉。唯一有一点微妙的是，用手推上盖左右移动会有一点松，不知道是不是个例，不过不影响日常使用，也不算质量问题。\n\n之所以从耳塞换成耳夹还是因为现在长时间电话会议的频率太高了，长时间戴耳塞有点要命。Bose Ultra 开放式耳机 II 的硅胶材质很柔软，我尝试过持续佩戴一天，也不会疼痛，而且奇妙的是也不会滑落，松紧挺合适的，这对我来说就是最好的了。\n\n操作上，因为其没有触摸感应，因此所有操作都依靠这一个单点按钮来完成。轻点金属圆钮就是最直觉的播放/接打电话等指令，点击两下但第二下按住，则是增减音量，更多的操作指令我们也能在官方 App 中查看，软件里甚至还给我们留了一个自定义空间，用户可以自行设置快捷指令。\n\n听感方面官方宣称 2 代有明显升级，虽然没有 1 代做对比，但单说 2 代本身，在音乐场景是相当满意的。另外就是用户可以安装 Bose 自己的 App（注意不是 Bose Connect，别下错了），沉浸空间音频很有趣，如果是在固定场景，比如 PC 上使用，沉浸式音频也是非常好玩的。\n\n另外如果自己想调适合自己的听感，也能在均衡器里修改，依照不同的使用场景，比如听书、看视频、听歌、开会，都可以调出自己觉得舒服的参数并保存下来。\n\n对于我来说，比较好的场景其实就是在健身房，一方面耳夹松紧合适确实不会掉，另一方面为了保证听感也可以调高高音，再嘈杂也不会影响听感。如果你是个懒人，甚至可以开启自动音量，这样耳机就能根据室内外周围环境噪声自动调节音量。\n\n蓝牙5.4支持双设备无缝切换、实体按键防误触、单次续航最长可达9小时，而且通话的收音效果也非常强。如果大家也在寻找一款外观别致，全天无感佩戴的耳夹的话，这一款是真可以考虑，这应该是近期我会一直佩戴的耳机产品了。",
+      "paragraphs": [
+        "用了将近一个月，终于可以说说了。手里的这款 Bose Ultra 开放式耳机 II，真的比想象中的还要好，不管是佩戴还是听感都超级满意。这篇小文也更多的是从自己日常的使用场景和大家简单分享，如果你日常也喜欢一些数码小物，那或许这篇分享能对你有些帮助。",
+        "Bose Ultra 开放式耳机系列产品的外观非常有辨识度——这也是吸引我的一大原因。充电盒小小的很低调，打开之后就不一样了，这独特的造型真是招我喜欢，金属侧边还有按钮的质感也是很精致的。",
+        "耳夹的充电触点其实是在控制区的侧面，两个耳夹躺着放在盒子中，与我们印象中的其他耳夹产品不太一样，不过令人安心的是触点的磁吸还挺紧的，平时打开合上都不会掉。唯一有一点微妙的是，用手推上盖左右移动会有一点松，不知道是不是个例，不过不影响日常使用，也不算质量问题。",
+        "之所以从耳塞换成耳夹还是因为现在长时间电话会议的频率太高了，长时间戴耳塞有点要命。Bose Ultra 开放式耳机 II 的硅胶材质很柔软，我尝试过持续佩戴一天，也不会疼痛，而且奇妙的是也不会滑落，松紧挺合适的，这对我来说就是最好的了。",
+        "操作上，因为其没有触摸感应，因此所有操作都依靠这一个单点按钮来完成。轻点金属圆钮就是最直觉的播放/接打电话等指令，点击两下但第二下按住，则是增减音量，更多的操作指令我们也能在官方 App 中查看，软件里甚至还给我们留了一个自定义空间，用户可以自行设置快捷指令。",
+        "听感方面官方宣称 2 代有明显升级，虽然没有 1 代做对比，但单说 2 代本身，在音乐场景是相当满意的。另外就是用户可以安装 Bose 自己的 App（注意不是 Bose Connect，别下错了），沉浸空间音频很有趣，如果是在固定场景，比如 PC 上使用，沉浸式音频也是非常好玩的。",
+        "另外如果自己想调适合自己的听感，也能在均衡器里修改，依照不同的使用场景，比如听书、看视频、听歌、开会，都可以调出自己觉得舒服的参数并保存下来。",
+        "对于我来说，比较好的场景其实就是在健身房，一方面耳夹松紧合适确实不会掉，另一方面为了保证听感也可以调高高音，再嘈杂也不会影响听感。如果你是个懒人，甚至可以开启自动音量，这样耳机就能根据室内外周围环境噪声自动调节音量。",
+        "蓝牙5.4支持双设备无缝切换、实体按键防误触、单次续航最长可达9小时，而且通话的收音效果也非常强。如果大家也在寻找一款外观别致，全天无感佩戴的耳夹的话，这一款是真可以考虑，这应该是近期我会一直佩戴的耳机产品了。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "机核网·影漫与游戏"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa419870996c17e86a6fbf3c0",
+        "original": "https://www.gcores.com/articles/224100"
+      },
+      "publishedAt": "2026-12-28T14:30:00.000Z",
+      "discoveredAt": "2026-12-28T15:58:15.199Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "游戏动漫",
+        "现象/趋势",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「别致舒适音质好，Bose Ultra 开放式…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa419870996c17e86a6fbf3c0"
+      }
+    },
+    {
+      "id": "a0e0c38a8189f2ccbd17c3786",
+      "title": "【文化消费】编剧张巍：AI浪潮里，让浙江的故事可持续生长",
+      "originalTitle": null,
+      "summary": "中新网杭州12月28日电(张煜欢)人工智能正以前所未有的速度重塑影像生产。当创作门槛被一再拉低，到了人人都能写剧本、生成画面的时候，“故事的通货膨胀”就会随之而来：作品越来越多，观众的一天却没有变长。“AI会不会替代编剧”成为悬在行业头顶的共同疑问。",
+      "content": "中新网杭州12月28日电(张煜欢)人工智能正以前所未有的速度重塑影像生产。当创作门槛被一再拉低，到了人人都能写剧本、生成画面的时候，“故事的通货膨胀”就会随之而来：作品越来越多，观众的一天却没有变长。“AI会不会替代编剧”成为悬在行业头顶的共同疑问。\n\n12月28日，“中国故事”AI影创产业高峰对话在浙江杭州举行。面对这道行业之问，中国电视剧制作产业协会青年工作委员会副主任、北京电影学院文学系教授、知名编剧张巍没有直接回答“会不会被替代”，而是把问题翻到另一面：当创作不再稀缺，什么样的故事还能被人记住、被时间留下？\n\n她以“一个故事如何成为可持续的文化资产”为题作答，而答案的根，扎在浙江这方水土里。“当一方水土如此信任一个编剧，把它的历史、生活和经验交到我们手里，我们怎样才能真正读懂它？”这是张巍抛给同行的问题，也是她反复追问自己的问题。\n\n张巍与浙江的缘分，在许久前已种下。在她担任编剧的热播剧《梦华录》中，赵盼儿在钱塘学会点茶、懂得经营，远赴汴梁后，和孙三娘、宋引章在街市撑起一间茶坊，凭手艺安身立命。\n\n让赵盼儿从钱塘出发，并非偶然。为写这部戏，张巍一次次专程到杭州寻访宋代遗迹。走得越多，她越确信，真正让历史存在的不只是典籍和建筑，“它更存在于一座城市怎样经营生活，人们怎样使用一门技艺，怎样看待美，怎样安排自己的日常”。\n\n循着这条思路，“地方”在张巍笔下首先不是一份等待认领的资源清单，而是一个具体的问题：这里的人凭什么立身，又在凭什么生活。这呼应她二十多年未曾改变的母题——从《陆贞传奇》《女医·明妃传》到《梦华录》，这位编剧笔下的女性总在凭一技之长走进公共世界，而不只在爱情与家庭中被定义。\n\n她把这些思考归结为四个层层递进的问题：怎样发现地方的文化价值，文化资源怎样进入故事，故事怎样既讲出地方又不止于介绍地方，作品播完又能留下什么。\n\n发现价值只是第一步。张巍真正较劲的，是文化怎样“长进”人物，而不是作为标签贴在人物周围。如果拿掉这个文化元素，人物的选择、彼此的关系和故事的结局还一样吗？\n\n“人物先活了，她身上的文化才有可能活。”在张巍看来，赵盼儿首先是有处境、有本领、有欲望的人，茶的技艺、钱塘的市井，是在她谋生与选择的动作里，才一点点被观众看见。\n\n《看得见风景的窗》延续了这一逻辑。林笠做剧组统筹的本领，成为她解决岛上难题的钥匙；外来者顾远眼里的风景，正是她的日常。两种目光相遇，地方成了人物必须回应的现实。在她看来，技术让“极致乡土”与“极致想象”有了新的结合方式：浙江桐乡的蚕龙身上，贴着一朵朵寄托心愿的蚕花，乡土唤起亲切，想象带来新鲜。",
+      "paragraphs": [
+        "中新网杭州12月28日电(张煜欢)人工智能正以前所未有的速度重塑影像生产。当创作门槛被一再拉低，到了人人都能写剧本、生成画面的时候，“故事的通货膨胀”就会随之而来：作品越来越多，观众的一天却没有变长。“AI会不会替代编剧”成为悬在行业头顶的共同疑问。",
+        "12月28日，“中国故事”AI影创产业高峰对话在浙江杭州举行。面对这道行业之问，中国电视剧制作产业协会青年工作委员会副主任、北京电影学院文学系教授、知名编剧张巍没有直接回答“会不会被替代”，而是把问题翻到另一面：当创作不再稀缺，什么样的故事还能被人记住、被时间留下？",
+        "她以“一个故事如何成为可持续的文化资产”为题作答，而答案的根，扎在浙江这方水土里。“当一方水土如此信任一个编剧，把它的历史、生活和经验交到我们手里，我们怎样才能真正读懂它？”这是张巍抛给同行的问题，也是她反复追问自己的问题。",
+        "张巍与浙江的缘分，在许久前已种下。在她担任编剧的热播剧《梦华录》中，赵盼儿在钱塘学会点茶、懂得经营，远赴汴梁后，和孙三娘、宋引章在街市撑起一间茶坊，凭手艺安身立命。",
+        "让赵盼儿从钱塘出发，并非偶然。为写这部戏，张巍一次次专程到杭州寻访宋代遗迹。走得越多，她越确信，真正让历史存在的不只是典籍和建筑，“它更存在于一座城市怎样经营生活，人们怎样使用一门技艺，怎样看待美，怎样安排自己的日常”。",
+        "循着这条思路，“地方”在张巍笔下首先不是一份等待认领的资源清单，而是一个具体的问题：这里的人凭什么立身，又在凭什么生活。这呼应她二十多年未曾改变的母题——从《陆贞传奇》《女医·明妃传》到《梦华录》，这位编剧笔下的女性总在凭一技之长走进公共世界，而不只在爱情与家庭中被定义。",
+        "她把这些思考归结为四个层层递进的问题：怎样发现地方的文化价值，文化资源怎样进入故事，故事怎样既讲出地方又不止于介绍地方，作品播完又能留下什么。",
+        "发现价值只是第一步。张巍真正较劲的，是文化怎样“长进”人物，而不是作为标签贴在人物周围。如果拿掉这个文化元素，人物的选择、彼此的关系和故事的结局还一样吗？",
+        "“人物先活了，她身上的文化才有可能活。”在张巍看来，赵盼儿首先是有处境、有本领、有欲望的人，茶的技艺、钱塘的市井，是在她谋生与选择的动作里，才一点点被观众看见。",
+        "《看得见风景的窗》延续了这一逻辑。林笠做剧组统筹的本领，成为她解决岛上难题的钥匙；外来者顾远眼里的风景，正是她的日常。两种目光相遇，地方成了人物必须回应的现实。在她看来，技术让“极致乡土”与“极致想象”有了新的结合方式：浙江桐乡的蚕龙身上，贴着一朵朵寄托心愿的蚕花，乡土唤起亲切，想象带来新鲜。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·影视文娱"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0e0c38a8189f2ccbd17c3786",
+        "original": "https://www.chinanews.com.cn/cul/2026/12-28/10756264.shtml"
+      },
+      "publishedAt": "2026-12-28T14:06:00.000Z",
+      "discoveredAt": "2026-12-28T15:58:13.966Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "文化消费",
+        "现象/趋势",
+        "产品更新"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「编剧张巍：AI浪潮里，让浙江的故事可持续生长」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0e0c38a8189f2ccbd17c3786"
+      }
+    },
+    {
+      "id": "a3401eb52dcf3df0eca2413f3",
+      "title": "【全球票房】2027 年即将推出的十部热门英国剧集，从《王冠》创作者的新 Netflix 节目到《福斯特医生》的回归和 Prime Video 的下一部 BookTok 突破",
+      "originalTitle": "Ten Buzzy UK Dramas Arriving In 2027, From ‘The Crown’ Creator’s New Netflix Show To The Return Of ‘Doctor Foster’ & Prime Video’s Next BookTok Breakout",
+      "summary": "明年的英国戏剧看起来很诱人。从 Netflix 上的《上议院之日》和彼得·摩根的下一部作品《巴西男孩》，到 BBC 重新启动全球最受欢迎的《福斯特医生》，由达姆森·伊德里斯、杰里米·斯特朗、明妮·德赖弗和理查德·加德等人主演的大型剧集都将登陆小银幕。（来源：Deadline·全球票房与影视工业）",
+      "content": "明年的英国戏剧看起来很诱人。从 Netflix 上的《上议院之日》和彼得·摩根的下一部作品《巴西男孩》，到 BBC 重新启动全球最受欢迎的《福斯特医生》，由达姆森·伊德里斯、杰里米·斯特朗、明妮·德赖弗和理查德·加德等人主演的大型剧集都将登陆小银幕。",
+      "paragraphs": [
+        "明年的英国戏剧看起来很诱人。从 Netflix 上的《上议院之日》和彼得·摩根的下一部作品《巴西男孩》，到 BBC 重新启动全球最受欢迎的《福斯特医生》，由达姆森·伊德里斯、杰里米·斯特朗、明妮·德赖弗和理查德·加德等人主演的大型剧集都将登陆小银幕。"
+      ],
+      "originalContent": "Next year is looking tantalizing for UK drama. From The Lords' Day and Peter Morgan's next project Boys in Brazil, both on Netflix, to the BBC's reboot of global favorite Doctor Foster, huge shows starring the likes of Damson Idris, Jeremy Strong, Minnie Driver and Richard Gadd are coming to the small screen.\n\nAnd this [&#8230;]",
+      "source": {
+        "name": "Deadline·全球票房与新片"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3401eb52dcf3df0eca2413f3",
+        "original": "https://deadline.com/2026/12/uk-tv-dramas-2027-1237233959/"
+      },
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "discoveredAt": "2026-12-28T15:58:16.710Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "全球票房",
+        "视频",
+        "模型发布",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「2027 年即将推出的十部热门英国剧集，从《…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3401eb52dcf3df0eca2413f3"
+      }
+    },
+    {
+      "id": "ae259b3875945bb65f1b08f92",
+      "title": "【文化消费】浙江开启“浙里有戏”2027年新春戏曲大展演",
+      "originalTitle": null,
+      "summary": "中新网杭州12月28日电(林波)12月28日，“浙里有戏”2027浙江省新春戏曲大展演暨省属文艺院团新年演出季媒体吹风会在杭州举行。",
+      "content": "中新网杭州12月28日电(林波)12月28日，“浙里有戏”2027浙江省新春戏曲大展演暨省属文艺院团新年演出季媒体吹风会在杭州举行。\n\n据悉，展演活动从2026年12月27日持续至2027年2月21日，跨越元旦、春节、元宵三个节点，浙江省11个设区市全部参与。活动包含各类剧目150余场，其中省属文艺院团展演剧目51台。\n\n本次展演由浙江省文化广电和旅游厅主办，浙江小百花越剧院牵头承办，浙江省各级文艺院团共同参与。\n\n本次活动围绕“我们的节日”“非遗贺新春·寻味中国年”等主题活动，把优质文化产品送到群众身边。\n\n演出形态从“大剧场为主”向“大小联动、多空间覆盖”升级，既有时长120分钟以上的精品大戏，也同步推出一批轻量化、互动感强的小剧场、新空间演艺项目，进一步丰富城市文化体验，激活文化新消费。\n\n浙江有18个戏曲剧种、一大批省级非遗戏曲项目，家底厚、根基深，本次展演荟萃其中的代表作品，持续擦亮“青春戏曲”品牌。\n\n剧目安排上，一批近年打磨成熟的保留剧目和新创作品集中亮相。越剧有新版《梁山伯与祝英台》《苏东坡》《孟丽君》《情探》《胭脂》《明月清泉》等；婺剧有《三打白骨精》《女儿国》《建德侯》等。\n\n地方剧种有宁海平调《十里红妆》、台州乱弹《追星者》、瓯剧《荆钗记》《白兔记》、姚剧的专场展演，平阳木偶戏《金凤凰》等。\n\n值得关注的是，浙江省属院团向外走的步子明显加大，成为浙江舞台艺术“出人、出戏、出圈、出影响力”的一个缩影。\n\n浙江歌舞剧院舞剧《栋梁》将于2027年1月1日至3日登上国家大剧院，连演5场，此后转场哈尔滨、宁波；浙江小百花越剧院青春越剧《九斤姑娘》将先后在武汉洪山礼堂、南京保利大剧院、无锡大剧院演出……",
+      "paragraphs": [
+        "中新网杭州12月28日电(林波)12月28日，“浙里有戏”2027浙江省新春戏曲大展演暨省属文艺院团新年演出季媒体吹风会在杭州举行。",
+        "据悉，展演活动从2026年12月27日持续至2027年2月21日，跨越元旦、春节、元宵三个节点，浙江省11个设区市全部参与。活动包含各类剧目150余场，其中省属文艺院团展演剧目51台。",
+        "本次展演由浙江省文化广电和旅游厅主办，浙江小百花越剧院牵头承办，浙江省各级文艺院团共同参与。",
+        "本次活动围绕“我们的节日”“非遗贺新春·寻味中国年”等主题活动，把优质文化产品送到群众身边。",
+        "演出形态从“大剧场为主”向“大小联动、多空间覆盖”升级，既有时长120分钟以上的精品大戏，也同步推出一批轻量化、互动感强的小剧场、新空间演艺项目，进一步丰富城市文化体验，激活文化新消费。",
+        "浙江有18个戏曲剧种、一大批省级非遗戏曲项目，家底厚、根基深，本次展演荟萃其中的代表作品，持续擦亮“青春戏曲”品牌。",
+        "剧目安排上，一批近年打磨成熟的保留剧目和新创作品集中亮相。越剧有新版《梁山伯与祝英台》《苏东坡》《孟丽君》《情探》《胭脂》《明月清泉》等；婺剧有《三打白骨精》《女儿国》《建德侯》等。",
+        "地方剧种有宁海平调《十里红妆》、台州乱弹《追星者》、瓯剧《荆钗记》《白兔记》、姚剧的专场展演，平阳木偶戏《金凤凰》等。",
+        "值得关注的是，浙江省属院团向外走的步子明显加大，成为浙江舞台艺术“出人、出戏、出圈、出影响力”的一个缩影。",
+        "浙江歌舞剧院舞剧《栋梁》将于2027年1月1日至3日登上国家大剧院，连演5场，此后转场哈尔滨、宁波；浙江小百花越剧院青春越剧《九斤姑娘》将先后在武汉洪山礼堂、南京保利大剧院、无锡大剧院演出……"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·影视文娱"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae259b3875945bb65f1b08f92",
+        "original": "https://www.chinanews.com.cn/cul/2026/12-28/10756246.shtml"
+      },
+      "publishedAt": "2026-12-28T13:41:17.000Z",
+      "discoveredAt": "2026-12-28T15:58:14.268Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "文化消费",
+        "现象/趋势",
+        "产品更新"
+      ],
+      "score": 91,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「浙江开启“浙里有戏”2027年新春戏曲大展演」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae259b3875945bb65f1b08f92"
+      }
+    },
+    {
+      "id": "a7e43c5f10d72d29c9341beb0",
+      "title": "【文化消费】从独木舟到巨轮 《中华考工记》讲述国人八千年向海图强的故事",
+      "originalTitle": null,
+      "summary": "中新网北京12月28日电 从八千年前的独木舟，到今天的破冰巨轮，中国人向海而行从未停步。27日晚在央视综合频道播出的大型工业文化节目《中华考工记》船舶工业篇，带领观众一起追溯古代考工智慧，见证当代工业之美。",
+      "content": "中新网北京12月28日电 从八千年前的独木舟，到今天的破冰巨轮，中国人向海而行从未停步。27日晚在央视综合频道播出的大型工业文化节目《中华考工记》船舶工业篇，带领观众一起追溯古代考工智慧，见证当代工业之美。\n\n浙江跨湖桥遗址出土的独木舟，距今约八千年，是学界公认的“中华第一舟”；南宋沉船“南海I号”在海底沉睡八百年而未散架，靠的是四重防护：龙骨贯穿首尾撑起脊梁，多层船壳板如鱼鳞加固，桐油灰捻缝滴水不进，十四个水密隔舱各自独立，一舱进水不殃及全船。福建漳州圣杯屿元代沉船上的“舭龙骨”，靠形状巧思压住船身晃动，北宋就已应用，比西方早数百年，至今仍是现代海船几乎必备的减摇构件。明代郑和首次下西洋动用两百余艘舰船、两万七千余人，背后是南京宝船厂一整套工业体系的支撑。\n\n今天，中国已是世界第一造船大国——全球每十艘新船订单，就有近七艘是中国造。同时，中国人还登上造船工业的三座高峰：LNG运输船、大型邮轮和极地科考船。\n\nLNG运输船运送的是零下163摄氏度的液态天然气，液货舱壁的殷瓦钢只有0.7毫米厚，焊接被称作“在钢板上绣花”；国产大型邮轮由两千五百多万个零件拼合，总吨位约为泰坦尼克号三倍，横摇控制在三度以内，风浪中一杯咖啡都不会洒；极地科考船“探索三号”是全球唯一既能全海域、全海深探测，又能破冰支持极地载人深潜的船，2025年它在北纬85度的加克洋中脊，完成全球首次连续载人深潜。\n\n一代代中国造船人驭风浪、识深浅、破坚冰、探深蓝，从造得出到行得稳、再到走得远，一步步铺就了中国船舶工业驶向深蓝的航道。(完)",
+      "paragraphs": [
+        "中新网北京12月28日电 从八千年前的独木舟，到今天的破冰巨轮，中国人向海而行从未停步。27日晚在央视综合频道播出的大型工业文化节目《中华考工记》船舶工业篇，带领观众一起追溯古代考工智慧，见证当代工业之美。",
+        "浙江跨湖桥遗址出土的独木舟，距今约八千年，是学界公认的“中华第一舟”；南宋沉船“南海I号”在海底沉睡八百年而未散架，靠的是四重防护：龙骨贯穿首尾撑起脊梁，多层船壳板如鱼鳞加固，桐油灰捻缝滴水不进，十四个水密隔舱各自独立，一舱进水不殃及全船。福建漳州圣杯屿元代沉船上的“舭龙骨”，靠形状巧思压住船身晃动，北宋就已应用，比西方早数百年，至今仍是现代海船几乎必备的减摇构件。明代郑和首次下西洋动用两百余艘舰船、两万七千余人，背后是南京宝船厂一整套工业体系的支撑。",
+        "今天，中国已是世界第一造船大国——全球每十艘新船订单，就有近七艘是中国造。同时，中国人还登上造船工业的三座高峰：LNG运输船、大型邮轮和极地科考船。",
+        "LNG运输船运送的是零下163摄氏度的液态天然气，液货舱壁的殷瓦钢只有0.7毫米厚，焊接被称作“在钢板上绣花”；国产大型邮轮由两千五百多万个零件拼合，总吨位约为泰坦尼克号三倍，横摇控制在三度以内，风浪中一杯咖啡都不会洒；极地科考船“探索三号”是全球唯一既能全海域、全海深探测，又能破冰支持极地载人深潜的船，2025年它在北纬85度的加克洋中脊，完成全球首次连续载人深潜。",
+        "一代代中国造船人驭风浪、识深浅、破坚冰、探深蓝，从造得出到行得稳、再到走得远，一步步铺就了中国船舶工业驶向深蓝的航道。(完)"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·影视文娱"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7e43c5f10d72d29c9341beb0",
+        "original": "https://www.chinanews.com.cn/cul/2026/12-28/10756236.shtml"
+      },
+      "publishedAt": "2026-12-28T13:38:34.000Z",
+      "discoveredAt": "2026-12-28T15:58:14.573Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "文化消费",
+        "现象/趋势",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「从独木舟到巨轮 《中华考工记》讲述国人八千年…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7e43c5f10d72d29c9341beb0"
+      }
+    },
+    {
+      "id": "a2da711bb12e85ef6a39a2202",
+      "title": "【机核文娱】《小径分叉的花园》：枪响了，死亡让迷宫泛起涟漪 | 博尔赫斯 迷宫与顿悟 Vol.3",
+      "originalTitle": "《小径分叉的花园》：枪响了，死亡让迷宫泛起涟漪 | 博尔赫斯 迷宫与顿悟 Vol.3",
+      "summary": "本期时间轴制作：阿机Adji 本期我们来品读《小径分叉的花园》，这是博尔赫斯的名篇之一。有趣之处在于，在最外侧的表征来看，这是一篇相当通俗的间谍故事。然而随着紧张刺激的追杀与解谜的情节往前走，我们会不自觉地步入迷雾，走进一处神秘的花园。在这个短暂的故事里，我们可以看到博尔赫斯巧妙地在不经意间翻转坐标轴，向我们展示迷宫可以不只是一种空间上的概念，迷宫可以在时间或者文字之间展开，在最紧张刺激的情报战间隙出现。作为一位特工，主角终究会扣动扳机...",
+      "content": "本期时间轴制作：阿机Adji 本期我们来品读《小径分叉的花园》，这是博尔赫斯的名篇之一。有趣之处在于，在最外侧的表征来看，这是一篇相当通俗的间谍故事。然而随着紧张刺激的追杀与解谜的情节往前走，我们会不自觉地步入迷雾，走进一处神秘的花园。在这个短暂的故事里，我们可以看到博尔赫斯巧妙地在不经意间翻转坐标轴，向我们展示迷宫可以不只是一种空间上的概念，迷宫可以在时间或者文字之间展开，在最紧张刺激的情报战间隙出现。作为一位特工，主角终究会扣动扳机...",
+      "paragraphs": [
+        "本期时间轴制作：阿机Adji 本期我们来品读《小径分叉的花园》，这是博尔赫斯的名篇之一。有趣之处在于，在最外侧的表征来看，这是一篇相当通俗的间谍故事。然而随着紧张刺激的追杀与解谜的情节往前走，我们会不自觉地步入迷雾，走进一处神秘的花园。在这个短暂的故事里，我们可以看到博尔赫斯巧妙地在不经意间翻转坐标轴，向我们展示迷宫可以不只是一种空间上的概念，迷宫可以在时间或者文字之间展开，在最紧张刺激的情报战间隙出现。作为一位特工，主角终究会扣动扳机..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "机核网·影漫与游戏"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2da711bb12e85ef6a39a2202",
+        "original": "https://www.gcores.com/radios/221872"
+      },
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "discoveredAt": "2026-12-28T13:03:35.078Z",
+      "category": "culture",
+      "tags": [
+        "Top20",
+        "影视娱乐",
+        "ACGN"
+      ],
+      "score": 9.3,
+      "selected": true,
+      "reason": "国内最具深度的影视、动漫、科幻文化与主机游戏一手资讯与评论。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2da711bb12e85ef6a39a2202"
+      }
+    },
+    {
+      "id": "a47ef2c168771f9c97e151684",
+      "title": "【国内文娱】“中国故事”AI影创产业高峰对话在杭州举行",
+      "originalTitle": "“中国故事”AI影创产业高峰对话在杭州举行",
+      "summary": "中新网杭州12月28日电(林波)12月28日，“中国故事”AI影创产业高峰对话在杭州举行，活动以“以AI为翼 讲好中国故事”为主题，聚焦文化与科技的交汇地带，回应当下AI影像的产业热点，着眼中国故事的国际化表达。",
+      "content": "中新网杭州12月28日电(林波)12月28日，“中国故事”AI影创产业高峰对话在杭州举行，活动以“以AI为翼 讲好中国故事”为主题，聚焦文化与科技的交汇地带，回应当下AI影像的产业热点，着眼中国故事的国际化表达。",
+      "paragraphs": [
+        "中新网杭州12月28日电(林波)12月28日，“中国故事”AI影创产业高峰对话在杭州举行，活动以“以AI为翼 讲好中国故事”为主题，聚焦文化与科技的交汇地带，回应当下AI影像的产业热点，着眼中国故事的国际化表达。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·影视文娱"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a47ef2c168771f9c97e151684",
+        "original": "https://www.chinanews.com.cn/cul/2026/12-28/10756178.shtml"
+      },
+      "publishedAt": "2026-12-28T11:54:34.000Z",
+      "discoveredAt": "2026-12-28T13:03:18.151Z",
+      "category": "culture",
+      "tags": [
+        "Top20",
+        "影视娱乐",
+        "院线文化"
+      ],
+      "score": 9.9,
+      "selected": true,
+      "reason": "国家通讯社文娱频道，实时播报国内影视、院线作品、演出展览与文化热点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a47ef2c168771f9c97e151684"
+      }
+    },
+    {
+      "id": "af354f0652697f566e4014048",
+      "title": "【国内文娱】《国家大剧院芭蕾舞团·启幕盛典》首演",
+      "originalTitle": "《国家大剧院芭蕾舞团·启幕盛典》首演",
+      "summary": "中新网北京12月28日电 (记者 高凯)由国家大剧院与北京舞蹈学院联合出品制作的《国家大剧院芭蕾舞团·启幕盛典》日前于国家大剧院迎来首演。北京首支市属芭蕾舞团——国家大剧院芭蕾舞团当晚完成建团后的首次公开演出。13部跨越古典、现当代与本土原创三大维度，风格鲜明的精品力作悉数呈现。",
+      "content": "中新网北京12月28日电 (记者 高凯)由国家大剧院与北京舞蹈学院联合出品制作的《国家大剧院芭蕾舞团·启幕盛典》日前于国家大剧院迎来首演。北京首支市属芭蕾舞团——国家大剧院芭蕾舞团当晚完成建团后的首次公开演出。13部跨越古典、现当代与本土原创三大维度，风格鲜明的精品力作悉数呈现。",
+      "paragraphs": [
+        "中新网北京12月28日电 (记者 高凯)由国家大剧院与北京舞蹈学院联合出品制作的《国家大剧院芭蕾舞团·启幕盛典》日前于国家大剧院迎来首演。北京首支市属芭蕾舞团——国家大剧院芭蕾舞团当晚完成建团后的首次公开演出。13部跨越古典、现当代与本土原创三大维度，风格鲜明的精品力作悉数呈现。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·影视文娱"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af354f0652697f566e4014048",
+        "original": "https://www.chinanews.com.cn/cul/2026/12-28/10756127.shtml"
+      },
+      "publishedAt": "2026-12-28T10:23:46.000Z",
+      "discoveredAt": "2026-12-28T13:03:18.349Z",
+      "category": "culture",
+      "tags": [
+        "Top20",
+        "影视娱乐",
+        "院线文化"
+      ],
+      "score": 9.6,
+      "selected": true,
+      "reason": "国家通讯社文娱频道，实时播报国内影视、院线作品、演出展览与文化热点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af354f0652697f566e4014048"
+      }
+    },
+    {
+      "id": "ae3be7d0b15525f771322114c",
+      "title": "【少数派效率】派评 | 近期值得关注的 App",
+      "originalTitle": null,
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "content": "欢迎收看本期《派评》。你可以通过文章目录快速跳转到你感兴趣的内容。如果发现了其它感兴趣的 App 或者关注的话题，也欢迎在评论区和我们讨论。\n\n@ElijahLee：电脑端设备管理工具 iMazing 推出 3.7 版本，首次加入对 Android 手机和平板的支持。将设备通过 USB 连接至 Mac 或 Windows 电脑后，就可以在 iMazing 中浏览聊天记录、导出照片、管理应用和文件。\n\n将 iMazing 更新至 3.7 版本，然后将 Android 手机或平板与电脑连接后，设备就会在 iMazing 中出现。我们可以像查看 iPhone 一样，查看 Android 设备的电池电量、存储空间占用等信息。如果设备提供电池健康数据，也可以在这里查看。与 iPhone 和 iPad 一样，Android 设备的数据会按照不同类型分开管理，方便在电脑上查找和导出。\n\n这次更新中比较实用的是聊天记录管理。iMazing 支持浏览 Android 上的短信信息，包括短信、彩信和富媒体信息，以及群组对话、附件和双 SIM 卡设备上的信息。除了在电脑上查看，还可以将聊天记录导出为 PDF 等格式，方便长期保存。对于 WhatsApp 和 WhatsApp Business，iMazing 还可以从端对端加密的备份文件中读取 WhatsApp 聊天记录，聊天中的照片、视频、语音消息和文档均可一并查看。\n\n在照片管理方面，iMazing 支持在电脑与 Android 设备之间双向传输照片和视频，包括 RAW 格式的照片。如果手机拍摄的是动态照片，导出时还可以保留其中的视频片段。文件管理则支持通过 MTP 协议访问手机内部存储和 SD 卡，开启 USB 调试后，还可以通过 ADB 访问更多设备文件。新增的「管理应用」功能可以查看 Android 设备上已安装应用的版本和占用空间，将应用保存至 iMazing 资料库，日后需要时再安装到设备上。除了常见的 APK 文件，iMazing 还支持多种拆分 APK 安装包格式。对于希望保留某个应用旧版本安装包的用户来说，这项功能比较方便。\n\niMazing 支持 macOS 和 Windows，可前往官方网站免费下载，无需注册，也没有试用期限。应用的大部分功能均可免费使用，如备份、快速传输和应用管理等。部分高级功能则限制了可操作的数据数量，例如免费版仅可导出 50 张照片或 25 条信息，超出需付费订阅方可解锁。iMazing 3.7 增加的支持 Android 设备功能，也需要订阅才可使用，费用约为 200 元 / 年。\n\n@化学心情下2：提起桌面端 PDF 工具，很多人最先想到的还是 Adobe Acrobat。作为 PDF 标准的制定者，Adobe 自家工具的功能确实最为全面，但高昂的订阅费用和日渐臃肿的体积，让它在面对动辄几百页的大文档时，即便电脑配置不错也显得颇为吃力。如果你正在找一款打开迅速、资源占用低的免费替代品，由 OpenCode 团队开源打造的原生 PDF 工具 Darkline 值得一看。\n\n不同于市面上常见的 Electron 套壳方案，Darkline 与 OpenCode 一样，基于 Rust 和原生框架 Rune 开发，并采用 GPU/CPU 分块渲染来控制资源开销。实测在搭载高通骁龙 X 系列芯片的 Windows ARM64 笔记本上，用 Darkline 打开一本几百页的扫描版 PDF 几乎是瞬时完成，快速向下滚动也没有明显掉帧或延迟，内存占用不到 100 MB；换作其他第三方 PDF 工具打开同一份文档，内存往往会超过 400 MB，翻页时卡顿明显。基础阅读能力同样完备，书签目录、图层开关、演示模式和跨文档 grep 搜索一应俱全；内置批注完全遵循 ISO 32000 标准，添加的标记在其他 PDF 阅读器中打开也能正常保留样式。\n\n面对可编辑的文本型 PDF，Darkline 支持直接修改原文档内容的「真编辑」。很多同类工具修改文字时，采用的是「盖白块再叠加新图层」的权宜做法，改完常常满眼「补丁」；Darkline 则能直接沿用原文档的内嵌字体、样式与行间距，在原图层上进行增删修改。这样改动一两个字后，周围的字距和排版不会错位，也省去了反复重新调整字体样式的麻烦。\n\n从扫描版 PDF 里提取文字是职场中的高频需求。以往不少 PDF 工具要么得先下载几百 MB 的 OCR 引擎，要么识别效果不尽如人意，提取后还得花大量时间人工校对。Darkline 为不同平台匹配了更轻量的本地离线方案：macOS 端直接调用系统自带的 Apple Vision 引擎，Windows、Linux 和 Web 端则只需一次性下载 31 MB 的 PaddleOCR 模型，整个识别过程完全在本地离线完成，无需联网。实测处理扫描版图书 PDF 时，正文基本都能准确识别并直接划词选中，复制出来也极少出现错字或乱码。",
+      "paragraphs": [
+        "欢迎收看本期《派评》。你可以通过文章目录快速跳转到你感兴趣的内容。如果发现了其它感兴趣的 App 或者关注的话题，也欢迎在评论区和我们讨论。",
+        "@ElijahLee：电脑端设备管理工具 iMazing 推出 3.7 版本，首次加入对 Android 手机和平板的支持。将设备通过 USB 连接至 Mac 或 Windows 电脑后，就可以在 iMazing 中浏览聊天记录、导出照片、管理应用和文件。",
+        "将 iMazing 更新至 3.7 版本，然后将 Android 手机或平板与电脑连接后，设备就会在 iMazing 中出现。我们可以像查看 iPhone 一样，查看 Android 设备的电池电量、存储空间占用等信息。如果设备提供电池健康数据，也可以在这里查看。与 iPhone 和 iPad 一样，Android 设备的数据会按照不同类型分开管理，方便在电脑上查找和导出。",
+        "这次更新中比较实用的是聊天记录管理。iMazing 支持浏览 Android 上的短信信息，包括短信、彩信和富媒体信息，以及群组对话、附件和双 SIM 卡设备上的信息。除了在电脑上查看，还可以将聊天记录导出为 PDF 等格式，方便长期保存。对于 WhatsApp 和 WhatsApp Business，iMazing 还可以从端对端加密的备份文件中读取 WhatsApp 聊天记录，聊天中的照片、视频、语音消息和文档均可一并查看。",
+        "在照片管理方面，iMazing 支持在电脑与 Android 设备之间双向传输照片和视频，包括 RAW 格式的照片。如果手机拍摄的是动态照片，导出时还可以保留其中的视频片段。文件管理则支持通过 MTP 协议访问手机内部存储和 SD 卡，开启 USB 调试后，还可以通过 ADB 访问更多设备文件。新增的「管理应用」功能可以查看 Android 设备上已安装应用的版本和占用空间，将应用保存至 iMazing 资料库，日后需要时再安装到设备上。除了常见的 APK 文件，iMazing 还支持多种拆分 APK 安装包格式。对于希望保留某个应用旧版本安装包的用户来说，这项功能比较方便。",
+        "iMazing 支持 macOS 和 Windows，可前往官方网站免费下载，无需注册，也没有试用期限。应用的大部分功能均可免费使用，如备份、快速传输和应用管理等。部分高级功能则限制了可操作的数据数量，例如免费版仅可导出 50 张照片或 25 条信息，超出需付费订阅方可解锁。iMazing 3.7 增加的支持 Android 设备功能，也需要订阅才可使用，费用约为 200 元 / 年。",
+        "@化学心情下2：提起桌面端 PDF 工具，很多人最先想到的还是 Adobe Acrobat。作为 PDF 标准的制定者，Adobe 自家工具的功能确实最为全面，但高昂的订阅费用和日渐臃肿的体积，让它在面对动辄几百页的大文档时，即便电脑配置不错也显得颇为吃力。如果你正在找一款打开迅速、资源占用低的免费替代品，由 OpenCode 团队开源打造的原生 PDF 工具 Darkline 值得一看。",
+        "不同于市面上常见的 Electron 套壳方案，Darkline 与 OpenCode 一样，基于 Rust 和原生框架 Rune 开发，并采用 GPU/CPU 分块渲染来控制资源开销。实测在搭载高通骁龙 X 系列芯片的 Windows ARM64 笔记本上，用 Darkline 打开一本几百页的扫描版 PDF 几乎是瞬时完成，快速向下滚动也没有明显掉帧或延迟，内存占用不到 100 MB；换作其他第三方 PDF 工具打开同一份文档，内存往往会超过 400 MB，翻页时卡顿明显。基础阅读能力同样完备，书签目录、图层开关、演示模式和跨文档 grep 搜索一应俱全；内置批注完全遵循 ISO 32000 标准，添加的标记在其他 PDF 阅读器中打开也能正常保留样式。",
+        "面对可编辑的文本型 PDF，Darkline 支持直接修改原文档内容的「真编辑」。很多同类工具修改文字时，采用的是「盖白块再叠加新图层」的权宜做法，改完常常满眼「补丁」；Darkline 则能直接沿用原文档的内嵌字体、样式与行间距，在原图层上进行增删修改。这样改动一两个字后，周围的字距和排版不会错位，也省去了反复重新调整字体样式的麻烦。",
+        "从扫描版 PDF 里提取文字是职场中的高频需求。以往不少 PDF 工具要么得先下载几百 MB 的 OCR 引擎，要么识别效果不尽如人意，提取后还得花大量时间人工校对。Darkline 为不同平台匹配了更轻量的本地离线方案：macOS 端直接调用系统自带的 Apple Vision 引擎，Windows、Linux 和 Web 端则只需一次性下载 31 MB 的 PaddleOCR 模型，整个识别过程完全在本地离线完成，无需联网。实测处理扫描版图书 PDF 时，正文基本都能准确识别并直接划词选中，复制出来也极少出现错字或乱码。"
       ],
       "originalContent": null,
       "source": {
         "name": "少数派·数字生活与效率工具"
       },
       "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1115a6b1db4ae10b7127e502",
-        "original": "https://sspai.com/post/121230"
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae3be7d0b15525f771322114c",
+        "original": "https://sspai.com/post/121804"
       },
-      "publishedAt": "2026-12-28T03:33:59.000Z",
-      "discoveredAt": "2026-12-28T05:35:37.866Z",
+      "publishedAt": "2026-12-28T10:03:12.000Z",
+      "discoveredAt": "2026-12-28T15:58:15.213Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "教程/实践",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「派评 | 近期值得关注的 App」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae3be7d0b15525f771322114c"
+      }
+    },
+    {
+      "id": "ab4eb7a01b7e6915a6ff7c380",
+      "title": "【机核文娱】《科隆在场》：变局中的游戏创作者｜下集",
+      "originalTitle": "《科隆在场》：变局中的游戏创作者｜下集",
+      "summary": "2026年，我们玩到了不少令人惊喜的游戏，却也频频听到裁员、工作室关停的消息。 在这个充满不确定性的时代，一款好游戏究竟是怎么做出来的？ 8月，我们来到德国科隆游戏展及同期由腾讯举办的 Worlds of Play 游戏艺术展，和 Remedy、Mundfish、GGG，以及《影之刃零》《三角洲行动》《鸣潮》等海内外开发团队聊了聊。 聊怎么让玩家第一眼就记住，聊怎么把游戏做得好玩，也聊游戏上线之后，怎么和玩家长期相处。 回顾上集：《科隆...",
+      "content": "2026年，我们玩到了不少令人惊喜的游戏，却也频频听到裁员、工作室关停的消息。 在这个充满不确定性的时代，一款好游戏究竟是怎么做出来的？ 8月，我们来到德国科隆游戏展及同期由腾讯举办的 Worlds of Play 游戏艺术展，和 Remedy、Mundfish、GGG，以及《影之刃零》《三角洲行动》《鸣潮》等海内外开发团队聊了聊。 聊怎么让玩家第一眼就记住，聊怎么把游戏做得好玩，也聊游戏上线之后，怎么和玩家长期相处。 回顾上集：《科隆...",
+      "paragraphs": [
+        "2026年，我们玩到了不少令人惊喜的游戏，却也频频听到裁员、工作室关停的消息。 在这个充满不确定性的时代，一款好游戏究竟是怎么做出来的？ 8月，我们来到德国科隆游戏展及同期由腾讯举办的 Worlds of Play 游戏艺术展，和 Remedy、Mundfish、GGG，以及《影之刃零》《三角洲行动》《鸣潮》等海内外开发团队聊了聊。 聊怎么让玩家第一眼就记住，聊怎么把游戏做得好玩，也聊游戏上线之后，怎么和玩家长期相处。 回顾上集：《科隆..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "机核网·影漫与游戏"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab4eb7a01b7e6915a6ff7c380",
+        "original": "https://www.gcores.com/videos/224117"
+      },
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "discoveredAt": "2026-12-28T13:03:35.277Z",
+      "category": "culture",
+      "tags": [
+        "Top20",
+        "影视娱乐",
+        "ACGN"
+      ],
+      "score": 9.3,
+      "selected": true,
+      "reason": "国内最具深度的影视、动漫、科幻文化与主机游戏一手资讯与评论。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab4eb7a01b7e6915a6ff7c380"
+      }
+    },
+    {
+      "id": "a2b76e44a1b9928a11917a615",
+      "title": "【国内文娱】以精美影音再讲经典故事 《林冲：风雪山神庙》北京首映礼举办",
+      "originalTitle": "以精美影音再讲经典故事 《林冲：风雪山神庙》北京首映礼举办",
+      "summary": "中新网北京12月28日电 (记者 高凯)追光动画电影《林冲：风雪山神庙》日前在北京举行“痛快破局爆爽迎新”首映礼。",
+      "content": "中新网北京12月28日电 (记者 高凯)追光动画电影《林冲：风雪山神庙》日前在北京举行“痛快破局爆爽迎新”首映礼。",
+      "paragraphs": [
+        "中新网北京12月28日电 (记者 高凯)追光动画电影《林冲：风雪山神庙》日前在北京举行“痛快破局爆爽迎新”首映礼。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·影视文娱"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2b76e44a1b9928a11917a615",
+        "original": "https://www.chinanews.com.cn/cul/2026/12-28/10756108.shtml"
+      },
+      "publishedAt": "2026-12-28T09:39:59.000Z",
+      "discoveredAt": "2026-12-28T13:03:18.544Z",
+      "category": "culture",
+      "tags": [
+        "Top20",
+        "影视娱乐",
+        "院线文化"
+      ],
+      "score": 9.5,
+      "selected": true,
+      "reason": "国家通讯社文娱频道，实时播报国内影视、院线作品、演出展览与文化热点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2b76e44a1b9928a11917a615"
+      }
+    },
+    {
+      "id": "ac5691dd25a74fa2f7a1b0de8",
+      "title": "【国内文娱】勾勒海洋图景与历史记忆 “潮声——徐义绘画作品展”启幕",
+      "originalTitle": "勾勒海洋图景与历史记忆 “潮声——徐义绘画作品展”启幕",
+      "summary": "中新网北京12月28日电 (记者 高凯)28日，“潮声——徐义绘画作品展”在北京宋庄美术馆开幕。展览由清华大学美术学院绘画系与宋庄美术馆联合主办，集中呈现了艺术家徐义50幅综合材料及影像等作品。",
+      "content": "中新网北京12月28日电 (记者 高凯)28日，“潮声——徐义绘画作品展”在北京宋庄美术馆开幕。展览由清华大学美术学院绘画系与宋庄美术馆联合主办，集中呈现了艺术家徐义50幅综合材料及影像等作品。",
+      "paragraphs": [
+        "中新网北京12月28日电 (记者 高凯)28日，“潮声——徐义绘画作品展”在北京宋庄美术馆开幕。展览由清华大学美术学院绘画系与宋庄美术馆联合主办，集中呈现了艺术家徐义50幅综合材料及影像等作品。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·影视文娱"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac5691dd25a74fa2f7a1b0de8",
+        "original": "https://www.chinanews.com.cn/cul/2026/12-28/10756071.shtml"
+      },
+      "publishedAt": "2026-12-28T09:32:45.000Z",
+      "discoveredAt": "2026-12-28T13:03:18.739Z",
+      "category": "culture",
+      "tags": [
+        "Top20",
+        "影视娱乐",
+        "院线文化"
+      ],
+      "score": 9.6,
+      "selected": true,
+      "reason": "国家通讯社文娱频道，实时播报国内影视、院线作品、演出展览与文化热点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac5691dd25a74fa2f7a1b0de8"
+      }
+    },
+    {
+      "id": "a9b3ef0a7ce0011a0fbb40fc5",
+      "title": "【机核文娱】青春奇幻视觉小说《ARIA BLUE I. 夏音》将于2027年2月25日登陆Steam，首发支持简体中文与繁体中文",
+      "originalTitle": "青春奇幻视觉小说《ARIA BLUE I. 夏音》将于2027年2月25日登陆Steam，首发支持简体中文与繁体中文",
+      "summary": "RICOL宣布，青春奇幻视觉小说《ARIA BLUE》系列首作《ARIA BLUE I. 夏音》将于2027年2月25日在Steam发售。简体中文版、繁体中文版将与日文版同步推出。 本作的简体中文和繁体中文Steam商店页面现已开放，玩家可前往商店页面，将游戏加入愿望单。 ■ RICOL正式入驻哔哩哔哩，三支视频的中文字幕版同步上线 “这座湖泊能够实现你的愿望。” “那座湖，把人的‘愿望’化为‘怪物’。” 两支先导预告片讲述了关于同一座...",
+      "content": "RICOL宣布，青春奇幻视觉小说《ARIA BLUE》系列首作《ARIA BLUE I. 夏音》将于2027年2月25日在Steam发售。简体中文版、繁体中文版将与日文版同步推出。 本作的简体中文和繁体中文Steam商店页面现已开放，玩家可前往商店页面，将游戏加入愿望单。 ■ RICOL正式入驻哔哩哔哩，三支视频的中文字幕版同步上线 “这座湖泊能够实现你的愿望。” “那座湖，把人的‘愿望’化为‘怪物’。” 两支先导预告片讲述了关于同一座...",
+      "paragraphs": [
+        "RICOL宣布，青春奇幻视觉小说《ARIA BLUE》系列首作《ARIA BLUE I. 夏音》将于2027年2月25日在Steam发售。简体中文版、繁体中文版将与日文版同步推出。 本作的简体中文和繁体中文Steam商店页面现已开放，玩家可前往商店页面，将游戏加入愿望单。 ■ RICOL正式入驻哔哩哔哩，三支视频的中文字幕版同步上线 “这座湖泊能够实现你的愿望。” “那座湖，把人的‘愿望’化为‘怪物’。” 两支先导预告片讲述了关于同一座..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "机核网·影漫与游戏"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9b3ef0a7ce0011a0fbb40fc5",
+        "original": "https://www.gcores.com/articles/224113"
+      },
+      "publishedAt": "2026-12-28T09:00:00.000Z",
+      "discoveredAt": "2026-12-28T13:03:35.474Z",
+      "category": "culture",
+      "tags": [
+        "Top20",
+        "影视娱乐",
+        "ACGN"
+      ],
+      "score": 9.5,
+      "selected": true,
+      "reason": "国内最具深度的影视、动漫、科幻文化与主机游戏一手资讯与评论。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9b3ef0a7ce0011a0fbb40fc5"
+      }
+    },
+    {
+      "id": "afd9363028118d8faaa3517ae",
+      "title": "【机核文娱】我们的人生日剧，录音笔VOL.856",
+      "originalTitle": "我们的人生日剧，录音笔VOL.856",
+      "summary": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
+      "content": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
+      "paragraphs": [
+        "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "机核网·影漫与游戏"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afd9363028118d8faaa3517ae",
+        "original": "https://www.gcores.com/radios/224108"
+      },
+      "publishedAt": "2026-12-28T09:00:00.000Z",
+      "discoveredAt": "2026-12-28T13:03:35.670Z",
+      "category": "culture",
+      "tags": [
+        "Top20",
+        "影视娱乐",
+        "ACGN"
+      ],
+      "score": 9.3,
+      "selected": true,
+      "reason": "国内最具深度的影视、动漫、科幻文化与主机游戏一手资讯与评论。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afd9363028118d8faaa3517ae"
+      }
+    },
+    {
+      "id": "a8257f71eb18d549ce5d895a1",
+      "title": "【机核文娱】Doja Cat炮轰Square Enix“网站烂透了”引发热议",
+      "originalTitle": "Doja Cat炮轰Square Enix“网站烂透了”引发热议",
+      "summary": "创作歌手 Doja Cat 于日前连发3条情绪激烈的推文，公开抨击《最终幻想》开发商 Square Enix 。她似乎遇到了账号登录问题，在推文中写道：“你们简直他*的在骗钱，太可悲了。你们的网站烂透了。” 虽然Doja Cat没有点明具体涉及哪款产品，但全球各地的《最终幻想14》玩家普遍推测，她很可能是被这款热门网络角色扮演游戏的技术问题卡住了。和以往几次公开抱怨其他游戏不同，这一次其他粉丝站到了 Doja Cat 一边，声援她解决登...",
+      "content": "创作歌手 Doja Cat 于日前连发3条情绪激烈的推文，公开抨击《最终幻想》开发商 Square Enix 。她似乎遇到了账号登录问题，在推文中写道：“你们简直他*的在骗钱，太可悲了。你们的网站烂透了。” 虽然Doja Cat没有点明具体涉及哪款产品，但全球各地的《最终幻想14》玩家普遍推测，她很可能是被这款热门网络角色扮演游戏的技术问题卡住了。和以往几次公开抱怨其他游戏不同，这一次其他粉丝站到了 Doja Cat 一边，声援她解决登...",
+      "paragraphs": [
+        "创作歌手 Doja Cat 于日前连发3条情绪激烈的推文，公开抨击《最终幻想》开发商 Square Enix 。她似乎遇到了账号登录问题，在推文中写道：“你们简直他*的在骗钱，太可悲了。你们的网站烂透了。” 虽然Doja Cat没有点明具体涉及哪款产品，但全球各地的《最终幻想14》玩家普遍推测，她很可能是被这款热门网络角色扮演游戏的技术问题卡住了。和以往几次公开抱怨其他游戏不同，这一次其他粉丝站到了 Doja Cat 一边，声援她解决登..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "机核网·影漫与游戏"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8257f71eb18d549ce5d895a1",
+        "original": "https://www.gcores.com/articles/224112"
+      },
+      "publishedAt": "2026-12-28T08:08:20.000Z",
+      "discoveredAt": "2026-12-28T13:03:35.866Z",
+      "category": "culture",
+      "tags": [
+        "Top20",
+        "影视娱乐",
+        "ACGN"
+      ],
+      "score": 9.3,
+      "selected": true,
+      "reason": "国内最具深度的影视、动漫、科幻文化与主机游戏一手资讯与评论。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8257f71eb18d549ce5d895a1"
+      }
+    },
+    {
+      "id": "ae8b421e2313df89f04f772c0",
+      "title": "【全球票房】特朗普宣布“对古巴进行精确打击”； BBC 首先发布消息，美国总统承诺，如果岛国“采取任何进攻性行动”，将会有更多消息",
+      "originalTitle": "Trump Declares “Precision Strike Against Cuba”; BBC First With News, As POTUS Promises More To Come If Island State “Makes Any Offensive Moves”",
+      "summary": "法律、劳工与政治执行编辑（来源：Deadline·全球票房与影视工业）",
+      "content": "法律、劳工与政治执行编辑\n\n唐纳德·特朗普周日晚间宣布，经过数月的紧张局势升级和对古巴的严厉制裁，美国袭击了哈瓦那。\n\n“在我的指示下，美国军方和美国南方司令部对古巴发动了精确打击，以消除其进攻性无人机和导弹计划，该计划意义重大，”特朗普今晚在佛罗里达州棕榈滩的寒假中写道。 “我们摧毁了哈瓦那港的军事设施和海军造船厂，古巴政权一直在这里建造、组装和测试各种设施。\n\n在前《学徒》主持人在网上发布这一消息几分钟后，BBC 首次现场宣布了这一消息，但其他有线新频道的消息传播速度相对较慢。",
+      "paragraphs": [
+        "法律、劳工与政治执行编辑",
+        "唐纳德·特朗普周日晚间宣布，经过数月的紧张局势升级和对古巴的严厉制裁，美国袭击了哈瓦那。",
+        "“在我的指示下，美国军方和美国南方司令部对古巴发动了精确打击，以消除其进攻性无人机和导弹计划，该计划意义重大，”特朗普今晚在佛罗里达州棕榈滩的寒假中写道。 “我们摧毁了哈瓦那港的军事设施和海军造船厂，古巴政权一直在这里建造、组装和测试各种设施。",
+        "在前《学徒》主持人在网上发布这一消息几分钟后，BBC 首次现场宣布了这一消息，但其他有线新频道的消息传播速度相对较慢。"
+      ],
+      "originalContent": "Executive Editor, Legal, Labor & Politics\n\nAfter months of rising tensions and crippling sanctions against Cuba, the United States has struck Havana, Donald Trump declared late Sunday.\n\n“At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant,” Trump wrote tonight from his winter vacation in Palm Beach, Florida. “We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States,” he went on to say.\n\nFirst announced live by the BBC mere minutes after the former Apprentice host posted the news online, word of the action was relatively slow to be picked up by other cable new channels.\n\nFollowing a delay of several minutes, CNN was second to go live after the BCC. Fox News soon was behind CNN to cut from pre-programmed shows to cover the attack. MS Now stayed with their late weekend schedule until 11:46 pm PT before going live with the Cuba strike. Over on network TV, ABC and NBC both broke into their Sunday night with special reports.\n\nIn typical Trump fashion, the news came out on Trump Social before anywhere else. Attracting nearly 100,000 views within minutes, version of Trump’s statement appeared soon afterwards on the White House X feed\n\nA STATEMENT FROM THE PRESIDENT OF THE UNITED STATESAt my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have… pic.twitter.com/zxHO6aGV2S\n\nPreemptively criticized by Democrats and Republicans alike over plans to strike Cuba, Trump said Sunday : “If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them. We are locked and loaded and ready to go! Cuba cannot be building and storing up powerful weapons without retribution or consequences. Instead of spending money on weapons, Cuban officials should focus on helping their Great People who, for 68 years, January 1, 1959, have been tortured, imprisoned, killed, starved to death, and forced to suffer like those of few Nations on Earth. It was, and is, a brutal dictatorship that should not be allowed to stand.”\n\nPledging the “United States is ready, willing, and able, to help Cuba be free, joyous, and successful,” Trump offered no evidence of any aim by Havana to attack the U.S. and seemed to be taking a PR approach close to the one the administration of George W. Bush used over 25 years ago of weapons of mass destruction” to justify going after Iraq.\n\nCuba is just 90 miles from Trump’s adopted hime state of Florida. Regime change of some form or another has been a desire of Secretary of State (and potential 2028 candidate) Marco Rubio, the son of Cuban immigrants who left the island years before Fidel Castro took over. Earlier this week, current Cuban President Miquel Díaz-Canel wrote in his own social feeds that his country does “not want war, but we do not fear it, and we will defend our sovereignty to the very end.”",
+      "source": {
+        "name": "Deadline·全球票房与新片"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8b421e2313df89f04f772c0",
+        "original": "https://deadline.com/2026/12/trump-cuba-attack-cable-news-1237259149/"
+      },
+      "publishedAt": "2026-12-28T07:54:25.000Z",
+      "discoveredAt": "2026-12-28T15:58:18.403Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "全球票房",
+        "视频",
+        "模型发布",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「特朗普宣布“对古巴进行精确打击”； BBC …」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8b421e2313df89f04f772c0"
+      }
+    },
+    {
+      "id": "ae6a6870365126698dc7d1e42",
+      "title": "【国内文娱】用油画笔触绘东方写意 画家杨静代表作亮相中国美术馆",
+      "originalTitle": "用油画笔触绘东方写意 画家杨静代表作亮相中国美术馆",
+      "summary": "中新网北京12月28日电 (记者 应妮)“适情雅意——杨静美术作品展”正在中国美术馆展出，呈现艺术家、北京市西城区美术家协会副主席杨静十余年来的油画创作。",
+      "content": "中新网北京12月28日电 (记者 应妮)“适情雅意——杨静美术作品展”正在中国美术馆展出，呈现艺术家、北京市西城区美术家协会副主席杨静十余年来的油画创作。",
+      "paragraphs": [
+        "中新网北京12月28日电 (记者 应妮)“适情雅意——杨静美术作品展”正在中国美术馆展出，呈现艺术家、北京市西城区美术家协会副主席杨静十余年来的油画创作。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·影视文娱"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6a6870365126698dc7d1e42",
+        "original": "https://www.chinanews.com.cn/cul/2026/12-28/10755950.shtml"
+      },
+      "publishedAt": "2026-12-28T06:18:43.000Z",
+      "discoveredAt": "2026-12-28T13:03:19.015Z",
+      "category": "culture",
+      "tags": [
+        "Top20",
+        "影视娱乐",
+        "院线文化"
+      ],
+      "score": 9.4,
+      "selected": true,
+      "reason": "国家通讯社文娱频道，实时播报国内影视、院线作品、演出展览与文化热点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae6a6870365126698dc7d1e42"
+      }
+    },
+    {
+      "id": "ae3baf338489f6283f9983ca4",
+      "title": "【少数派效率】教育的新目标，绝不是换套题来做",
+      "originalTitle": null,
+      "summary": "少数派·数字生活与效率工具一手报道：教育的新目标，绝不是换套题来做。高品质数字消费指南，深度分享生产力工具、AI 工作流与软硬件效率实践。",
+      "content": "Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。\n\n从前，有个苏联笑话。斯大林、赫鲁晓夫和勃列日涅夫一起坐火车。开着开着，火车停了。斯大林怒吼：「枪毙火车司机！」车没有动。赫鲁晓夫说：「给司机恢复名誉！」车还是没有动。勃列日涅夫说：「同志们，我们还是拉上窗帘，坐在座位上摇动身体，假装列车还在前进吧！」\n\n时至2026，笑话好像还没过时。倒不是火车停下不动，是它跑得太快，让调度图、时刻表、车站员工与乘客全都猝不及防。人们只好又一次拉起窗帘，假装窗外一切如常。\n\n这一年，是AI疯狂加速突飞猛进的一年，也是旧有的一系列教育迷思被摧枯拉朽的一年。未来已来。人类面向未来的最重要的工具——教育，却失灵了。\n\n一篇热门文章《我从未如此讨厌AI》中，上海大学生「廖廖」抱怨，班级里的同学充了$200的ChatGPT Pro会员，用Astra跑了一天，直接做出了老师要求八周内完成的VR游戏。\n\n评论汹涌，视角不一。一位在英国某大学教计算机的老师在知乎回答里，提到了一种比起「这是否公平」更令人焦虑的处境：\n\n他们长期推崇贴近真实工作的开放式项目作业，在AI面前，这种考核已然失效。写报告、写代码，批判性反思，全盘包办，只要项目有要求，要求本身就能成为AI工作的上下文。\n\n不考虑贫富差距，就算 OpenAI 给大学生全免费，也只是「所有人满分，就等于所有人都是零分」。水涨船高，决定作业难度的，竟然是 OpenAI 的研发进度，而非学生的能力基准！\n\n「廖廖」为自己的努力感觉「不值得」，但有个问题更冷酷：走出校园，学校内的这一切努力（假设考核方式够公平合理，真正用脑的学生就是能拿到更高评价），又能换来什么？\n\n斯坦福数字经济实验室统计，2022 年底到 2026 年中，「高 AI 暴露职业」（客服、会计与审计文员、软件开发者、人力资源专员、市场调研分析员、律师助理、信贷员、一般办公室文员等）中，22 至 25 岁员工减少 11%。",
+      "paragraphs": [
+        "Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。",
+        "从前，有个苏联笑话。斯大林、赫鲁晓夫和勃列日涅夫一起坐火车。开着开着，火车停了。斯大林怒吼：「枪毙火车司机！」车没有动。赫鲁晓夫说：「给司机恢复名誉！」车还是没有动。勃列日涅夫说：「同志们，我们还是拉上窗帘，坐在座位上摇动身体，假装列车还在前进吧！」",
+        "时至2026，笑话好像还没过时。倒不是火车停下不动，是它跑得太快，让调度图、时刻表、车站员工与乘客全都猝不及防。人们只好又一次拉起窗帘，假装窗外一切如常。",
+        "这一年，是AI疯狂加速突飞猛进的一年，也是旧有的一系列教育迷思被摧枯拉朽的一年。未来已来。人类面向未来的最重要的工具——教育，却失灵了。",
+        "一篇热门文章《我从未如此讨厌AI》中，上海大学生「廖廖」抱怨，班级里的同学充了$200的ChatGPT Pro会员，用Astra跑了一天，直接做出了老师要求八周内完成的VR游戏。",
+        "评论汹涌，视角不一。一位在英国某大学教计算机的老师在知乎回答里，提到了一种比起「这是否公平」更令人焦虑的处境：",
+        "他们长期推崇贴近真实工作的开放式项目作业，在AI面前，这种考核已然失效。写报告、写代码，批判性反思，全盘包办，只要项目有要求，要求本身就能成为AI工作的上下文。",
+        "不考虑贫富差距，就算 OpenAI 给大学生全免费，也只是「所有人满分，就等于所有人都是零分」。水涨船高，决定作业难度的，竟然是 OpenAI 的研发进度，而非学生的能力基准！",
+        "「廖廖」为自己的努力感觉「不值得」，但有个问题更冷酷：走出校园，学校内的这一切努力（假设考核方式够公平合理，真正用脑的学生就是能拿到更高评价），又能换来什么？",
+        "斯坦福数字经济实验室统计，2022 年底到 2026 年中，「高 AI 暴露职业」（客服、会计与审计文员、软件开发者、人力资源专员、市场调研分析员、律师助理、信贷员、一般办公室文员等）中，22 至 25 岁员工减少 11%。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "少数派·数字生活与效率工具"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae3baf338489f6283f9983ca4",
+        "original": "https://sspai.com/post/121710"
+      },
+      "publishedAt": "2026-12-28T06:14:15.000Z",
+      "discoveredAt": "2026-12-28T15:58:16.090Z",
       "category": "culture",
       "tags": [
         "数字文娱",
@@ -48,904 +921,10 @@
       ],
       "score": 98,
       "selected": true,
-      "reason": "生产力范式转移：聚焦「一日一技 | 用 BetterTouchTo…」在智能体自主规划与工具链协同上的演进。",
+      "reason": "生产力范式转移：聚焦「教育的新目标，绝不是换套题来做」在智能体自主规划与工具链协同上的演进。",
       "attribution": {
         "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1115a6b1db4ae10b7127e502"
-      }
-    },
-    {
-      "id": "a873e7ef38562f30cd357d366",
-      "title": "【全球票房】乔·罗素解释《世界末日》片尾字幕场景：“事情会变得疯狂”",
-      "originalTitle": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
-      "summary": "乔·罗素揭示了备受关注的《复仇者联盟：世界末日》片尾彩蛋序列，以及它与即将上映的《复仇者联盟：秘密战争》的关系。要点是：“事情会变得疯狂。”（来源：Deadline·全球票房与影视工业）",
-      "content": "乔·罗素揭示了备受关注的《复仇者联盟：世界末日》片尾彩蛋序列，以及它与即将上映的《复仇者联盟：秘密战争》的关系。要点是：“事情会变得疯狂。”\n\n在片尾字幕之后，剪辑以爬行动物的眼球开始，随着镜头拉远，一个非常像绿巨人的红色人物骑着霸王龙，身处一个看起来与电影刚刚跨越的任何行星都不同的世界。这个新星球被称为“战场世界”。\n\n这个特定区域就是野蛮之地，由斯坦·李和杰克·柯比在《X 战警 #10》（1965 年）中首次引入。在漫画中，史前的土地是由外星人努瓦利人创造的，以保护那个时期的恐龙和其他生命形式。蛮荒之地位于南极。得益于两亿年前的努瓦利外星技术，这片绿洲使原本冰冻的土地变得适合居住。\n\n乍一看，我想到的是哈里森·福特的红浩克，而红浩克在《战场世界》中确实有一个派系。正如我们从《复仇者联盟：终局之战：安可》片尾彩蛋场景中了解到的那样，《毁灭战士》确实绑架了无敌浩克。 2015 年的漫画迷你剧《绿巨人星球》包含了战场世界中存在的恐龙。这群骑着红色霸王龙的红色绿巨人甚至可能在戏弄与绿巨人同居在这个星球上的魔鬼恐龙。",
-      "paragraphs": [
-        "乔·罗素揭示了备受关注的《复仇者联盟：世界末日》片尾彩蛋序列，以及它与即将上映的《复仇者联盟：秘密战争》的关系。要点是：“事情会变得疯狂。”",
-        "在片尾字幕之后，剪辑以爬行动物的眼球开始，随着镜头拉远，一个非常像绿巨人的红色人物骑着霸王龙，身处一个看起来与电影刚刚跨越的任何行星都不同的世界。这个新星球被称为“战场世界”。",
-        "这个特定区域就是野蛮之地，由斯坦·李和杰克·柯比在《X 战警 #10》（1965 年）中首次引入。在漫画中，史前的土地是由外星人努瓦利人创造的，以保护那个时期的恐龙和其他生命形式。蛮荒之地位于南极。得益于两亿年前的努瓦利外星技术，这片绿洲使原本冰冻的土地变得适合居住。",
-        "乍一看，我想到的是哈里森·福特的红浩克，而红浩克在《战场世界》中确实有一个派系。正如我们从《复仇者联盟：终局之战：安可》片尾彩蛋场景中了解到的那样，《毁灭战士》确实绑架了无敌浩克。 2015 年的漫画迷你剧《绿巨人星球》包含了战场世界中存在的恐龙。这群骑着红色霸王龙的红色绿巨人甚至可能在戏弄与绿巨人同居在这个星球上的魔鬼恐龙。"
-      ],
-      "originalContent": "Joe Russo is shedding some light on the much talked about end-credits sequence from Avengers: Doomsday and how it related to the forthcoming Avengers: Secret Wars. The gist: “Things are going to get crazy.”\n\nFollowing the credits, the clip opens on a reptilian eyeball, and as the camera zooms out, a very Hulk-like red figure is riding a T-Rex in a world that looks different from any of the planets the film has just jumped between. This new planet is known as Battleworld.\n\nThis specific region is The Savage Land, which was first introduced in The X-Men #10 (1965) by Stan Lee and Jack Kirby. In the comics, the prehistoric pocket of land was created by the alien Nuwali to preserve dinosaurs and other life forms of that period. The Savage Land lies at the south pole. The oasis makes the otherwise frozen land inhabitable thanks to 200 million year-old Nuwali alien technology.\n\nAt first glance, Harrison Ford’s Red Hulk comes to mind, and Red Hulks do have a faction on Battleworld. Doom did kidnap the Incredible Hulk as we learned from an Avengers: Endgame: The Encore post credit scene. A comic book miniseries from 2015 titled Planet Hulk includes dinosaurs existing on Battleworld. The group of red hulks riding red T-Rexes could even be teasing Devil Dinosaurs, which cohabitate that planet with the hulks.\n\n“Part of why those dinosaurs show up at the end of it — it’s two reasons,” Joe Russo told Comic Book Resources. “One is, ‘Get ready, because things are going to get crazy.’ It’s an announcement of where we’re going, right? That this is going to be high fantasy. It’s another big swing. It’s going to be completely unexpected. Like Anthony and I said earlier in the year, we hope you walk out of it saying, ‘I’ve never seen a movie like that.’\n\nHe added, “Because Battleworld is so specific and unique and compelling. And then the other reason we did that tag was just to show you the level of threat that awaits the heroes who remain. Battleworld is a world that operates off of primacy and ‘Might is Right.’ You have to survive it. Not only were the characters, were our heroes, beat to sh*t by the end of Doomsday, but now they have to contend with Battleworld.”\n\nGet our Breaking News Alerts and Keep your inbox happy.\n\nDeadline is a part of PMX Global, LLC, a subsidiary of Penske Media Corporation. © 2026 Deadline Hollywood, LLC. All rights reserved.",
-      "source": {
-        "name": "Deadline·全球票房与新片"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a873e7ef38562f30cd357d366",
-        "original": "https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/"
-      },
-      "publishedAt": "2026-12-28T03:30:42.000Z",
-      "discoveredAt": "2026-12-28T05:35:37.074Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "全球票房",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「乔·罗素解释《世界末日》片尾字幕场景：“事情…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a873e7ef38562f30cd357d366"
-      }
-    },
-    {
-      "id": "a59226985b6721bbe97b06115",
-      "title": "【文化消费】文化和旅游部发布元旦、春节假期出游提示",
-      "originalTitle": null,
-      "summary": "中新网12月28日电 据“文旅之声”微信公众号消息，2027年元旦、春节假期即将来临，文化和旅游部提醒广大游客：",
-      "content": "中新网12月28日电 据“文旅之声”微信公众号消息，2027年元旦、春节假期即将来临，文化和旅游部提醒广大游客：\n\n一、做好出游准备。提前了解途经地、目的地天气、交通及旅游景区开放情况和门票预约措施，注意低温、雨雪、冰冻等灾害性天气预警预报信息，合理规划旅游线路及时间。选择有经营资质的旅行社。密切关注出境游目的地安全形势和注意事项，不前往高风险地区。\n\n二、提高安全意识。旅途中要关注安全警示、风险提示、游客须知等内容，加强自身安全的防护。谨慎参与高空、高速、水上、潜水、探险等高风险项目，根据个人身体情况量力而行，参加活动时严格遵守安全操作规范，听从工作人员指引，不做可能危及自身及他人安全的举动。不前往未开发开放、缺乏安全保障的区域。\n\n三、关注出行安全。驾乘机动车或乘坐公共交通工具全程系好安全带，乘坐游船按规定穿着救生衣。自驾游前提前检查车辆状态，遭恶劣天气及时调整行程，必要时做好防滑等安全保护措施。遵守道路交通规则，杜绝疲劳驾驶、酒后驾驶。\n\n四、注意消防安全。入住宾馆时，主动了解应急疏散路线，不躺卧在沙发上、床上吸烟，不乱扔烟头，注意用电安全。游览景区、公共文化场馆、文物保护单位等场所时，严格遵守消防安全管理和森林防火各项规定。\n\n五、倡导文明出游。遵守法律法规和公序良俗。参观游览时，自觉排队等候、文明礼让，爱护文物古迹、自然环境和公共设施，不在游览区域随意丢弃垃圾。尊重他人权益，理性处理纠纷。践行“光盘行动”，做到环保节约，低碳出游。",
-      "paragraphs": [
-        "中新网12月28日电 据“文旅之声”微信公众号消息，2027年元旦、春节假期即将来临，文化和旅游部提醒广大游客：",
-        "一、做好出游准备。提前了解途经地、目的地天气、交通及旅游景区开放情况和门票预约措施，注意低温、雨雪、冰冻等灾害性天气预警预报信息，合理规划旅游线路及时间。选择有经营资质的旅行社。密切关注出境游目的地安全形势和注意事项，不前往高风险地区。",
-        "二、提高安全意识。旅途中要关注安全警示、风险提示、游客须知等内容，加强自身安全的防护。谨慎参与高空、高速、水上、潜水、探险等高风险项目，根据个人身体情况量力而行，参加活动时严格遵守安全操作规范，听从工作人员指引，不做可能危及自身及他人安全的举动。不前往未开发开放、缺乏安全保障的区域。",
-        "三、关注出行安全。驾乘机动车或乘坐公共交通工具全程系好安全带，乘坐游船按规定穿着救生衣。自驾游前提前检查车辆状态，遭恶劣天气及时调整行程，必要时做好防滑等安全保护措施。遵守道路交通规则，杜绝疲劳驾驶、酒后驾驶。",
-        "四、注意消防安全。入住宾馆时，主动了解应急疏散路线，不躺卧在沙发上、床上吸烟，不乱扔烟头，注意用电安全。游览景区、公共文化场馆、文物保护单位等场所时，严格遵守消防安全管理和森林防火各项规定。",
-        "五、倡导文明出游。遵守法律法规和公序良俗。参观游览时，自觉排队等候、文明礼让，爱护文物古迹、自然环境和公共设施，不在游览区域随意丢弃垃圾。尊重他人权益，理性处理纠纷。践行“光盘行动”，做到环保节约，低碳出游。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "中新网·影视文娱"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a59226985b6721bbe97b06115",
-        "original": "https://www.chinanews.com.cn/cul/2026/12-28/10755843.shtml"
-      },
-      "publishedAt": "2026-12-28T03:27:24.000Z",
-      "discoveredAt": "2026-12-28T05:35:36.853Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "文化消费",
-        "现象/趋势",
-        "模型发布",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「文化和旅游部发布元旦、春节假期出游提示」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a59226985b6721bbe97b06115"
-      }
-    },
-    {
-      "id": "aa5f3b23083117283b7bb6e49",
-      "title": "【流媒体巨制】Bing Crosby 凭借《Ultimate Christmas》69 年来首次登上公告牌专辑榜第一名",
-      "originalTitle": "Bing Crosby Hits No. 1 on Billboard Album Chart for First Time in 69 Years With ‘Ultimate Christmas’",
-      "summary": "资深音乐作家兼首席音乐评论家（来源：Variety·全球流媒体与影视商业）",
-      "content": "资深音乐作家兼首席音乐评论家\n\n十年来没有一张假日专辑登上 Billboard 200 排行榜榜首，但打破这一干旱期的人却是——也许并不奇怪——Der Bingle。在最新的排行榜结果中，平·克劳斯比 (Bing Crosby) 的《终极圣诞节》(Ultimate Christmas) 攀升一位，取代奥利维亚·罗德里戈 (Olivia Rodrigo) 的《你对一个如此相爱的女孩来说似乎很悲伤》(You Seem Pretty Sad for a Girl So in Love)。\n\n这是自 1958 年初克罗斯比的《白色圣诞节》系列登上榜首以来，这是克罗斯比首次登上专辑排行榜第一名，其间相隔 68 年 11 个月零 27 天，标志着历史上一位艺术家两张登顶专辑之间的最长间隔时间。 （克罗斯比于 1977 年去世。）之前的纪录是雷·查尔斯 (Ray Charles) 两次获得第一名之间的间隔时间为 42 年。\n\n当然，克罗斯比的第一名地位主要不是由专辑销量推动的，而是由“终极圣诞节”中加载的多年生歌曲的流媒体活动推动的，包括“白色圣诞节”、“开始看起来很像圣诞节”、“你听到我听到的了吗？”和“梅莱·卡利基马卡”。该专辑共收录了 113,000 张同等专辑。消费者可能不太关心这些热门歌曲被分配到哪张专辑； 113K 单元仅 4,000 个",
-      "paragraphs": [
-        "资深音乐作家兼首席音乐评论家",
-        "十年来没有一张假日专辑登上 Billboard 200 排行榜榜首，但打破这一干旱期的人却是——也许并不奇怪——Der Bingle。在最新的排行榜结果中，平·克劳斯比 (Bing Crosby) 的《终极圣诞节》(Ultimate Christmas) 攀升一位，取代奥利维亚·罗德里戈 (Olivia Rodrigo) 的《你对一个如此相爱的女孩来说似乎很悲伤》(You Seem Pretty Sad for a Girl So in Love)。",
-        "这是自 1958 年初克罗斯比的《白色圣诞节》系列登上榜首以来，这是克罗斯比首次登上专辑排行榜第一名，其间相隔 68 年 11 个月零 27 天，标志着历史上一位艺术家两张登顶专辑之间的最长间隔时间。 （克罗斯比于 1977 年去世。）之前的纪录是雷·查尔斯 (Ray Charles) 两次获得第一名之间的间隔时间为 42 年。",
-        "当然，克罗斯比的第一名地位主要不是由专辑销量推动的，而是由“终极圣诞节”中加载的多年生歌曲的流媒体活动推动的，包括“白色圣诞节”、“开始看起来很像圣诞节”、“你听到我听到的了吗？”和“梅莱·卡利基马卡”。该专辑共收录了 113,000 张同等专辑。消费者可能不太关心这些热门歌曲被分配到哪张专辑； 113K 单元仅 4,000 个"
-      ],
-      "originalContent": "Senior Music Writer and Chief Music Critic\n\nNo holiday album had topped the Billboard 200 chart in a decade, but the man to break that dry spell has turned out to be — perhaps not surprisingly — Der Bingle. Bing Crosby‘s “Ultimate Christmas” climbed one slot to the top slot in the latest chart results, supplanting Olivia Rodrigo’s “You Seem Pretty Sad for a Girl So in Love.”\n\nIt’s the first No. 1 on the album chart for Crosby since his “White Christmas” collection was on top at the very beginning of 1958 — with the 68 years, 11 months and 27 days in-between marking the longest period in history separating two chart-topping albums from an artist. (Crosby died in 1977.) The previous record was the 42 years between No. 1s for Ray Charles.\n\nOf course, Crosby’s No. 1 status was driven mostly not by album sales but by the streaming activity of the perennials that have been loaded into “Ultimate Christmas,” including “White Christmas,” “It’s Beginning To Look a Lot Like Christmas,” “Do You Hear What I Hear?” and “Mele Kalikimaka.” The collection amassed 113,000 equivalent album units. Consumers may not care much about which album these hits were assigned to; only 4,000 of the 113K units were actually due to album sales, while 109,000 were via stream-based units.\n\nThe last Christmas album to make it to No. 1 was “A Pentatonix Christmas” in 2016-17. Last year at this time, there was little chance for a holiday set to land on top when physical copies of Taylor Swift’s “The Life of a Showgirl” were still dominating Christmas gift lists.\n\nHoliday albums accounted for eight of this week’s top 10 albums, which is a chart record, according to Billboard. The only two non-Christmas albums to slip in for the week ending Dec. 24 are Rodrigo’s at No. 4 and “Grand Theft Auto VI: The Album” at No. 10.\n\nThe other seven Christmas albums to land in the top 10 for the week are from Nat King Cole (No. 2, with 98,000 units), Michael Bublé’ (No. 3 with 97,000), producer Phil Spector and his 1963 stable’s “A Christmas Gift for You” (No. 5), Mariah Carey (No. 6), the Vince Guaraldi Trio (No. 7), Andy Williams (No. 8) and Frank Sinatra (No. 9).\n\nThe biggest comeback here might be from Andy Williams, who hadn’t had a top 10 album since 1971. “The Andy Williams Christmas Album” came out in 1963, and “It’s the Most Wonderful Time of the Year” continues to be the most-streamed song from that collection.",
-      "source": {
-        "name": "Variety·好莱坞影视"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa5f3b23083117283b7bb6e49",
-        "original": "https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863/"
-      },
-      "publishedAt": "2026-12-28T03:19:46.000Z",
-      "discoveredAt": "2026-12-28T05:35:38.143Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "流媒体",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「Bing Crosby 凭借《Ultimat…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa5f3b23083117283b7bb6e49"
-      }
-    },
-    {
-      "id": "ad1afe440e41ffb0afda52995",
-      "title": "【文化消费】靖江王府建成650周年纪念活动在广西桂林举行",
-      "originalTitle": null,
-      "summary": "中新网桂林12月28日电(欧惠兰)12月27日，以“国保30年·守护与传承”为主题的靖江王府建成650周年暨靖江王府及王陵获批全国重点文物保护单位30周年纪念活动，在广西桂林独秀峰·王城景区国学堂举行。",
-      "content": "中新网桂林12月28日电(欧惠兰)12月27日，以“国保30年·守护与传承”为主题的靖江王府建成650周年暨靖江王府及王陵获批全国重点文物保护单位30周年纪念活动，在广西桂林独秀峰·王城景区国学堂举行。\n\n活动由桂林市政协文化文史和学习委员会、桂林市王城文化旅游研究院主办。来自全国16家明代藩王陵寝及文化遗产保护管理机构的代表，桂林文物保护、考古研究机构和高校的专家学者，以及主办、承办、支持单位负责人参加。其中，明显陵、明孝陵是世界文化遗产“明清皇家陵寝”的组成部分。\n\n靖江王府始建于洪武五年，历十一代十四位靖江王，存续二百八十年，是明代传袭时间最久的藩国。1376年，王府在独秀峰下落成；1408年，尧山悼僖王陵动工营建。一府居城中，一陵置尧山，王府与王陵共同构成完整的明代靖江藩王文化遗存。1996年11月，国务院公布靖江王府及王陵为第四批全国重点文物保护单位，其后又入选全国100处重要大遗址。\n\n学术研讨环节，三场主旨发言分别从历史文脉、城市格局与城市文化三个维度展开。桂林市王城文化旅游研究院院长周长山作《千年文脉桂林王城》主旨发言，系统梳理桂林王城千年文脉的演进脉络；桂林市靖江王陵文物管理处副主任、研究馆员曾祥忠以《靖江王城营建及其对桂林城市格局的影响》为题，依据考古材料阐释靖江王城营建与桂林城市格局形成的内在关联，为明代藩王府邸研究提供了扎实的实证支撑；安徽凤阳县朱元璋研究会名誉会长徐广友作《用文化为城市立魂》主旨发言，指出明中都与靖江王府同属明初营建制度的产物，一北一南，同出一制，发言从城市文化建构的角度探讨了文化遗产与城市发展的关系。\n\n当天下午，与会代表参观靖江王府及城墙，并在五咏堂举行明代文化遗产保护利用圆桌研讨交流会。与会代表围绕保护研究、展示阐释、活化利用，结合本单位实践交流经验、提出问题。\n\n12月28日，与会代表还将赴靖江王陵国家考古遗址公园，参观明清皇家陵寝保护发展联盟纪念树，并实地考察王陵。\n\n“650年，于一座建筑是沧桑，于一座城市是文脉。”主办方表示，将以此次纪念活动为契机，与专家学者建立更紧密的联系，把王府史料挖掘好、整理好、研究好，推动研究成果转化为展陈、讲解与公共文化活动，让文化遗产从静态保护走向动态活化，让市民与游客在走过承运殿的石板时，也能读懂石板背后的制度、人物与故事。(完)",
-      "paragraphs": [
-        "中新网桂林12月28日电(欧惠兰)12月27日，以“国保30年·守护与传承”为主题的靖江王府建成650周年暨靖江王府及王陵获批全国重点文物保护单位30周年纪念活动，在广西桂林独秀峰·王城景区国学堂举行。",
-        "活动由桂林市政协文化文史和学习委员会、桂林市王城文化旅游研究院主办。来自全国16家明代藩王陵寝及文化遗产保护管理机构的代表，桂林文物保护、考古研究机构和高校的专家学者，以及主办、承办、支持单位负责人参加。其中，明显陵、明孝陵是世界文化遗产“明清皇家陵寝”的组成部分。",
-        "靖江王府始建于洪武五年，历十一代十四位靖江王，存续二百八十年，是明代传袭时间最久的藩国。1376年，王府在独秀峰下落成；1408年，尧山悼僖王陵动工营建。一府居城中，一陵置尧山，王府与王陵共同构成完整的明代靖江藩王文化遗存。1996年11月，国务院公布靖江王府及王陵为第四批全国重点文物保护单位，其后又入选全国100处重要大遗址。",
-        "学术研讨环节，三场主旨发言分别从历史文脉、城市格局与城市文化三个维度展开。桂林市王城文化旅游研究院院长周长山作《千年文脉桂林王城》主旨发言，系统梳理桂林王城千年文脉的演进脉络；桂林市靖江王陵文物管理处副主任、研究馆员曾祥忠以《靖江王城营建及其对桂林城市格局的影响》为题，依据考古材料阐释靖江王城营建与桂林城市格局形成的内在关联，为明代藩王府邸研究提供了扎实的实证支撑；安徽凤阳县朱元璋研究会名誉会长徐广友作《用文化为城市立魂》主旨发言，指出明中都与靖江王府同属明初营建制度的产物，一北一南，同出一制，发言从城市文化建构的角度探讨了文化遗产与城市发展的关系。",
-        "当天下午，与会代表参观靖江王府及城墙，并在五咏堂举行明代文化遗产保护利用圆桌研讨交流会。与会代表围绕保护研究、展示阐释、活化利用，结合本单位实践交流经验、提出问题。",
-        "12月28日，与会代表还将赴靖江王陵国家考古遗址公园，参观明清皇家陵寝保护发展联盟纪念树，并实地考察王陵。",
-        "“650年，于一座建筑是沧桑，于一座城市是文脉。”主办方表示，将以此次纪念活动为契机，与专家学者建立更紧密的联系，把王府史料挖掘好、整理好、研究好，推动研究成果转化为展陈、讲解与公共文化活动，让文化遗产从静态保护走向动态活化，让市民与游客在走过承运殿的石板时，也能读懂石板背后的制度、人物与故事。(完)"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "中新网·影视文娱"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad1afe440e41ffb0afda52995",
-        "original": "https://www.chinanews.com.cn/cul/2026/12-28/10755846.shtml"
-      },
-      "publishedAt": "2026-12-28T03:10:13.000Z",
-      "discoveredAt": "2026-12-28T05:35:37.183Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "文化消费",
-        "现象/趋势",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「靖江王府建成650周年纪念活动在广西桂林举行」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad1afe440e41ffb0afda52995"
-      }
-    },
-    {
-      "id": "ae8c2572557671b5f540e8c23",
-      "title": "【机核数字文化】电视频道“游戏风云”将于本周二下线",
-      "originalTitle": null,
-      "summary": "中国广电在上海地区的省级全业务建设、运营主体东方有线网络有限公司宣布，“游戏风云”电视频道定于2026年12月29日从东方有线及IPTV下线。 游戏风云频道成立于2004年，同年12月开始试播，是国内较早专注电子游戏和电子竞技内容的付费电视频道，至今已有22年历史。频道观众涵盖12-40岁之间的广大电竞爱好者，结合全民电竞活动形式，关注产业上下游动态，辐射其他新兴体育行业，以电竞正能量为理念，传达积极向上的娱乐体验。",
-      "content": "中国广电在上海地区的省级全业务建设、运营主体东方有线网络有限公司宣布，“游戏风云”电视频道定于2026年12月29日从东方有线及IPTV下线。\n\n游戏风云频道成立于2004年，同年12月开始试播，是国内较早专注电子游戏和电子竞技内容的付费电视频道，至今已有22年历史。频道观众涵盖12-40岁之间的广大电竞爱好者，结合全民电竞活动形式，关注产业上下游动态，辐射其他新兴体育行业，以电竞正能量为理念，传达积极向上的娱乐体验。",
-      "paragraphs": [
-        "中国广电在上海地区的省级全业务建设、运营主体东方有线网络有限公司宣布，“游戏风云”电视频道定于2026年12月29日从东方有线及IPTV下线。",
-        "游戏风云频道成立于2004年，同年12月开始试播，是国内较早专注电子游戏和电子竞技内容的付费电视频道，至今已有22年历史。频道观众涵盖12-40岁之间的广大电竞爱好者，结合全民电竞活动形式，关注产业上下游动态，辐射其他新兴体育行业，以电竞正能量为理念，传达积极向上的娱乐体验。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "机核网·影漫与游戏"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8c2572557671b5f540e8c23",
-        "original": "https://www.gcores.com/articles/224094"
-      },
-      "publishedAt": "2026-12-28T02:39:16.000Z",
-      "discoveredAt": "2026-12-28T05:35:37.511Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "游戏动漫",
-        "现象/趋势",
-        "行业动态",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「电视频道“游戏风云”将于本周二下线」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8c2572557671b5f540e8c23"
-      }
-    },
-    {
-      "id": "ac568cb21db2c9d737f4d215f",
-      "title": "【机核数字文化】已停止开发的潜行动作游戏《面面俱盗》在GitHub公开源代码",
-      "originalTitle": null,
-      "summary": "发行商 Megabit 与开发商 OtherSide Entertainment 于近日将已停止开发的潜行动作游戏《面面俱盗》在 GitHub 公开源代码。双方表示，虽然游戏的开发已经结束，但不希望玩家能做的事也到此为止，因此决定把游戏的未来交给社区。 在许可协议允许的范围内，玩家可以自由使用、修改、分享和再分发《面面俱盗》的源代码。不过，由于团队移除了不允许再分发的第三方素材，开源版与市售版的部分内容有所不同。",
-      "content": "发行商 Megabit 与开发商 OtherSide Entertainment 于近日将已停止开发的潜行动作游戏《面面俱盗》在 GitHub 公开源代码。双方表示，虽然游戏的开发已经结束，但不希望玩家能做的事也到此为止，因此决定把游戏的未来交给社区。\n\n在许可协议允许的范围内，玩家可以自由使用、修改、分享和再分发《面面俱盗》的源代码。不过，由于团队移除了不允许再分发的第三方素材，开源版与市售版的部分内容有所不同。GitHub 仓库中也不包含虚幻引擎本体，想要自行编译游戏还需从 Epic Games 另行获取虚幻引擎5.5.4版。\n\n《面面俱盗》于2026年5月登陆 Steam 和 Epic 游戏商城，支持单人游玩和双人合作。曾参与制作《杀出重围》和《神偷》系列的沃伦·斯佩克特与保罗·纽拉斯也参与了本作的开发。游戏舞台设在一座魔法与科技并存的虚构城市，玩家扮演盗贼公会的新人，利用钩爪、变装等手段盗取严加看守的宝物。\n\n《面面俱盗》在 Steam 上约1100条玩家评测中有65%为好评，总体评价为褒贬不一。不少玩家认可游戏的核心玩法，但也有许多玩家指出游戏小毛病不少，缺少一些设置选项，内容也不够丰富，地图只有两张。\n\n发售后的一个月左右，开发团队接连推出更新，解决了玩家反馈的部分问题，还预告了新地图。不过随后不久 OtherSide Entertainment 就迎来大规模裁员，《面面俱盗》也宣布停止为《面面俱盗》更新内容。8月20日推出的最后一次更新加入了对点对点（P2P）联机的支持，方便玩家在官方服务器关闭后继续联机游玩。",
-      "paragraphs": [
-        "发行商 Megabit 与开发商 OtherSide Entertainment 于近日将已停止开发的潜行动作游戏《面面俱盗》在 GitHub 公开源代码。双方表示，虽然游戏的开发已经结束，但不希望玩家能做的事也到此为止，因此决定把游戏的未来交给社区。",
-        "在许可协议允许的范围内，玩家可以自由使用、修改、分享和再分发《面面俱盗》的源代码。不过，由于团队移除了不允许再分发的第三方素材，开源版与市售版的部分内容有所不同。GitHub 仓库中也不包含虚幻引擎本体，想要自行编译游戏还需从 Epic Games 另行获取虚幻引擎5.5.4版。",
-        "《面面俱盗》于2026年5月登陆 Steam 和 Epic 游戏商城，支持单人游玩和双人合作。曾参与制作《杀出重围》和《神偷》系列的沃伦·斯佩克特与保罗·纽拉斯也参与了本作的开发。游戏舞台设在一座魔法与科技并存的虚构城市，玩家扮演盗贼公会的新人，利用钩爪、变装等手段盗取严加看守的宝物。",
-        "《面面俱盗》在 Steam 上约1100条玩家评测中有65%为好评，总体评价为褒贬不一。不少玩家认可游戏的核心玩法，但也有许多玩家指出游戏小毛病不少，缺少一些设置选项，内容也不够丰富，地图只有两张。",
-        "发售后的一个月左右，开发团队接连推出更新，解决了玩家反馈的部分问题，还预告了新地图。不过随后不久 OtherSide Entertainment 就迎来大规模裁员，《面面俱盗》也宣布停止为《面面俱盗》更新内容。8月20日推出的最后一次更新加入了对点对点（P2P）联机的支持，方便玩家在官方服务器关闭后继续联机游玩。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "机核网·影漫与游戏"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac568cb21db2c9d737f4d215f",
-        "original": "https://www.gcores.com/articles/224041"
-      },
-      "publishedAt": "2026-12-28T01:35:00.000Z",
-      "discoveredAt": "2026-12-28T05:35:37.772Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "游戏动漫",
-        "现象/趋势",
-        "编码",
-        "开源生态",
-        "产品更新"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "开源工程价值：「已停止开发的潜行动作游戏《面面俱盗》在Git…」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac568cb21db2c9d737f4d215f"
-      }
-    },
-    {
-      "id": "a437a2af22e2366f52f8ceb42",
-      "title": "【全球票房】克林特最小的孩子摩根·伊斯特伍德记得一位一直陪伴在她身边的父亲",
-      "originalTitle": "Morgan Eastwood, Clint’s Youngest Child, Remembers A Father Who Was Always There For Her",
-      "summary": "克林特·伊斯特伍德有八个孩子，他们的童年大部分时间都在工作中度过，但他告诉《人物》杂志，当他最小的孩子摩根于 1996 年出生时，他已经是一个“好多了”的父亲了。这位奥斯卡奖得主在 2008 年对《每日电讯报》表示：“我的女儿高于一切。（来源：Deadline·全球票房与影视工业）",
-      "content": "克林特·伊斯特伍德有八个孩子，他们的童年大部分时间都在工作中度过，但他告诉《人物》杂志，当他最小的孩子摩根于 1996 年出生时，他已经是一个“好多了”的父亲了。这位奥斯卡奖得主在 2008 年对《每日电讯报》表示：“我的女儿高于一切。",
-      "paragraphs": [
-        "克林特·伊斯特伍德有八个孩子，他们的童年大部分时间都在工作中度过，但他告诉《人物》杂志，当他最小的孩子摩根于 1996 年出生时，他已经是一个“好多了”的父亲了。这位奥斯卡奖得主在 2008 年对《每日电讯报》表示：“我的女儿高于一切。"
-      ],
-      "originalContent": "Clint Eastwood had eight kids and spent much of their childhoods away on work, but he told People that by the time his youngest, Morgan, came along in 1996, he was a \"much better\" father. The Oscar winner said to the Telegraph in 2008, \"My daughter takes precedence over everything.\n\nI go to all the [&#8230;]",
-      "source": {
-        "name": "Deadline·全球票房与新片"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a437a2af22e2366f52f8ceb42",
-        "original": "https://deadline.com/2026/12/clint-eastwood-daughter-morgan-tri-1237259098/"
-      },
-      "publishedAt": "2026-12-28T01:25:49.000Z",
-      "discoveredAt": "2026-12-28T05:35:37.938Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "全球票房",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「克林特最小的孩子摩根·伊斯特伍德记得一位一直…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a437a2af22e2366f52f8ceb42"
-      }
-    },
-    {
-      "id": "a33534b7444267c7238da5f72",
-      "title": "【机核数字文化】急诊医生团体呼吁R星在《GTA6》中禁止医院暴力行为",
-      "originalTitle": null,
-      "summary": "据 Dexerto 报道，美国急诊医师学会（ACEP）会长 Ryan Stanton 医生于日前代表38,000名会员致信 Rockstar 总裁 Sam Houser，呼吁将《GTA6》中的医院设为安全区，让玩家无法在院内攻击任何人。学会还希望 Rockstar 删除所有鼓励玩家在医院内施暴或攻击医护人员的任务。 Stanton 在信中表示，会员们对游戏中的急诊科场景感到「震惊和失望」。他写道：「对急诊医生和我们的医护团队来说，这不是游戏。",
-      "content": "据 Dexerto 报道，美国急诊医师学会（ACEP）会长 Ryan Stanton 医生于日前代表38,000名会员致信 Rockstar 总裁 Sam Houser，呼吁将《GTA6》中的医院设为安全区，让玩家无法在院内攻击任何人。学会还希望 Rockstar 删除所有鼓励玩家在医院内施暴或攻击医护人员的任务。\n\nStanton 在信中表示，会员们对游戏中的急诊科场景感到「震惊和失望」。他写道：「对急诊医生和我们的医护团队来说，这不是游戏。」Stanton 指出，《GTA6》已经对玩家在部分场所的行为作出了限制。比如，游戏中就没有正常上课的中小学和大学。\n\n美国急诊医师学会表示，会员们每天在工作中都要面对威胁和袭击。学会也呼吁 Rockstar 公开承认医护人员面临的暴力问题。在学会2024年开展的会员调查中，91%的受访急诊医生表示，自己或同事在过去一年里曾遭到威胁或袭击。\n\nStanton 在声明中表示，为了娱乐而把医院内的暴力行为描绘得稀松平常实在令人无法接受。他还在接受 FOX 13 采访时表示，如今的游戏画面逼真到「真的很难分辨真假」。据 FOX 13 报道，部分玩家并不认同学会的主张，认为游戏中已有遏制暴力行为的机制。",
-      "paragraphs": [
-        "据 Dexerto 报道，美国急诊医师学会（ACEP）会长 Ryan Stanton 医生于日前代表38,000名会员致信 Rockstar 总裁 Sam Houser，呼吁将《GTA6》中的医院设为安全区，让玩家无法在院内攻击任何人。学会还希望 Rockstar 删除所有鼓励玩家在医院内施暴或攻击医护人员的任务。",
-        "Stanton 在信中表示，会员们对游戏中的急诊科场景感到「震惊和失望」。他写道：「对急诊医生和我们的医护团队来说，这不是游戏。」Stanton 指出，《GTA6》已经对玩家在部分场所的行为作出了限制。比如，游戏中就没有正常上课的中小学和大学。",
-        "美国急诊医师学会表示，会员们每天在工作中都要面对威胁和袭击。学会也呼吁 Rockstar 公开承认医护人员面临的暴力问题。在学会2024年开展的会员调查中，91%的受访急诊医生表示，自己或同事在过去一年里曾遭到威胁或袭击。",
-        "Stanton 在声明中表示，为了娱乐而把医院内的暴力行为描绘得稀松平常实在令人无法接受。他还在接受 FOX 13 采访时表示，如今的游戏画面逼真到「真的很难分辨真假」。据 FOX 13 报道，部分玩家并不认同学会的主张，认为游戏中已有遏制暴力行为的机制。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "机核网·影漫与游戏"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a33534b7444267c7238da5f72",
-        "original": "https://www.gcores.com/articles/224053"
-      },
-      "publishedAt": "2026-12-28T01:20:00.000Z",
-      "discoveredAt": "2026-12-28T05:35:38.020Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "游戏动漫",
-        "现象/趋势",
-        "安全/对齐",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「急诊医生团体呼吁R星在《GTA6》中禁止医院…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a33534b7444267c7238da5f72"
-      }
-    },
-    {
-      "id": "aa4e8edd312e7a0b69426c0f7",
-      "title": "【机核数字文化】索尼更新PlayStation隐私政策，确认使用玩家个人信息训练AI",
-      "originalTitle": null,
-      "summary": "索尼互动娱乐于日前更新了 PlayStation 全球隐私政策，明确表示可能会使用用户的个人信息来“开发与训练人工智能和机器学习模型”。新版政策表示已于2026年9月29日生效，但索尼直到本月下旬才发送邮件通知玩家，中间隔了近3个月。 新版政策的服务部分写明，索尼会使用个人信息来运营服务，其中包括“开发、了解、改善与增强我们的服务与您的使用体验，以及开发与增强技术”。官方可能会使用个人信息开发与优化用户界面、游戏性能或新技术，包括开发与训练人工智能和机器学习模型。",
-      "content": "索尼互动娱乐于日前更新了 PlayStation 全球隐私政策，明确表示可能会使用用户的个人信息来“开发与训练人工智能和机器学习模型”。新版政策表示已于2026年9月29日生效，但索尼直到本月下旬才发送邮件通知玩家，中间隔了近3个月。\n\n新版政策的服务部分写明，索尼会使用个人信息来运营服务，其中包括“开发、了解、改善与增强我们的服务与您的使用体验，以及开发与增强技术”。官方可能会使用个人信息开发与优化用户界面、游戏性能或新技术，包括开发与训练人工智能和机器学习模型。此次修订同时将以往分地区的隐私政策合并成了一份全球统一文件，仅在当地法律有要求时保留国别细则。\n\n新条款没有具体说明哪些玩家数据会被用于训练，只泛指个人信息。根据隐私政策，个人信息涵盖语音和文字消息及其内容、客服通话录音、用户生成内容、游戏录像、游戏内操作以及报错截图或视频。游戏主机还会在本地保存离线会话数据，并在下次联网时上传。玩家的隐私设置目前只能限制个性化广告和购买推荐、部分设备数据、营销邮件、社交与内容分享，以及用于聊天转录功能的语音数据。\n\n截至发稿前，索尼尚未确认是否已经在用玩家数据训练人工智能模型，也没有解释通知邮件为何延迟数月，以及该条款具体针对哪些功能与工具。同时，PlayStation 官方也没有提供专门选项让玩家退出人工智能训练。",
-      "paragraphs": [
-        "索尼互动娱乐于日前更新了 PlayStation 全球隐私政策，明确表示可能会使用用户的个人信息来“开发与训练人工智能和机器学习模型”。新版政策表示已于2026年9月29日生效，但索尼直到本月下旬才发送邮件通知玩家，中间隔了近3个月。",
-        "新版政策的服务部分写明，索尼会使用个人信息来运营服务，其中包括“开发、了解、改善与增强我们的服务与您的使用体验，以及开发与增强技术”。官方可能会使用个人信息开发与优化用户界面、游戏性能或新技术，包括开发与训练人工智能和机器学习模型。此次修订同时将以往分地区的隐私政策合并成了一份全球统一文件，仅在当地法律有要求时保留国别细则。",
-        "新条款没有具体说明哪些玩家数据会被用于训练，只泛指个人信息。根据隐私政策，个人信息涵盖语音和文字消息及其内容、客服通话录音、用户生成内容、游戏录像、游戏内操作以及报错截图或视频。游戏主机还会在本地保存离线会话数据，并在下次联网时上传。玩家的隐私设置目前只能限制个性化广告和购买推荐、部分设备数据、营销邮件、社交与内容分享，以及用于聊天转录功能的语音数据。",
-        "截至发稿前，索尼尚未确认是否已经在用玩家数据训练人工智能模型，也没有解释通知邮件为何延迟数月，以及该条款具体针对哪些功能与工具。同时，PlayStation 官方也没有提供专门选项让玩家退出人工智能训练。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "机核网·影漫与游戏"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa4e8edd312e7a0b69426c0f7",
-        "original": "https://www.gcores.com/articles/224079"
-      },
-      "publishedAt": "2026-12-28T01:10:00.000Z",
-      "discoveredAt": "2026-12-28T05:35:38.327Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "游戏动漫",
-        "现象/趋势",
-        "安全/对齐",
-        "政策/监管",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「索尼更新PlayStation隐私政策，确认…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa4e8edd312e7a0b69426c0f7"
-      }
-    },
-    {
-      "id": "a3c05e6193a0ea5e56e55baa2",
-      "title": "【流媒体巨制】基特·哈灵顿 (Kit Harington) 表示围绕 J.K. 的争议罗琳和《哈利·波特》“不是我真正想了解的东西”：“人们有非常强烈的感觉……我有自己的感觉”",
-      "originalTitle": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
-      "summary": "基德·哈灵顿 (Kit Harington) 将在 HBO 电视剧《哈利·波特》第二季中饰演吉德罗·洛哈特 (Gilderoy Lockhart)，他对作家 J.K.罗琳对跨性别群体的有争议的信念是，他实际上根本不会讨论这个问题，或者至少不会在时间有限的采访中讨论。（来源：Variety·全球流媒体与影视商业）",
-      "content": "基德·哈灵顿 (Kit Harington) 将在 HBO 电视剧《哈利·波特》第二季中饰演吉德罗·洛哈特 (Gilderoy Lockhart)，他对作家 J.K.罗琳对跨性别群体的有争议的信念是，他实际上根本不会讨论这个问题，或者至少不会在时间有限的采访中讨论。\n\n接受《独立报》采访时，[…]",
-      "paragraphs": [
-        "基德·哈灵顿 (Kit Harington) 将在 HBO 电视剧《哈利·波特》第二季中饰演吉德罗·洛哈特 (Gilderoy Lockhart)，他对作家 J.K.罗琳对跨性别群体的有争议的信念是，他实际上根本不会讨论这个问题，或者至少不会在时间有限的采访中讨论。",
-        "接受《独立报》采访时，[…]"
-      ],
-      "originalContent": "Kit Harington, who will appear in Season 2 of HBO’s “Harry Potter” TV series as Gilderoy Lockhart, has issued a statement on author J.K. Rowling’s controversial beliefs regarding the transgender community, which is that he actually won’t be discussing the matter at all, or at least not in time-constrained interviews.\n\nSpeaking with The Independent, the [&#8230;]",
-      "source": {
-        "name": "Variety·好莱坞影视"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3c05e6193a0ea5e56e55baa2",
-        "original": "https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/"
-      },
-      "publishedAt": "2026-12-28T00:19:48.000Z",
-      "discoveredAt": "2026-12-28T05:35:38.630Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "流媒体",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「基特·哈灵顿 (Kit Harington)…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3c05e6193a0ea5e56e55baa2"
-      }
-    },
-    {
-      "id": "af44216438fe1282cddde9718",
-      "title": "【流媒体巨制】达雷尔·曼斯菲尔德 (Darrell Mansfield)，20 世纪 70 年代将蓝调摇滚音乐带入 CCM 的基督教音乐先驱，去世，享年 76 岁",
-      "originalTitle": "Darrell Mansfield, Christian Music Pioneer Who Brought Blues-Rock Sounds Into CCM in the 1970s, Dies at 76",
-      "summary": "达雷尔·曼斯菲尔德 (Darrell Mansfield) 于 12 月 25 日去世，享年 76 岁。达雷尔·曼斯菲尔德 (Darrell Mansfield) 是 20 世纪 70 年代及以后早期基督教摇滚界的人物，他对蓝调摇滚和口琴技巧的热爱为那个时代的福音派音乐带来了不同的诠释。（来源：Variety·全球流媒体与影视商业）",
-      "content": "达雷尔·曼斯菲尔德 (Darrell Mansfield) 于 12 月 25 日去世，享年 76 岁。达雷尔·曼斯菲尔德 (Darrell Mansfield) 是 20 世纪 70 年代及以后早期基督教摇滚界的人物，他对蓝调摇滚和口琴技巧的热爱为那个时代的福音派音乐带来了不同的诠释。\n\n他的社交媒体上的一条消息称曼斯菲尔德在睡梦中去世。他在 2017 年宣布 […]",
-      "paragraphs": [
-        "达雷尔·曼斯菲尔德 (Darrell Mansfield) 于 12 月 25 日去世，享年 76 岁。达雷尔·曼斯菲尔德 (Darrell Mansfield) 是 20 世纪 70 年代及以后早期基督教摇滚界的人物，他对蓝调摇滚和口琴技巧的热爱为那个时代的福音派音乐带来了不同的诠释。",
-        "他的社交媒体上的一条消息称曼斯菲尔德在睡梦中去世。他在 2017 年宣布 […]"
-      ],
-      "originalContent": "Darrell Mansfield, a figure on the early Christian rock scene of the 1970s and beyond, whose love of blues-rock and harmonica skills gave a different spin to the era's evangelistic music, died Dec. 25 at age 76.\n\nA message on his social media said Mansfield died in his sleep. He had announced in 2017 that [&#8230;]",
-      "source": {
-        "name": "Variety·好莱坞影视"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af44216438fe1282cddde9718",
-        "original": "https://variety.com/2026/music/obituaries-people-news/darrell-mansfield-dead-christian-music-blues-rock-pioneer-1236984829/"
-      },
-      "publishedAt": "2026-12-27T23:47:35.000Z",
-      "discoveredAt": "2026-12-28T05:35:39.655Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "流媒体",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「达雷尔·曼斯菲尔德 (Darrell Man…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af44216438fe1282cddde9718"
-      }
-    },
-    {
-      "id": "ab9670f7be9f0f0ad915a54b1",
-      "title": "【少数派效率】派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-      "originalTitle": null,
-      "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
-      "content": "黑客借 AI 攻击银企直联账户，有企业被盗数百万元\n\n亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影",
-      "paragraphs": [
-        "黑客借 AI 攻击银企直联账户，有企业被盗数百万元",
-        "亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "少数派·数字生活与效率工具"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab9670f7be9f0f0ad915a54b1",
-        "original": "https://sspai.com/post/121734"
-      },
-      "publishedAt": "2026-12-27T23:21:09.000Z",
-      "discoveredAt": "2026-12-28T05:35:38.132Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "教程/实践",
-        "产品更新",
-        "视频",
-        "模型发布",
-        "大佬观点",
-        "政策/监管",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「派早报：国补带动销售超 2.4 万亿，将优化…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab9670f7be9f0f0ad915a54b1"
-      }
-    },
-    {
-      "id": "aa5edb198bf4ff90f24ab3841",
-      "title": "【流媒体巨制】大卫·克鲁霍尔茨表示，在宣布暂停职业生涯后，他并不打算“逃跑”和“停止演戏”：“我想要为我的生活带来新的东西”",
-      "originalTitle": "David Krumholtz Says He Didn’t Plan to ‘Just Run Away’ and ‘Stop Acting’ After Announcing He’d Put His Career on Hold: ‘I Want Something New For My Life’",
-      "summary": "在《女超人》和《我讨厌你的十件事》主演大卫·克鲁霍尔茨宣布暂停演艺生涯几个月后，他现在澄清说，他并不是说他会“停止演戏”和“只是逃跑”，而是想花一些时间为他人“服务”。（来源：Variety·全球流媒体与影视商业）",
-      "content": "在《女超人》和《我讨厌你的十件事》主演大卫·克鲁霍尔茨宣布暂停演艺生涯几个月后，他现在澄清说，他并不是说他会“停止演戏”和“只是逃跑”，而是想花一些时间为他人“服务”。\n\n克鲁姆霍尔茨在第六版的一次新采访中承认了这一点。 “我感到非常有成就感、幸运和感激，有机会让人们欢笑、哭泣、感受事物。这超出了演员的期望，”他告诉媒体。 “我希望我的生活有一些新的东西，为他人服务，更多地为他人服务，不是间接的，而是直接的。”\n\n他继续说道：“所以，说实话，我并不是想逃跑或停止表演，而是想开始更多地为人们提供实际服务，甚至可能追求一份能让我做到这一点的职业。”他补充说，他正在考虑学习“获得治疗师执照”，因为他的朋友“告诉我，我是一个可以依靠的好肩膀，而且我真的很有同理心。”\n\n八月，这位演员解释说，他并不是要“退休”或“退出”，而是要搁置他的“职业生涯”。他形容自己的演艺梦想的分量“令人惊讶地压抑”。 “这是我个人的问题，而不是整个好莱坞的问题，”他在 Instagram 上发帖写道。 “但我发现自己正处于一个十字路口，一方面是作为一名专业演员所需要的固有的自我参与，另一方面是为有需要的人提供更多自己的强烈愿望，在这两者之间",
-      "paragraphs": [
-        "在《女超人》和《我讨厌你的十件事》主演大卫·克鲁霍尔茨宣布暂停演艺生涯几个月后，他现在澄清说，他并不是说他会“停止演戏”和“只是逃跑”，而是想花一些时间为他人“服务”。",
-        "克鲁姆霍尔茨在第六版的一次新采访中承认了这一点。 “我感到非常有成就感、幸运和感激，有机会让人们欢笑、哭泣、感受事物。这超出了演员的期望，”他告诉媒体。 “我希望我的生活有一些新的东西，为他人服务，更多地为他人服务，不是间接的，而是直接的。”",
-        "他继续说道：“所以，说实话，我并不是想逃跑或停止表演，而是想开始更多地为人们提供实际服务，甚至可能追求一份能让我做到这一点的职业。”他补充说，他正在考虑学习“获得治疗师执照”，因为他的朋友“告诉我，我是一个可以依靠的好肩膀，而且我真的很有同理心。”",
-        "八月，这位演员解释说，他并不是要“退休”或“退出”，而是要搁置他的“职业生涯”。他形容自己的演艺梦想的分量“令人惊讶地压抑”。 “这是我个人的问题，而不是整个好莱坞的问题，”他在 Instagram 上发帖写道。 “但我发现自己正处于一个十字路口，一方面是作为一名专业演员所需要的固有的自我参与，另一方面是为有需要的人提供更多自己的强烈愿望，在这两者之间"
-      ],
-      "originalContent": "Months after “Supergirl” and “10 Things I Hate About You” star David Krumholtz announced he was putting his acting career on pause, he is now clarifying that he didn’t mean he would “stop acting” and “just run away,” but rather wanted to take some time to be “in service” to others.\n\nKrumholtz made the admission in a new interview with Page Six. “I feel very accomplished and lucky and grateful to have had the opportunities to make people laugh, cry, feel things. It’s more than an actor could ever hope for,” he told the outlet. “I want something new for my life, to be in service, more in service, not so indirectly, but directly to other people.”\n\nHe continued: “So, really, it wasn’t so much that I wanted to just run away or stop acting as much as I wanted to start being more hands-on in service to people, and perhaps even pursue a career that would allow me to do that.” He added that he’s considered studying to “get a therapist’s license” because his friends “have told me that I’m a good shoulder to cry on and that I really am an empath.”\n\nIn August, the actor explained he wasn’t “retiring” or “quitting,” but rather putting his “career on hold.” He described the weight of his acting dreams as “surprisingly oppressive.” “That’s a me problem, not a Hollywood as a whole problem,” he wrote in an Instagram post. “But I find myself at a crossroads between the inherent self-involvement being a professional actor requires and a burning desire to give more of myself to others in need, in whatever way I can. And so, for the time being, I’m pursuing that goal. There’s still more work to come. Stuff to be seen. And as always, I really hope you enjoy what I’ve put out there. Just,… gimme a sec,” he concluded.\n\nThe actor is currently doing press for Paramount Pictures’ sports biopic “Mr. Irrelevant,” which tells the real-life story of New York Giants player John Tuggle, the final pick of the 1983 NFL draft. The film also stars Isabel May, David Corenswet and Michael Shannon. Krumholtz plays longtime Giants staffer Julius “Whitey” Horai.\n\n“Mr. Irrelevant” is in theaters now.",
-      "source": {
-        "name": "Variety·好莱坞影视"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa5edb198bf4ff90f24ab3841",
-        "original": "https://variety.com/2026/film/news/david-krumholtz-stop-acting-clarifiy-career-on-hold-1236984831/"
-      },
-      "publishedAt": "2026-12-27T22:46:42.000Z",
-      "discoveredAt": "2026-12-27T23:36:47.429Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "流媒体",
-        "视频",
-        "模型发布",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「大卫·克鲁霍尔茨表示，在宣布暂停职业生涯后，…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa5edb198bf4ff90f24ab3841"
-      }
-    },
-    {
-      "id": "a5d540d2e799ef803728ddba0",
-      "title": "【全球票房】艾玛·沃特森 (Emma Watson) 从牛津大学毕业，获得创意写作硕士学位，并推出 Poetry Substack",
-      "originalTitle": "Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack",
-      "summary": "艾玛·沃特森 (Emma Watson) 与世界分享了自己的银幕才华 25 年后，凭借最新的学位，她在自己的简历中增添了作家的身份。这位女演员透露，她最近从牛津大学毕业，获得了创意写作硕士学位，并推出了同名的 Substack 诗歌通讯来庆祝这一学位。（来源：Deadline·全球票房与影视工业）",
-      "content": "艾玛·沃特森 (Emma Watson) 与世界分享了自己的银幕才华 25 年后，凭借最新的学位，她在自己的简历中增添了作家的身份。这位女演员透露，她最近从牛津大学毕业，获得了创意写作硕士学位，并推出了同名的 Substack 诗歌通讯来庆祝这一学位。",
-      "paragraphs": [
-        "艾玛·沃特森 (Emma Watson) 与世界分享了自己的银幕才华 25 年后，凭借最新的学位，她在自己的简历中增添了作家的身份。这位女演员透露，她最近从牛津大学毕业，获得了创意写作硕士学位，并推出了同名的 Substack 诗歌通讯来庆祝这一学位。"
-      ],
-      "originalContent": "After 25 years of sharing her onscreen talents with the world, Emma Watson has added writer to her resume with her latest degree. The actress revealed that she recently graduated from Oxford University with a master's degree in creative writing, which she celebrated with the launch of a self-titled Substack poetry newsletter.\n\n\"This picture was [&#8230;]",
-      "source": {
-        "name": "Deadline·全球票房与新片"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5d540d2e799ef803728ddba0",
-        "original": "https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082/"
-      },
-      "publishedAt": "2026-12-27T22:01:38.000Z",
-      "discoveredAt": "2026-12-27T23:36:42.941Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "全球票房",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「艾玛·沃特森 (Emma Watson) 从…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5d540d2e799ef803728ddba0"
-      }
-    },
-    {
-      "id": "ab52f804e0ed796e296e2dadf",
-      "title": "【全球票房】恐怖电影的下一波浪潮：2027 年将发生什么，从导演噩梦到独立电影突破",
-      "originalTitle": "Horror Movies’ Next Wave: What’s Coming In 2027, From Auteur Nightmares To Indie Breakouts",
-      "summary": "2026 年又是恐怖片强劲的一年，该类型片在国内票房收入超过 10 亿美元，其中以《Obsession》的库里·巴克 (Curry Barker) 和《Backrooms》的凯恩·帕森斯 (Kane Parsons) 为独立电影的突破带头，这两位电影制作人在在大银幕上崭露头角之前，先在 YouTube 上磨练了自己的技艺。（来源：Deadline·全球票房与影视工业）",
-      "content": "2026 年又是恐怖片强劲的一年，该类型片在国内票房收入超过 10 亿美元，其中以《Obsession》的库里·巴克 (Curry Barker) 和《Backrooms》的凯恩·帕森斯 (Kane Parsons) 为独立电影的突破带头，这两位电影制作人在在大银幕上崭露头角之前，先在 YouTube 上磨练了自己的技艺。\n\n本月奥斯卡入围名单的公布进一步凸显了该类型的关键成功，四部恐怖片和恐怖相关影片在奥斯卡奖提名的角逐中取得了进展。继罗伯特·艾格斯 (Robert Eggers) 的哥特式恐怖片《诺斯费拉图》 (Nosferatu) 于 2025 年获得四项奥斯卡提名后，罗伯特·艾格斯 (Robert Eggers) 再次回归颁奖典礼，凭借《沃武夫》入围摄影、化妆和发型设计类别。\n\n第 99 届奥斯卡金像奖的正式提名将于 1 月 21 日公布。\n\n2026 年奥斯卡金像奖标志着恐怖片的丰收年，瑞恩·库格勒 (Ryan Coogler) 执导的吸血鬼史诗片《罪人》破纪录地获得了 16 项提名，成为奥斯卡历史上获得提名最多的电影。该片荣获四项奥斯卡奖，其中库格勒获得最佳原创剧本奖，迈克尔·B·乔丹获得最佳男主角奖，电影配乐获得最佳摄影奖和最佳原创配乐奖。",
-      "paragraphs": [
-        "2026 年又是恐怖片强劲的一年，该类型片在国内票房收入超过 10 亿美元，其中以《Obsession》的库里·巴克 (Curry Barker) 和《Backrooms》的凯恩·帕森斯 (Kane Parsons) 为独立电影的突破带头，这两位电影制作人在在大银幕上崭露头角之前，先在 YouTube 上磨练了自己的技艺。",
-        "本月奥斯卡入围名单的公布进一步凸显了该类型的关键成功，四部恐怖片和恐怖相关影片在奥斯卡奖提名的角逐中取得了进展。继罗伯特·艾格斯 (Robert Eggers) 的哥特式恐怖片《诺斯费拉图》 (Nosferatu) 于 2025 年获得四项奥斯卡提名后，罗伯特·艾格斯 (Robert Eggers) 再次回归颁奖典礼，凭借《沃武夫》入围摄影、化妆和发型设计类别。",
-        "第 99 届奥斯卡金像奖的正式提名将于 1 月 21 日公布。",
-        "2026 年奥斯卡金像奖标志着恐怖片的丰收年，瑞恩·库格勒 (Ryan Coogler) 执导的吸血鬼史诗片《罪人》破纪录地获得了 16 项提名，成为奥斯卡历史上获得提名最多的电影。该片荣获四项奥斯卡奖，其中库格勒获得最佳原创剧本奖，迈克尔·B·乔丹获得最佳男主角奖，电影配乐获得最佳摄影奖和最佳原创配乐奖。"
-      ],
-      "originalContent": "It was another strong year for horror in 2026, with the genre bringing in more than $1 billion at the domestic box office, spearheaded by indie breakouts from Curry Barker with Obsession and Kane Parsons with Backrooms, two filmmakers who honed their craft on YouTube before making their mark on the big screen.\n\nThe unveiling of the Oscar shortlists this month further highlighted the genre’s critical success, with four horror and horror-adjacent features advancing in the race for Academy Award nominations. Robert Eggers returns to the awards conversation with Werwulf, shortlisted in the Cinematography and Makeup and Hairstyling categories, following the four Oscar nominations his gothic horror Nosferatu received in 2025. Maggie Gyllenhaal’s reimagining of the Frankenstein mythology The Bride! was shortlisted in the same two categories, while Barker’s Obsession advances in Original Score and Takashi Yamazaki’s Godzilla Minus Zero in Visual Effects.\n\nOfficial nominations for the 99th Oscars will be announced January 21.\n\nThe 2026 Academy Awards marked a bumper year for horror, with Ryan Coogler’s vampire epic Sinners receiving a record-breaking 16 nominations, making it the most-nominated film in Oscar history. The film took home four Oscars, with Coogler winning Best Original Screenplay, Michael B. Jordan winning Best Actor, and the film scoring wins for Best Cinematography and Best Original Score.\n\nNotably, Guillermo del Toro’s adaptation of Mary Shelley’s Frankenstein for Netflix scored three wins for Best Production Design, Best Costume Design and Best Makeup and Hairstyling, while Amy Madigan took home the Oscar for Best Supporting Actress for her portrayal of Aunt Gladys in Zach Cregger’s Weapons.\n\nJonathan Demme’s 1991 psychological horror The Silence of the Lambs remains a benchmark for the genre at the Academy Awards, making history at the 1992 ceremony with its “Big Five” sweep, winning Best Picture, Director, Actor, Actress and Adapted Screenplay.\n\nHorror continued to be a driving force at the box office in 2026, with buzzy indie films Obsession taking in $263.5 million and Backrooms $197.5 million domestically, both securing a spot among the year’s 10 highest-grossing films at the domestic box office to date. Established studio franchises also proved their staying power, with Resident Evil bringing in $161 million and Scream 7 $121.9 million.\n\nThe coming year, meanwhile, is poised to be even more intriguing for the genre’s critical and commercial standing, with several high-profile projects from acclaimed auteurs holding the potential to generate Oscar buzz.\n\nWhile a number of anticipated projects have yet to secure release dates, 2027 promises a compelling lineup of horror films. From Mike Flanagan’s The Exorcist: Martyrs, Barker’s sophomore feature Anything But Ghosts to new installments and reimaginings of successful horror franchises, including The Mummy: Book of the Dead, The Conjuring: First Communion, The Blair Witch Project, Paranormal Activity and A Quiet Place Part III, alongside a slate of promising indie debuts, the year is shaping up to be a bloody great one for horror.\n\nHere’s a look at some of the upcoming films that have the potential to become sleeper hits at the box office and generate awards buzz.",
-      "source": {
-        "name": "Deadline·全球票房与新片"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab52f804e0ed796e296e2dadf",
-        "original": "https://deadline.com/2026/12/horror-movies-2027-release-dates-1236690410/"
-      },
-      "publishedAt": "2026-12-27T21:30:00.000Z",
-      "discoveredAt": "2026-12-27T23:36:47.429Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "全球票房",
-        "视频",
-        "模型发布",
-        "现象/趋势",
-        "产品更新"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「恐怖电影的下一波浪潮：2027 年将发生什么…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab52f804e0ed796e296e2dadf"
-      }
-    },
-    {
-      "id": "a22237c60bdc438c8a832d9c6",
-      "title": "【全球票房】大卫·克鲁霍尔茨并不打算“停止表演”，考虑获得治疗师执照以“更多地服务”",
-      "originalTitle": "David Krumholtz Doesn’t Plan To “Stop Acting,” Considering Getting Therapist License To Be “More In Service”",
-      "summary": "大卫·克鲁霍尔茨在银幕上扮演了三十多年的角色，他并不打算放弃他的演艺事业。在宣布“无限期暂停”演艺生涯后，这位《女超人》演员最近解释说，他的决定是因为他希望“比演戏更亲力亲为地为人们服务”。（来源：Deadline·全球票房与影视工业）",
-      "content": "大卫·克鲁霍尔茨在银幕上扮演了三十多年的角色，他并不打算放弃他的演艺事业。在宣布“无限期暂停”演艺生涯后，这位《女超人》演员最近解释说，他的决定是因为他希望“比演戏更亲力亲为地为人们服务”。",
-      "paragraphs": [
-        "大卫·克鲁霍尔茨在银幕上扮演了三十多年的角色，他并不打算放弃他的演艺事业。在宣布“无限期暂停”演艺生涯后，这位《女超人》演员最近解释说，他的决定是因为他希望“比演戏更亲力亲为地为人们服务”。"
-      ],
-      "originalContent": "With more than three decades of onscreen roles under his belt, David Krumholtz isn't planning to abandon his acting career. Following his announcement that he's taking an \"indefinite break\" from acting, the Supergirl actor recently explained that his decision came from a desire to be \"more hands-on in service to people\" than acting allows.\n\n\"I [&#8230;]",
-      "source": {
-        "name": "Deadline·全球票房与新片"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a22237c60bdc438c8a832d9c6",
-        "original": "https://deadline.com/2026/12/david-krumholtz-doesnt-plan-stop-acting-considering-therapist-license-1237259065/"
-      },
-      "publishedAt": "2026-12-27T21:28:57.000Z",
-      "discoveredAt": "2026-12-27T23:36:48.794Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "全球票房",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「大卫·克鲁霍尔茨并不打算“停止表演”，考虑获…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a22237c60bdc438c8a832d9c6"
-      }
-    },
-    {
-      "id": "a842a1f04ac7acadd4250ed1c",
-      "title": "【流媒体巨制】诺伯特·普特南 (Norbert Putnam)，埃尔维斯·普雷斯利 (Elvis Presley) 的贝斯手，吉米·巴菲特 (Jimmy Buffett) 和丹·福格尔伯格 (Dan Fogelberg) 的热门歌曲制作人，去世，享年 84 岁",
-      "originalTitle": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84",
-      "summary": "诺伯特·普特南 (Norbert Putnam) 去世，享年 84 岁。诺伯特·普特南 (Norbert Putnam) 去世，享年 84 岁。诺伯特·普特南 (Norbert Putnam) 去世，享年 84 岁。乡村音乐名人堂博物馆宣布了他的去世消息。（来源：Variety·全球流媒体与影视商业）",
-      "content": "诺伯特·普特南 (Norbert Putnam) 去世，享年 84 岁。诺伯特·普特南 (Norbert Putnam) 去世，享年 84 岁。诺伯特·普特南 (Norbert Putnam) 去世，享年 84 岁。乡村音乐名人堂博物馆宣布了他的去世消息。\n\n没有确切的死亡日期或死因[…]",
-      "paragraphs": [
-        "诺伯特·普特南 (Norbert Putnam) 去世，享年 84 岁。诺伯特·普特南 (Norbert Putnam) 去世，享年 84 岁。诺伯特·普特南 (Norbert Putnam) 去世，享年 84 岁。乡村音乐名人堂博物馆宣布了他的去世消息。",
-        "没有确切的死亡日期或死因[…]"
-      ],
-      "originalContent": "Norbert Putnam, whose career as a musician ranged from playing bass on more than 120 Elvis Presley tracks to producing the career-establishing hits of Jimmy Buffett and Dan Fogelberg, has died at age 84. The death was announced by the Country Music Hall of Fame and Museum.\n\nNo exact date or cause of death was [&#8230;]",
-      "source": {
-        "name": "Variety·好莱坞影视"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a842a1f04ac7acadd4250ed1c",
-        "original": "https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/"
-      },
-      "publishedAt": "2026-12-27T21:04:51.000Z",
-      "discoveredAt": "2026-12-27T23:36:49.335Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "流媒体",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「诺伯特·普特南 (Norbert Putna…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a842a1f04ac7acadd4250ed1c"
-      }
-    },
-    {
-      "id": "ac868fad520deea94ae51a83e",
-      "title": "【流媒体巨制】杰克·布莱克表示，因德·纳瓦雷特应该因其“可怕”“痴迷”的表演而赢得奥斯卡最佳女主角：“她是那部电影的引擎”",
-      "originalTitle": "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
-      "summary": "奥斯卡提名可能还要一个月后才会公布，但杰克·布莱克已经明确地表明了他对最佳女演员的选择。在客串达纳·卡维和大卫·斯佩德的“Fly on the Wall”播客时，这位《摇滚学院》演员将 Inde Navarrette 提名为 2027 年最佳女演员奖的首选。（来源：Variety·全球流媒体与影视商业）",
-      "content": "奥斯卡提名可能还要一个月后才会公布，但杰克·布莱克已经明确地表明了他对最佳女演员的选择。在客串达纳·卡维和大卫·斯佩德的“Fly on the Wall”播客时，这位《摇滚学院》演员将 Inde Navarrette 提名为 2027 年最佳女演员奖的首选。",
-      "paragraphs": [
-        "奥斯卡提名可能还要一个月后才会公布，但杰克·布莱克已经明确地表明了他对最佳女演员的选择。在客串达纳·卡维和大卫·斯佩德的“Fly on the Wall”播客时，这位《摇滚学院》演员将 Inde Navarrette 提名为 2027 年最佳女演员奖的首选。"
-      ],
-      "originalContent": "Oscar nominations might not be announced for another month, but Jack Black is making his choice for best actress crystal clear. While guesting on Dana Carvey and David Spade’s “Fly on the Wall” podcast, the “School of Rock” actor named Inde Navarrette as his leading choice for best actress at the 2027 awards.\n\n“I'm gonna [&#8230;]",
-      "source": {
-        "name": "Variety·好莱坞影视"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac868fad520deea94ae51a83e",
-        "original": "https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/"
-      },
-      "publishedAt": "2026-12-27T20:53:30.000Z",
-      "discoveredAt": "2026-12-27T23:36:50.315Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "流媒体",
-        "视频",
-        "语音",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「杰克·布莱克表示，因德·纳瓦雷特应该因其“可…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac868fad520deea94ae51a83e"
-      }
-    },
-    {
-      "id": "ad897d80d94f20f3472d5f2ff",
-      "title": "【流媒体巨制】《组建乐队》参赛者兼伴舞者德诺什·贝内特 (Denosh Bennett) 去世，享年 50 岁",
-      "originalTitle": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
-      "summary": "参加“乐队组建”比赛的歌手兼舞者德诺什·贝内特 (Denosh Bennett) 在与癌症斗争六年后于周五去世。她50岁了。（来源：Variety·全球流媒体与影视商业）",
-      "content": "参加“乐队组建”比赛的歌手兼舞者德诺什·贝内特 (Denosh Bennett) 在与癌症斗争六年后于周五去世。她50岁了。\n\n贝内特的丈夫格雷格·西拉赞在社交媒体上宣布了贝内特的去世消息。 “带着毫无疑问会持续十辈子的悲伤，但我内心充满平静和感激，今天早上我向[…]道别。",
-      "paragraphs": [
-        "参加“乐队组建”比赛的歌手兼舞者德诺什·贝内特 (Denosh Bennett) 在与癌症斗争六年后于周五去世。她50岁了。",
-        "贝内特的丈夫格雷格·西拉赞在社交媒体上宣布了贝内特的去世消息。 “带着毫无疑问会持续十辈子的悲伤，但我内心充满平静和感激，今天早上我向[…]道别。"
-      ],
-      "originalContent": "Denosh Bennett, a singer and dancer who competed on “Making the Band,” died Friday after a six-year battle with cancer. She was 50.\n\nBennett’s husband, Greg Sieradzan, announced her death on social media. “With sorrow that will undoubtedly last ten lifetimes, yet with peace and gratitude in my heart, I said goodbye this morning to [&#8230;]",
-      "source": {
-        "name": "Variety·好莱坞影视"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad897d80d94f20f3472d5f2ff",
-        "original": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/"
-      },
-      "publishedAt": "2026-12-27T19:55:03.000Z",
-      "discoveredAt": "2026-12-27T23:36:52.118Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "流媒体",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「《组建乐队》参赛者兼伴舞者德诺什·贝内特 (…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad897d80d94f20f3472d5f2ff"
-      }
-    },
-    {
-      "id": "a6c2dff0f96f1d5952059a5e1",
-      "title": "【全球票房】迈克尔·约翰斯顿与布兰登·弗雷泽合作，饰演《木乃伊》粉丝，“感觉很疯狂”，忘记了台词",
-      "originalTitle": "Michael Johnston “Felt Crazy” Working With Brendan Fraser As Fan Of ‘The Mummy’, Forgot His Lines",
-      "summary": "布兰登·费舍 (Brendan Fraser) 时隔近 20 年后重返《木乃伊》系列，他作为演员的声誉已经先于片场。（来源：Deadline·全球票房与影视工业）",
-      "content": "布兰登·费舍 (Brendan Fraser) 时隔近 20 年后重返《木乃伊》系列，他作为演员的声誉已经先于片场。\n\n与奥斯卡奖得主一起出演《木乃伊：亡灵之书》的迈克尔·约翰斯顿最近解释说，加入演员阵容“感觉很疯狂”，他承认有时在观看弗雷泽表演时忘记了台词。\n\n“他们就像是，‘你好，说你的台词，’”约翰斯顿告诉《人物》杂志。 “我的反应是，‘抱歉，抱歉。我正在看《木乃伊》。’”\n\n弗雷泽和蕾切尔·薇兹再次饰演瑞克·奥康奈尔和伊芙琳·卡纳汉，他们的角色源于 1999 年的《木乃伊》，约翰·汉纳则饰演伊芙琳的弟弟乔纳森。",
-      "paragraphs": [
-        "布兰登·费舍 (Brendan Fraser) 时隔近 20 年后重返《木乃伊》系列，他作为演员的声誉已经先于片场。",
-        "与奥斯卡奖得主一起出演《木乃伊：亡灵之书》的迈克尔·约翰斯顿最近解释说，加入演员阵容“感觉很疯狂”，他承认有时在观看弗雷泽表演时忘记了台词。",
-        "“他们就像是，‘你好，说你的台词，’”约翰斯顿告诉《人物》杂志。 “我的反应是，‘抱歉，抱歉。我正在看《木乃伊》。’”",
-        "弗雷泽和蕾切尔·薇兹再次饰演瑞克·奥康奈尔和伊芙琳·卡纳汉，他们的角色源于 1999 年的《木乃伊》，约翰·汉纳则饰演伊芙琳的弟弟乔纳森。"
-      ],
-      "originalContent": "As Brendan Fraser returns to The Mummy franchise after nearly 20 years, his reputation as an actor has preceded him on set.\n\nMichael Johnston, who joins the Oscar winner in The Mummy: Book of the Dead, recently explained that joining the cast “felt crazy,” admitting that he even sometimes forgot his lines while watching Fraser perform.\n\n“They’re like, ‘Hello, say your line,'” Johnston told People. “I’m like, ‘Sorry, sorry. I’m watching The Mummy.'”\n\nFraser and Rachel Weisz reprise their roles as Rick O’Connell and Evelyn Carnahan, which they originated in 1999’s The Mummy, along with John Hannah as Evelyn’s brother Jonathan.\n\n“I watched those films over and over to the point where I was pretending that I was being chased by mummies or wrapping myself in toilet paper to be a mummy,” recalled Johnston. “So yeah, being there and sitting around the table with those actors and being a part of that story felt crazy.”\n\nIn February, Deadline reported that Fraser and Weisz will reprise their roles in a new The Mummy movie for Universal, directed by Radio Silence from a script by David Coggeshall. It’s expected to premiere May 19, 2028.\n\nJohnston began talks to join the cast in July, but his character has not yet been revealed.\n\nGet our Breaking News Alerts and Keep your inbox happy.\n\nDeadline is a part of PMX Global, LLC, a subsidiary of Penske Media Corporation. © 2026 Deadline Hollywood, LLC. All rights reserved.",
-      "source": {
-        "name": "Deadline·全球票房与新片"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6c2dff0f96f1d5952059a5e1",
-        "original": "https://deadline.com/2026/12/michael-johnston-forgot-lines-brendan-fraser-the-mummy-1237259017/"
-      },
-      "publishedAt": "2026-12-27T19:15:19.000Z",
-      "discoveredAt": "2026-12-27T19:31:01.780Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "全球票房",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「迈克尔·约翰斯顿与布兰登·弗雷泽合作，饰演《…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6c2dff0f96f1d5952059a5e1"
-      }
-    },
-    {
-      "id": "ada9d2b21ddffb04fc8d6400a",
-      "title": "【流媒体巨制】艾玛·沃特森因《哈利·波特》电视剧首映而获得牛津大学硕士学位：这种经历“对我来说是一个梦想”",
-      "originalTitle": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
-      "summary": "艾玛·沃特森在她的简历中又增加了一个学位。这位《哈利·波特》女演员表示，她于周四获得了牛津大学创意写作硕士学位，即 HBO 重启系列剧前两集首播的前一天。（来源：Variety·全球流媒体与影视商业）",
-      "content": "艾玛·沃特森在她的简历中又增加了一个学位。这位《哈利·波特》女演员表示，她于周四获得了牛津大学创意写作硕士学位，即 HBO 重启系列剧前两集首播的前一天。\n\n沃森在 Instagram 上宣布了这一消息，并与 […] 分享了一张为 The Shift 拍摄的照片。",
-      "paragraphs": [
-        "艾玛·沃特森在她的简历中又增加了一个学位。这位《哈利·波特》女演员表示，她于周四获得了牛津大学创意写作硕士学位，即 HBO 重启系列剧前两集首播的前一天。",
-        "沃森在 Instagram 上宣布了这一消息，并与 […] 分享了一张为 The Shift 拍摄的照片。"
-      ],
-      "originalContent": "Emma Watson is adding another degree to her resume. The “Harry Potter” actress shared that she’d earned her Master’s in Creative Writing from Oxford University on Thursday, the day before the first two episodes of HBO’s rebooted series premiered.\n\nWatson made the announcement on Instagram, sharing a photo from a shoot for The Shift with [&#8230;]",
-      "source": {
-        "name": "Variety·好莱坞影视"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ada9d2b21ddffb04fc8d6400a",
-        "original": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/"
-      },
-      "publishedAt": "2026-12-27T18:40:07.000Z",
-      "discoveredAt": "2026-12-27T19:31:00.581Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "流媒体",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「艾玛·沃特森因《哈利·波特》电视剧首映而获得…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ada9d2b21ddffb04fc8d6400a"
-      }
-    },
-    {
-      "id": "a943668061f85838dbe16e767",
-      "title": "【全球票房】《世界末日》涨至 $1.5B； 《沙丘 3》的票房收入接近 4 亿美元； 《勇敢者游戏：开放世界》全球票房 1.14 亿美元",
-      "originalTitle": "‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office",
-      "summary": "X战警、神奇四侠、复仇者联盟和雷电的银幕混搭——我们说的是《复仇者联盟：世界末日》——继续为迪士尼带来红利，因为罗素兄弟执导的 MCU 作品在前 12 天内飙升至 $1.54B；使其成为 2026 年当前的第 3 个版本，以及 2026 年的第 3 个版本。（来源：Deadline·全球票房与影视工业）",
-      "content": "X战警、神奇四侠、复仇者联盟和雷电的银幕混搭——我们说的是《复仇者联盟：世界末日》——继续为迪士尼带来红利，因为罗素兄弟执导的 MCU 作品在前 12 天内飙升至 $1.54B；使其成为 2026 年当前的第 3 个版本，以及 2026 年的第 3 个版本。\n\n历史上第 15 次发布。全球[…]",
-      "paragraphs": [
-        "X战警、神奇四侠、复仇者联盟和雷电的银幕混搭——我们说的是《复仇者联盟：世界末日》——继续为迪士尼带来红利，因为罗素兄弟执导的 MCU 作品在前 12 天内飙升至 $1.54B；使其成为 2026 年当前的第 3 个版本，以及 2026 年的第 3 个版本。",
-        "历史上第 15 次发布。全球[…]"
-      ],
-      "originalContent": "The onscreen mash-up between the X-Men, Fantastic Four, Avengers and Thunderbolts &#8211;we're talkin' Avengers: Doomsday&#8212; continues to pay dividends to Disney as the Russo brothers directed MCU title has soared to $1.54B in its first 12 days; making it the No. 3 release currently of 2026, and the No.\n\n15 release of all-time. The global [&#8230;]",
-      "source": {
-        "name": "Deadline·全球票房与新片"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a943668061f85838dbe16e767",
-        "original": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/"
-      },
-      "publishedAt": "2026-12-27T18:36:41.000Z",
-      "discoveredAt": "2026-12-27T19:31:02.576Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "全球票房",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「《世界末日》涨至 $1.5B； 《沙丘 3》…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a943668061f85838dbe16e767"
-      }
-    },
-    {
-      "id": "a076ad379de9db56e496e9d36",
-      "title": "【全球票房】德诺什·贝内特 (Denosh Bennett) 去世：《Making the Band》和《Hairspra​​y Live!》表演者享年 50 岁",
-      "originalTitle": "Denosh Bennett Dies: ‘Making the Band’ & ‘Hairspray Live!’ Performer Was 50",
-      "summary": "参与制作乐队的歌手兼舞者德诺什·贝内特 (Denosh Bennett) 去世。她50岁了。（来源：Deadline·全球票房与影视工业）",
-      "content": "参与制作乐队的歌手兼舞者德诺什·贝内特 (Denosh Bennett) 去世。她50岁了。\n\n周六，贝内特的丈夫格雷格·西拉德赞 (Greg Sieradzan) 宣布，贝内特在被诊断出患有癌症六年后，于当天早上“非常平静、无痛苦，而且我相信她已经接受了”去世。 “毫无疑问，悲伤将持续十辈子，但[……]",
-      "paragraphs": [
-        "参与制作乐队的歌手兼舞者德诺什·贝内特 (Denosh Bennett) 去世。她50岁了。",
-        "周六，贝内特的丈夫格雷格·西拉德赞 (Greg Sieradzan) 宣布，贝内特在被诊断出患有癌症六年后，于当天早上“非常平静、无痛苦，而且我相信她已经接受了”去世。 “毫无疑问，悲伤将持续十辈子，但[……]"
-      ],
-      "originalContent": "Denosh Bennett, the singer and dancer who competed on Making the Band, has died. She was 50.\n\nOn Saturday, Bennett's husband Greg Sieradzan announced that she died that morning \"very peacefully, pain-free and, I believe, in acceptance,\" six years after she was diagnosed with cancer. \"With sorrow that will undoubtedly last ten lifetimes, yet with [&#8230;]",
-      "source": {
-        "name": "Deadline·全球票房与新片"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a076ad379de9db56e496e9d36",
-        "original": "https://deadline.com/2026/12/denosh-bennett-dies-making-the-band-1237259043/"
-      },
-      "publishedAt": "2026-12-27T18:14:58.000Z",
-      "discoveredAt": "2026-12-27T19:31:03.115Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "全球票房",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「德诺什·贝内特 (Denosh Bennet…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a076ad379de9db56e496e9d36"
-      }
-    },
-    {
-      "id": "a97742904ad5d83586dd31390",
-      "title": "【全球票房】《人造》模型顶级限量上映，场场爆满； 《首演》广泛发行——专业票房",
-      "originalTitle": "‘Artificial’ Models A Top Limited Opening, Sold-Out Screenings; ‘The Debut’ Sings In Wide Release — Specialty Box Office",
-      "summary": "这是一个超级独立周末。卢卡·瓜达格尼诺 (Luca Guadagnino) 执导的《霓虹灯人工》 (Neon’s Artificial) 创下了有记录以来第二高的假日票房纪录，在有限的首映礼上取得了惊人的成绩，五家影院的三天票房预计为 45.6 万美元，每场平均票房为 9.1 万美元。（来源：Deadline·全球票房与影视工业）",
-      "content": "这是一个超级独立周末。卢卡·瓜达格尼诺 (Luca Guadagnino) 执导的《霓虹灯人工》 (Neon’s Artificial) 创下了有记录以来第二高的假日票房纪录，在有限的首映礼上取得了惊人的成绩，五家影院的三天票房预计为 45.6 万美元，每场平均票房为 9.1 万美元。\n\n《首演》在假日季上映后取得了出色的成绩，在 1,230 块银幕上获得了 800 万美元的票房 […]",
-      "paragraphs": [
-        "这是一个超级独立周末。卢卡·瓜达格尼诺 (Luca Guadagnino) 执导的《霓虹灯人工》 (Neon’s Artificial) 创下了有记录以来第二高的假日票房纪录，在有限的首映礼上取得了惊人的成绩，五家影院的三天票房预计为 45.6 万美元，每场平均票房为 9.1 万美元。",
-        "《首演》在假日季上映后取得了出色的成绩，在 1,230 块银幕上获得了 800 万美元的票房 […]"
-      ],
-      "originalContent": "It was a super indie weekend. On the second-biggest holiday box office frame on record, Neon’s Artificial by Luca Guadagnino delivered a terrific limited opening with an estimated three-day gross of $456K across five theaters for a per-screen average of $91k.\n\nThe Debut had a superb holiday expansion, grossing $8 million on 1,230 screens for [&#8230;]",
-      "source": {
-        "name": "Deadline·全球票房与新片"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a97742904ad5d83586dd31390",
-        "original": "https://deadline.com/2026/12/indie-film-box-office-strong-with-artificial-the-debut-1237258979/"
-      },
-      "publishedAt": "2026-12-27T18:09:34.000Z",
-      "discoveredAt": "2026-12-27T19:31:03.723Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "全球票房",
-        "视频",
-        "模型发布",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「《人造》模型顶级限量上映，场场爆满； 《首演…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a97742904ad5d83586dd31390"
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae3baf338489f6283f9983ca4"
       }
     }
   ]
