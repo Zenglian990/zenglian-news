@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T23:37:04.156Z",
+  "generatedAt": "2026-12-28T05:36:01.257Z",
   "query": {
     "mode": "selected",
     "category": "culture",
@@ -10,6 +10,505 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "a1115a6b1db4ae10b7127e502",
+      "title": "【少数派效率】一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+      "originalTitle": null,
+      "summary": "少数派·数字生活与效率工具一手报道：一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势。高品质数字消费指南，深度分享生产力工具、AI 工作流与软硬件效率实践。",
+      "content": "Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。\n\n桌面上同时摆着一台 MacBook Air 和一台 Mac Mini，开启苹果的通用控制后，光标从笔记本屏幕边缘一滑就能无缝进入台式机屏幕，打字、滚动、拖拽文件都很顺滑。\n\n但对 BetterTouchTool 重度用户来说，这种顺滑会在三指手势上瞬间卡壳：平时在笔记本上习惯了三指关标签页、三指左右滑切标签，光标一滑到 Mac Mini 上，肌肉记忆照常一划——屏幕毫无反应。\n\n原因很直接：苹果没有给通用控制开放第三方接口，跨屏时系统只转发基础的指针移动、点击和键盘输入，不会把多指触控板手势传给另一台 Mac。\n\n既然系统不转发手势，我们就自己搭一条局域网「传话筒」。整个方案只有一句话：主控端识别手势并判断光标位置，光标在本地就本地执行，光标跨屏了就发一条局域网指令让另一台 Mac 执行。\n\n核心判断依据是 macOS 的一个特性：只要光标通过通用控制滑到另一台 Mac 上，主控端的前台进程就会自动变成 com.apple.universalcontrol。利用这个状态，就能把两台设备的控制权彻底隔离开，互不误触。\n\n打开 Mac Mini 的 BTT Settings → Web Server：\n\n进入 Mac Mini 的 Automations & Named & Other Triggers，新建三个 Named Trigger。\n\n为了让快捷键精准落在光标指向的窗口上，每个 Trigger 都按顺序配置这三步动作：\n\nActivate/Bring to Front Window Under Cursor（先激活光标下的窗口）",
+      "paragraphs": [
+        "Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。",
+        "桌面上同时摆着一台 MacBook Air 和一台 Mac Mini，开启苹果的通用控制后，光标从笔记本屏幕边缘一滑就能无缝进入台式机屏幕，打字、滚动、拖拽文件都很顺滑。",
+        "但对 BetterTouchTool 重度用户来说，这种顺滑会在三指手势上瞬间卡壳：平时在笔记本上习惯了三指关标签页、三指左右滑切标签，光标一滑到 Mac Mini 上，肌肉记忆照常一划——屏幕毫无反应。",
+        "原因很直接：苹果没有给通用控制开放第三方接口，跨屏时系统只转发基础的指针移动、点击和键盘输入，不会把多指触控板手势传给另一台 Mac。",
+        "既然系统不转发手势，我们就自己搭一条局域网「传话筒」。整个方案只有一句话：主控端识别手势并判断光标位置，光标在本地就本地执行，光标跨屏了就发一条局域网指令让另一台 Mac 执行。",
+        "核心判断依据是 macOS 的一个特性：只要光标通过通用控制滑到另一台 Mac 上，主控端的前台进程就会自动变成 com.apple.universalcontrol。利用这个状态，就能把两台设备的控制权彻底隔离开，互不误触。",
+        "打开 Mac Mini 的 BTT Settings → Web Server：",
+        "进入 Mac Mini 的 Automations & Named & Other Triggers，新建三个 Named Trigger。",
+        "为了让快捷键精准落在光标指向的窗口上，每个 Trigger 都按顺序配置这三步动作：",
+        "Activate/Bring to Front Window Under Cursor（先激活光标下的窗口）"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "少数派·数字生活与效率工具"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1115a6b1db4ae10b7127e502",
+        "original": "https://sspai.com/post/121230"
+      },
+      "publishedAt": "2026-12-28T03:33:59.000Z",
+      "discoveredAt": "2026-12-28T05:35:37.866Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "教程/实践",
+        "产品更新",
+        "MCP/工具调用",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「一日一技 | 用 BetterTouchTo…」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1115a6b1db4ae10b7127e502"
+      }
+    },
+    {
+      "id": "a873e7ef38562f30cd357d366",
+      "title": "【全球票房】乔·罗素解释《世界末日》片尾字幕场景：“事情会变得疯狂”",
+      "originalTitle": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
+      "summary": "乔·罗素揭示了备受关注的《复仇者联盟：世界末日》片尾彩蛋序列，以及它与即将上映的《复仇者联盟：秘密战争》的关系。要点是：“事情会变得疯狂。”（来源：Deadline·全球票房与影视工业）",
+      "content": "乔·罗素揭示了备受关注的《复仇者联盟：世界末日》片尾彩蛋序列，以及它与即将上映的《复仇者联盟：秘密战争》的关系。要点是：“事情会变得疯狂。”\n\n在片尾字幕之后，剪辑以爬行动物的眼球开始，随着镜头拉远，一个非常像绿巨人的红色人物骑着霸王龙，身处一个看起来与电影刚刚跨越的任何行星都不同的世界。这个新星球被称为“战场世界”。\n\n这个特定区域就是野蛮之地，由斯坦·李和杰克·柯比在《X 战警 #10》（1965 年）中首次引入。在漫画中，史前的土地是由外星人努瓦利人创造的，以保护那个时期的恐龙和其他生命形式。蛮荒之地位于南极。得益于两亿年前的努瓦利外星技术，这片绿洲使原本冰冻的土地变得适合居住。\n\n乍一看，我想到的是哈里森·福特的红浩克，而红浩克在《战场世界》中确实有一个派系。正如我们从《复仇者联盟：终局之战：安可》片尾彩蛋场景中了解到的那样，《毁灭战士》确实绑架了无敌浩克。 2015 年的漫画迷你剧《绿巨人星球》包含了战场世界中存在的恐龙。这群骑着红色霸王龙的红色绿巨人甚至可能在戏弄与绿巨人同居在这个星球上的魔鬼恐龙。",
+      "paragraphs": [
+        "乔·罗素揭示了备受关注的《复仇者联盟：世界末日》片尾彩蛋序列，以及它与即将上映的《复仇者联盟：秘密战争》的关系。要点是：“事情会变得疯狂。”",
+        "在片尾字幕之后，剪辑以爬行动物的眼球开始，随着镜头拉远，一个非常像绿巨人的红色人物骑着霸王龙，身处一个看起来与电影刚刚跨越的任何行星都不同的世界。这个新星球被称为“战场世界”。",
+        "这个特定区域就是野蛮之地，由斯坦·李和杰克·柯比在《X 战警 #10》（1965 年）中首次引入。在漫画中，史前的土地是由外星人努瓦利人创造的，以保护那个时期的恐龙和其他生命形式。蛮荒之地位于南极。得益于两亿年前的努瓦利外星技术，这片绿洲使原本冰冻的土地变得适合居住。",
+        "乍一看，我想到的是哈里森·福特的红浩克，而红浩克在《战场世界》中确实有一个派系。正如我们从《复仇者联盟：终局之战：安可》片尾彩蛋场景中了解到的那样，《毁灭战士》确实绑架了无敌浩克。 2015 年的漫画迷你剧《绿巨人星球》包含了战场世界中存在的恐龙。这群骑着红色霸王龙的红色绿巨人甚至可能在戏弄与绿巨人同居在这个星球上的魔鬼恐龙。"
+      ],
+      "originalContent": "Joe Russo is shedding some light on the much talked about end-credits sequence from Avengers: Doomsday and how it related to the forthcoming Avengers: Secret Wars. The gist: “Things are going to get crazy.”\n\nFollowing the credits, the clip opens on a reptilian eyeball, and as the camera zooms out, a very Hulk-like red figure is riding a T-Rex in a world that looks different from any of the planets the film has just jumped between. This new planet is known as Battleworld.\n\nThis specific region is The Savage Land, which was first introduced in The X-Men #10 (1965) by Stan Lee and Jack Kirby. In the comics, the prehistoric pocket of land was created by the alien Nuwali to preserve dinosaurs and other life forms of that period. The Savage Land lies at the south pole. The oasis makes the otherwise frozen land inhabitable thanks to 200 million year-old Nuwali alien technology.\n\nAt first glance, Harrison Ford’s Red Hulk comes to mind, and Red Hulks do have a faction on Battleworld. Doom did kidnap the Incredible Hulk as we learned from an Avengers: Endgame: The Encore post credit scene. A comic book miniseries from 2015 titled Planet Hulk includes dinosaurs existing on Battleworld. The group of red hulks riding red T-Rexes could even be teasing Devil Dinosaurs, which cohabitate that planet with the hulks.\n\n“Part of why those dinosaurs show up at the end of it — it’s two reasons,” Joe Russo told Comic Book Resources. “One is, ‘Get ready, because things are going to get crazy.’ It’s an announcement of where we’re going, right? That this is going to be high fantasy. It’s another big swing. It’s going to be completely unexpected. Like Anthony and I said earlier in the year, we hope you walk out of it saying, ‘I’ve never seen a movie like that.’\n\nHe added, “Because Battleworld is so specific and unique and compelling. And then the other reason we did that tag was just to show you the level of threat that awaits the heroes who remain. Battleworld is a world that operates off of primacy and ‘Might is Right.’ You have to survive it. Not only were the characters, were our heroes, beat to sh*t by the end of Doomsday, but now they have to contend with Battleworld.”\n\nGet our Breaking News Alerts and Keep your inbox happy.\n\nDeadline is a part of PMX Global, LLC, a subsidiary of Penske Media Corporation. © 2026 Deadline Hollywood, LLC. All rights reserved.",
+      "source": {
+        "name": "Deadline·全球票房与新片"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a873e7ef38562f30cd357d366",
+        "original": "https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/"
+      },
+      "publishedAt": "2026-12-28T03:30:42.000Z",
+      "discoveredAt": "2026-12-28T05:35:37.074Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "全球票房",
+        "视频",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「乔·罗素解释《世界末日》片尾字幕场景：“事情…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a873e7ef38562f30cd357d366"
+      }
+    },
+    {
+      "id": "a59226985b6721bbe97b06115",
+      "title": "【文化消费】文化和旅游部发布元旦、春节假期出游提示",
+      "originalTitle": null,
+      "summary": "中新网12月28日电 据“文旅之声”微信公众号消息，2027年元旦、春节假期即将来临，文化和旅游部提醒广大游客：",
+      "content": "中新网12月28日电 据“文旅之声”微信公众号消息，2027年元旦、春节假期即将来临，文化和旅游部提醒广大游客：\n\n一、做好出游准备。提前了解途经地、目的地天气、交通及旅游景区开放情况和门票预约措施，注意低温、雨雪、冰冻等灾害性天气预警预报信息，合理规划旅游线路及时间。选择有经营资质的旅行社。密切关注出境游目的地安全形势和注意事项，不前往高风险地区。\n\n二、提高安全意识。旅途中要关注安全警示、风险提示、游客须知等内容，加强自身安全的防护。谨慎参与高空、高速、水上、潜水、探险等高风险项目，根据个人身体情况量力而行，参加活动时严格遵守安全操作规范，听从工作人员指引，不做可能危及自身及他人安全的举动。不前往未开发开放、缺乏安全保障的区域。\n\n三、关注出行安全。驾乘机动车或乘坐公共交通工具全程系好安全带，乘坐游船按规定穿着救生衣。自驾游前提前检查车辆状态，遭恶劣天气及时调整行程，必要时做好防滑等安全保护措施。遵守道路交通规则，杜绝疲劳驾驶、酒后驾驶。\n\n四、注意消防安全。入住宾馆时，主动了解应急疏散路线，不躺卧在沙发上、床上吸烟，不乱扔烟头，注意用电安全。游览景区、公共文化场馆、文物保护单位等场所时，严格遵守消防安全管理和森林防火各项规定。\n\n五、倡导文明出游。遵守法律法规和公序良俗。参观游览时，自觉排队等候、文明礼让，爱护文物古迹、自然环境和公共设施，不在游览区域随意丢弃垃圾。尊重他人权益，理性处理纠纷。践行“光盘行动”，做到环保节约，低碳出游。",
+      "paragraphs": [
+        "中新网12月28日电 据“文旅之声”微信公众号消息，2027年元旦、春节假期即将来临，文化和旅游部提醒广大游客：",
+        "一、做好出游准备。提前了解途经地、目的地天气、交通及旅游景区开放情况和门票预约措施，注意低温、雨雪、冰冻等灾害性天气预警预报信息，合理规划旅游线路及时间。选择有经营资质的旅行社。密切关注出境游目的地安全形势和注意事项，不前往高风险地区。",
+        "二、提高安全意识。旅途中要关注安全警示、风险提示、游客须知等内容，加强自身安全的防护。谨慎参与高空、高速、水上、潜水、探险等高风险项目，根据个人身体情况量力而行，参加活动时严格遵守安全操作规范，听从工作人员指引，不做可能危及自身及他人安全的举动。不前往未开发开放、缺乏安全保障的区域。",
+        "三、关注出行安全。驾乘机动车或乘坐公共交通工具全程系好安全带，乘坐游船按规定穿着救生衣。自驾游前提前检查车辆状态，遭恶劣天气及时调整行程，必要时做好防滑等安全保护措施。遵守道路交通规则，杜绝疲劳驾驶、酒后驾驶。",
+        "四、注意消防安全。入住宾馆时，主动了解应急疏散路线，不躺卧在沙发上、床上吸烟，不乱扔烟头，注意用电安全。游览景区、公共文化场馆、文物保护单位等场所时，严格遵守消防安全管理和森林防火各项规定。",
+        "五、倡导文明出游。遵守法律法规和公序良俗。参观游览时，自觉排队等候、文明礼让，爱护文物古迹、自然环境和公共设施，不在游览区域随意丢弃垃圾。尊重他人权益，理性处理纠纷。践行“光盘行动”，做到环保节约，低碳出游。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·影视文娱"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a59226985b6721bbe97b06115",
+        "original": "https://www.chinanews.com.cn/cul/2026/12-28/10755843.shtml"
+      },
+      "publishedAt": "2026-12-28T03:27:24.000Z",
+      "discoveredAt": "2026-12-28T05:35:36.853Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "文化消费",
+        "现象/趋势",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「文化和旅游部发布元旦、春节假期出游提示」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a59226985b6721bbe97b06115"
+      }
+    },
+    {
+      "id": "aa5f3b23083117283b7bb6e49",
+      "title": "【流媒体巨制】Bing Crosby 凭借《Ultimate Christmas》69 年来首次登上公告牌专辑榜第一名",
+      "originalTitle": "Bing Crosby Hits No. 1 on Billboard Album Chart for First Time in 69 Years With ‘Ultimate Christmas’",
+      "summary": "资深音乐作家兼首席音乐评论家（来源：Variety·全球流媒体与影视商业）",
+      "content": "资深音乐作家兼首席音乐评论家\n\n十年来没有一张假日专辑登上 Billboard 200 排行榜榜首，但打破这一干旱期的人却是——也许并不奇怪——Der Bingle。在最新的排行榜结果中，平·克劳斯比 (Bing Crosby) 的《终极圣诞节》(Ultimate Christmas) 攀升一位，取代奥利维亚·罗德里戈 (Olivia Rodrigo) 的《你对一个如此相爱的女孩来说似乎很悲伤》(You Seem Pretty Sad for a Girl So in Love)。\n\n这是自 1958 年初克罗斯比的《白色圣诞节》系列登上榜首以来，这是克罗斯比首次登上专辑排行榜第一名，其间相隔 68 年 11 个月零 27 天，标志着历史上一位艺术家两张登顶专辑之间的最长间隔时间。 （克罗斯比于 1977 年去世。）之前的纪录是雷·查尔斯 (Ray Charles) 两次获得第一名之间的间隔时间为 42 年。\n\n当然，克罗斯比的第一名地位主要不是由专辑销量推动的，而是由“终极圣诞节”中加载的多年生歌曲的流媒体活动推动的，包括“白色圣诞节”、“开始看起来很像圣诞节”、“你听到我听到的了吗？”和“梅莱·卡利基马卡”。该专辑共收录了 113,000 张同等专辑。消费者可能不太关心这些热门歌曲被分配到哪张专辑； 113K 单元仅 4,000 个",
+      "paragraphs": [
+        "资深音乐作家兼首席音乐评论家",
+        "十年来没有一张假日专辑登上 Billboard 200 排行榜榜首，但打破这一干旱期的人却是——也许并不奇怪——Der Bingle。在最新的排行榜结果中，平·克劳斯比 (Bing Crosby) 的《终极圣诞节》(Ultimate Christmas) 攀升一位，取代奥利维亚·罗德里戈 (Olivia Rodrigo) 的《你对一个如此相爱的女孩来说似乎很悲伤》(You Seem Pretty Sad for a Girl So in Love)。",
+        "这是自 1958 年初克罗斯比的《白色圣诞节》系列登上榜首以来，这是克罗斯比首次登上专辑排行榜第一名，其间相隔 68 年 11 个月零 27 天，标志着历史上一位艺术家两张登顶专辑之间的最长间隔时间。 （克罗斯比于 1977 年去世。）之前的纪录是雷·查尔斯 (Ray Charles) 两次获得第一名之间的间隔时间为 42 年。",
+        "当然，克罗斯比的第一名地位主要不是由专辑销量推动的，而是由“终极圣诞节”中加载的多年生歌曲的流媒体活动推动的，包括“白色圣诞节”、“开始看起来很像圣诞节”、“你听到我听到的了吗？”和“梅莱·卡利基马卡”。该专辑共收录了 113,000 张同等专辑。消费者可能不太关心这些热门歌曲被分配到哪张专辑； 113K 单元仅 4,000 个"
+      ],
+      "originalContent": "Senior Music Writer and Chief Music Critic\n\nNo holiday album had topped the Billboard 200 chart in a decade, but the man to break that dry spell has turned out to be — perhaps not surprisingly — Der Bingle. Bing Crosby‘s “Ultimate Christmas” climbed one slot to the top slot in the latest chart results, supplanting Olivia Rodrigo’s “You Seem Pretty Sad for a Girl So in Love.”\n\nIt’s the first No. 1 on the album chart for Crosby since his “White Christmas” collection was on top at the very beginning of 1958 — with the 68 years, 11 months and 27 days in-between marking the longest period in history separating two chart-topping albums from an artist. (Crosby died in 1977.) The previous record was the 42 years between No. 1s for Ray Charles.\n\nOf course, Crosby’s No. 1 status was driven mostly not by album sales but by the streaming activity of the perennials that have been loaded into “Ultimate Christmas,” including “White Christmas,” “It’s Beginning To Look a Lot Like Christmas,” “Do You Hear What I Hear?” and “Mele Kalikimaka.” The collection amassed 113,000 equivalent album units. Consumers may not care much about which album these hits were assigned to; only 4,000 of the 113K units were actually due to album sales, while 109,000 were via stream-based units.\n\nThe last Christmas album to make it to No. 1 was “A Pentatonix Christmas” in 2016-17. Last year at this time, there was little chance for a holiday set to land on top when physical copies of Taylor Swift’s “The Life of a Showgirl” were still dominating Christmas gift lists.\n\nHoliday albums accounted for eight of this week’s top 10 albums, which is a chart record, according to Billboard. The only two non-Christmas albums to slip in for the week ending Dec. 24 are Rodrigo’s at No. 4 and “Grand Theft Auto VI: The Album” at No. 10.\n\nThe other seven Christmas albums to land in the top 10 for the week are from Nat King Cole (No. 2, with 98,000 units), Michael Bublé’ (No. 3 with 97,000), producer Phil Spector and his 1963 stable’s “A Christmas Gift for You” (No. 5), Mariah Carey (No. 6), the Vince Guaraldi Trio (No. 7), Andy Williams (No. 8) and Frank Sinatra (No. 9).\n\nThe biggest comeback here might be from Andy Williams, who hadn’t had a top 10 album since 1971. “The Andy Williams Christmas Album” came out in 1963, and “It’s the Most Wonderful Time of the Year” continues to be the most-streamed song from that collection.",
+      "source": {
+        "name": "Variety·好莱坞影视"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa5f3b23083117283b7bb6e49",
+        "original": "https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863/"
+      },
+      "publishedAt": "2026-12-28T03:19:46.000Z",
+      "discoveredAt": "2026-12-28T05:35:38.143Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "流媒体",
+        "视频",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「Bing Crosby 凭借《Ultimat…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa5f3b23083117283b7bb6e49"
+      }
+    },
+    {
+      "id": "ad1afe440e41ffb0afda52995",
+      "title": "【文化消费】靖江王府建成650周年纪念活动在广西桂林举行",
+      "originalTitle": null,
+      "summary": "中新网桂林12月28日电(欧惠兰)12月27日，以“国保30年·守护与传承”为主题的靖江王府建成650周年暨靖江王府及王陵获批全国重点文物保护单位30周年纪念活动，在广西桂林独秀峰·王城景区国学堂举行。",
+      "content": "中新网桂林12月28日电(欧惠兰)12月27日，以“国保30年·守护与传承”为主题的靖江王府建成650周年暨靖江王府及王陵获批全国重点文物保护单位30周年纪念活动，在广西桂林独秀峰·王城景区国学堂举行。\n\n活动由桂林市政协文化文史和学习委员会、桂林市王城文化旅游研究院主办。来自全国16家明代藩王陵寝及文化遗产保护管理机构的代表，桂林文物保护、考古研究机构和高校的专家学者，以及主办、承办、支持单位负责人参加。其中，明显陵、明孝陵是世界文化遗产“明清皇家陵寝”的组成部分。\n\n靖江王府始建于洪武五年，历十一代十四位靖江王，存续二百八十年，是明代传袭时间最久的藩国。1376年，王府在独秀峰下落成；1408年，尧山悼僖王陵动工营建。一府居城中，一陵置尧山，王府与王陵共同构成完整的明代靖江藩王文化遗存。1996年11月，国务院公布靖江王府及王陵为第四批全国重点文物保护单位，其后又入选全国100处重要大遗址。\n\n学术研讨环节，三场主旨发言分别从历史文脉、城市格局与城市文化三个维度展开。桂林市王城文化旅游研究院院长周长山作《千年文脉桂林王城》主旨发言，系统梳理桂林王城千年文脉的演进脉络；桂林市靖江王陵文物管理处副主任、研究馆员曾祥忠以《靖江王城营建及其对桂林城市格局的影响》为题，依据考古材料阐释靖江王城营建与桂林城市格局形成的内在关联，为明代藩王府邸研究提供了扎实的实证支撑；安徽凤阳县朱元璋研究会名誉会长徐广友作《用文化为城市立魂》主旨发言，指出明中都与靖江王府同属明初营建制度的产物，一北一南，同出一制，发言从城市文化建构的角度探讨了文化遗产与城市发展的关系。\n\n当天下午，与会代表参观靖江王府及城墙，并在五咏堂举行明代文化遗产保护利用圆桌研讨交流会。与会代表围绕保护研究、展示阐释、活化利用，结合本单位实践交流经验、提出问题。\n\n12月28日，与会代表还将赴靖江王陵国家考古遗址公园，参观明清皇家陵寝保护发展联盟纪念树，并实地考察王陵。\n\n“650年，于一座建筑是沧桑，于一座城市是文脉。”主办方表示，将以此次纪念活动为契机，与专家学者建立更紧密的联系，把王府史料挖掘好、整理好、研究好，推动研究成果转化为展陈、讲解与公共文化活动，让文化遗产从静态保护走向动态活化，让市民与游客在走过承运殿的石板时，也能读懂石板背后的制度、人物与故事。(完)",
+      "paragraphs": [
+        "中新网桂林12月28日电(欧惠兰)12月27日，以“国保30年·守护与传承”为主题的靖江王府建成650周年暨靖江王府及王陵获批全国重点文物保护单位30周年纪念活动，在广西桂林独秀峰·王城景区国学堂举行。",
+        "活动由桂林市政协文化文史和学习委员会、桂林市王城文化旅游研究院主办。来自全国16家明代藩王陵寝及文化遗产保护管理机构的代表，桂林文物保护、考古研究机构和高校的专家学者，以及主办、承办、支持单位负责人参加。其中，明显陵、明孝陵是世界文化遗产“明清皇家陵寝”的组成部分。",
+        "靖江王府始建于洪武五年，历十一代十四位靖江王，存续二百八十年，是明代传袭时间最久的藩国。1376年，王府在独秀峰下落成；1408年，尧山悼僖王陵动工营建。一府居城中，一陵置尧山，王府与王陵共同构成完整的明代靖江藩王文化遗存。1996年11月，国务院公布靖江王府及王陵为第四批全国重点文物保护单位，其后又入选全国100处重要大遗址。",
+        "学术研讨环节，三场主旨发言分别从历史文脉、城市格局与城市文化三个维度展开。桂林市王城文化旅游研究院院长周长山作《千年文脉桂林王城》主旨发言，系统梳理桂林王城千年文脉的演进脉络；桂林市靖江王陵文物管理处副主任、研究馆员曾祥忠以《靖江王城营建及其对桂林城市格局的影响》为题，依据考古材料阐释靖江王城营建与桂林城市格局形成的内在关联，为明代藩王府邸研究提供了扎实的实证支撑；安徽凤阳县朱元璋研究会名誉会长徐广友作《用文化为城市立魂》主旨发言，指出明中都与靖江王府同属明初营建制度的产物，一北一南，同出一制，发言从城市文化建构的角度探讨了文化遗产与城市发展的关系。",
+        "当天下午，与会代表参观靖江王府及城墙，并在五咏堂举行明代文化遗产保护利用圆桌研讨交流会。与会代表围绕保护研究、展示阐释、活化利用，结合本单位实践交流经验、提出问题。",
+        "12月28日，与会代表还将赴靖江王陵国家考古遗址公园，参观明清皇家陵寝保护发展联盟纪念树，并实地考察王陵。",
+        "“650年，于一座建筑是沧桑，于一座城市是文脉。”主办方表示，将以此次纪念活动为契机，与专家学者建立更紧密的联系，把王府史料挖掘好、整理好、研究好，推动研究成果转化为展陈、讲解与公共文化活动，让文化遗产从静态保护走向动态活化，让市民与游客在走过承运殿的石板时，也能读懂石板背后的制度、人物与故事。(完)"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "中新网·影视文娱"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad1afe440e41ffb0afda52995",
+        "original": "https://www.chinanews.com.cn/cul/2026/12-28/10755846.shtml"
+      },
+      "publishedAt": "2026-12-28T03:10:13.000Z",
+      "discoveredAt": "2026-12-28T05:35:37.183Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "文化消费",
+        "现象/趋势",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「靖江王府建成650周年纪念活动在广西桂林举行」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad1afe440e41ffb0afda52995"
+      }
+    },
+    {
+      "id": "ae8c2572557671b5f540e8c23",
+      "title": "【机核数字文化】电视频道“游戏风云”将于本周二下线",
+      "originalTitle": null,
+      "summary": "中国广电在上海地区的省级全业务建设、运营主体东方有线网络有限公司宣布，“游戏风云”电视频道定于2026年12月29日从东方有线及IPTV下线。 游戏风云频道成立于2004年，同年12月开始试播，是国内较早专注电子游戏和电子竞技内容的付费电视频道，至今已有22年历史。频道观众涵盖12-40岁之间的广大电竞爱好者，结合全民电竞活动形式，关注产业上下游动态，辐射其他新兴体育行业，以电竞正能量为理念，传达积极向上的娱乐体验。",
+      "content": "中国广电在上海地区的省级全业务建设、运营主体东方有线网络有限公司宣布，“游戏风云”电视频道定于2026年12月29日从东方有线及IPTV下线。\n\n游戏风云频道成立于2004年，同年12月开始试播，是国内较早专注电子游戏和电子竞技内容的付费电视频道，至今已有22年历史。频道观众涵盖12-40岁之间的广大电竞爱好者，结合全民电竞活动形式，关注产业上下游动态，辐射其他新兴体育行业，以电竞正能量为理念，传达积极向上的娱乐体验。",
+      "paragraphs": [
+        "中国广电在上海地区的省级全业务建设、运营主体东方有线网络有限公司宣布，“游戏风云”电视频道定于2026年12月29日从东方有线及IPTV下线。",
+        "游戏风云频道成立于2004年，同年12月开始试播，是国内较早专注电子游戏和电子竞技内容的付费电视频道，至今已有22年历史。频道观众涵盖12-40岁之间的广大电竞爱好者，结合全民电竞活动形式，关注产业上下游动态，辐射其他新兴体育行业，以电竞正能量为理念，传达积极向上的娱乐体验。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "机核网·影漫与游戏"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8c2572557671b5f540e8c23",
+        "original": "https://www.gcores.com/articles/224094"
+      },
+      "publishedAt": "2026-12-28T02:39:16.000Z",
+      "discoveredAt": "2026-12-28T05:35:37.511Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "游戏动漫",
+        "现象/趋势",
+        "行业动态",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「电视频道“游戏风云”将于本周二下线」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8c2572557671b5f540e8c23"
+      }
+    },
+    {
+      "id": "ac568cb21db2c9d737f4d215f",
+      "title": "【机核数字文化】已停止开发的潜行动作游戏《面面俱盗》在GitHub公开源代码",
+      "originalTitle": null,
+      "summary": "发行商 Megabit 与开发商 OtherSide Entertainment 于近日将已停止开发的潜行动作游戏《面面俱盗》在 GitHub 公开源代码。双方表示，虽然游戏的开发已经结束，但不希望玩家能做的事也到此为止，因此决定把游戏的未来交给社区。 在许可协议允许的范围内，玩家可以自由使用、修改、分享和再分发《面面俱盗》的源代码。不过，由于团队移除了不允许再分发的第三方素材，开源版与市售版的部分内容有所不同。",
+      "content": "发行商 Megabit 与开发商 OtherSide Entertainment 于近日将已停止开发的潜行动作游戏《面面俱盗》在 GitHub 公开源代码。双方表示，虽然游戏的开发已经结束，但不希望玩家能做的事也到此为止，因此决定把游戏的未来交给社区。\n\n在许可协议允许的范围内，玩家可以自由使用、修改、分享和再分发《面面俱盗》的源代码。不过，由于团队移除了不允许再分发的第三方素材，开源版与市售版的部分内容有所不同。GitHub 仓库中也不包含虚幻引擎本体，想要自行编译游戏还需从 Epic Games 另行获取虚幻引擎5.5.4版。\n\n《面面俱盗》于2026年5月登陆 Steam 和 Epic 游戏商城，支持单人游玩和双人合作。曾参与制作《杀出重围》和《神偷》系列的沃伦·斯佩克特与保罗·纽拉斯也参与了本作的开发。游戏舞台设在一座魔法与科技并存的虚构城市，玩家扮演盗贼公会的新人，利用钩爪、变装等手段盗取严加看守的宝物。\n\n《面面俱盗》在 Steam 上约1100条玩家评测中有65%为好评，总体评价为褒贬不一。不少玩家认可游戏的核心玩法，但也有许多玩家指出游戏小毛病不少，缺少一些设置选项，内容也不够丰富，地图只有两张。\n\n发售后的一个月左右，开发团队接连推出更新，解决了玩家反馈的部分问题，还预告了新地图。不过随后不久 OtherSide Entertainment 就迎来大规模裁员，《面面俱盗》也宣布停止为《面面俱盗》更新内容。8月20日推出的最后一次更新加入了对点对点（P2P）联机的支持，方便玩家在官方服务器关闭后继续联机游玩。",
+      "paragraphs": [
+        "发行商 Megabit 与开发商 OtherSide Entertainment 于近日将已停止开发的潜行动作游戏《面面俱盗》在 GitHub 公开源代码。双方表示，虽然游戏的开发已经结束，但不希望玩家能做的事也到此为止，因此决定把游戏的未来交给社区。",
+        "在许可协议允许的范围内，玩家可以自由使用、修改、分享和再分发《面面俱盗》的源代码。不过，由于团队移除了不允许再分发的第三方素材，开源版与市售版的部分内容有所不同。GitHub 仓库中也不包含虚幻引擎本体，想要自行编译游戏还需从 Epic Games 另行获取虚幻引擎5.5.4版。",
+        "《面面俱盗》于2026年5月登陆 Steam 和 Epic 游戏商城，支持单人游玩和双人合作。曾参与制作《杀出重围》和《神偷》系列的沃伦·斯佩克特与保罗·纽拉斯也参与了本作的开发。游戏舞台设在一座魔法与科技并存的虚构城市，玩家扮演盗贼公会的新人，利用钩爪、变装等手段盗取严加看守的宝物。",
+        "《面面俱盗》在 Steam 上约1100条玩家评测中有65%为好评，总体评价为褒贬不一。不少玩家认可游戏的核心玩法，但也有许多玩家指出游戏小毛病不少，缺少一些设置选项，内容也不够丰富，地图只有两张。",
+        "发售后的一个月左右，开发团队接连推出更新，解决了玩家反馈的部分问题，还预告了新地图。不过随后不久 OtherSide Entertainment 就迎来大规模裁员，《面面俱盗》也宣布停止为《面面俱盗》更新内容。8月20日推出的最后一次更新加入了对点对点（P2P）联机的支持，方便玩家在官方服务器关闭后继续联机游玩。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "机核网·影漫与游戏"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac568cb21db2c9d737f4d215f",
+        "original": "https://www.gcores.com/articles/224041"
+      },
+      "publishedAt": "2026-12-28T01:35:00.000Z",
+      "discoveredAt": "2026-12-28T05:35:37.772Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "游戏动漫",
+        "现象/趋势",
+        "编码",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "开源工程价值：「已停止开发的潜行动作游戏《面面俱盗》在Git…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac568cb21db2c9d737f4d215f"
+      }
+    },
+    {
+      "id": "a437a2af22e2366f52f8ceb42",
+      "title": "【全球票房】克林特最小的孩子摩根·伊斯特伍德记得一位一直陪伴在她身边的父亲",
+      "originalTitle": "Morgan Eastwood, Clint’s Youngest Child, Remembers A Father Who Was Always There For Her",
+      "summary": "克林特·伊斯特伍德有八个孩子，他们的童年大部分时间都在工作中度过，但他告诉《人物》杂志，当他最小的孩子摩根于 1996 年出生时，他已经是一个“好多了”的父亲了。这位奥斯卡奖得主在 2008 年对《每日电讯报》表示：“我的女儿高于一切。（来源：Deadline·全球票房与影视工业）",
+      "content": "克林特·伊斯特伍德有八个孩子，他们的童年大部分时间都在工作中度过，但他告诉《人物》杂志，当他最小的孩子摩根于 1996 年出生时，他已经是一个“好多了”的父亲了。这位奥斯卡奖得主在 2008 年对《每日电讯报》表示：“我的女儿高于一切。",
+      "paragraphs": [
+        "克林特·伊斯特伍德有八个孩子，他们的童年大部分时间都在工作中度过，但他告诉《人物》杂志，当他最小的孩子摩根于 1996 年出生时，他已经是一个“好多了”的父亲了。这位奥斯卡奖得主在 2008 年对《每日电讯报》表示：“我的女儿高于一切。"
+      ],
+      "originalContent": "Clint Eastwood had eight kids and spent much of their childhoods away on work, but he told People that by the time his youngest, Morgan, came along in 1996, he was a \"much better\" father. The Oscar winner said to the Telegraph in 2008, \"My daughter takes precedence over everything.\n\nI go to all the [&#8230;]",
+      "source": {
+        "name": "Deadline·全球票房与新片"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a437a2af22e2366f52f8ceb42",
+        "original": "https://deadline.com/2026/12/clint-eastwood-daughter-morgan-tri-1237259098/"
+      },
+      "publishedAt": "2026-12-28T01:25:49.000Z",
+      "discoveredAt": "2026-12-28T05:35:37.938Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "全球票房",
+        "视频",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「克林特最小的孩子摩根·伊斯特伍德记得一位一直…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a437a2af22e2366f52f8ceb42"
+      }
+    },
+    {
+      "id": "a33534b7444267c7238da5f72",
+      "title": "【机核数字文化】急诊医生团体呼吁R星在《GTA6》中禁止医院暴力行为",
+      "originalTitle": null,
+      "summary": "据 Dexerto 报道，美国急诊医师学会（ACEP）会长 Ryan Stanton 医生于日前代表38,000名会员致信 Rockstar 总裁 Sam Houser，呼吁将《GTA6》中的医院设为安全区，让玩家无法在院内攻击任何人。学会还希望 Rockstar 删除所有鼓励玩家在医院内施暴或攻击医护人员的任务。 Stanton 在信中表示，会员们对游戏中的急诊科场景感到「震惊和失望」。他写道：「对急诊医生和我们的医护团队来说，这不是游戏。",
+      "content": "据 Dexerto 报道，美国急诊医师学会（ACEP）会长 Ryan Stanton 医生于日前代表38,000名会员致信 Rockstar 总裁 Sam Houser，呼吁将《GTA6》中的医院设为安全区，让玩家无法在院内攻击任何人。学会还希望 Rockstar 删除所有鼓励玩家在医院内施暴或攻击医护人员的任务。\n\nStanton 在信中表示，会员们对游戏中的急诊科场景感到「震惊和失望」。他写道：「对急诊医生和我们的医护团队来说，这不是游戏。」Stanton 指出，《GTA6》已经对玩家在部分场所的行为作出了限制。比如，游戏中就没有正常上课的中小学和大学。\n\n美国急诊医师学会表示，会员们每天在工作中都要面对威胁和袭击。学会也呼吁 Rockstar 公开承认医护人员面临的暴力问题。在学会2024年开展的会员调查中，91%的受访急诊医生表示，自己或同事在过去一年里曾遭到威胁或袭击。\n\nStanton 在声明中表示，为了娱乐而把医院内的暴力行为描绘得稀松平常实在令人无法接受。他还在接受 FOX 13 采访时表示，如今的游戏画面逼真到「真的很难分辨真假」。据 FOX 13 报道，部分玩家并不认同学会的主张，认为游戏中已有遏制暴力行为的机制。",
+      "paragraphs": [
+        "据 Dexerto 报道，美国急诊医师学会（ACEP）会长 Ryan Stanton 医生于日前代表38,000名会员致信 Rockstar 总裁 Sam Houser，呼吁将《GTA6》中的医院设为安全区，让玩家无法在院内攻击任何人。学会还希望 Rockstar 删除所有鼓励玩家在医院内施暴或攻击医护人员的任务。",
+        "Stanton 在信中表示，会员们对游戏中的急诊科场景感到「震惊和失望」。他写道：「对急诊医生和我们的医护团队来说，这不是游戏。」Stanton 指出，《GTA6》已经对玩家在部分场所的行为作出了限制。比如，游戏中就没有正常上课的中小学和大学。",
+        "美国急诊医师学会表示，会员们每天在工作中都要面对威胁和袭击。学会也呼吁 Rockstar 公开承认医护人员面临的暴力问题。在学会2024年开展的会员调查中，91%的受访急诊医生表示，自己或同事在过去一年里曾遭到威胁或袭击。",
+        "Stanton 在声明中表示，为了娱乐而把医院内的暴力行为描绘得稀松平常实在令人无法接受。他还在接受 FOX 13 采访时表示，如今的游戏画面逼真到「真的很难分辨真假」。据 FOX 13 报道，部分玩家并不认同学会的主张，认为游戏中已有遏制暴力行为的机制。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "机核网·影漫与游戏"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a33534b7444267c7238da5f72",
+        "original": "https://www.gcores.com/articles/224053"
+      },
+      "publishedAt": "2026-12-28T01:20:00.000Z",
+      "discoveredAt": "2026-12-28T05:35:38.020Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "游戏动漫",
+        "现象/趋势",
+        "安全/对齐",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「急诊医生团体呼吁R星在《GTA6》中禁止医院…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a33534b7444267c7238da5f72"
+      }
+    },
+    {
+      "id": "aa4e8edd312e7a0b69426c0f7",
+      "title": "【机核数字文化】索尼更新PlayStation隐私政策，确认使用玩家个人信息训练AI",
+      "originalTitle": null,
+      "summary": "索尼互动娱乐于日前更新了 PlayStation 全球隐私政策，明确表示可能会使用用户的个人信息来“开发与训练人工智能和机器学习模型”。新版政策表示已于2026年9月29日生效，但索尼直到本月下旬才发送邮件通知玩家，中间隔了近3个月。 新版政策的服务部分写明，索尼会使用个人信息来运营服务，其中包括“开发、了解、改善与增强我们的服务与您的使用体验，以及开发与增强技术”。官方可能会使用个人信息开发与优化用户界面、游戏性能或新技术，包括开发与训练人工智能和机器学习模型。",
+      "content": "索尼互动娱乐于日前更新了 PlayStation 全球隐私政策，明确表示可能会使用用户的个人信息来“开发与训练人工智能和机器学习模型”。新版政策表示已于2026年9月29日生效，但索尼直到本月下旬才发送邮件通知玩家，中间隔了近3个月。\n\n新版政策的服务部分写明，索尼会使用个人信息来运营服务，其中包括“开发、了解、改善与增强我们的服务与您的使用体验，以及开发与增强技术”。官方可能会使用个人信息开发与优化用户界面、游戏性能或新技术，包括开发与训练人工智能和机器学习模型。此次修订同时将以往分地区的隐私政策合并成了一份全球统一文件，仅在当地法律有要求时保留国别细则。\n\n新条款没有具体说明哪些玩家数据会被用于训练，只泛指个人信息。根据隐私政策，个人信息涵盖语音和文字消息及其内容、客服通话录音、用户生成内容、游戏录像、游戏内操作以及报错截图或视频。游戏主机还会在本地保存离线会话数据，并在下次联网时上传。玩家的隐私设置目前只能限制个性化广告和购买推荐、部分设备数据、营销邮件、社交与内容分享，以及用于聊天转录功能的语音数据。\n\n截至发稿前，索尼尚未确认是否已经在用玩家数据训练人工智能模型，也没有解释通知邮件为何延迟数月，以及该条款具体针对哪些功能与工具。同时，PlayStation 官方也没有提供专门选项让玩家退出人工智能训练。",
+      "paragraphs": [
+        "索尼互动娱乐于日前更新了 PlayStation 全球隐私政策，明确表示可能会使用用户的个人信息来“开发与训练人工智能和机器学习模型”。新版政策表示已于2026年9月29日生效，但索尼直到本月下旬才发送邮件通知玩家，中间隔了近3个月。",
+        "新版政策的服务部分写明，索尼会使用个人信息来运营服务，其中包括“开发、了解、改善与增强我们的服务与您的使用体验，以及开发与增强技术”。官方可能会使用个人信息开发与优化用户界面、游戏性能或新技术，包括开发与训练人工智能和机器学习模型。此次修订同时将以往分地区的隐私政策合并成了一份全球统一文件，仅在当地法律有要求时保留国别细则。",
+        "新条款没有具体说明哪些玩家数据会被用于训练，只泛指个人信息。根据隐私政策，个人信息涵盖语音和文字消息及其内容、客服通话录音、用户生成内容、游戏录像、游戏内操作以及报错截图或视频。游戏主机还会在本地保存离线会话数据，并在下次联网时上传。玩家的隐私设置目前只能限制个性化广告和购买推荐、部分设备数据、营销邮件、社交与内容分享，以及用于聊天转录功能的语音数据。",
+        "截至发稿前，索尼尚未确认是否已经在用玩家数据训练人工智能模型，也没有解释通知邮件为何延迟数月，以及该条款具体针对哪些功能与工具。同时，PlayStation 官方也没有提供专门选项让玩家退出人工智能训练。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "机核网·影漫与游戏"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa4e8edd312e7a0b69426c0f7",
+        "original": "https://www.gcores.com/articles/224079"
+      },
+      "publishedAt": "2026-12-28T01:10:00.000Z",
+      "discoveredAt": "2026-12-28T05:35:38.327Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "游戏动漫",
+        "现象/趋势",
+        "安全/对齐",
+        "政策/监管",
+        "产品更新"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「索尼更新PlayStation隐私政策，确认…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa4e8edd312e7a0b69426c0f7"
+      }
+    },
+    {
+      "id": "a3c05e6193a0ea5e56e55baa2",
+      "title": "【流媒体巨制】基特·哈灵顿 (Kit Harington) 表示围绕 J.K. 的争议罗琳和《哈利·波特》“不是我真正想了解的东西”：“人们有非常强烈的感觉……我有自己的感觉”",
+      "originalTitle": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
+      "summary": "基德·哈灵顿 (Kit Harington) 将在 HBO 电视剧《哈利·波特》第二季中饰演吉德罗·洛哈特 (Gilderoy Lockhart)，他对作家 J.K.罗琳对跨性别群体的有争议的信念是，他实际上根本不会讨论这个问题，或者至少不会在时间有限的采访中讨论。（来源：Variety·全球流媒体与影视商业）",
+      "content": "基德·哈灵顿 (Kit Harington) 将在 HBO 电视剧《哈利·波特》第二季中饰演吉德罗·洛哈特 (Gilderoy Lockhart)，他对作家 J.K.罗琳对跨性别群体的有争议的信念是，他实际上根本不会讨论这个问题，或者至少不会在时间有限的采访中讨论。\n\n接受《独立报》采访时，[…]",
+      "paragraphs": [
+        "基德·哈灵顿 (Kit Harington) 将在 HBO 电视剧《哈利·波特》第二季中饰演吉德罗·洛哈特 (Gilderoy Lockhart)，他对作家 J.K.罗琳对跨性别群体的有争议的信念是，他实际上根本不会讨论这个问题，或者至少不会在时间有限的采访中讨论。",
+        "接受《独立报》采访时，[…]"
+      ],
+      "originalContent": "Kit Harington, who will appear in Season 2 of HBO’s “Harry Potter” TV series as Gilderoy Lockhart, has issued a statement on author J.K. Rowling’s controversial beliefs regarding the transgender community, which is that he actually won’t be discussing the matter at all, or at least not in time-constrained interviews.\n\nSpeaking with The Independent, the [&#8230;]",
+      "source": {
+        "name": "Variety·好莱坞影视"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3c05e6193a0ea5e56e55baa2",
+        "original": "https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/"
+      },
+      "publishedAt": "2026-12-28T00:19:48.000Z",
+      "discoveredAt": "2026-12-28T05:35:38.630Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "流媒体",
+        "视频",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "数字消费与效率：提炼「基特·哈灵顿 (Kit Harington)…」在数字工作流与内容消费市场的核心看点。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3c05e6193a0ea5e56e55baa2"
+      }
+    },
+    {
+      "id": "af44216438fe1282cddde9718",
+      "title": "【流媒体巨制】达雷尔·曼斯菲尔德 (Darrell Mansfield)，20 世纪 70 年代将蓝调摇滚音乐带入 CCM 的基督教音乐先驱，去世，享年 76 岁",
+      "originalTitle": "Darrell Mansfield, Christian Music Pioneer Who Brought Blues-Rock Sounds Into CCM in the 1970s, Dies at 76",
+      "summary": "达雷尔·曼斯菲尔德 (Darrell Mansfield) 于 12 月 25 日去世，享年 76 岁。达雷尔·曼斯菲尔德 (Darrell Mansfield) 是 20 世纪 70 年代及以后早期基督教摇滚界的人物，他对蓝调摇滚和口琴技巧的热爱为那个时代的福音派音乐带来了不同的诠释。（来源：Variety·全球流媒体与影视商业）",
+      "content": "达雷尔·曼斯菲尔德 (Darrell Mansfield) 于 12 月 25 日去世，享年 76 岁。达雷尔·曼斯菲尔德 (Darrell Mansfield) 是 20 世纪 70 年代及以后早期基督教摇滚界的人物，他对蓝调摇滚和口琴技巧的热爱为那个时代的福音派音乐带来了不同的诠释。\n\n他的社交媒体上的一条消息称曼斯菲尔德在睡梦中去世。他在 2017 年宣布 […]",
+      "paragraphs": [
+        "达雷尔·曼斯菲尔德 (Darrell Mansfield) 于 12 月 25 日去世，享年 76 岁。达雷尔·曼斯菲尔德 (Darrell Mansfield) 是 20 世纪 70 年代及以后早期基督教摇滚界的人物，他对蓝调摇滚和口琴技巧的热爱为那个时代的福音派音乐带来了不同的诠释。",
+        "他的社交媒体上的一条消息称曼斯菲尔德在睡梦中去世。他在 2017 年宣布 […]"
+      ],
+      "originalContent": "Darrell Mansfield, a figure on the early Christian rock scene of the 1970s and beyond, whose love of blues-rock and harmonica skills gave a different spin to the era's evangelistic music, died Dec. 25 at age 76.\n\nA message on his social media said Mansfield died in his sleep. He had announced in 2017 that [&#8230;]",
+      "source": {
+        "name": "Variety·好莱坞影视"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af44216438fe1282cddde9718",
+        "original": "https://variety.com/2026/music/obituaries-people-news/darrell-mansfield-dead-christian-music-blues-rock-pioneer-1236984829/"
+      },
+      "publishedAt": "2026-12-27T23:47:35.000Z",
+      "discoveredAt": "2026-12-28T05:35:39.655Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "流媒体",
+        "视频",
+        "产品更新",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「达雷尔·曼斯菲尔德 (Darrell Man…」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af44216438fe1282cddde9718"
+      }
+    },
+    {
+      "id": "ab9670f7be9f0f0ad915a54b1",
+      "title": "【少数派效率】派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+      "originalTitle": null,
+      "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "content": "黑客借 AI 攻击银企直联账户，有企业被盗数百万元\n\n亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影",
+      "paragraphs": [
+        "黑客借 AI 攻击银企直联账户，有企业被盗数百万元",
+        "亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "少数派·数字生活与效率工具"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab9670f7be9f0f0ad915a54b1",
+        "original": "https://sspai.com/post/121734"
+      },
+      "publishedAt": "2026-12-27T23:21:09.000Z",
+      "discoveredAt": "2026-12-28T05:35:38.132Z",
+      "category": "culture",
+      "tags": [
+        "数字文娱",
+        "教程/实践",
+        "产品更新",
+        "视频",
+        "模型发布",
+        "大佬观点",
+        "政策/监管",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「派早报：国补带动销售超 2.4 万亿，将优化…」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab9670f7be9f0f0ad915a54b1"
+      }
+    },
     {
       "id": "aa5edb198bf4ff90f24ab3841",
       "title": "【流媒体巨制】大卫·克鲁霍尔茨表示，在宣布暂停职业生涯后，他并不打算“逃跑”和“停止演戏”：“我想要为我的生活带来新的东西”",
@@ -447,492 +946,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a97742904ad5d83586dd31390"
-      }
-    },
-    {
-      "id": "ad1f475a73e1660c848238d11",
-      "title": "【全球票房】比莉·洛德 (Billie Lourd) 在母亲凯丽·费雪 (Carrie Fisher) 去世十年后回忆起她：“我妈妈的爱是完美的”",
-      "originalTitle": "Billie Lourd Remembers Mom Carrie Fisher 10 Years After Her Death: “My Momby’s Love Was Perfect”",
-      "summary": "凯丽·费雪去世十年后，比莉·洛德发表了衷心的声明，向已故的母亲致敬。周日，这位人造女演员公开讲述了十年后，她的悲伤如何“永远改变”，她贴出了一张圣诞树装饰品，上面有她和妈妈的童年照片。（来源：Deadline·全球票房与影视工业）",
-      "content": "凯丽·费雪去世十年后，比莉·洛德发表了衷心的声明，向已故的母亲致敬。周日，这位人造女演员公开讲述了十年后，她的悲伤如何“永远改变”，她贴出了一张圣诞树装饰品，上面有她和妈妈的童年照片。\n\n“已经 10 年了 […]",
-      "paragraphs": [
-        "凯丽·费雪去世十年后，比莉·洛德发表了衷心的声明，向已故的母亲致敬。周日，这位人造女演员公开讲述了十年后，她的悲伤如何“永远改变”，她贴出了一张圣诞树装饰品，上面有她和妈妈的童年照片。",
-        "“已经 10 年了 […]"
-      ],
-      "originalContent": "A decade after Carrie Fisher's death, Billie Lourd paid tribute to her late mother with a heartfelt statement. On Sunday, the Artificial actress opened up about how 10 years later, her grief is \"forever changing,\" as she posted a Christmas tree ornament featuring a childhood photo of her and her mom.\n\n\"It's been 10 years [&#8230;]",
-      "source": {
-        "name": "Deadline·全球票房与新片"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad1f475a73e1660c848238d11",
-        "original": "https://deadline.com/2026/12/billie-lourd-remembers-carrie-fisher-10-years-after-death-1237259025/"
-      },
-      "publishedAt": "2026-12-27T17:40:27.000Z",
-      "discoveredAt": "2026-12-27T23:36:51.393Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "全球票房",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「比莉·洛德 (Billie Lourd) 在…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad1f475a73e1660c848238d11"
-      }
-    },
-    {
-      "id": "a4c8d2a99bd433a577c6f7a62",
-      "title": "【流媒体巨制】叔叔最近的刑事指控震惊了娱乐业投资者和威士忌品牌丑闻中心夫妇的同事",
-      "originalTitle": "Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center of Whiskey Brand Scandal",
-      "summary": "12 月 7 日，联邦起诉和逮捕的消息传遍了好莱坞和东西海岸的私人投资界，引起了极大的震惊。（来源：Variety·全球流媒体与影视商业）",
-      "content": "12 月 7 日，联邦起诉和逮捕的消息传遍了好莱坞和东西海岸的私人投资界，引起了极大的震惊。\n\n三天前，小鹿韦弗 (Fawn Weaver) 是一位充满活力的连续创业者，也是过去十年中最著名的初创公司之一 — Uncle Nearest 优质威士忌品牌背后的推动力 […]",
-      "paragraphs": [
-        "12 月 7 日，联邦起诉和逮捕的消息传遍了好莱坞和东西海岸的私人投资界，引起了极大的震惊。",
-        "三天前，小鹿韦弗 (Fawn Weaver) 是一位充满活力的连续创业者，也是过去十年中最著名的初创公司之一 — Uncle Nearest 优质威士忌品牌背后的推动力 […]"
-      ],
-      "originalContent": "The shock was profound on Dec. 7 as news of the federal indictment and arrests spread through Hollywood and private investment circles on both coasts.\n\nThree days before, Fawn Weaver, the dynamic serial entrepreneur and driving force behind one of the most celebrated startups of the past decade — the Uncle Nearest Premium Whiskey brand [&#8230;]",
-      "source": {
-        "name": "Variety·好莱坞影视"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4c8d2a99bd433a577c6f7a62",
-        "original": "https://variety.com/2026/biz/news/uncle-nearest-fawn-keith-weaver-charges-fraud-shock-1236984661/"
-      },
-      "publishedAt": "2026-12-27T17:30:00.000Z",
-      "discoveredAt": "2026-12-27T19:31:01.111Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "流媒体",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「叔叔最近的刑事指控震惊了娱乐业投资者和威士忌…」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4c8d2a99bd433a577c6f7a62"
-      }
-    },
-    {
-      "id": "a9dc83129119906433ae2b9d3",
-      "title": "【流媒体巨制】女儿比莉·洛德 (Billie Lourd) 在凯丽·费雪 (Carrie Fisher) 去世 10 年后向她致以深切哀悼：“悲伤没有时间限制”",
-      "originalTitle": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
-      "summary": "周日早上，比莉·洛德 (Billie Lourd) 在社交媒体上悼念已故母亲凯丽·费舍尔 (Carrie Fisher) 逝世 10 周年。这位《星球大战》女演员于去年 12 月去世。（来源：Variety·全球流媒体与影视商业）",
-      "content": "周日早上，比莉·洛德 (Billie Lourd) 在社交媒体上悼念已故母亲凯丽·费舍尔 (Carrie Fisher) 逝世 10 周年。这位《星球大战》女演员于去年 12 月去世。\n\n2016 年 2 月 27 日，在从伦敦飞往洛杉矶的航班上遭受了当时所说的严重心脏病发作。费舍尔的母亲，[…]",
-      "paragraphs": [
-        "周日早上，比莉·洛德 (Billie Lourd) 在社交媒体上悼念已故母亲凯丽·费舍尔 (Carrie Fisher) 逝世 10 周年。这位《星球大战》女演员于去年 12 月去世。",
-        "2016 年 2 月 27 日，在从伦敦飞往洛杉矶的航班上遭受了当时所说的严重心脏病发作。费舍尔的母亲，[…]"
-      ],
-      "originalContent": "Billie Lourd took to social media Sunday morning to remember her late mother, Carrie Fisher, on the 10-year anniversary of her death. The “Star Wars” actress died on Dec.\n\n27, 2016, after suffering what was described at the time as a massive heart attack while on a flight from London to Los Angeles. Fisher’s mother, [&#8230;]",
-      "source": {
-        "name": "Variety·好莱坞影视"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9dc83129119906433ae2b9d3",
-        "original": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/"
-      },
-      "publishedAt": "2026-12-27T17:15:59.000Z",
-      "discoveredAt": "2026-12-27T19:31:02.128Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "流媒体",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「女儿比莉·洛德 (Billie Lourd)…」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9dc83129119906433ae2b9d3"
-      }
-    },
-    {
-      "id": "aa75a3aed8e34d8ad79eb73c2",
-      "title": "【流媒体巨制】票房：《复仇者联盟：世界末日》圣诞周末票房 1.18 亿美元，《勇敢者游戏：开放世界》票房 5600 万美元",
-      "originalTitle": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
-      "summary": "迪士尼漫威续集《复仇者联盟：末日》在圣诞周末以 1.18 亿美元的票房占据北美 4,020 家影院的票房冠军。这部史诗级漫画以及一些新上映的影片，例如索尼的动作喜剧《勇敢者游戏：开放世界》、焦点电影的哥特式惊悚片《狼人杀》、派拉蒙的催泪片《狼人杀》。（来源：Variety·全球流媒体与影视商业）",
-      "content": "迪士尼漫威续集《复仇者联盟：末日》在圣诞周末以 1.18 亿美元的票房占据北美 4,020 家影院的票房冠军。这部史诗级漫画以及一些新上映的影片，例如索尼的动作喜剧《勇敢者游戏：开放世界》、焦点电影的哥特式惊悚片《狼人杀》、派拉蒙的催泪片《狼人杀》。\n\n无关紧要”和 A24 的音乐剧 […]",
-      "paragraphs": [
-        "迪士尼漫威续集《复仇者联盟：末日》在圣诞周末以 1.18 亿美元的票房占据北美 4,020 家影院的票房冠军。这部史诗级漫画以及一些新上映的影片，例如索尼的动作喜剧《勇敢者游戏：开放世界》、焦点电影的哥特式惊悚片《狼人杀》、派拉蒙的催泪片《狼人杀》。",
-        "无关紧要”和 A24 的音乐剧 […]"
-      ],
-      "originalContent": "Disney's Marvel sequel \"Avengers: Doomsday\" dominated at the box office over the Christmas weekend with $118 million from 4,020 North American theaters. The comic book epic, along with a smattering of new releases &#8212; such as Sony's action-comedy \"Jumanji: Open World,\" the Focus Features gothic thriller \"Werwulf,\" Paramount's tear-jerker \"Mr.\n\nIrrelevant\" and A24's musical dramedy [&#8230;]",
-      "source": {
-        "name": "Variety·好莱坞影视"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa75a3aed8e34d8ad79eb73c2",
-        "original": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/"
-      },
-      "publishedAt": "2026-12-27T16:26:13.000Z",
-      "discoveredAt": "2026-12-27T19:31:02.578Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "流媒体",
-        "视频",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「票房：《复仇者联盟：世界末日》圣诞周末票房 …」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa75a3aed8e34d8ad79eb73c2"
-      }
-    },
-    {
-      "id": "a447a22329badfedda2479684",
-      "title": "【机核数字文化】路边的野果怎么吃？听螳螂老师讲讲“野果子”",
-      "originalTitle": null,
-      "summary": "本期时间轴制作：天行 聊了好几期的“重口味”，今天螳螂老师给大家解解腻~，讲讲那些长在路边、树下、山上的“野果子”。哪些能吃，哪些好吃，哪些吃了会中毒呢？ 再次提醒，无论节目里的那些果子听起来有多么香甜诱人，也不推荐大家真的在现实生活中去尝试，真的会中毒！",
-      "content": "聊了好几期的“重口味”，今天螳螂老师给大家解解腻~，讲讲那些长在路边、树下、山上的“野果子”。哪些能吃，哪些好吃，哪些吃了会中毒呢？\n\n再次提醒，无论节目里的那些果子听起来有多么香甜诱人，也不推荐大家真的在现实生活中去尝试，真的会中毒！",
-      "paragraphs": [
-        "聊了好几期的“重口味”，今天螳螂老师给大家解解腻~，讲讲那些长在路边、树下、山上的“野果子”。哪些能吃，哪些好吃，哪些吃了会中毒呢？",
-        "再次提醒，无论节目里的那些果子听起来有多么香甜诱人，也不推荐大家真的在现实生活中去尝试，真的会中毒！"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "机核网·影漫与游戏"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a447a22329badfedda2479684",
-        "original": "https://www.gcores.com/radios/223719"
-      },
-      "publishedAt": "2026-12-27T15:00:00.000Z",
-      "discoveredAt": "2026-12-27T19:31:01.271Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "游戏动漫",
-        "现象/趋势",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「路边的野果怎么吃？听螳螂老师讲讲“野果子”」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a447a22329badfedda2479684"
-      }
-    },
-    {
-      "id": "aa7c39f5060b8d7d9a64f4517",
-      "title": "【全球票房】Deadline 的国际颠覆者：回顾 2026 年最具活力的全球高管",
-      "originalTitle": "Deadline’s International Disruptors: A Look Back At 2026’s Most Dynamic Global Execs",
-      "summary": "在不断变化的商业模式和不断变化的观众习惯不断重塑的娱乐格局中，颠覆已成为需要突破的游戏名称。该业务继续将目光投向美国以外的地区（来源：Deadline·全球票房与影视工业）",
-      "content": "在不断变化的商业模式和不断变化的观众习惯不断重塑的娱乐格局中，颠覆已成为需要突破的游戏名称。该业务继续将目光投向美国以外的地区\n\n增长机会的彼岸，Deadline 的国际颠覆者专栏继续重点关注一些关键管理人员、制作人和创意人员，他们 [...]",
-      "paragraphs": [
-        "在不断变化的商业模式和不断变化的观众习惯不断重塑的娱乐格局中，颠覆已成为需要突破的游戏名称。该业务继续将目光投向美国以外的地区",
-        "增长机会的彼岸，Deadline 的国际颠覆者专栏继续重点关注一些关键管理人员、制作人和创意人员，他们 [...]"
-      ],
-      "originalContent": "In an entertainment landscape constantly being reshaped by shifting business models and evolving audience habits, disruption has become the name of the game to cut through. The business continues to look beyond U.S.\n\nshores for opportunities for growth, and Deadline’s International Disruptors column continues to highlight some of the key executives, producers and creatives who [&#8230;]",
-      "source": {
-        "name": "Deadline·全球票房与新片"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa7c39f5060b8d7d9a64f4517",
-        "original": "https://deadline.com/2026/12/international-disruptors-2026-jo-nesbo-mercedes-ron-1237257486/"
-      },
-      "publishedAt": "2026-12-27T14:15:00.000Z",
-      "discoveredAt": "2026-12-27T14:23:52.372Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "全球票房",
-        "视频",
-        "模型发布",
-        "大佬观点",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「Deadline 的国际颠覆者：回顾 202…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa7c39f5060b8d7d9a64f4517"
-      }
-    },
-    {
-      "id": "a53809d0b8450060920968796",
-      "title": "【文化消费】专家：彩调传承需以人为本 用乡土韵味续新声",
-      "originalTitle": null,
-      "summary": "中新网南宁12月27日电 (俞靖)12月27日，纪念广西戏剧院彩调剧团建团70周年老艺术家座谈会在南宁召开，彩调艺术家和业界人士齐聚一堂，围绕演员塑造、经典复排、剧团建设等议题，为广西彩调剧种传承发展献策。",
-      "content": "中新网南宁12月27日电 (俞靖)12月27日，纪念广西戏剧院彩调剧团建团70周年老艺术家座谈会在南宁召开，彩调艺术家和业界人士齐聚一堂，围绕演员塑造、经典复排、剧团建设等议题，为广西彩调剧种传承发展献策。\n\n调子七十载 山茶续华章——经典彩调剧展演季暨广西戏剧院彩调剧团建团70周年系列展演活动正持续开展，作为配套活动之一，前述座谈会邀业界专家走进彩调剧团，通过观看《刘三姐》《哪嗬咿嗬嗨》《新刘三姐》等彩调剧，共探这一广西地方戏曲剧种发展路径。\n\n广西戏剧院副院长、彩调剧团团长蒋剑介绍，1956年，彼时的广西省彩调剧团成立，广西由此拥有首支专业彩调院团，彩调自此步入专业化、规范化轨道。二十世纪50年代至60年代中期，这一民间小戏迎来复苏振兴，登上中国戏剧舞台。\n\n二十世纪90年代，戏曲市场遇冷，彩调一度陷入发展瓶颈。彼时剧团迎难而上，打磨出彩调现代戏《哪嗬咿嗬嗨》，经九次易稿，打破彩调“只喜不悲、只轻不重”的固有标签，拓展了题材边界与思想格局，被视作继《刘三姐》之后彩调发展的又一座里程碑。\n\n蒋剑称，进入新时代，广西戏剧院紧扣乡村振兴主题打造的彩调剧《新刘三姐》，塑造出新时代壮乡女性形象，拿下第十七届文华大奖等荣誉，成为刘三姐文化IP创造性转化的代表性成果。\n\n“戏剧生命力在于台上台下的共鸣。”曾联合执导《哪嗬咿嗬嗨》的彩调艺术家胡筱坪直言，要以剧中角色内在力量打动观众，而非依靠繁复舞美、花哨行头堆砌效果。其提醒当代演员应传承好老一辈演员真正投入表演的精神，依托高质量演出争取市场。\n\n资深彩调演员杨步云认为，彩调不能长期依赖刘三姐这一IP，亟需搭建精品剧目矩阵；传承仍要以人为本，鼓励青年演员要持续打磨矮桩、十字步、高低扇等彩调基本功，对标全国优秀戏曲从业者，跳出圈内自赏。\n\n江西省戏剧家协会主席龙红观戏后表示，彩调与赣南采茶戏同属南方乡土歌舞小戏，拥有相近曲牌，扎根乡土、自带诙谐底色。她提出舞台审美提升要守住剧种本色，不必一味向大剧种靠拢；重视衬词在唱腔里的情感价值，同时守住小调乡土韵味，让民间声腔承载更厚重叙事。(完)",
-      "paragraphs": [
-        "中新网南宁12月27日电 (俞靖)12月27日，纪念广西戏剧院彩调剧团建团70周年老艺术家座谈会在南宁召开，彩调艺术家和业界人士齐聚一堂，围绕演员塑造、经典复排、剧团建设等议题，为广西彩调剧种传承发展献策。",
-        "调子七十载 山茶续华章——经典彩调剧展演季暨广西戏剧院彩调剧团建团70周年系列展演活动正持续开展，作为配套活动之一，前述座谈会邀业界专家走进彩调剧团，通过观看《刘三姐》《哪嗬咿嗬嗨》《新刘三姐》等彩调剧，共探这一广西地方戏曲剧种发展路径。",
-        "广西戏剧院副院长、彩调剧团团长蒋剑介绍，1956年，彼时的广西省彩调剧团成立，广西由此拥有首支专业彩调院团，彩调自此步入专业化、规范化轨道。二十世纪50年代至60年代中期，这一民间小戏迎来复苏振兴，登上中国戏剧舞台。",
-        "二十世纪90年代，戏曲市场遇冷，彩调一度陷入发展瓶颈。彼时剧团迎难而上，打磨出彩调现代戏《哪嗬咿嗬嗨》，经九次易稿，打破彩调“只喜不悲、只轻不重”的固有标签，拓展了题材边界与思想格局，被视作继《刘三姐》之后彩调发展的又一座里程碑。",
-        "蒋剑称，进入新时代，广西戏剧院紧扣乡村振兴主题打造的彩调剧《新刘三姐》，塑造出新时代壮乡女性形象，拿下第十七届文华大奖等荣誉，成为刘三姐文化IP创造性转化的代表性成果。",
-        "“戏剧生命力在于台上台下的共鸣。”曾联合执导《哪嗬咿嗬嗨》的彩调艺术家胡筱坪直言，要以剧中角色内在力量打动观众，而非依靠繁复舞美、花哨行头堆砌效果。其提醒当代演员应传承好老一辈演员真正投入表演的精神，依托高质量演出争取市场。",
-        "资深彩调演员杨步云认为，彩调不能长期依赖刘三姐这一IP，亟需搭建精品剧目矩阵；传承仍要以人为本，鼓励青年演员要持续打磨矮桩、十字步、高低扇等彩调基本功，对标全国优秀戏曲从业者，跳出圈内自赏。",
-        "江西省戏剧家协会主席龙红观戏后表示，彩调与赣南采茶戏同属南方乡土歌舞小戏，拥有相近曲牌，扎根乡土、自带诙谐底色。她提出舞台审美提升要守住剧种本色，不必一味向大剧种靠拢；重视衬词在唱腔里的情感价值，同时守住小调乡土韵味，让民间声腔承载更厚重叙事。(完)"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "中新网·影视文娱"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a53809d0b8450060920968796",
-        "original": "https://www.chinanews.com.cn/cul/2026/12-27/10755677.shtml"
-      },
-      "publishedAt": "2026-12-27T12:42:16.000Z",
-      "discoveredAt": "2026-12-27T14:23:50.445Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "文化消费",
-        "现象/趋势",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「专家：彩调传承需以人为本 用乡土韵味续新声」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a53809d0b8450060920968796"
-      }
-    },
-    {
-      "id": "a82ee4ee79e35aa5c419fdb4e",
-      "title": "【文化消费】以小家烟火照见时代弧光 《美顺与长生》看片会举办",
-      "originalTitle": null,
-      "summary": "中新网北京12月27日电 (记者 高凯)由国家广播电视总局电视剧司、湖南省广播电视局主办的电视剧《美顺与长生》看片会日前在北京举行。",
-      "content": "中新网北京12月27日电 (记者 高凯)由国家广播电视总局电视剧司、湖南省广播电视局主办的电视剧《美顺与长生》看片会日前在北京举行。\n\n据了解，《美顺与长生》是国家广播电视总局重点扶持项目、重点指导剧目、中共湖南省委宣传部、湖南省广播电视局重点指导项目、入选广电总局“剧美中国”精品创作计划第二批片单“人间烟火”单元。剧集以质朴细腻的现实主义笔触，讲述心性纯粹的长生与从东北山村远嫁而来的美顺，在时代洪流的起落中相濡以沫、携手走过数十载的动人故事。该剧将于12月28日正式播出。\n\n看片会圆桌研讨环节，中国文联副主席、中国电影评论学会会长胡智锋指出，美顺与长生在彼此的陪伴与影响下共同成长，不仅成就了更好的彼此，也成就了更好的自己。\n\n中国电影家协会副主席、清华大学新闻与传播学院教授尹鸿肯定了剧集传递的朴素而真挚的生活价值观，认为作品以现实主义的笔触描摹平凡生活，让观众在真实的人生际遇中感受生活的温度与美好，也让人们看到，善良、真诚与坚持本身，便是创造幸福的重要力量。\n\n中国文联电视艺术中心主任赵彤认为，《美顺与长生》之所以能够打动人心，不仅在于两位主人公，更在于作品对整个社会关系群落的细腻描摹。既有鲜活的人物性格之美，也有彼此交织的人物群落之美、温暖真切的生活氛围之美，更有独属于那个时代的时代之美。\n\n主创交流中，该剧导演、总制片人李路分享了选定原著与坚持在北京地标实景拍摄的初衷，表示自己最看重现实主义创作的平视视角与“当下性”，这个故事具备了这些特质，它扎根于生活，有筋骨有烟火，让人真正看到这些年的生活，看到北京的变化。\n\n编剧耿旭红谈到，从原著到剧本的创作过程中，最难的是写普通简单、没有那么强冲突的生活，希望通过《美顺与长生》展现时代变迁，写普通人的人生难题，写他们的真情实感。\n\n演员刘浩存称，角色身上那股不服输的韧劲与向上力量最打动自己。演员黄轩坦言，长生虽然看起来有点特殊，但其实他是每个人的底色，每个人都具备长生的真挚、善良、温柔、直率、真诚。演员杨立新、李雪琴、林晓杰、罗海琼也分别结合角色，分享了剧中关于中国式长辈含蓄情感、婆媳相处、女性成长与亲子关系等议题。\n\n国家广播电视总局电视剧司司长冯胜勇总结称，《美顺与长生》的价值在于三个“看见”。一是“看见普通人”，全剧不写跌宕传奇，只写平凡日子；二是“看见打磨的功夫”，剧集走的正是一条扎根生活、反复锤炼的路子，好作品是打磨出来的，不是拼凑出来的，是从生活里长出来的，不是从数据里算出来的；三是“看见体面和情义”。《美顺与长生》跳出了苦情套路和地域叙事的局限，以双向救赎重构平民婚姻的叙事内核，写透了平凡人在时代浪潮中的生存智慧。《美顺与长生》既是现实题材的一次创新，也是新大众文艺影视化一条值得认真对待的路径。(完)",
-      "paragraphs": [
-        "中新网北京12月27日电 (记者 高凯)由国家广播电视总局电视剧司、湖南省广播电视局主办的电视剧《美顺与长生》看片会日前在北京举行。",
-        "据了解，《美顺与长生》是国家广播电视总局重点扶持项目、重点指导剧目、中共湖南省委宣传部、湖南省广播电视局重点指导项目、入选广电总局“剧美中国”精品创作计划第二批片单“人间烟火”单元。剧集以质朴细腻的现实主义笔触，讲述心性纯粹的长生与从东北山村远嫁而来的美顺，在时代洪流的起落中相濡以沫、携手走过数十载的动人故事。该剧将于12月28日正式播出。",
-        "看片会圆桌研讨环节，中国文联副主席、中国电影评论学会会长胡智锋指出，美顺与长生在彼此的陪伴与影响下共同成长，不仅成就了更好的彼此，也成就了更好的自己。",
-        "中国电影家协会副主席、清华大学新闻与传播学院教授尹鸿肯定了剧集传递的朴素而真挚的生活价值观，认为作品以现实主义的笔触描摹平凡生活，让观众在真实的人生际遇中感受生活的温度与美好，也让人们看到，善良、真诚与坚持本身，便是创造幸福的重要力量。",
-        "中国文联电视艺术中心主任赵彤认为，《美顺与长生》之所以能够打动人心，不仅在于两位主人公，更在于作品对整个社会关系群落的细腻描摹。既有鲜活的人物性格之美，也有彼此交织的人物群落之美、温暖真切的生活氛围之美，更有独属于那个时代的时代之美。",
-        "主创交流中，该剧导演、总制片人李路分享了选定原著与坚持在北京地标实景拍摄的初衷，表示自己最看重现实主义创作的平视视角与“当下性”，这个故事具备了这些特质，它扎根于生活，有筋骨有烟火，让人真正看到这些年的生活，看到北京的变化。",
-        "编剧耿旭红谈到，从原著到剧本的创作过程中，最难的是写普通简单、没有那么强冲突的生活，希望通过《美顺与长生》展现时代变迁，写普通人的人生难题，写他们的真情实感。",
-        "演员刘浩存称，角色身上那股不服输的韧劲与向上力量最打动自己。演员黄轩坦言，长生虽然看起来有点特殊，但其实他是每个人的底色，每个人都具备长生的真挚、善良、温柔、直率、真诚。演员杨立新、李雪琴、林晓杰、罗海琼也分别结合角色，分享了剧中关于中国式长辈含蓄情感、婆媳相处、女性成长与亲子关系等议题。",
-        "国家广播电视总局电视剧司司长冯胜勇总结称，《美顺与长生》的价值在于三个“看见”。一是“看见普通人”，全剧不写跌宕传奇，只写平凡日子；二是“看见打磨的功夫”，剧集走的正是一条扎根生活、反复锤炼的路子，好作品是打磨出来的，不是拼凑出来的，是从生活里长出来的，不是从数据里算出来的；三是“看见体面和情义”。《美顺与长生》跳出了苦情套路和地域叙事的局限，以双向救赎重构平民婚姻的叙事内核，写透了平凡人在时代浪潮中的生存智慧。《美顺与长生》既是现实题材的一次创新，也是新大众文艺影视化一条值得认真对待的路径。(完)"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "中新网·影视文娱"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a82ee4ee79e35aa5c419fdb4e",
-        "original": "https://www.chinanews.com.cn/cul/2026/12-27/10755646.shtml"
-      },
-      "publishedAt": "2026-12-27T11:26:15.000Z",
-      "discoveredAt": "2026-12-27T14:23:50.843Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "文化消费",
-        "现象/趋势",
-        "产品更新"
-      ],
-      "score": 91,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「以小家烟火照见时代弧光 《美顺与长生》看片会…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a82ee4ee79e35aa5c419fdb4e"
-      }
-    },
-    {
-      "id": "aa2126d306b5c5e2be01b2860",
-      "title": "【文化消费】第十二届全国艺术院校哲学社会科学发展论坛在天津开幕",
-      "originalTitle": null,
-      "summary": "中新网天津12月27日电 (记者 周亚强)第十二届全国艺术院校哲学社会科学发展论坛26日在天津美术学院开幕。来自全国百余所艺术院校、综合性大学及相关科研机构的200余位专家学者和科研管理工作者参会。",
-      "content": "中新网天津12月27日电 (记者 周亚强)第十二届全国艺术院校哲学社会科学发展论坛26日在天津美术学院开幕。来自全国百余所艺术院校、综合性大学及相关科研机构的200余位专家学者和科研管理工作者参会。\n\n本届论坛以“新时代、新世界、新艺科：艺术院校与中国哲学社会科学自主知识体系的生成”为主题，围绕艺术院校哲学社会科学研究、学科建设与创新发展等议题开展交流，探讨新时代艺术院校在构建中国哲学社会科学自主知识体系中的使命担当与实践路径。\n\n主旨发言环节，广州美术学院、四川美术学院、中央美术学院、鲁迅美术学院、天津美术学院、中国人民大学艺术学院、北京服装学院、成都美术学院等院校负责人或专家，围绕艺科融合赋能、新艺科建设、艺术学自主知识体系生成、人工智能带来的知识系统重构、非遗传习与学校美育等议题展开交流，分享各艺术院校在学科交叉融合、学术创新和人才培养方面的实践探索。\n\n当天下午，论坛设置六个分论坛，分别围绕人工智能对艺术学科体系的赋能与挑战、文化传承与中国艺术学术体系、社会美育与中国艺术话语体系、科研工作与产学研用、通识教育与新时代艺术人才的能力矩阵、城市更新与乡村振兴等议题进行研讨。\n\n论坛期间，与会嘉宾参观天津美术学院校史馆、“买得起画廊”，并观看天津美术学院首部全AIGC生成长篇电影《我愿平东海》。12月27日，论坛举行全国艺术院校科研工作联席会，围绕科研创作管理经验交流及第十三届论坛主办单位确定等事项开展研讨。\n\n全国艺术院校哲学社会科学发展论坛是艺术院校开展学术交流、促进科研合作的重要平台。据介绍，本届论坛将有助于深化全国艺术院校之间的学术交流与协同合作，推动艺术教育理念、学科专业布局和人才培养模式创新。(完)",
-      "paragraphs": [
-        "中新网天津12月27日电 (记者 周亚强)第十二届全国艺术院校哲学社会科学发展论坛26日在天津美术学院开幕。来自全国百余所艺术院校、综合性大学及相关科研机构的200余位专家学者和科研管理工作者参会。",
-        "本届论坛以“新时代、新世界、新艺科：艺术院校与中国哲学社会科学自主知识体系的生成”为主题，围绕艺术院校哲学社会科学研究、学科建设与创新发展等议题开展交流，探讨新时代艺术院校在构建中国哲学社会科学自主知识体系中的使命担当与实践路径。",
-        "主旨发言环节，广州美术学院、四川美术学院、中央美术学院、鲁迅美术学院、天津美术学院、中国人民大学艺术学院、北京服装学院、成都美术学院等院校负责人或专家，围绕艺科融合赋能、新艺科建设、艺术学自主知识体系生成、人工智能带来的知识系统重构、非遗传习与学校美育等议题展开交流，分享各艺术院校在学科交叉融合、学术创新和人才培养方面的实践探索。",
-        "当天下午，论坛设置六个分论坛，分别围绕人工智能对艺术学科体系的赋能与挑战、文化传承与中国艺术学术体系、社会美育与中国艺术话语体系、科研工作与产学研用、通识教育与新时代艺术人才的能力矩阵、城市更新与乡村振兴等议题进行研讨。",
-        "论坛期间，与会嘉宾参观天津美术学院校史馆、“买得起画廊”，并观看天津美术学院首部全AIGC生成长篇电影《我愿平东海》。12月27日，论坛举行全国艺术院校科研工作联席会，围绕科研创作管理经验交流及第十三届论坛主办单位确定等事项开展研讨。",
-        "全国艺术院校哲学社会科学发展论坛是艺术院校开展学术交流、促进科研合作的重要平台。据介绍，本届论坛将有助于深化全国艺术院校之间的学术交流与协同合作，推动艺术教育理念、学科专业布局和人才培养模式创新。(完)"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "中新网·影视文娱"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa2126d306b5c5e2be01b2860",
-        "original": "https://www.chinanews.com.cn/cul/2026/12-27/10755644.shtml"
-      },
-      "publishedAt": "2026-12-27T11:20:11.000Z",
-      "discoveredAt": "2026-12-27T14:23:51.226Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "文化消费",
-        "现象/趋势",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「第十二届全国艺术院校哲学社会科学发展论坛在天…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa2126d306b5c5e2be01b2860"
-      }
-    },
-    {
-      "id": "a68e9e0bb9ea05f50181ed717",
-      "title": "【文化消费】中国美术馆展出三千余件莫朴作品与文献 《南昌起义》创作稿首次集中亮相",
-      "originalTitle": null,
-      "summary": "中新网北京12月27日电 (记者 应妮)“中国美术馆学术邀请系列展：倾心向阳——莫朴先生的艺术与文献”开幕式26日在中国美术馆举行。展览汇集画家的绘画作品及珍贵文献3000余件，其中21张《南昌起义》创作稿是首次集中展出。",
-      "content": "中新网北京12月27日电 (记者 应妮)“中国美术馆学术邀请系列展：倾心向阳——莫朴先生的艺术与文献”开幕式26日在中国美术馆举行。展览汇集画家的绘画作品及珍贵文献3000余件，其中21张《南昌起义》创作稿是首次集中展出。\n\n莫朴(1915—1996)是中国现代美术史上兼具革命经历与艺术教育实践的重要艺术家，也是中国美术学院发展历程中的重要参与者和推动者。展览以莫朴的艺术创作与人生经历为主线，分为“倾心向阳”“农民礼赞”“时代馈赠”三个板块，系统呈现莫朴先生的革命历程、艺术探索与教育实践。\n\n展览聚焦莫朴的艺术人生，展出《入党宣誓》《清算》《南昌起义》《分地》等代表作，并以编年文献全景呈现其一生：从求学苏州美专、上海美专，组织上海国难宣传团，到参加新四军、参与创建鲁艺华中分院，任教延安鲁艺、华北联大，直至1949年参与接管中央美术学院华东分院，推动社会主义现实主义学术脉络。作品与文献互相展开，再现了一位革命美术家的生命轨迹与对新中国美术史的贡献。由中国美术馆永久收藏的21张莫朴《南昌起义》创作稿首次集中展出，成为本次展览的一大亮点。\n\n莫朴始终秉持“艺术为人民”的创作理念，在《在延安文艺座谈会上的讲话》精神指引下，将个人艺术理想与时代进程紧密相连，形成了具有鲜明现实主义特色的艺术实践。其艺术创作不仅记录了中国社会的历史变迁，也体现了知识分子深入人民、服务人民的艺术追求。\n\n展览由中国美术馆、浙江省文化广电和旅游厅、中国美术学院共同主办，将持续至2027年1月16日。(完)",
-      "paragraphs": [
-        "中新网北京12月27日电 (记者 应妮)“中国美术馆学术邀请系列展：倾心向阳——莫朴先生的艺术与文献”开幕式26日在中国美术馆举行。展览汇集画家的绘画作品及珍贵文献3000余件，其中21张《南昌起义》创作稿是首次集中展出。",
-        "莫朴(1915—1996)是中国现代美术史上兼具革命经历与艺术教育实践的重要艺术家，也是中国美术学院发展历程中的重要参与者和推动者。展览以莫朴的艺术创作与人生经历为主线，分为“倾心向阳”“农民礼赞”“时代馈赠”三个板块，系统呈现莫朴先生的革命历程、艺术探索与教育实践。",
-        "展览聚焦莫朴的艺术人生，展出《入党宣誓》《清算》《南昌起义》《分地》等代表作，并以编年文献全景呈现其一生：从求学苏州美专、上海美专，组织上海国难宣传团，到参加新四军、参与创建鲁艺华中分院，任教延安鲁艺、华北联大，直至1949年参与接管中央美术学院华东分院，推动社会主义现实主义学术脉络。作品与文献互相展开，再现了一位革命美术家的生命轨迹与对新中国美术史的贡献。由中国美术馆永久收藏的21张莫朴《南昌起义》创作稿首次集中展出，成为本次展览的一大亮点。",
-        "莫朴始终秉持“艺术为人民”的创作理念，在《在延安文艺座谈会上的讲话》精神指引下，将个人艺术理想与时代进程紧密相连，形成了具有鲜明现实主义特色的艺术实践。其艺术创作不仅记录了中国社会的历史变迁，也体现了知识分子深入人民、服务人民的艺术追求。",
-        "展览由中国美术馆、浙江省文化广电和旅游厅、中国美术学院共同主办，将持续至2027年1月16日。(完)"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "中新网·影视文娱"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a68e9e0bb9ea05f50181ed717",
-        "original": "https://www.chinanews.com.cn/cul/2026/12-27/10755639.shtml"
-      },
-      "publishedAt": "2026-12-27T11:10:34.000Z",
-      "discoveredAt": "2026-12-27T14:23:51.611Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "文化消费",
-        "现象/趋势",
-        "论文/研究",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「中国美术馆展出三千余件莫朴作品与文献 《南昌…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a68e9e0bb9ea05f50181ed717"
-      }
-    },
-    {
-      "id": "a062c30062a432ae54066bbd4",
-      "title": "【国内文娱】共话“此刻”与“明天” 2026青葱青年影展（庐山）落幕",
-      "originalTitle": "共话“此刻”与“明天” 2026青葱青年影展（庐山）落幕",
-      "summary": "中新网江西庐山12月27日电 2026青葱青年影展(庐山)日前在江西庐山落下帷幕。",
-      "content": "中新网江西庐山12月27日电 2026青葱青年影展(庐山)日前在江西庐山落下帷幕。",
-      "paragraphs": [
-        "中新网江西庐山12月27日电 2026青葱青年影展(庐山)日前在江西庐山落下帷幕。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "中新网·影视文娱"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a062c30062a432ae54066bbd4",
-        "original": "https://www.chinanews.com.cn/cul/2026/12-27/10755626.shtml"
-      },
-      "publishedAt": "2026-12-27T10:31:42.000Z",
-      "discoveredAt": "2026-12-27T14:26:01.758Z",
-      "category": "culture",
-      "tags": [
-        "Top20",
-        "影视娱乐",
-        "院线文化"
-      ],
-      "score": 9.4,
-      "selected": true,
-      "reason": "国家通讯社文娱频道，实时播报国内影视、院线作品、演出展览与文化热点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a062c30062a432ae54066bbd4"
-      }
-    },
-    {
-      "id": "a8fddfbab5ed376982fabcc82",
-      "title": "【文化消费】“和光同尘——卢江枫绘画作品展”在京开幕",
-      "originalTitle": null,
-      "summary": "中新网北京12月27日电 (记者 高凯)由清华大学美术学院绘画系主办的“和光同尘——卢江枫绘画作品展”日前在北京798一九空间开幕。展览展出清华大学美术学院博士研究生卢江枫创作的42幅绘画作品，被认为呈现出其围绕中西文化交融与综合材料绘画当代语言的探索收获。",
-      "content": "中新网北京12月27日电 (记者 高凯)由清华大学美术学院绘画系主办的“和光同尘——卢江枫绘画作品展”日前在北京798一九空间开幕。展览展出清华大学美术学院博士研究生卢江枫创作的42幅绘画作品，被认为呈现出其围绕中西文化交融与综合材料绘画当代语言的探索收获。\n\n展览以“和光同尘”为题，取意《道德经》“和其光，同其尘”，包括《光和尘》系列综合材料绘画作品、《水图》系列和《塞纳河之殇》等水墨综合材料绘画作品、《飞鸟》系列及风景油画作品。创作者将中华优秀传统文化中的审美意象与当代创作方法相结合，以敦煌土、麻绳、松烟墨、景泰蓝色粉、宣纸等材料展开绘画语言探索，综合材料绘画、油画、水墨并行。\n\n中国国家画院油画所专职画家、中国油画学会副秘书长宛少军当日表示，卢江枫的作品在材料探索背后，呈现出对中国传统审美精神的汲取，画面有混沌大气的格局与浑然虚茫的意境，同时融入了个人生活经历与学术积累。\n\n中央美术学院油画系副书记、中国美协综合材料绘画艺委会委员夏理斌以“含蓄而不淡漠，温柔而不柔弱，内敛而有力量”概括卢江枫作品的整体气质，认为“光与尘”系列厚重斑驳、温和空灵，《水图》系列笔墨自由流动，体现出她对“和其光，同其尘”这一艺术境界的持续追寻。(完)",
-      "paragraphs": [
-        "中新网北京12月27日电 (记者 高凯)由清华大学美术学院绘画系主办的“和光同尘——卢江枫绘画作品展”日前在北京798一九空间开幕。展览展出清华大学美术学院博士研究生卢江枫创作的42幅绘画作品，被认为呈现出其围绕中西文化交融与综合材料绘画当代语言的探索收获。",
-        "展览以“和光同尘”为题，取意《道德经》“和其光，同其尘”，包括《光和尘》系列综合材料绘画作品、《水图》系列和《塞纳河之殇》等水墨综合材料绘画作品、《飞鸟》系列及风景油画作品。创作者将中华优秀传统文化中的审美意象与当代创作方法相结合，以敦煌土、麻绳、松烟墨、景泰蓝色粉、宣纸等材料展开绘画语言探索，综合材料绘画、油画、水墨并行。",
-        "中国国家画院油画所专职画家、中国油画学会副秘书长宛少军当日表示，卢江枫的作品在材料探索背后，呈现出对中国传统审美精神的汲取，画面有混沌大气的格局与浑然虚茫的意境，同时融入了个人生活经历与学术积累。",
-        "中央美术学院油画系副书记、中国美协综合材料绘画艺委会委员夏理斌以“含蓄而不淡漠，温柔而不柔弱，内敛而有力量”概括卢江枫作品的整体气质，认为“光与尘”系列厚重斑驳、温和空灵，《水图》系列笔墨自由流动，体现出她对“和其光，同其尘”这一艺术境界的持续追寻。(完)"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "中新网·影视文娱"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8fddfbab5ed376982fabcc82",
-        "original": "https://www.chinanews.com.cn/cul/2026/12-27/10755616.shtml"
-      },
-      "publishedAt": "2026-12-27T10:03:22.000Z",
-      "discoveredAt": "2026-12-27T19:31:00.440Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "文化消费",
-        "现象/趋势",
-        "论文/研究",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「“和光同尘——卢江枫绘画作品展”在京开幕」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8fddfbab5ed376982fabcc82"
-      }
-    },
-    {
-      "id": "a7513f50e5c4484db66125210",
-      "title": "【机核数字文化】《科隆在场》先导预告：大环境变了，好游戏该怎么做？",
-      "originalTitle": null,
-      "summary": "2026年，我们玩到了不少令人惊喜的游戏，却也频频听到裁员、工作室关停的消息。在这个充满不确定性的时代，身处一线的创作者们究竟在思考什么？ 2026年8月，机核团队带着这个问题走进德国科隆游戏展，以及同期由腾讯举办的 Worlds of Play 游戏艺术展，记录下了Remedy、Mundfish、GGG以及《影之刃零》《三角洲行动》《鸣潮》等海内外研发团队的真实对话。",
-      "content": "2026年，我们玩到了不少令人惊喜的游戏，却也频频听到裁员、工作室关停的消息。在这个充满不确定性的时代，身处一线的创作者们究竟在思考什么？\n\n2026年8月，机核团队带着这个问题走进德国科隆游戏展，以及同期由腾讯举办的 Worlds of Play 游戏艺术展，记录下了Remedy、Mundfish、GGG以及《影之刃零》《三角洲行动》《鸣潮》等海内外研发团队的真实对话。\n\n从独树一帜的美术表达、玩法深度与门槛的权衡，到长线运营与社区陪伴，在喧嚣的展台之外，他们各自给出了怎样的答案？ 机核出品行业纪录片《科隆在场》正片即将上线，先跟着这段预告片，回到2026年夏天的科隆现场。",
-      "paragraphs": [
-        "2026年，我们玩到了不少令人惊喜的游戏，却也频频听到裁员、工作室关停的消息。在这个充满不确定性的时代，身处一线的创作者们究竟在思考什么？",
-        "2026年8月，机核团队带着这个问题走进德国科隆游戏展，以及同期由腾讯举办的 Worlds of Play 游戏艺术展，记录下了Remedy、Mundfish、GGG以及《影之刃零》《三角洲行动》《鸣潮》等海内外研发团队的真实对话。",
-        "从独树一帜的美术表达、玩法深度与门槛的权衡，到长线运营与社区陪伴，在喧嚣的展台之外，他们各自给出了怎样的答案？ 机核出品行业纪录片《科隆在场》正片即将上线，先跟着这段预告片，回到2026年夏天的科隆现场。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "机核网·影漫与游戏"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7513f50e5c4484db66125210",
-        "original": "https://www.gcores.com/videos/224067"
-      },
-      "publishedAt": "2026-12-27T10:00:00.000Z",
-      "discoveredAt": "2026-12-27T14:23:51.103Z",
-      "category": "culture",
-      "tags": [
-        "数字文娱",
-        "游戏动漫",
-        "现象/趋势",
-        "大佬观点",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "数字消费与效率：提炼「《科隆在场》先导预告：大环境变了，好游戏该怎…」在数字工作流与内容消费市场的核心看点。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7513f50e5c4484db66125210"
       }
     }
   ]
