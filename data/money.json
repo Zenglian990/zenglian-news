@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T22:38:28.142Z",
+  "generatedAt": "2026-12-30T03:21:29.209Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -10,6 +10,816 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "ac108fae0a7573317914877a3",
+      "title": "【独立创造】昨天做了 5 款休闲益智小游戏，已经全部上架 TapTap",
+      "originalTitle": null,
+      "summary": "本想是做抖音小站得 结果没啥流量 然后一口气上架了 taptap （ 1 ）萤火折光岛： https://www.taptap.cn/app/1237154 （ 2 ）企鹅接接队： https://www.taptap.cn/app/1237358 （ 3 ）云朵切切铺： https://www.taptap.cn/app/1237360 （ 4 ）鲸跃云海： https://www.taptap.cn/app/1237459 （ 5 ）收纳大师：刚刚好： https://w…",
+      "content": "本想是做抖音小站得 结果没啥流量 然后一口气上架了 taptap\n\n（ 1 ）萤火折光岛：https://www.taptap.cn/app/1237154\n\n（ 2 ）企鹅接接队：https://www.taptap.cn/app/1237358\n\n（ 3 ）云朵切切铺：https://www.taptap.cn/app/1237360\n\n（ 4 ）鲸跃云海：https://www.taptap.cn/app/1237459\n\n（ 5 ）收纳大师：刚刚好：https://www.taptap.cn/app/1237466",
+      "paragraphs": [
+        "本想是做抖音小站得 结果没啥流量 然后一口气上架了 taptap",
+        "（ 1 ）萤火折光岛：https://www.taptap.cn/app/1237154",
+        "（ 2 ）企鹅接接队：https://www.taptap.cn/app/1237358",
+        "（ 3 ）云朵切切铺：https://www.taptap.cn/app/1237360",
+        "（ 4 ）鲸跃云海：https://www.taptap.cn/app/1237459",
+        "（ 5 ）收纳大师：刚刚好：https://www.taptap.cn/app/1237466"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac108fae0a7573317914877a3",
+        "original": "https://www.v2ex.com/t/1268722#reply0"
+      },
+      "publishedAt": "2026-12-30T03:07:21.000Z",
+      "discoveredAt": "2026-12-30T03:20:56.734Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 92,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「昨天做了 5 款休闲益智小游戏，已经全部上架…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac108fae0a7573317914877a3"
+      }
+    },
+    {
+      "id": "a0c64ecf592f95065bfe36d1a",
+      "title": "【独立创造】1 代和 2 代 HomePod mini 免「家庭」直组 2.0 立体声 + 顶部声音光晕随专辑封面变色",
+      "originalTitle": null,
+      "summary": "距上次在 V 站汇报 2.3.0（支持 AirPlay 2 / HomePod）过去两周，这期间陆续发了 2.4 和刚发布的 2.5.0，基本都在「HomePod + Mac 当桌面音箱」的几个真实痛点,发现 HomePod 挺好玩的。",
+      "content": "距上次在 V 站汇报 2.3.0（支持 AirPlay 2 / HomePod）过去两周，这期间陆续发了 2.4 和刚发布的 2.5.0，基本都在「HomePod + Mac 当桌面音箱」的几个真实痛点,发现 HomePod 挺好玩的。\n\n任意两台独立 AirPlay 音箱直拆 2.0 左右声道：苹果「家庭」App 不让 1 代和 2 代 HomePod mini 组立体声对，现在直接在 Mac 菜单栏就能把两台独立 AirPlay 音箱分 L / R，预设还会自动记住声道分配。\n\nHomePod 声音光晕（Sound Glow，需 audioOS 27.2+）：菜单栏一键让 HomePod 顶部灯光跟着 Apple Music / Spotify 专辑封面实时取色，或者常驻暖阳 / 深海 / 极光 / 糖果 4 套氛围色板。\n\nAirPlay 细节补齐：支持 120ms 低延迟缓冲档、轻触 HomePod 顶部 +/- 时 Tutti 滑块双向实时同步、被 iPhone / Siri 接管时平滑让位不打断本地音箱，也支持直连带密码的 AirPlay 2 音箱。\n\n顺带补提一下 2.4 加的两个实用功能：用 Mac / iPhone 麦克风几秒自动测算多音箱回声延迟校准，以及插拔设备自动切预设的场景自动化；防休眠（Keep Awake）和定时静音息屏也直接放进免费版了。\n\n纯原生 macOS 菜单栏应用，零虚拟音频驱动、零后台 HAL 插件。基础多输出、分应用音量/路由、外接屏亮度、防休眠长期免费，Pro 单机买断 $19.99（双机 $34.99，7 天试用，老用户全免费升级）。\n\n官网（首页可直接点着玩的模拟面板）：https://tutti.barrybarrywu.com/",
+      "paragraphs": [
+        "距上次在 V 站汇报 2.3.0（支持 AirPlay 2 / HomePod）过去两周，这期间陆续发了 2.4 和刚发布的 2.5.0，基本都在「HomePod + Mac 当桌面音箱」的几个真实痛点,发现 HomePod 挺好玩的。",
+        "任意两台独立 AirPlay 音箱直拆 2.0 左右声道：苹果「家庭」App 不让 1 代和 2 代 HomePod mini 组立体声对，现在直接在 Mac 菜单栏就能把两台独立 AirPlay 音箱分 L / R，预设还会自动记住声道分配。",
+        "HomePod 声音光晕（Sound Glow，需 audioOS 27.2+）：菜单栏一键让 HomePod 顶部灯光跟着 Apple Music / Spotify 专辑封面实时取色，或者常驻暖阳 / 深海 / 极光 / 糖果 4 套氛围色板。",
+        "AirPlay 细节补齐：支持 120ms 低延迟缓冲档、轻触 HomePod 顶部 +/- 时 Tutti 滑块双向实时同步、被 iPhone / Siri 接管时平滑让位不打断本地音箱，也支持直连带密码的 AirPlay 2 音箱。",
+        "顺带补提一下 2.4 加的两个实用功能：用 Mac / iPhone 麦克风几秒自动测算多音箱回声延迟校准，以及插拔设备自动切预设的场景自动化；防休眠（Keep Awake）和定时静音息屏也直接放进免费版了。",
+        "纯原生 macOS 菜单栏应用，零虚拟音频驱动、零后台 HAL 插件。基础多输出、分应用音量/路由、外接屏亮度、防休眠长期免费，Pro 单机买断 $19.99（双机 $34.99，7 天试用，老用户全免费升级）。",
+        "官网（首页可直接点着玩的模拟面板）：https://tutti.barrybarrywu.com/"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0c64ecf592f95065bfe36d1a",
+        "original": "https://www.v2ex.com/t/1268718#reply0"
+      },
+      "publishedAt": "2026-12-30T03:04:21.000Z",
+      "discoveredAt": "2026-12-30T03:20:56.865Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「1 代和 2 代 HomePod mini …」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0c64ecf592f95065bfe36d1a"
+      }
+    },
+    {
+      "id": "a4ef5042beb4bbaa8ba5c37ba",
+      "title": "【独立创造】开源一个纯 Rust 写的 AI 原生工程制图引擎 SpecDraw v1.0：8 项确定性几何质检、9 种代码转图、Git 架构可视化 Diff 与原生桌面端",
+      "originalTitle": null,
+      "summary": "写架构文档、做论文配图或让 AI 画系统图时，Mermaid 经常让人抓狂：语法全对，但一渲染出来文字裁切、连线交叉成麻团、长宽比拉成 5:1 细长条，或者因为塞了大量 SVG foreignObject 导致导出 PDF/PNG/PPT 字体错位、CI 还要拉起无头 Chromium。",
+      "content": "写架构文档、做论文配图或让 AI 画系统图时，Mermaid 经常让人抓狂：语法全对，但一渲染出来文字裁切、连线交叉成麻团、长宽比拉成 5:1 细长条，或者因为塞了大量 SVG foreignObject 导致导出 PDF/PNG/PPT 字体错位、CI 还要拉起无头 Chromium。\n\n所以我用纯 Rust 写了 SpecDraw（全仓 MIT 开源），今天正式发布 v1.0.0 稳定版（冻结 IR v1.0 契约 + SemVer 稳定库 API），官网、中国区 R2 高速镜像、Apple 公证桌面安装包、Homebrew 与 VS Code / Cursor 插件商店全部通电：\n\n官网 & 零后端 WASM Playground：https://specdraw.dev （打开即玩，纯本地 WASM 运算，支持 9 大图种和双栏 Diff）\n\nGitHub 仓库：https://github.com/specdraw/specdraw\n\n官方 X（最新动态 & 实图样例）：https://x.com/specdraw\n\n冻结 IR v1.0 + 8 项确定性几何质检：覆盖架构图 arch、C4、流程图、时序图、UML 类图、ER 图、状态机、思维导图、甘特图共 9 大图种、5 套主题（含学术论文风与纯 SVG 上下标 ^{sup}/_{sub}）、33 枚内置技术栈 SVG 图标 + --icon-dir 自定义安全清洗本地图标。内建 8 工具 stdio MCP Server，AI 写完 IR 跑一遍 validate --strict 就能拿到精确行列、修复建议与碰撞坐标，1–2 轮自愈出图。\n\n9 类代码/Schema 确定性转图 + Git 视觉架构 Diff：零重依赖直读 Kubernetes 多文档清单、Protobuf、GraphQL、SQL DDL、Prisma、Docker Compose、OpenAPI、Cargo 与 Mermaid 转架构/ER/类/时序图；支持 specdraw diff --git main...HEAD --fail-on-breaking 在 PR 中自动输出「新增/修改/删除」三色高亮架构 Diff SVG 并精准阻断删表、删 RPC、删端点、改 K8s 端口等破坏性变更。\n\n一次出纯 SVG + 2x PNG + 矢量 PDF + 原生可编辑 PPTX：纯 Rust 实现，零 foreignObject、零 Node/Chromium，导出的 .pptx 在 PowerPoint / Keynote / WPS 里可直接选中改字拖框。\n\n实测 Benchmark（15 组工程/学术 Prompt，specdraw vs mmdc 12.2.0）： 严格 8 项几何质检 0 告警：15/15 vs 0/15 纯 SVG 零 foreignObject：15/15 (0) vs 5/15 (396 处) 合理长宽比（0.45~2.60）：15/15 vs 8/15 SVG 中位渲染耗时：33.9 ms vs 722.5 ms（快 21.3 倍）；体积缩小 5.8 倍\n\n严格 8 项几何质检 0 告警：15/15 vs 0/15",
+      "paragraphs": [
+        "写架构文档、做论文配图或让 AI 画系统图时，Mermaid 经常让人抓狂：语法全对，但一渲染出来文字裁切、连线交叉成麻团、长宽比拉成 5:1 细长条，或者因为塞了大量 SVG foreignObject 导致导出 PDF/PNG/PPT 字体错位、CI 还要拉起无头 Chromium。",
+        "所以我用纯 Rust 写了 SpecDraw（全仓 MIT 开源），今天正式发布 v1.0.0 稳定版（冻结 IR v1.0 契约 + SemVer 稳定库 API），官网、中国区 R2 高速镜像、Apple 公证桌面安装包、Homebrew 与 VS Code / Cursor 插件商店全部通电：",
+        "官网 & 零后端 WASM Playground：https://specdraw.dev （打开即玩，纯本地 WASM 运算，支持 9 大图种和双栏 Diff）",
+        "GitHub 仓库：https://github.com/specdraw/specdraw",
+        "官方 X（最新动态 & 实图样例）：https://x.com/specdraw",
+        "冻结 IR v1.0 + 8 项确定性几何质检：覆盖架构图 arch、C4、流程图、时序图、UML 类图、ER 图、状态机、思维导图、甘特图共 9 大图种、5 套主题（含学术论文风与纯 SVG 上下标 ^{sup}/_{sub}）、33 枚内置技术栈 SVG 图标 + --icon-dir 自定义安全清洗本地图标。内建 8 工具 stdio MCP Server，AI 写完 IR 跑一遍 validate --strict 就能拿到精确行列、修复建议与碰撞坐标，1–2 轮自愈出图。",
+        "9 类代码/Schema 确定性转图 + Git 视觉架构 Diff：零重依赖直读 Kubernetes 多文档清单、Protobuf、GraphQL、SQL DDL、Prisma、Docker Compose、OpenAPI、Cargo 与 Mermaid 转架构/ER/类/时序图；支持 specdraw diff --git main...HEAD --fail-on-breaking 在 PR 中自动输出「新增/修改/删除」三色高亮架构 Diff SVG 并精准阻断删表、删 RPC、删端点、改 K8s 端口等破坏性变更。",
+        "一次出纯 SVG + 2x PNG + 矢量 PDF + 原生可编辑 PPTX：纯 Rust 实现，零 foreignObject、零 Node/Chromium，导出的 .pptx 在 PowerPoint / Keynote / WPS 里可直接选中改字拖框。",
+        "实测 Benchmark（15 组工程/学术 Prompt，specdraw vs mmdc 12.2.0）： 严格 8 项几何质检 0 告警：15/15 vs 0/15 纯 SVG 零 foreignObject：15/15 (0) vs 5/15 (396 处) 合理长宽比（0.45~2.60）：15/15 vs 8/15 SVG 中位渲染耗时：33.9 ms vs 722.5 ms（快 21.3 倍）；体积缩小 5.8 倍",
+        "严格 8 项几何质检 0 告警：15/15 vs 0/15"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4ef5042beb4bbaa8ba5c37ba",
+        "original": "https://www.v2ex.com/t/1268700#reply0"
+      },
+      "publishedAt": "2026-12-30T02:36:48.000Z",
+      "discoveredAt": "2026-12-30T03:20:56.995Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "部署/工程",
+        "论文/研究",
+        "产品更新"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "开源工程价值：「开源一个纯 Rust 写的 AI 原生工程制…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4ef5042beb4bbaa8ba5c37ba"
+      }
+    },
+    {
+      "id": "a2a8c569a2d959455692d30ba",
+      "title": "【独立创造】我想做一个 Mac 下开源的 NTFS 硬盘挂载软件",
+      "originalTitle": null,
+      "summary": "做 M 系列芯片的，看网上的工具要么启用系统拓展要重启，要么就是要付费，我想做个开源的，解决自己的需求。 目前技术不成熟，目标能用就行，手头也没有硬盘，得过几天放寒假才能测，感兴趣的可以帮测一下，也可以基于此二次开发，帮我补全能力。 https://github.com/eccstartup/NTFSDarwin",
+      "content": "做 M 系列芯片的，看网上的工具要么启用系统拓展要重启，要么就是要付费，我想做个开源的，解决自己的需求。\n\n目前技术不成熟，目标能用就行，手头也没有硬盘，得过几天放寒假才能测，感兴趣的可以帮测一下，也可以基于此二次开发，帮我补全能力。\n\nhttps://github.com/eccstartup/NTFSDarwin",
+      "paragraphs": [
+        "做 M 系列芯片的，看网上的工具要么启用系统拓展要重启，要么就是要付费，我想做个开源的，解决自己的需求。",
+        "目前技术不成熟，目标能用就行，手头也没有硬盘，得过几天放寒假才能测，感兴趣的可以帮测一下，也可以基于此二次开发，帮我补全能力。",
+        "https://github.com/eccstartup/NTFSDarwin"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2a8c569a2d959455692d30ba",
+        "original": "https://www.v2ex.com/t/1268692#reply0"
+      },
+      "publishedAt": "2026-12-30T02:25:49.000Z",
+      "discoveredAt": "2026-12-30T03:20:57.123Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "开源工程价值：「我想做一个 Mac 下开源的 NTFS 硬盘…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2a8c569a2d959455692d30ba"
+      }
+    },
+    {
+      "id": "af6d156773d8dcda93859dd72",
+      "title": "[职场话题] 最近工作边界越来越不清晰了",
+      "originalTitle": "[职场话题] 最近工作边界越来越不清晰了",
+      "summary": "后端顺手把前端的活干了，服务 A 也不找服务 B 要接口了，直接连服务 B 数据库自己查",
+      "content": "后端顺手把前端的活干了，服务 A 也不找服务 B 要接口了，直接连服务 B 数据库自己查",
+      "paragraphs": [
+        "后端顺手把前端的活干了，服务 A 也不找服务 B 要接口了，直接连服务 B 数据库自己查"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af6d156773d8dcda93859dd72",
+        "original": "https://www.v2ex.com/t/1268655#reply0"
+      },
+      "publishedAt": "2026-12-30T01:35:09.000Z",
+      "discoveredAt": "2026-12-30T01:36:28.926Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "副业"
+      ],
+      "score": 8.9,
+      "selected": true,
+      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af6d156773d8dcda93859dd72"
+      }
+    },
+    {
+      "id": "a844464462f68871a35077859",
+      "title": "[问与答] 所以，目前 Linux 下用企业微信的最佳实践是？",
+      "originalTitle": "[问与答] 所以，目前 Linux 下用企业微信的最佳实践是？",
+      "summary": "无法理解马上 2027 年了，一个专业的办公软件还没有 linux 版本……",
+      "content": "无法理解马上 2027 年了，一个专业的办公软件还没有 linux 版本……",
+      "paragraphs": [
+        "无法理解马上 2027 年了，一个专业的办公软件还没有 linux 版本……"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a844464462f68871a35077859",
+        "original": "https://www.v2ex.com/t/1268654#reply0"
+      },
+      "publishedAt": "2026-12-30T01:34:59.000Z",
+      "discoveredAt": "2026-12-30T01:36:29.123Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "副业"
+      ],
+      "score": 8.9,
+      "selected": true,
+      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a844464462f68871a35077859"
+      }
+    },
+    {
+      "id": "a9e463ca93f065ea3e028e941",
+      "title": "[Claude] Claude Max 存活了 10 天😭，准备换其他订阅了",
+      "originalTitle": "[Claude] Claude Max 存活了 10 天😭，准备换其他订阅了",
+      "summary": "V2EX·独立开发与副业实时快讯：[Claude] Claude Max 存活了 10 天😭，准备换其他订阅了。经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "content": "V2EX·独立开发与副业实时快讯：[Claude] Claude Max 存活了 10 天😭，准备换其他订阅了。经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "paragraphs": [
+        "V2EX·独立开发与副业实时快讯：[Claude] Claude Max 存活了 10 天😭，准备换其他订阅了。经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9e463ca93f065ea3e028e941",
+        "original": "https://www.v2ex.com/t/1268653#reply0"
+      },
+      "publishedAt": "2026-12-30T01:33:49.000Z",
+      "discoveredAt": "2026-12-30T01:36:29.356Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "副业"
+      ],
+      "score": 9.7,
+      "selected": true,
+      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9e463ca93f065ea3e028e941"
+      }
+    },
+    {
+      "id": "ac687c7bf5bc68b8a49cc5c79",
+      "title": "盗走超4亿美元的朝鲜黑客，也是美国AI的付费用户",
+      "originalTitle": "盗走超4亿美元的朝鲜黑客，也是美国AI的付费用户",
+      "summary": "本文来自微信公众号： 字母AI ，作者：小金牙 在神秘的朝鲜，有这么一群人。他们靠冒充熟人、邀请受害者参加虚假视频会议的办法，在18个月内盗走了价值超过4亿美元的加密货币。受害者包括企业高管、开发者，甚至网络安全专家。 这伙黑客叫BlueNoroff，是朝鲜黑客组织拉撒路集团（Lazarus Group）旗下一个专门负责盗取金融资产的分支。 近几年，这伙人的主要目标转向了加密货币行业。他们盗用受害者的社交账号，邀请其亲朋好友参加虚假视频...",
+      "content": "本文来自微信公众号： 字母AI ，作者：小金牙 在神秘的朝鲜，有这么一群人。他们靠冒充熟人、邀请受害者参加虚假视频会议的办法，在18个月内盗走了价值超过4亿美元的加密货币。受害者包括企业高管、开发者，甚至网络安全专家。 这伙黑客叫BlueNoroff，是朝鲜黑客组织拉撒路集团（Lazarus Group）旗下一个专门负责盗取金融资产的分支。 近几年，这伙人的主要目标转向了加密货币行业。他们盗用受害者的社交账号，邀请其亲朋好友参加虚假视频...",
+      "paragraphs": [
+        "本文来自微信公众号： 字母AI ，作者：小金牙 在神秘的朝鲜，有这么一群人。他们靠冒充熟人、邀请受害者参加虚假视频会议的办法，在18个月内盗走了价值超过4亿美元的加密货币。受害者包括企业高管、开发者，甚至网络安全专家。 这伙黑客叫BlueNoroff，是朝鲜黑客组织拉撒路集团（Lazarus Group）旗下一个专门负责盗取金融资产的分支。 近几年，这伙人的主要目标转向了加密货币行业。他们盗用受害者的社交账号，邀请其亲朋好友参加虚假视频..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac687c7bf5bc68b8a49cc5c79",
+        "original": "https://www.huxiu.com/article/4918132.html?f=rss"
+      },
+      "publishedAt": "2026-12-30T01:27:27.000Z",
+      "discoveredAt": "2026-12-30T01:36:24.728Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "商业模式"
+      ],
+      "score": 9.8,
+      "selected": true,
+      "reason": "深度拆解海内外暴利行业、新消费红利、大厂搞钱逻辑与真实商业内幕。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac687c7bf5bc68b8a49cc5c79"
+      }
+    },
+    {
+      "id": "a3101564c50481f43f29bcf43",
+      "title": "无人在意的角落，杭州昔日最贵精品酒店倒了！",
+      "originalTitle": "无人在意的角落，杭州昔日最贵精品酒店倒了！",
+      "summary": "本文来自微信公众号： 旅经BOT ，作者：林锐驰，编辑：Eric，原文标题：《无人在意的角落，杭州昔日最贵精品酒店倒了！》 精品酒店，一直是个很特别的存在。往往拥有令人羡慕的地理位置、难以复制的建筑资源、房价甚至高于普通五星级酒店。 杭州西湖边的湖边邨酒店，曾经就是这样的存在。 位于杭州长生路57号，出门步行几分钟就能到西湖。上下两层的一户石库门老宅，只做成一间套房。整个一期也就17间，每间都在90平方米以上。而且还是浙江省首家加入法国...",
+      "content": "本文来自微信公众号： 旅经BOT ，作者：林锐驰，编辑：Eric，原文标题：《无人在意的角落，杭州昔日最贵精品酒店倒了！》 精品酒店，一直是个很特别的存在。往往拥有令人羡慕的地理位置、难以复制的建筑资源、房价甚至高于普通五星级酒店。 杭州西湖边的湖边邨酒店，曾经就是这样的存在。 位于杭州长生路57号，出门步行几分钟就能到西湖。上下两层的一户石库门老宅，只做成一间套房。整个一期也就17间，每间都在90平方米以上。而且还是浙江省首家加入法国...",
+      "paragraphs": [
+        "本文来自微信公众号： 旅经BOT ，作者：林锐驰，编辑：Eric，原文标题：《无人在意的角落，杭州昔日最贵精品酒店倒了！》 精品酒店，一直是个很特别的存在。往往拥有令人羡慕的地理位置、难以复制的建筑资源、房价甚至高于普通五星级酒店。 杭州西湖边的湖边邨酒店，曾经就是这样的存在。 位于杭州长生路57号，出门步行几分钟就能到西湖。上下两层的一户石库门老宅，只做成一间套房。整个一期也就17间，每间都在90平方米以上。而且还是浙江省首家加入法国..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3101564c50481f43f29bcf43",
+        "original": "https://www.huxiu.com/article/4918268.html?f=rss"
+      },
+      "publishedAt": "2026-12-30T01:26:41.000Z",
+      "discoveredAt": "2026-12-30T01:36:24.959Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "商业模式"
+      ],
+      "score": 9.5,
+      "selected": true,
+      "reason": "深度拆解海内外暴利行业、新消费红利、大厂搞钱逻辑与真实商业内幕。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3101564c50481f43f29bcf43"
+      }
+    },
+    {
+      "id": "a9fb36376ae0786081ef79899",
+      "title": "一个季度只卖出 8 套度假房，为什么还有人在这里盖豪宅",
+      "originalTitle": "一个季度只卖出 8 套度假房，为什么还有人在这里盖豪宅",
+      "summary": "HAUS Da Lat完工效果图 11 月初的一个凉爽秋夜，大叻春香湖边的松林亮了起来。大叻是一座高原城市，当越南大部分平原城市还处在短袖天气的时候，这里入夜后已经需要添一件外套。 这是 HAUS Da Lat 开幕庆典的第二个晚上，全球知名男高音歌唱家 Andrea Bocelli 在这里唱了他职业生涯第一场越南演出。 Andrea Bocelli在开幕现场 这场演出庆祝的，是一个只有 68 套房子的住宅项目。此外，项⽬还设有由 Ch...",
+      "content": "HAUS Da Lat完工效果图 11 月初的一个凉爽秋夜，大叻春香湖边的松林亮了起来。大叻是一座高原城市，当越南大部分平原城市还处在短袖天气的时候，这里入夜后已经需要添一件外套。 这是 HAUS Da Lat 开幕庆典的第二个晚上，全球知名男高音歌唱家 Andrea Bocelli 在这里唱了他职业生涯第一场越南演出。 Andrea Bocelli在开幕现场 这场演出庆祝的，是一个只有 68 套房子的住宅项目。此外，项⽬还设有由 Ch...",
+      "paragraphs": [
+        "HAUS Da Lat完工效果图 11 月初的一个凉爽秋夜，大叻春香湖边的松林亮了起来。大叻是一座高原城市，当越南大部分平原城市还处在短袖天气的时候，这里入夜后已经需要添一件外套。 这是 HAUS Da Lat 开幕庆典的第二个晚上，全球知名男高音歌唱家 Andrea Bocelli 在这里唱了他职业生涯第一场越南演出。 Andrea Bocelli在开幕现场 这场演出庆祝的，是一个只有 68 套房子的住宅项目。此外，项⽬还设有由 Ch..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "钛媒体·资本与风口"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9fb36376ae0786081ef79899",
+        "original": "https://www.tmtpost.com/8211369.html"
+      },
+      "publishedAt": "2026-12-30T01:20:59.000Z",
+      "discoveredAt": "2026-12-30T01:36:27.891Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "创投"
+      ],
+      "score": 9.3,
+      "selected": true,
+      "reason": "聚焦一二级资本市场、独角兽融资并购与新商业赚钱赛道研报。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9fb36376ae0786081ef79899"
+      }
+    },
+    {
+      "id": "a381f8263aa6ac49658abd495",
+      "title": "“恭喜车主，喜提一台带付费解锁功能的铁壳”",
+      "originalTitle": "“恭喜车主，喜提一台带付费解锁功能的铁壳”",
+      "summary": "本文来自微信公众号： BusinessCars ，作者：匹诺 今天为加热付月租，明天就可能为刹车系统的算法更新付年费。 2026年末，一场关于智能汽车新增付费项目再次冲上热搜。 一位全价购车的新能源车主发布视频称，在启动车辆时收到车机弹窗提示，方向盘加热功能仅剩2次试用机会，每次可使用30分钟，锁车后试用时长直接清零。而这早已不是某家小众品牌的极端操作，是当下整个行业正在悄然推进的“功能拆分、订阅收费”浪潮中的一个普通切片。 车企工作人...",
+      "content": "本文来自微信公众号： BusinessCars ，作者：匹诺 今天为加热付月租，明天就可能为刹车系统的算法更新付年费。 2026年末，一场关于智能汽车新增付费项目再次冲上热搜。 一位全价购车的新能源车主发布视频称，在启动车辆时收到车机弹窗提示，方向盘加热功能仅剩2次试用机会，每次可使用30分钟，锁车后试用时长直接清零。而这早已不是某家小众品牌的极端操作，是当下整个行业正在悄然推进的“功能拆分、订阅收费”浪潮中的一个普通切片。 车企工作人...",
+      "paragraphs": [
+        "本文来自微信公众号： BusinessCars ，作者：匹诺 今天为加热付月租，明天就可能为刹车系统的算法更新付年费。 2026年末，一场关于智能汽车新增付费项目再次冲上热搜。 一位全价购车的新能源车主发布视频称，在启动车辆时收到车机弹窗提示，方向盘加热功能仅剩2次试用机会，每次可使用30分钟，锁车后试用时长直接清零。而这早已不是某家小众品牌的极端操作，是当下整个行业正在悄然推进的“功能拆分、订阅收费”浪潮中的一个普通切片。 车企工作人..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a381f8263aa6ac49658abd495",
+        "original": "https://www.huxiu.com/article/4918265.html?f=rss"
+      },
+      "publishedAt": "2026-12-30T01:19:22.000Z",
+      "discoveredAt": "2026-12-30T01:36:25.227Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "商业模式"
+      ],
+      "score": 9.6,
+      "selected": true,
+      "reason": "深度拆解海内外暴利行业、新消费红利、大厂搞钱逻辑与真实商业内幕。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a381f8263aa6ac49658abd495"
+      }
+    },
+    {
+      "id": "a4fdf92e62e3c0adb77da7557",
+      "title": "2026全球AI创投年度报告",
+      "originalTitle": "2026全球AI创投年度报告",
+      "summary": "本文来自微信公众号： 动察Beating ，作者：Sleepy，原文标题：《2026全球AI创投年度报告｜动察Beating》 动察Beating年度研究2026年12月29日 前言 我们对全球AI创投的十二个判断 据Dealroom 12月9日公布的估算，2026年全球风险投资约8,490亿美元，其中约4,160亿美元投向了AI。 这一年，动察Beating逐月整理了中国31家、美国29家投资机构的1,586条具名投资记录，读了它们的...",
+      "content": "本文来自微信公众号： 动察Beating ，作者：Sleepy，原文标题：《2026全球AI创投年度报告｜动察Beating》 动察Beating年度研究2026年12月29日 前言 我们对全球AI创投的十二个判断 据Dealroom 12月9日公布的估算，2026年全球风险投资约8,490亿美元，其中约4,160亿美元投向了AI。 这一年，动察Beating逐月整理了中国31家、美国29家投资机构的1,586条具名投资记录，读了它们的...",
+      "paragraphs": [
+        "本文来自微信公众号： 动察Beating ，作者：Sleepy，原文标题：《2026全球AI创投年度报告｜动察Beating》 动察Beating年度研究2026年12月29日 前言 我们对全球AI创投的十二个判断 据Dealroom 12月9日公布的估算，2026年全球风险投资约8,490亿美元，其中约4,160亿美元投向了AI。 这一年，动察Beating逐月整理了中国31家、美国29家投资机构的1,586条具名投资记录，读了它们的..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4fdf92e62e3c0adb77da7557",
+        "original": "https://www.huxiu.com/article/4918263.html?f=rss"
+      },
+      "publishedAt": "2026-12-30T01:12:59.000Z",
+      "discoveredAt": "2026-12-30T01:36:25.427Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "商业模式"
+      ],
+      "score": 9.9,
+      "selected": true,
+      "reason": "深度拆解海内外暴利行业、新消费红利、大厂搞钱逻辑与真实商业内幕。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4fdf92e62e3c0adb77da7557"
+      }
+    },
+    {
+      "id": "a89f3b09d8f5a8147d455bf55",
+      "title": "Edge AI Daily 早报（12月30日）",
+      "originalTitle": "Edge AI Daily 早报（12月30日）",
+      "summary": "作者 | Edge AI Daily 硅谷前沿： 一、美股期货走弱，英伟达出口再遇变数 1.芯片出口政策收紧：美国《2026年出口管制现代化法案》已送交总统，拟要求商务部在批准特定先进芯片出口许可前向国会相关委员会提交申请，并把中国内地与澳门的累计出货量与同类芯片在美出货量挂钩。英伟达11月已宣布停止向中国市场出货H200，也未为后续型号申请在华出口许可；其2027财年第三季度（截至10月25日）全球营收约1158亿美元，高于上季度的约...",
+      "content": "作者 | Edge AI Daily 硅谷前沿： 一、美股期货走弱，英伟达出口再遇变数 1.芯片出口政策收紧：美国《2026年出口管制现代化法案》已送交总统，拟要求商务部在批准特定先进芯片出口许可前向国会相关委员会提交申请，并把中国内地与澳门的累计出货量与同类芯片在美出货量挂钩。英伟达11月已宣布停止向中国市场出货H200，也未为后续型号申请在华出口许可；其2027财年第三季度（截至10月25日）全球营收约1158亿美元，高于上季度的约...",
+      "paragraphs": [
+        "作者 | Edge AI Daily 硅谷前沿： 一、美股期货走弱，英伟达出口再遇变数 1.芯片出口政策收紧：美国《2026年出口管制现代化法案》已送交总统，拟要求商务部在批准特定先进芯片出口许可前向国会相关委员会提交申请，并把中国内地与澳门的累计出货量与同类芯片在美出货量挂钩。英伟达11月已宣布停止向中国市场出货H200，也未为后续型号申请在华出口许可；其2027财年第三季度（截至10月25日）全球营收约1158亿美元，高于上季度的约..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "钛媒体·资本与风口"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a89f3b09d8f5a8147d455bf55",
+        "original": "https://www.tmtpost.com/8257124.html"
+      },
+      "publishedAt": "2026-12-30T00:49:19.000Z",
+      "discoveredAt": "2026-12-30T01:36:28.091Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "创投"
+      ],
+      "score": 9.8,
+      "selected": true,
+      "reason": "聚焦一二级资本市场、独角兽融资并购与新商业赚钱赛道研报。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a89f3b09d8f5a8147d455bf55"
+      }
+    },
+    {
+      "id": "a3ce4323bc19694e204884244",
+      "title": "【钛晨报】2027年“两新”政策出炉，新购新能源车、家庭清洁机器人等纳入“国补”；事关央企稳市，国资委重磅发声；单抗类生物药首次全国集采，临床主流产品普遍中选",
+      "originalTitle": "【钛晨报】2027年“两新”政策出炉，新购新能源车、家庭清洁机器人等纳入“国补”；事关央企稳市，国资委重磅发声；单抗类生物药首次全国集采，临床主流产品普遍中选",
+      "summary": "作者 | 钛媒体官方账号 【钛媒体综合】12月29日，国家发改委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，明确了2027年&ldquo;两新&rdquo;政策的支持范围、补助标准、实施方式等。 设备更新方面，保持政策支持力度，总体延续并优化2026年支持领域和内容。强化对住宅电梯更新和老旧小区加装电梯、货车和船舶新能源替代、工业升级改造，以及安全生产、消防救援、检验检测等设备更新的支持；增加支持住宅二次...",
+      "content": "作者 | 钛媒体官方账号 【钛媒体综合】12月29日，国家发改委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，明确了2027年&ldquo;两新&rdquo;政策的支持范围、补助标准、实施方式等。 设备更新方面，保持政策支持力度，总体延续并优化2026年支持领域和内容。强化对住宅电梯更新和老旧小区加装电梯、货车和船舶新能源替代、工业升级改造，以及安全生产、消防救援、检验检测等设备更新的支持；增加支持住宅二次...",
+      "paragraphs": [
+        "作者 | 钛媒体官方账号 【钛媒体综合】12月29日，国家发改委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，明确了2027年&ldquo;两新&rdquo;政策的支持范围、补助标准、实施方式等。 设备更新方面，保持政策支持力度，总体延续并优化2026年支持领域和内容。强化对住宅电梯更新和老旧小区加装电梯、货车和船舶新能源替代、工业升级改造，以及安全生产、消防救援、检验检测等设备更新的支持；增加支持住宅二次..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "钛媒体·资本与风口"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3ce4323bc19694e204884244",
+        "original": "https://www.tmtpost.com/8257030.html"
+      },
+      "publishedAt": "2026-12-29T23:20:00.000Z",
+      "discoveredAt": "2026-12-30T01:36:28.326Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "创投"
+      ],
+      "score": 9.4,
+      "selected": true,
+      "reason": "聚焦一二级资本市场、独角兽融资并购与新商业赚钱赛道研报。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3ce4323bc19694e204884244"
+      }
+    },
+    {
+      "id": "a0fd28c70ac33eff7b7079f8a",
+      "title": "【虎嗅商业】AI和我们重新分工的这一年",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 快刀青衣 ，作者：快刀青衣，原文标题：《年度AI盘点：AI和我们重新分工的这一年》 AI接过更多活儿，人得接住最后的判断。 年底了，各种年度盘点陆续出来了。说到AI领域，大多数盘点比的是今年哪个模型最强、哪个产品最火。 说实话，这个角度我不太想聊，因为在AI这个领域，模型和产品往往来得快，去得也快。 今年最典型的例子，大家都知道，就在3月，龙虾OpenClaw突然走红，深圳腾讯大厦楼下专门设了安装站，近千人排队。",
+      "content": "本文来自微信公众号： 快刀青衣 ，作者：快刀青衣，原文标题：《年度AI盘点：AI和我们重新分工的这一年》\n\n年底了，各种年度盘点陆续出来了。说到AI领域，大多数盘点比的是今年哪个模型最强、哪个产品最火。\n\n说实话，这个角度我不太想聊，因为在AI这个领域，模型和产品往往来得快，去得也快。\n\n今年最典型的例子，大家都知道，就在3月，龙虾OpenClaw突然走红，深圳腾讯大厦楼下专门设了安装站，近千人排队。那会儿，咱们学习圈也专门教大家怎么把OpenClaw装起来。\n\n腾讯自己当时也做了一款龙虾助手，QClaw，3月上线，用户量暴涨。结果就在12月24日，这款产品正式关服了，连一年都没熬过去，这在以前是很难想象的。\n\n我相信大家都有一个感觉，就是「装龙虾」这个词，听起来已经像是远古时代的名词了。可实际上，翻翻日历，也就过去了9个月。AI发展得这么快，连我们对时间流逝的感知都变了。\n\n美国未来学家罗伊·阿玛拉有句话：「我们往往高估一项技术的短期影响，低估它的长期影响。」像「装龙虾」这样某个产品瞬间火爆的热闹，很容易让我们高估一款产品的影响。\n\n容易被低估的，反而是热闹背后，人和AI之间的分工正在发生的变化。\n\n前几天，我在自己的视频号「快刀青衣学AI」里录了一条短视频，盘点了我心目中2026年AI的十大拐点时刻。\n\n那条短视频里，我配了大量的数据动态视频。先不说里边的具体内容，单是这么一条视频，放在去年，想要做出来，肯定得有个小团队。但到了今年，整条视频都是我一个人，直接开口说话，指挥AI做出来的。",
+      "paragraphs": [
+        "本文来自微信公众号： 快刀青衣 ，作者：快刀青衣，原文标题：《年度AI盘点：AI和我们重新分工的这一年》",
+        "年底了，各种年度盘点陆续出来了。说到AI领域，大多数盘点比的是今年哪个模型最强、哪个产品最火。",
+        "说实话，这个角度我不太想聊，因为在AI这个领域，模型和产品往往来得快，去得也快。",
+        "今年最典型的例子，大家都知道，就在3月，龙虾OpenClaw突然走红，深圳腾讯大厦楼下专门设了安装站，近千人排队。那会儿，咱们学习圈也专门教大家怎么把OpenClaw装起来。",
+        "腾讯自己当时也做了一款龙虾助手，QClaw，3月上线，用户量暴涨。结果就在12月24日，这款产品正式关服了，连一年都没熬过去，这在以前是很难想象的。",
+        "我相信大家都有一个感觉，就是「装龙虾」这个词，听起来已经像是远古时代的名词了。可实际上，翻翻日历，也就过去了9个月。AI发展得这么快，连我们对时间流逝的感知都变了。",
+        "美国未来学家罗伊·阿玛拉有句话：「我们往往高估一项技术的短期影响，低估它的长期影响。」像「装龙虾」这样某个产品瞬间火爆的热闹，很容易让我们高估一款产品的影响。",
+        "容易被低估的，反而是热闹背后，人和AI之间的分工正在发生的变化。",
+        "前几天，我在自己的视频号「快刀青衣学AI」里录了一条短视频，盘点了我心目中2026年AI的十大拐点时刻。",
+        "那条短视频里，我配了大量的数据动态视频。先不说里边的具体内容，单是这么一条视频，放在去年，想要做出来，肯定得有个小团队。但到了今年，整条视频都是我一个人，直接开口说话，指挥AI做出来的。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0fd28c70ac33eff7b7079f8a",
+        "original": "https://www.huxiu.com/article/4918236.html?f=rss"
+      },
+      "publishedAt": "2026-12-29T22:26:47.000Z",
+      "discoveredAt": "2026-12-29T22:37:54.208Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势",
+        "产品更新"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「AI和我们重新分工的这一年」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0fd28c70ac33eff7b7079f8a"
+      }
+    },
+    {
+      "id": "aac8b317553e13f84f319da95",
+      "title": "【虎嗅商业】谁在为这道墙掏钱，图什么",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 AI能在几个月里算出一个近乎完美的酶，量子计算把能量计算压到亚秒级，设计端卷到了原子级；可一个在电脑里近乎完美的分子，进了几十吨的发酵罐就可能不干活，制造端仍是一片蛮荒。当所有人都在为设计端的算力故事兴奋时，真正嗅觉灵敏的钱正悄悄挪向“墙”的两端，它们图什么。读懂这个“图什么”，比列出一长串公司名更重要，它决定了下一阶段的钱和议价权到底会沉淀在哪一端。",
+      "content": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪\n\nAI能在几个月里算出一个近乎完美的酶，量子计算把能量计算压到亚秒级，设计端卷到了原子级；可一个在电脑里近乎完美的分子，进了几十吨的发酵罐就可能不干活，制造端仍是一片蛮荒。当所有人都在为设计端的算力故事兴奋时，真正嗅觉灵敏的钱正悄悄挪向“墙”的两端，它们图什么。读懂这个“图什么”，比列出一长串公司名更重要，它决定了下一阶段的钱和议价权到底会沉淀在哪一端。\n\n过去两年，合成生物融资的叙事主线是“AI设计平台”，谁的模型更大、命中率更高、量子故事更性感。可当设计端算力开始过剩、死亡之谷与数据饥荒成为落地共识，钱的判断标准变了。\n\n变在哪？Amyris、Zymergen、Ginkgo这三具尸体把教训钉死：造得出来，不等于造得便宜、造得稳、有人要。资本被教育过一轮，问题就从“你能设计出多牛的分子”，换成了“你能不能把设计的东西在工业规模上稳定造出来”。顺着这个新问题往下追会发现，钱不是散着撒的，它沿着一条清晰的逻辑链在流：先解决“能不能放大”，再是“放大的数据归谁”，最后落到“数据怎么实时拿到”。三个环节，三种下注，一条链。\n\n第一环是能不能放大，一批钱因此扎进中试这段最脏最重的死亡之谷。这是离产业变现最远、却是整条链上工程化最关键的第一步。过去每家公司只能自己撞，如今它被当成基础设施来修。信号最强的是官方下场：美国BioMADE牵头在爱荷华州立大学落地一座约4000万美元的发酵放大工厂，专门给企业提供“可放大性验证”；资本和产业方也在补位，Liberation Labs与Planetary融资2000万美元建60万升级精密发酵设施，ADM拉上Nurasa合资做放大平台。它们图的不是某个分子，而是让“放大”这件事本身从玄学变成可外包的公共服务。\n\n第二环是放大跑出来的数据归谁，钱开始把工业运行数据本身当成资产来买。一桩收购值得掰开看这其中的玄机：哥本哈根的Again买下老牌合成生物公司Genomatica，耐人寻味的正是买方到底图什么。Genomatica手里有设计平台、有明星分子、有专利菌株，照设计端的叙事这些才最值钱；可Again真正盯上的是它近三十年积累的发酵工艺数据、菌株在不同工业工况下的表现、一次次收率优化的试错记录以及规模放大中踩过的坑。它图的不是“能设计出什么”，而是“已经把设计的东西在真实产线上造出来过，并把这段路的数据沉淀了下来”。\n\n这桩收购几乎是一个浓缩的注脚，回答了聪明的钱总是先知先觉。Again公司下注前应该衡量过，分子、菌株、平台的优势在算力效能面前被追平风险和概率；而一段真实工况跑出来的工艺数据才更有稀缺价值。这个稀缺在于：它只能一罐一罐、一批一批用时间和失败在真实的物理世界去获得，而不是“算法”能决定的。Again买的是靠时间和无数次中试试验攒下来的护城河。此并购案中，Again与其花十年自己撞放大之墙，不如直接买下别人撞完留下的全部记录，当数据能被明码交易，隐性经验就成了可定价的资产。合成生物与AI融合产业化中，这场真金白银的海外并购案鲜活展现了：资本下注的不是“谁的AI模型更大”，而是“谁握住了一条分子从摇瓶走到万吨级的完整数据链”。\n\n第三环下注的是数字孪生平台，钱去给发酵罐装上传感器和数字孪生。北卡的Sennos靠“AI传感+全球最大实时发酵数据湖”累计融资超5000万美元，要把黑箱一样的罐子变成可观测、可预测的数据资产；英国的Cellcraft、德国的Differential Bio、瑞士的DataHow赌的是同一件事，在罐里翻车之前，先在数字孪生里算到它会翻车。它们图的是补上那条长期断掉的数据闭环：设计端在优化分子，制造端却拿不到真实工况数据回灌模型，放大只能靠一轮轮真实发酵去撞。\n\n把这条链摊平，钱的逻辑就清楚了：它沿着“能不能放大→数据归谁→数据怎么实时”一路往下走。在这场资本围猎的目标中，“设计算力”不再是唯一关注的焦点，“制造闭环”正成为买家出击的高频靶子。\n\n钱往哪流，议价权就往哪挪。这在别的行业早有先例：所有人盯着最喧闹的那个指标，真正决定议价权的却往往是最不性感的硬骨头。合成生物正走到这个拐点，设计端的军备竞赛最喧闹，下一阶段的议价权却在向制造端那道墙里沉淀的工艺数据集中。工艺数据之所以比某个高产（实验室环节的高表达）菌株更难复制，道理也简单：菌株的表达量再高，也只是理想工况下的一个点，工艺数据却压得住真实工况里供氧、传质、批间稳定性的一整条连乘链条。",
+      "paragraphs": [
+        "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪",
+        "AI能在几个月里算出一个近乎完美的酶，量子计算把能量计算压到亚秒级，设计端卷到了原子级；可一个在电脑里近乎完美的分子，进了几十吨的发酵罐就可能不干活，制造端仍是一片蛮荒。当所有人都在为设计端的算力故事兴奋时，真正嗅觉灵敏的钱正悄悄挪向“墙”的两端，它们图什么。读懂这个“图什么”，比列出一长串公司名更重要，它决定了下一阶段的钱和议价权到底会沉淀在哪一端。",
+        "过去两年，合成生物融资的叙事主线是“AI设计平台”，谁的模型更大、命中率更高、量子故事更性感。可当设计端算力开始过剩、死亡之谷与数据饥荒成为落地共识，钱的判断标准变了。",
+        "变在哪？Amyris、Zymergen、Ginkgo这三具尸体把教训钉死：造得出来，不等于造得便宜、造得稳、有人要。资本被教育过一轮，问题就从“你能设计出多牛的分子”，换成了“你能不能把设计的东西在工业规模上稳定造出来”。顺着这个新问题往下追会发现，钱不是散着撒的，它沿着一条清晰的逻辑链在流：先解决“能不能放大”，再是“放大的数据归谁”，最后落到“数据怎么实时拿到”。三个环节，三种下注，一条链。",
+        "第一环是能不能放大，一批钱因此扎进中试这段最脏最重的死亡之谷。这是离产业变现最远、却是整条链上工程化最关键的第一步。过去每家公司只能自己撞，如今它被当成基础设施来修。信号最强的是官方下场：美国BioMADE牵头在爱荷华州立大学落地一座约4000万美元的发酵放大工厂，专门给企业提供“可放大性验证”；资本和产业方也在补位，Liberation Labs与Planetary融资2000万美元建60万升级精密发酵设施，ADM拉上Nurasa合资做放大平台。它们图的不是某个分子，而是让“放大”这件事本身从玄学变成可外包的公共服务。",
+        "第二环是放大跑出来的数据归谁，钱开始把工业运行数据本身当成资产来买。一桩收购值得掰开看这其中的玄机：哥本哈根的Again买下老牌合成生物公司Genomatica，耐人寻味的正是买方到底图什么。Genomatica手里有设计平台、有明星分子、有专利菌株，照设计端的叙事这些才最值钱；可Again真正盯上的是它近三十年积累的发酵工艺数据、菌株在不同工业工况下的表现、一次次收率优化的试错记录以及规模放大中踩过的坑。它图的不是“能设计出什么”，而是“已经把设计的东西在真实产线上造出来过，并把这段路的数据沉淀了下来”。",
+        "这桩收购几乎是一个浓缩的注脚，回答了聪明的钱总是先知先觉。Again公司下注前应该衡量过，分子、菌株、平台的优势在算力效能面前被追平风险和概率；而一段真实工况跑出来的工艺数据才更有稀缺价值。这个稀缺在于：它只能一罐一罐、一批一批用时间和失败在真实的物理世界去获得，而不是“算法”能决定的。Again买的是靠时间和无数次中试试验攒下来的护城河。此并购案中，Again与其花十年自己撞放大之墙，不如直接买下别人撞完留下的全部记录，当数据能被明码交易，隐性经验就成了可定价的资产。合成生物与AI融合产业化中，这场真金白银的海外并购案鲜活展现了：资本下注的不是“谁的AI模型更大”，而是“谁握住了一条分子从摇瓶走到万吨级的完整数据链”。",
+        "第三环下注的是数字孪生平台，钱去给发酵罐装上传感器和数字孪生。北卡的Sennos靠“AI传感+全球最大实时发酵数据湖”累计融资超5000万美元，要把黑箱一样的罐子变成可观测、可预测的数据资产；英国的Cellcraft、德国的Differential Bio、瑞士的DataHow赌的是同一件事，在罐里翻车之前，先在数字孪生里算到它会翻车。它们图的是补上那条长期断掉的数据闭环：设计端在优化分子，制造端却拿不到真实工况数据回灌模型，放大只能靠一轮轮真实发酵去撞。",
+        "把这条链摊平，钱的逻辑就清楚了：它沿着“能不能放大→数据归谁→数据怎么实时”一路往下走。在这场资本围猎的目标中，“设计算力”不再是唯一关注的焦点，“制造闭环”正成为买家出击的高频靶子。",
+        "钱往哪流，议价权就往哪挪。这在别的行业早有先例：所有人盯着最喧闹的那个指标，真正决定议价权的却往往是最不性感的硬骨头。合成生物正走到这个拐点，设计端的军备竞赛最喧闹，下一阶段的议价权却在向制造端那道墙里沉淀的工艺数据集中。工艺数据之所以比某个高产（实验室环节的高表达）菌株更难复制，道理也简单：菌株的表达量再高，也只是理想工况下的一个点，工艺数据却压得住真实工况里供氧、传质、批间稳定性的一整条连乘链条。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aac8b317553e13f84f319da95",
+        "original": "https://www.huxiu.com/article/4918235.html?f=rss"
+      },
+      "publishedAt": "2026-12-29T19:58:13.000Z",
+      "discoveredAt": "2026-12-29T22:37:54.474Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势",
+        "部署/工程"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「谁在为这道墙掏钱，图什么」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aac8b317553e13f84f319da95"
+      }
+    },
+    {
+      "id": "ac1f9cf5125a9abe15b5b2fd3",
+      "title": "【虎嗅商业】把“合肥模式”抄成“追觅模式”：是青春期躁动，还是一次成长探索",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 先说个数字：长鑫科技一上科创板，合肥国资账面浮盈最高摸到过万亿。 万亿是什么概念？差不多等于这座城市一整年的财政收入。一笔投资，赚出一座城。 从那天起，“股权财政”这四个字就变了味——它不再是学术期刊里的冷词，而成了各地招商会上人人挂在嘴边的作业模板。全国近15万亿的政府引导基金，心里揣的是同一个念头：我也要造一个合肥。 就在这时，追觅登场了。",
+      "content": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪\n\n先说个数字：长鑫科技一上科创板，合肥国资账面浮盈最高摸到过万亿。\n\n万亿是什么概念？差不多等于这座城市一整年的财政收入。一笔投资，赚出一座城。\n\n从那天起，“股权财政”这四个字就变了味——它不再是学术期刊里的冷词，而成了各地招商会上人人挂在嘴边的作业模板。全国近15万亿的政府引导基金，心里揣的是同一个念头：我也要造一个合肥。\n\n天空工场底下管着几十只基金，认缴规模两百多亿、往上是四百多亿，地方国资认缴占六成还多。玩法总结成一句话就是：“两成自己出、八成地方出”。两百多个BU在货架上排开，像自助餐，地方想要什么,伸手就能夹什么。合肥当年用那根叫“以小博大”的杠杆去撬一条产业链，追觅拿它去撬上百个项目。\n\n舆论当场就炸了：这不就是把“合肥模式”，抄成了“追觅模式”？\n\n但“像不像、抄偏没抄偏”其实是个浅问题。真正该掰扯的是另一件事——当一整座城、一整个一级市场都在拿杠杆豪赌硬科技，这股劲儿，到底是什么？是一种该被按住的青春期躁动，还是一个产业和一群地方政府，在摸黑里蹚出来的新活法？\n\n把追觅放回2025到2026这轮硬科技热里看，它身上确实带着一股子青春期味儿。\n\n什么叫青春期躁动？一句话：把成长的动静，当成了成长本身。动静大，不等于在长个儿。\n\nAI公司一敲钟就上千亿，半年估值翻十倍的主儿一抓一把——可你见过几家业务半年真翻十倍的？追觅按700亿投前估值去谈Pre-IPO，创始人放话五年内当世界首富。这不是追觅一家的事，这是整个市场共同的体温：给概念的价，远远跑在给价值的价前面。到这一步，泡沫就开始替产业做判断了。",
+      "paragraphs": [
+        "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪",
+        "先说个数字：长鑫科技一上科创板，合肥国资账面浮盈最高摸到过万亿。",
+        "万亿是什么概念？差不多等于这座城市一整年的财政收入。一笔投资，赚出一座城。",
+        "从那天起，“股权财政”这四个字就变了味——它不再是学术期刊里的冷词，而成了各地招商会上人人挂在嘴边的作业模板。全国近15万亿的政府引导基金，心里揣的是同一个念头：我也要造一个合肥。",
+        "天空工场底下管着几十只基金，认缴规模两百多亿、往上是四百多亿，地方国资认缴占六成还多。玩法总结成一句话就是：“两成自己出、八成地方出”。两百多个BU在货架上排开，像自助餐，地方想要什么,伸手就能夹什么。合肥当年用那根叫“以小博大”的杠杆去撬一条产业链，追觅拿它去撬上百个项目。",
+        "舆论当场就炸了：这不就是把“合肥模式”，抄成了“追觅模式”？",
+        "但“像不像、抄偏没抄偏”其实是个浅问题。真正该掰扯的是另一件事——当一整座城、一整个一级市场都在拿杠杆豪赌硬科技，这股劲儿，到底是什么？是一种该被按住的青春期躁动，还是一个产业和一群地方政府，在摸黑里蹚出来的新活法？",
+        "把追觅放回2025到2026这轮硬科技热里看，它身上确实带着一股子青春期味儿。",
+        "什么叫青春期躁动？一句话：把成长的动静，当成了成长本身。动静大，不等于在长个儿。",
+        "AI公司一敲钟就上千亿，半年估值翻十倍的主儿一抓一把——可你见过几家业务半年真翻十倍的？追觅按700亿投前估值去谈Pre-IPO，创始人放话五年内当世界首富。这不是追觅一家的事，这是整个市场共同的体温：给概念的价，远远跑在给价值的价前面。到这一步，泡沫就开始替产业做判断了。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac1f9cf5125a9abe15b5b2fd3",
+        "original": "https://www.huxiu.com/article/4918234.html?f=rss"
+      },
+      "publishedAt": "2026-12-29T19:56:12.000Z",
+      "discoveredAt": "2026-12-29T22:37:54.747Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势",
+        "论文/研究"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「把“合肥模式”抄成“追觅模式”：是青春期躁动…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac1f9cf5125a9abe15b5b2fd3"
+      }
+    },
+    {
+      "id": "a506a849f0b75e1d20c458ee1",
+      "title": "【硅谷创投】SpaceX 为 Future Ventures 的投资者带来了很多钱。现在他们想要更多。",
+      "originalTitle": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "summary": "当 Steve Jurvetson 和 Maryanna Saenko 这么说时，你可以相信。他们的公司 Future Ventures 刚刚完成了第五只基金的募资，承诺资本为 2.75 亿美元，而敲门的资金远多于他们愿意接受的资金。部分原因是他们筹集的资金很少。虽然价值数十亿美元的汽车往往会吸引人们的注意，但这家成立八年的公司却悄悄地坚持​​每辆汽车约 2 亿美元的价格。（来源：TechCrunch·全球风险投资）",
+      "content": "当 Steve Jurvetson 和 Maryanna Saenko 这么说时，你可以相信。他们的公司 Future Ventures 刚刚完成了第五只基金的募资，承诺资本为 2.75 亿美元，而敲门的资金远多于他们愿意接受的资金。部分原因是他们筹集的资金很少。虽然价值数十亿美元的汽车往往会吸引人们的注意，但这家成立八年的公司却悄悄地坚持​​每辆汽车约 2 亿美元的价格。\n\n另一个原因是两人的网络和回报。 Saenko 拥有卡内基梅隆大学的两个材料科学学位，近十年来一直在投资，投资对象包括 Draper Fisher Jurvetson (DFJ)、Airbus Ventures 和 Khosla Ventures。尤尔维森的纪录要长得多。他在 2.5 年内完成了斯坦福大学电气工程学位，在惠普、贝恩和苹果公司工作了一段时间后，他于 90 年代中期加入了一家风险投资公司，该公司\n\n漫长的一章戛然而止。尤尔韦森于 2017 年因不当行为指控而辞职，他否认了这一指控，并从特斯拉和 SpaceX 的董事会辞职，后来又回归。他离开后，该公司分裂了其身份。早期团队更名为 Threshold Ventures，后期团队则保留 DFJ Growth 这个名称。\n\n自始至终，他都与埃隆·马斯克保持着密切的关系。他在特斯拉董事会任职至 2020 年，现已担任 SpaceX 董事 17 年，并表示他支持马斯克或他的表兄弟本世纪创立的一切。这种忠诚度得到了丰厚的回报。",
+      "paragraphs": [
+        "当 Steve Jurvetson 和 Maryanna Saenko 这么说时，你可以相信。他们的公司 Future Ventures 刚刚完成了第五只基金的募资，承诺资本为 2.75 亿美元，而敲门的资金远多于他们愿意接受的资金。部分原因是他们筹集的资金很少。虽然价值数十亿美元的汽车往往会吸引人们的注意，但这家成立八年的公司却悄悄地坚持​​每辆汽车约 2 亿美元的价格。",
+        "另一个原因是两人的网络和回报。 Saenko 拥有卡内基梅隆大学的两个材料科学学位，近十年来一直在投资，投资对象包括 Draper Fisher Jurvetson (DFJ)、Airbus Ventures 和 Khosla Ventures。尤尔维森的纪录要长得多。他在 2.5 年内完成了斯坦福大学电气工程学位，在惠普、贝恩和苹果公司工作了一段时间后，他于 90 年代中期加入了一家风险投资公司，该公司",
+        "漫长的一章戛然而止。尤尔韦森于 2017 年因不当行为指控而辞职，他否认了这一指控，并从特斯拉和 SpaceX 的董事会辞职，后来又回归。他离开后，该公司分裂了其身份。早期团队更名为 Threshold Ventures，后期团队则保留 DFJ Growth 这个名称。",
+        "自始至终，他都与埃隆·马斯克保持着密切的关系。他在特斯拉董事会任职至 2020 年，现已担任 SpaceX 董事 17 年，并表示他支持马斯克或他的表兄弟本世纪创立的一切。这种忠诚度得到了丰厚的回报。"
+      ],
+      "originalContent": "When Steve Jurvetson and Maryanna Saenko say it, you can believe it. Their firm, Future Ventures, has just closed its fifth fund with $275 million in capital commitments, and there was far more money knocking at the door than they were willing to take. Partly that’s because of how little they raise for their funds. While multibillion-dollar vehicles tend to grab the attention, the eight-year-old firm has quietly stuck to roughly $200 million a fund. The new one is bigger, but Jurvetson says that’s about flat after inflation.\n\nThe other reason is the pair’s networks and returns. Saenko, who has two materials science degrees from Carnegie Mellon, has been investing for about a decade, including at Draper Fisher Jurvetson (DFJ), Airbus Ventures, and Khosla Ventures. Jurvetson’s record is far longer. He finished his Stanford electrical engineering degree in 2.5 years, and after stints at Hewlett-Packard, Bain, and Apple, he joined in the mid-’90s the venture firm that would soon become DFJ.\n\nThat long chapter ended abruptly. Jurvetson resigned in 2017 amid misconduct allegations that he denied and took leave from the boards of Tesla and SpaceX, later returning. After he left, the firm split its identity. The early-stage team rebranded as Threshold Ventures, while the later-stage team held tight to the name DFJ Growth.\n\nThrough it all, he has remained close to Elon Musk. He served on Tesla’s board until 2020, has now been a SpaceX director for 17 years, and has said he’s backed everything Musk or his cousins have founded this century. That loyalty has paid off big-time.\n\nMost of the young firm’s returns come from SpaceX, including by way of xAI, which SpaceX acquired this year, and not all of that position is liquid yet. “There’s a staggered lockup on SpaceX,” Jurvetson says, and the xAI stake carried a separate one-year restriction under the SEC’s Rule 144.\n\nStill, investors are “getting a multiple of their cash back,” Jurvetson says. By his math, someone who invested pro rata in Future Ventures’ first three funds and their related SPVs, from 2019 through 2024, would be up 9x, with $7 billion in profit among them. Newer funds are essentially still held at cost, adds Saenko.\n\nThere have been other exits. Atai Life Sciences, a developer of psychedelic-based mental health treatments, went public on Nasdaq in 2021, merged with Beckley Psytech in 2025 to form AtaiBeckley, and was bought by Eli Lilly this year in a deal worth up to $3.8 billion, about $2.8 billion of it upfront. Gameto, which is developing a way to mature eggs outside the body for IVF, agreed in October to be acquired by Ferring Pharmaceuticals for up to $1.38 billion, including milestone payments. And Databricks bought MosaicML, which helped companies train their own AI models, for about $1.3 billion, mostly in stock, in 2023.\n\nNone of this has changed its investor list. More than 90% of its limited partners are the same across funds, says Saenko, and fundraising has been “absurdly fast.”\n\nSometimes demand spills into special purpose vehicles (SPVs) that Future Ventures has used to put more money into particular companies, such as one raised this fall for Xona, a seven-year-old Burlingame, California, company that’s building a satellite alternative and complement to GPS. Still, the firm has done fewer than 10 SPVs altogether, for fewer than five companies.\n\n“We aren’t in the business of being salespeople for existing portfolio companies,” says Saenko. She explains that they’ve mostly come together when a startup’s management team has asked Saenko and Jurvetson, “Hey, can you guys kind of pull these together on our behalf?” In all, the firm has raised roughly $600 million through SPVs.",
+      "source": {
+        "name": "TechCrunch·全球风险投资"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a506a849f0b75e1d20c458ee1",
+        "original": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
+      },
+      "publishedAt": "2026-12-29T19:44:30.000Z",
+      "discoveredAt": "2026-12-29T22:37:53.947Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "硅谷创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「SpaceX 为 Future Ventur…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a506a849f0b75e1d20c458ee1"
+      }
+    },
+    {
+      "id": "aa41eff37a35be73e4f78a20c",
+      "title": "【虎嗅商业】废塑料变蛋白：最先买单的可能不是人，是猪",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 MIT把一根蛋白棒摆上了台面。但真正会为这件事掏钱的，可能连筷子都不会用。 一、台面上是一根蛋白棒，台面下是一吨脏塑料 先说台面上那根棒。 燕麦压得实实的，混着糖，再加一点点\"从塑料袋里长出来的蛋白\"。MIT的团队把它举到镜头前，quietly讲了一个特别顺的故事：你手里的薯片袋吃完，剩下的那层膜，可以变成你下一根蛋白棒的配料。闭环、性感、碳中和，每个词都长在风口的审美上。 再说台面下那一吨。 它一点都不上镜。",
+      "content": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪\n\nMIT把一根蛋白棒摆上了台面。但真正会为这件事掏钱的，可能连筷子都不会用。\n\n燕麦压得实实的，混着糖，再加一点点\"从塑料袋里长出来的蛋白\"。MIT的团队把它举到镜头前，quietly讲了一个特别顺的故事：你手里的薯片袋吃完，剩下的那层膜，可以变成你下一根蛋白棒的配料。闭环、性感、碳中和，每个词都长在风口的审美上。\n\n它一点都不上镜。是揉皱的、沾着油的外卖盒，是撕不开的复合膜，里面夹着铝箔、PVC、染料、增塑剂，还有一串你连名字都念不全的添加剂。要把这一堆变成\"能吃的东西\"，中间挡着的不是一道工序，是四道关：毒理、营养、监管，以及最后那道最软也最硬的关——一个消费者看着它，问一句\"你敢吃，我就敢卖吗\"。\n\n所以这件事真正的悬念，从来不是\"塑料能不能变成蛋白\"。技术上，早就能了。\n\n答案有点扫兴：大概率不是举着蛋白棒的人，是猪场里那群对成本敏感、对故事无感的猪。\n\n塑料变蛋白这件事，浪漫在终点，昂贵在沿途。沿途有三笔账，一笔比一笔不性感。\n\n第一笔：解聚账——菌种还没开饭，原料钱先烧掉一截。\n\n细菌吃不动整块的塑料，得先把塑料\"拆\"成它能下咽的小分子。聚乙烯要泡进强酸里熬成二羧酸，PET要么上高温高压、要么靠酶一点点啃成对苯二甲酸和乙二醇。这不是实验室里滴管级的浪漫，是化工厂里反应釜的账——行业里机械加化学降解的平均处理成本，大约每吨250欧元；酶法听起来温柔，可酶本身贵不贵、稳不稳，至今还是个变量。\n\n给人吃的东西，对杂质、核酸、内毒素、重金属的要求苛刻到近乎洁癖。而\"塑料来源\"这个出身，等于一上来就把难度调到了地狱档——染料、重金属，一样都不能留。行业里有一句大实话，糙但准：纯化的成本，可能比这份蛋白本身还贵。",
+      "paragraphs": [
+        "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪",
+        "MIT把一根蛋白棒摆上了台面。但真正会为这件事掏钱的，可能连筷子都不会用。",
+        "燕麦压得实实的，混着糖，再加一点点\"从塑料袋里长出来的蛋白\"。MIT的团队把它举到镜头前，quietly讲了一个特别顺的故事：你手里的薯片袋吃完，剩下的那层膜，可以变成你下一根蛋白棒的配料。闭环、性感、碳中和，每个词都长在风口的审美上。",
+        "它一点都不上镜。是揉皱的、沾着油的外卖盒，是撕不开的复合膜，里面夹着铝箔、PVC、染料、增塑剂，还有一串你连名字都念不全的添加剂。要把这一堆变成\"能吃的东西\"，中间挡着的不是一道工序，是四道关：毒理、营养、监管，以及最后那道最软也最硬的关——一个消费者看着它，问一句\"你敢吃，我就敢卖吗\"。",
+        "所以这件事真正的悬念，从来不是\"塑料能不能变成蛋白\"。技术上，早就能了。",
+        "答案有点扫兴：大概率不是举着蛋白棒的人，是猪场里那群对成本敏感、对故事无感的猪。",
+        "塑料变蛋白这件事，浪漫在终点，昂贵在沿途。沿途有三笔账，一笔比一笔不性感。",
+        "第一笔：解聚账——菌种还没开饭，原料钱先烧掉一截。",
+        "细菌吃不动整块的塑料，得先把塑料\"拆\"成它能下咽的小分子。聚乙烯要泡进强酸里熬成二羧酸，PET要么上高温高压、要么靠酶一点点啃成对苯二甲酸和乙二醇。这不是实验室里滴管级的浪漫，是化工厂里反应釜的账——行业里机械加化学降解的平均处理成本，大约每吨250欧元；酶法听起来温柔，可酶本身贵不贵、稳不稳，至今还是个变量。",
+        "给人吃的东西，对杂质、核酸、内毒素、重金属的要求苛刻到近乎洁癖。而\"塑料来源\"这个出身，等于一上来就把难度调到了地狱档——染料、重金属，一样都不能留。行业里有一句大实话，糙但准：纯化的成本，可能比这份蛋白本身还贵。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa41eff37a35be73e4f78a20c",
+        "original": "https://www.huxiu.com/article/4918232.html?f=rss"
+      },
+      "publishedAt": "2026-12-29T19:35:47.000Z",
+      "discoveredAt": "2026-12-29T22:37:55.016Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势",
+        "论文/研究"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「废塑料变蛋白：最先买单的可能不是人，是猪」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa41eff37a35be73e4f78a20c"
+      }
+    },
+    {
+      "id": "a449c8092f0376578bfd0519f",
+      "title": "【虎嗅商业】虚拟细胞：它正在重走合成生物学的老路",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 先说一句容易招骂的话：“虚拟细胞”这个名字确实被吹大了。它承诺的是一整台能在屏幕里运转的细胞，可翻开宣传册最后一页，被反复演示的其实是一件窄得多的事——扰动响应预测：给一个基因敲低或一种药，让它猜表达谱会怎么变。预报一场雨，和造出一整套气候，中间隔着的数量级，没人愿意在融资PPT里标出来。 但“名字被吹大”不是这篇文章真正想说的话。",
+      "content": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪\n\n先说一句容易招骂的话：“虚拟细胞”这个名字确实被吹大了。它承诺的是一整台能在屏幕里运转的细胞，可翻开宣传册最后一页，被反复演示的其实是一件窄得多的事——扰动响应预测：给一个基因敲低或一种药，让它猜表达谱会怎么变。预报一场雨，和造出一整套气候，中间隔着的数量级，没人愿意在融资PPT里标出来。\n\n但“名字被吹大”不是这篇文章真正想说的话。这个名字为什么偏偏在此时被吹大、被需要，以及更重要的——它接下来大概率会怎么走，其实十年前已经有人替我们演过一遍。那个人叫合成生物学。合成生物这十年，走的是一段很规整的三步：先造神，再祛魅，最后留下几个闷声挣钱的朴素玩家。看懂这三步，就等于拿到一张预判虚拟细胞走向的地图——下文就照着这张地图走。\n\n今天围着虚拟细胞打转的每一种兴奋，你都能在十年前的合成生物学热潮里找到对应物：一套能“在电脑里设计生命”的软件平台，一个足够性感的总叙事，一批带着重金入场、被叫作“平台型公司”的明星，以及一句被反复念诵的咒语——一旦跑通，它将改写整个行业。\n\n那批明星里的两位主角，叫Amyris和Zymergen。它们做的其实不是虚拟细胞，而是更早一代的“AI+菌株工程”：用算法和自动化加速菌株设计，让微生物变成生产目标分子的“活工厂”。Amyris的自动化菌株工程平台（ASE）当年宣称吞吐量是传统方法的1000倍；Zymergen招股书里白纸黑字写着用机器学习选基因编辑、用机器人做高通量筛选。听出来了吗？“在电脑里先把设计做对，再交给湿的实验去执行”——这套硅谷式的信仰，和今天虚拟细胞的底层逻辑，是同一个。\n\n结果我们都知道：美国合成生物学的“三巨头”几乎全军覆没。Amyris 2023年申请破产，负债约13亿美元；Zymergen 2022年被Ginkgo以约3亿美元收购，约为它IPO时估值的零头；坚持“只做技术不做产品”的Ginkgo，股价一度跌破1美元、收到退市警告。\n\n流行说法把它们统统归成“菌株在发酵罐里放大失败”。这个账算得太简单，也正好掩盖了最该被记住的那部分。真实死因各不相同：Amyris的酵母其实稳定产出了目标分子，技术是成的，把它拖垮的是规模化之后的经济性，以及一头扎进消费品牌（护肤品等）烧掉的现金流；Zymergen更没走到放大那一步——它的旗舰产品光学膜Hyaline，用的分子还是外购的，它先栽在产品没人要、客户工艺对不上、市场比预期小，最后连信息披露都出了事，被美国证监会（SEC）认定为证券欺诈。\n\n把这三个死法摆在一起，才看得清那句咒语的真正代价：从“设计端最优”到“商业化成立”，中间横着的从来不是一道坎，而是一整片死亡谷——工程放大、市场验证、商业模式、乃至合规，哪一环都能要命。（合成生物圈常说的“死亡谷”多专指发酵中试放大那一关；这里把它放大——它其实是“设计端最优”到“商业化成立”之间的全程。）当年把Amyris和Zymergen送上神坛的，正是“电脑里算得通，产线上就成”这个幻觉。\n\n把镜头切回今天。虚拟细胞的成绩单，冷静得和当年的菌株平台很像。2025年《Nature Methods》上，研究者拿5个细胞基础模型去比：在没见过的单基因扰动上，它们跑不赢一个“直接取训练集平均值”的均值基线；在双基因组合扰动上，也跑不赢一个把两个单扰动简单相加的加性模型。2026年的VCBench把多个模型放上同一把尺子，结论一致——复杂模型并未稳定超过简单的线性基线。《Science Advances》上的横评更直白：跨细胞类型的泛化，目前“无方法实现稳定泛化”，生物学一致性对结果的影响远超算法本身。\n\n这不是在为难它。风头最劲的Xaira，2024年带着10亿美元到场，2026年推出49亿参数的X-Cell、吃下2560万个扰动细胞；可两年过去，它公开的产物仍是一个数据集和一个模型，两个候选药代号（XA-1、XA-4）至今不披露靶点，更没有一条进临床。拿10亿美元买一个还没造出药的研究平台——这句话，你几乎可以原样套在十年前任何一家“平台型”合成生物公司身上。",
+      "paragraphs": [
+        "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪",
+        "先说一句容易招骂的话：“虚拟细胞”这个名字确实被吹大了。它承诺的是一整台能在屏幕里运转的细胞，可翻开宣传册最后一页，被反复演示的其实是一件窄得多的事——扰动响应预测：给一个基因敲低或一种药，让它猜表达谱会怎么变。预报一场雨，和造出一整套气候，中间隔着的数量级，没人愿意在融资PPT里标出来。",
+        "但“名字被吹大”不是这篇文章真正想说的话。这个名字为什么偏偏在此时被吹大、被需要，以及更重要的——它接下来大概率会怎么走，其实十年前已经有人替我们演过一遍。那个人叫合成生物学。合成生物这十年，走的是一段很规整的三步：先造神，再祛魅，最后留下几个闷声挣钱的朴素玩家。看懂这三步，就等于拿到一张预判虚拟细胞走向的地图——下文就照着这张地图走。",
+        "今天围着虚拟细胞打转的每一种兴奋，你都能在十年前的合成生物学热潮里找到对应物：一套能“在电脑里设计生命”的软件平台，一个足够性感的总叙事，一批带着重金入场、被叫作“平台型公司”的明星，以及一句被反复念诵的咒语——一旦跑通，它将改写整个行业。",
+        "那批明星里的两位主角，叫Amyris和Zymergen。它们做的其实不是虚拟细胞，而是更早一代的“AI+菌株工程”：用算法和自动化加速菌株设计，让微生物变成生产目标分子的“活工厂”。Amyris的自动化菌株工程平台（ASE）当年宣称吞吐量是传统方法的1000倍；Zymergen招股书里白纸黑字写着用机器学习选基因编辑、用机器人做高通量筛选。听出来了吗？“在电脑里先把设计做对，再交给湿的实验去执行”——这套硅谷式的信仰，和今天虚拟细胞的底层逻辑，是同一个。",
+        "结果我们都知道：美国合成生物学的“三巨头”几乎全军覆没。Amyris 2023年申请破产，负债约13亿美元；Zymergen 2022年被Ginkgo以约3亿美元收购，约为它IPO时估值的零头；坚持“只做技术不做产品”的Ginkgo，股价一度跌破1美元、收到退市警告。",
+        "流行说法把它们统统归成“菌株在发酵罐里放大失败”。这个账算得太简单，也正好掩盖了最该被记住的那部分。真实死因各不相同：Amyris的酵母其实稳定产出了目标分子，技术是成的，把它拖垮的是规模化之后的经济性，以及一头扎进消费品牌（护肤品等）烧掉的现金流；Zymergen更没走到放大那一步——它的旗舰产品光学膜Hyaline，用的分子还是外购的，它先栽在产品没人要、客户工艺对不上、市场比预期小，最后连信息披露都出了事，被美国证监会（SEC）认定为证券欺诈。",
+        "把这三个死法摆在一起，才看得清那句咒语的真正代价：从“设计端最优”到“商业化成立”，中间横着的从来不是一道坎，而是一整片死亡谷——工程放大、市场验证、商业模式、乃至合规，哪一环都能要命。（合成生物圈常说的“死亡谷”多专指发酵中试放大那一关；这里把它放大——它其实是“设计端最优”到“商业化成立”之间的全程。）当年把Amyris和Zymergen送上神坛的，正是“电脑里算得通，产线上就成”这个幻觉。",
+        "把镜头切回今天。虚拟细胞的成绩单，冷静得和当年的菌株平台很像。2025年《Nature Methods》上，研究者拿5个细胞基础模型去比：在没见过的单基因扰动上，它们跑不赢一个“直接取训练集平均值”的均值基线；在双基因组合扰动上，也跑不赢一个把两个单扰动简单相加的加性模型。2026年的VCBench把多个模型放上同一把尺子，结论一致——复杂模型并未稳定超过简单的线性基线。《Science Advances》上的横评更直白：跨细胞类型的泛化，目前“无方法实现稳定泛化”，生物学一致性对结果的影响远超算法本身。",
+        "这不是在为难它。风头最劲的Xaira，2024年带着10亿美元到场，2026年推出49亿参数的X-Cell、吃下2560万个扰动细胞；可两年过去，它公开的产物仍是一个数据集和一个模型，两个候选药代号（XA-1、XA-4）至今不披露靶点，更没有一条进临床。拿10亿美元买一个还没造出药的研究平台——这句话，你几乎可以原样套在十年前任何一家“平台型”合成生物公司身上。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a449c8092f0376578bfd0519f",
+        "original": "https://www.huxiu.com/article/4918231.html?f=rss"
+      },
+      "publishedAt": "2026-12-29T19:35:28.000Z",
+      "discoveredAt": "2026-12-29T22:37:55.286Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「虚拟细胞：它正在重走合成生物学的老路」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a449c8092f0376578bfd0519f"
+      }
+    },
+    {
+      "id": "a9fe9eb2c5d5f83f9d100ec86",
+      "title": "[酷工作] 全职远程｜8K/月] 海外市场增长专员 / GTM Specialist（AI SaaS）",
+      "originalTitle": "[酷工作] 全职远程｜8K/月] 海外市场增长专员 / GTM Specialist（AI SaaS）",
+      "summary": "[全职远程｜8K/月] 海外市场增长专员 / GTM Specialist（AI SaaS） 关于我们 我们正在为一家海外 AI SaaS 创业团队寻找一位对海外市场、AI 产品及用户增长感兴趣的伙伴。 产品已正式上线并拥有早期用户，主要服务全球 B2B 企业，帮助企业通过 AI 技术提升销售效率及业务自动化能力。 团队沟通直接、重视执行效率。你将有机会直接与创始人合作，参与 AI 产品从早期阶段到全球市场拓展的过程，拥有较高的工作自主...",
+      "content": "[全职远程｜8K/月] 海外市场增长专员 / GTM Specialist（AI SaaS） 关于我们 我们正在为一家海外 AI SaaS 创业团队寻找一位对海外市场、AI 产品及用户增长感兴趣的伙伴。 产品已正式上线并拥有早期用户，主要服务全球 B2B 企业，帮助企业通过 AI 技术提升销售效率及业务自动化能力。 团队沟通直接、重视执行效率。你将有机会直接与创始人合作，参与 AI 产品从早期阶段到全球市场拓展的过程，拥有较高的工作自主...",
+      "paragraphs": [
+        "[全职远程｜8K/月] 海外市场增长专员 / GTM Specialist（AI SaaS） 关于我们 我们正在为一家海外 AI SaaS 创业团队寻找一位对海外市场、AI 产品及用户增长感兴趣的伙伴。 产品已正式上线并拥有早期用户，主要服务全球 B2B 企业，帮助企业通过 AI 技术提升销售效率及业务自动化能力。 团队沟通直接、重视执行效率。你将有机会直接与创始人合作，参与 AI 产品从早期阶段到全球市场拓展的过程，拥有较高的工作自主..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9fe9eb2c5d5f83f9d100ec86",
+        "original": "https://www.v2ex.com/t/1268630#reply0"
+      },
+      "publishedAt": "2026-12-29T17:57:55.000Z",
+      "discoveredAt": "2026-12-29T22:40:15.762Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "副业"
+      ],
+      "score": 9.7,
+      "selected": true,
+      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9fe9eb2c5d5f83f9d100ec86"
+      }
+    },
+    {
+      "id": "a4d2c01b0c6f7714f36468d33",
+      "title": "[分享创造] 做了个交互式 Nonogram（数织）新手入门与练习小站：Nonogram Study",
+      "originalTitle": "[分享创造] 做了个交互式 Nonogram（数织）新手入门与练习小站：Nonogram Study",
+      "summary": "最近在学习做游戏站，顺手做了一个教新手玩 Nonogram（数织 / Picross） 的小站练手： 👉 https://nonogramstudy.com/ 很多新手第一次看数织规则会有点懵，看大段文字教程又容易劝退，所以我把重点放在「边玩边学」： 3 关 5×5 交互式引导课：每一步都有教练提示，带你直接上手满行/零行、重叠法（Overlap）和 X 标记推导，不用猜。 进阶练习 + 每日一题：学会规则后可以直接切 5×5 / 7...",
+      "content": "最近在学习做游戏站，顺手做了一个教新手玩 Nonogram（数织 / Picross） 的小站练手： 👉 https://nonogramstudy.com/ 很多新手第一次看数织规则会有点懵，看大段文字教程又容易劝退，所以我把重点放在「边玩边学」： 3 关 5×5 交互式引导课：每一步都有教练提示，带你直接上手满行/零行、重叠法（Overlap）和 X 标记推导，不用猜。 进阶练习 + 每日一题：学会规则后可以直接切 5×5 / 7...",
+      "paragraphs": [
+        "最近在学习做游戏站，顺手做了一个教新手玩 Nonogram（数织 / Picross） 的小站练手： 👉 https://nonogramstudy.com/ 很多新手第一次看数织规则会有点懵，看大段文字教程又容易劝退，所以我把重点放在「边玩边学」： 3 关 5×5 交互式引导课：每一步都有教练提示，带你直接上手满行/零行、重叠法（Overlap）和 X 标记推导，不用猜。 进阶练习 + 每日一题：学会规则后可以直接切 5×5 / 7..."
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4d2c01b0c6f7714f36468d33",
+        "original": "https://www.v2ex.com/t/1268629#reply0"
+      },
+      "publishedAt": "2026-12-29T17:07:11.000Z",
+      "discoveredAt": "2026-12-29T22:40:15.961Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "副业"
+      ],
+      "score": 9.1,
+      "selected": true,
+      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a4d2c01b0c6f7714f36468d33"
+      }
+    },
     {
       "id": "a27c9fd25e3e327b895ebe917",
       "title": "【独立创造】零修改二进制：用原生 NTFS ACL 禁用 WorkBuddy 内嵌的 TuringShield / QIMEI 指纹采集（附只读体检 & 代理规则）",
@@ -137,884 +947,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a85edd1c4f146c02257aa717b"
-      }
-    },
-    {
-      "id": "a920e01546c4125df78718668",
-      "title": "【虎嗅商业】新加坡是如何一轮又一轮淘汰低端产业的？",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 2025年4月1日，壳牌正式完成了新加坡毛广岛和裕廊岛炼油与石化资产的交割，接盘方是印尼钱德拉阿斯利（Chandra Asri）与大宗商品巨头嘉能可组建的合资公司。 毛广岛炼油厂始建于1961年。 它曾是新加坡工业化最初的图腾，陪伴这座岛国走过六十余年。 壳牌转身离场仅两个月后，2025年6月，雪佛龙也开始为手里的新加坡炼油厂50%股权寻找买家。 几乎在同一时间，岛屿的另一端正在大兴土木。",
-      "content": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部\n\n2025年4月1日，壳牌正式完成了新加坡毛广岛和裕廊岛炼油与石化资产的交割，接盘方是印尼钱德拉阿斯利（Chandra Asri）与大宗商品巨头嘉能可组建的合资公司。\n\n它曾是新加坡工业化最初的图腾，陪伴这座岛国走过六十余年。\n\n壳牌转身离场仅两个月后，2025年6月，雪佛龙也开始为手里的新加坡炼油厂50%股权寻找买家。\n\n几乎在同一时间，岛屿的另一端正在大兴土木。2025年1月8日，美国美光科技在新加坡破土动工一座约70亿美元的HBM高带宽内存先进封装厂；整整一年后的2026年1月26日，美光又在紧邻的园区动工建设新加坡第一座双层立体NAND晶圆厂，未来十年投资高达240亿美元（约310亿新元）。\n\n连芯片厂房都要往天上盖两层，才能榨干每一寸土地的产值。\n\n1965年独立时，新加坡人均GDP只有约500美元，与当时的墨西哥和南非处于同一梯队；世界银行数据显示，2025年新加坡人均GDP已经达到98814美元，同年制造业总产值高达1052.5亿美元。\n\n在一座面积仅七百多平方公里、没有任何自然资源的岛屿上，新产业从来不是凭空多出来的。过去六十年，新加坡经济史真正令人窒息的底色，是一场接一场极其冷酷的“清场”。\n\n每当一个支柱产业到达顶峰、开始占用过多的土地和人力，政府就会主动抬高门槛，把上一代“功臣”亲手请出家门。\n\n1968—1978：从“吴庆瑞的蠢事”到50天抢下德州仪器",
-      "paragraphs": [
-        "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部",
-        "2025年4月1日，壳牌正式完成了新加坡毛广岛和裕廊岛炼油与石化资产的交割，接盘方是印尼钱德拉阿斯利（Chandra Asri）与大宗商品巨头嘉能可组建的合资公司。",
-        "它曾是新加坡工业化最初的图腾，陪伴这座岛国走过六十余年。",
-        "壳牌转身离场仅两个月后，2025年6月，雪佛龙也开始为手里的新加坡炼油厂50%股权寻找买家。",
-        "几乎在同一时间，岛屿的另一端正在大兴土木。2025年1月8日，美国美光科技在新加坡破土动工一座约70亿美元的HBM高带宽内存先进封装厂；整整一年后的2026年1月26日，美光又在紧邻的园区动工建设新加坡第一座双层立体NAND晶圆厂，未来十年投资高达240亿美元（约310亿新元）。",
-        "连芯片厂房都要往天上盖两层，才能榨干每一寸土地的产值。",
-        "1965年独立时，新加坡人均GDP只有约500美元，与当时的墨西哥和南非处于同一梯队；世界银行数据显示，2025年新加坡人均GDP已经达到98814美元，同年制造业总产值高达1052.5亿美元。",
-        "在一座面积仅七百多平方公里、没有任何自然资源的岛屿上，新产业从来不是凭空多出来的。过去六十年，新加坡经济史真正令人窒息的底色，是一场接一场极其冷酷的“清场”。",
-        "每当一个支柱产业到达顶峰、开始占用过多的土地和人力，政府就会主动抬高门槛，把上一代“功臣”亲手请出家门。",
-        "1968—1978：从“吴庆瑞的蠢事”到50天抢下德州仪器"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a920e01546c4125df78718668",
-        "original": "https://www.huxiu.com/article/4918222.html?f=rss"
-      },
-      "publishedAt": "2026-12-29T16:14:53.000Z",
-      "discoveredAt": "2026-12-29T16:25:57.748Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「新加坡是如何一轮又一轮淘汰低端产业的？」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a920e01546c4125df78718668"
-      }
-    },
-    {
-      "id": "a26aca0e37be949fb54d4cbea",
-      "title": "【虎嗅商业】2027年国补最全解读：买手机的抓紧，买车的再等等",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏，原文标题：《2027 年国补最全解读：买手机的抓紧，买车的再等等！》 朋友们，如果你最近正打算买手机、换电脑，或者给出租屋更换冰箱洗衣机，那么接下来的这两天，可能就是近期最值得出手的时间点。 但如果你正准备购买人生中第一辆新能源汽车，我们建议再等等，或许就能省下一万多元。 就在刚刚，国家发改委、财政部正式发布了2027年的国补政策。",
-      "content": "本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏，原文标题：《2027 年国补最全解读：买手机的抓紧，买车的再等等！》\n\n朋友们，如果你最近正打算买手机、换电脑，或者给出租屋更换冰箱洗衣机，那么接下来的这两天，可能就是近期最值得出手的时间点。\n\n但如果你正准备购买人生中第一辆新能源汽车，我们建议再等等，或许就能省下一万多元。\n\n就在刚刚，国家发改委、财政部正式发布了2027年的国补政策。过去几个月里，关于手机国补是否会被取消、汽车补贴会不会退坡的种种猜测，终于有了答案。\n\n简单来说，明年「国补」政策还会继续实施，但享受国补的产品范围和条件都发生了相当大的变化：\n\n手机、平板、电脑、智能手表、智能眼镜等数码3C产品，全部退出全国补贴清单。\n\n扫地机器人、擦窗机器人正式加入，每人合计最高可补1000元。\n\n新能源汽车补贴范围扩大，没有旧车也能享受最高1.3万元补贴。\n\n厨房、卫生间改造迎来新补贴，部分产品最高可享受五折优惠。\n\n爱范儿已经为大家准备了这张2027年国补政策全解读信息图，建议长按图片收藏起来：",
-      "paragraphs": [
-        "本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏，原文标题：《2027 年国补最全解读：买手机的抓紧，买车的再等等！》",
-        "朋友们，如果你最近正打算买手机、换电脑，或者给出租屋更换冰箱洗衣机，那么接下来的这两天，可能就是近期最值得出手的时间点。",
-        "但如果你正准备购买人生中第一辆新能源汽车，我们建议再等等，或许就能省下一万多元。",
-        "就在刚刚，国家发改委、财政部正式发布了2027年的国补政策。过去几个月里，关于手机国补是否会被取消、汽车补贴会不会退坡的种种猜测，终于有了答案。",
-        "简单来说，明年「国补」政策还会继续实施，但享受国补的产品范围和条件都发生了相当大的变化：",
-        "手机、平板、电脑、智能手表、智能眼镜等数码3C产品，全部退出全国补贴清单。",
-        "扫地机器人、擦窗机器人正式加入，每人合计最高可补1000元。",
-        "新能源汽车补贴范围扩大，没有旧车也能享受最高1.3万元补贴。",
-        "厨房、卫生间改造迎来新补贴，部分产品最高可享受五折优惠。",
-        "爱范儿已经为大家准备了这张2027年国补政策全解读信息图，建议长按图片收藏起来："
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a26aca0e37be949fb54d4cbea",
-        "original": "https://www.huxiu.com/article/4918224.html?f=rss"
-      },
-      "publishedAt": "2026-12-29T16:13:49.000Z",
-      "discoveredAt": "2026-12-29T16:25:57.910Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势",
-        "模型发布",
-        "产品更新",
-        "政策/监管"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "虎嗅网精选研判：聚焦「2027年国补最全解读：买手机的抓紧，买车的…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a26aca0e37be949fb54d4cbea"
-      }
-    },
-    {
-      "id": "ae09ab369099f76ae32a4dd5b",
-      "title": "【虎嗅商业】东京二手楼市连跌，抄底日本的人快扛不住了",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：纪中展 12月21日，日本TBS报道了东京港区的一套二手公寓。房子约70平方米，建成约10年，离车站步行9分钟。原来挂牌1.799亿日元，半年里降了4次价，累计降了约2500万日元。 房子还在原来的地方，卖家已经把价钱往下调了这么多。 最近几年，我认识的一些人去东京买房，六本木、麻布台是他们常提到的地方。那时候谈起日本的房子，先拿北京、上海的房价比一比，再算日元汇率，接着问日本银行能贷多少钱。",
-      "content": "12月21日，日本TBS报道了东京港区的一套二手公寓。房子约70平方米，建成约10年，离车站步行9分钟。原来挂牌1.799亿日元，半年里降了4次价，累计降了约2500万日元。\n\n房子还在原来的地方，卖家已经把价钱往下调了这么多。\n\n最近几年，我认识的一些人去东京买房，六本木、麻布台是他们常提到的地方。那时候谈起日本的房子，先拿北京、上海的房价比一比，再算日元汇率，接着问日本银行能贷多少钱。\n\n还有人把眼光放到新加坡，研究怎样配置美国国债。听下来，东京有房子，银行有便宜钱，美国有利息可拿，几笔账好像都算得过来。\n\n最近我又和他们聊起，算下来的总体感受是略亏。为什么当初看起来处处有机会，到了今天，账却没那么好算了？\n\n东日本不动产流通机构的数据显示，2026年11月，首都圈二手公寓成交3386套，同比减少23.7%，连续8个月同比下降。成交单价同比下降8.7%，在售库存却增加了29.9%。其中，东京23区的成交量同比减少28.8%。\n\n价格也在往下走。东京鉴定的数据显示，11月东京23区二手公寓的平均报价，按70平方米换算为1.2152亿日元，环比下降2.2%，已经连续6个月下降。过去拉动东京房价上涨的都心六区，平均报价降至1.7146亿日元，连续7个月下降，同比也跌了4.2%。\n\n更值得注意的是，都心六区持续挂牌的房源中，近3个月降价的比例达到59.7%。东京鉴定的降价率指标达到8.5%，上一次达到8%区间还是2008年12月。\n\n东京之外，横滨、埼玉、千叶的部分市场仍在上涨。首都圈新房价格也还在高位。东京的房子越来越不好卖，眼下最明显的是市中心的二手公寓。\n\n对于买房准备收租等几年再卖的人来说，最要紧的事发生了变化。过去算的是下一位买家肯多出多少钱，现在要算一算，下一位买家还有多少钱可出。",
-      "paragraphs": [
-        "12月21日，日本TBS报道了东京港区的一套二手公寓。房子约70平方米，建成约10年，离车站步行9分钟。原来挂牌1.799亿日元，半年里降了4次价，累计降了约2500万日元。",
-        "房子还在原来的地方，卖家已经把价钱往下调了这么多。",
-        "最近几年，我认识的一些人去东京买房，六本木、麻布台是他们常提到的地方。那时候谈起日本的房子，先拿北京、上海的房价比一比，再算日元汇率，接着问日本银行能贷多少钱。",
-        "还有人把眼光放到新加坡，研究怎样配置美国国债。听下来，东京有房子，银行有便宜钱，美国有利息可拿，几笔账好像都算得过来。",
-        "最近我又和他们聊起，算下来的总体感受是略亏。为什么当初看起来处处有机会，到了今天，账却没那么好算了？",
-        "东日本不动产流通机构的数据显示，2026年11月，首都圈二手公寓成交3386套，同比减少23.7%，连续8个月同比下降。成交单价同比下降8.7%，在售库存却增加了29.9%。其中，东京23区的成交量同比减少28.8%。",
-        "价格也在往下走。东京鉴定的数据显示，11月东京23区二手公寓的平均报价，按70平方米换算为1.2152亿日元，环比下降2.2%，已经连续6个月下降。过去拉动东京房价上涨的都心六区，平均报价降至1.7146亿日元，连续7个月下降，同比也跌了4.2%。",
-        "更值得注意的是，都心六区持续挂牌的房源中，近3个月降价的比例达到59.7%。东京鉴定的降价率指标达到8.5%，上一次达到8%区间还是2008年12月。",
-        "东京之外，横滨、埼玉、千叶的部分市场仍在上涨。首都圈新房价格也还在高位。东京的房子越来越不好卖，眼下最明显的是市中心的二手公寓。",
-        "对于买房准备收租等几年再卖的人来说，最要紧的事发生了变化。过去算的是下一位买家肯多出多少钱，现在要算一算，下一位买家还有多少钱可出。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae09ab369099f76ae32a4dd5b",
-        "original": "https://www.huxiu.com/article/4918223.html?f=rss"
-      },
-      "publishedAt": "2026-12-29T16:12:53.000Z",
-      "discoveredAt": "2026-12-29T16:25:58.063Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "虎嗅网精选研判：聚焦「东京二手楼市连跌，抄底日本的人快扛不住了」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae09ab369099f76ae32a4dd5b"
-      }
-    },
-    {
-      "id": "af63111f25ddfa60d07356e73",
-      "title": "[分享发现] 9 家厂商，8 次工程实测，16 款模型，国产 AI 大模型到底怎么样了？",
-      "originalTitle": "[分享发现] 9 家厂商，8 次工程实测，16 款模型，国产 AI 大模型到底怎么样了？",
-      "summary": "我整理了一份《国产 AI 大模型发展现状调查报告》，作为自己的 2026 年度观察。有三组结果想和大家聊聊。 1. 为什么两份榜单给人的印象差这么多？ 12 月 8 日，Artificial Analysis 综合智能指数榜前十没有国产模型。按 OpenRouter 截至 11 月底的开放权重模型 Token 用量统计，排名前十的开发团队里，中国占了七家。一份看评测成绩，一份看实际用量。 2. 同样调用 1,396 次，为什么一天花了 ...",
-      "content": "我整理了一份《国产 AI 大模型发展现状调查报告》，作为自己的 2026 年度观察。有三组结果想和大家聊聊。 1. 为什么两份榜单给人的印象差这么多？ 12 月 8 日，Artificial Analysis 综合智能指数榜前十没有国产模型。按 OpenRouter 截至 11 月底的开放权重模型 Token 用量统计，排名前十的开发团队里，中国占了七家。一份看评测成绩，一份看实际用量。 2. 同样调用 1,396 次，为什么一天花了 ...",
-      "paragraphs": [
-        "我整理了一份《国产 AI 大模型发展现状调查报告》，作为自己的 2026 年度观察。有三组结果想和大家聊聊。 1. 为什么两份榜单给人的印象差这么多？ 12 月 8 日，Artificial Analysis 综合智能指数榜前十没有国产模型。按 OpenRouter 截至 11 月底的开放权重模型 Token 用量统计，排名前十的开发团队里，中国占了七家。一份看评测成绩，一份看实际用量。 2. 同样调用 1,396 次，为什么一天花了 ..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af63111f25ddfa60d07356e73",
-        "original": "https://www.v2ex.com/t/1268626#reply0"
-      },
-      "publishedAt": "2026-12-29T16:03:37.000Z",
-      "discoveredAt": "2026-12-29T16:28:15.668Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.5,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af63111f25ddfa60d07356e73"
-      }
-    },
-    {
-      "id": "a6233d8c3ea03b6714ba2b903",
-      "title": "【独角兽动态】颠覆创业战场上的 18 家顶级物流和工业初创公司",
-      "originalTitle": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "summary": "每年，TechCrunch 的创业战场推介竞赛都会吸引数千名申请者。我们将这些申请缩减到前 200 名竞争者，其中前 20 名在大舞台上竞争，成为获胜者，带回家创业战场杯和 100,000 美元的现金奖励。（来源：TechCrunch·独角兽与并购）",
-      "content": "每年，TechCrunch 的创业战场推介竞赛都会吸引数千名申请者。我们将这些申请缩减到前 200 名竞争者，其中前 20 名在大舞台上竞争，成为获胜者，带回家创业战场杯和 100,000 美元的现金奖励。\n\n但剩下的 180 家初创公司在各自的类别中也都让我们大吃一惊。他们每个人都参加自己的球场比赛。\n\n以下是 18 名物流和工业初创公司战地 200 强入选者的完整名单，以及他们的特殊之处的注释。\n\n公司业务：Atreus 开发软件，帮助航空公司应对涉及飞机、机组人员和乘客的干扰。",
-      "paragraphs": [
-        "每年，TechCrunch 的创业战场推介竞赛都会吸引数千名申请者。我们将这些申请缩减到前 200 名竞争者，其中前 20 名在大舞台上竞争，成为获胜者，带回家创业战场杯和 100,000 美元的现金奖励。",
-        "但剩下的 180 家初创公司在各自的类别中也都让我们大吃一惊。他们每个人都参加自己的球场比赛。",
-        "以下是 18 名物流和工业初创公司战地 200 强入选者的完整名单，以及他们的特殊之处的注释。",
-        "公司业务：Atreus 开发软件，帮助航空公司应对涉及飞机、机组人员和乘客的干扰。"
-      ],
-      "originalContent": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. We whittle those applications down to the top 200 contenders, and of them, the top 20 compete on the big stage to become the winner, taking home the Startup Battlefield Cup and a cash prize of $100,000.\n\nBut the remaining 180 startups all blew us away, too, in their respective categories. They each competed in their own pitch competition.\n\nHere is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.\n\nWhat it does: Atreus makes software that helps airlines work through disruptions involving aircraft, crews, and passengers.\n\nWhy it’s noteworthy: It uses AI modeling to predict all the complex parts that can disrupt the airline’s schedule and claims it can come up with alternate schedule recovery plans in seconds.\n\nWhat it does: Destro AI offers software that helps warehouse and factory robots make better decisions.\n\nWhy it’s noteworthy: It gives industrial sites software that coordinates robots’ decision-making when working alongside human workers in the same physical space.\n\nWhat it does: Dexa operates a drone-delivery service for retailers, restaurants, and other businesses.\n\nWhy it’s noteworthy: It gives local merchants a way to offer rapid delivery, in competition with e-commerce giants, without running their own aircraft or dispatch operation.\n\nWhat it does: NuPort develops sensor systems and software that add autonomous driving capabilities to existing trucks.",
-      "source": {
-        "name": "TechCrunch·独角兽与并购"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6233d8c3ea03b6714ba2b903",
-        "original": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/"
-      },
-      "publishedAt": "2026-12-29T16:00:00.000Z",
-      "discoveredAt": "2026-12-29T16:25:57.392Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "独角兽",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「颠覆创业战场上的 18 家顶级物流和工业初创…」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6233d8c3ea03b6714ba2b903"
-      }
-    },
-    {
-      "id": "a9637dd0d4a6187de8009387d",
-      "title": "[程序员] 我感觉自己像 AI 时代的孔乙己，每天在研究茴字的四种写法",
-      "originalTitle": "[程序员] 我感觉自己像 AI 时代的孔乙己，每天在研究茴字的四种写法",
-      "summary": "今年在公司折腾模型网关，刚开始用 Python 写了个简易版，堆完功能又用 Go 重写了一遍；AI Agent 也从 OpenClaw 一路换到 Hermes、muse，平时用得并不多；再往前还折腾过 Ubuntu、Fedora、WSL，最后老老实实换回了 Mac。 回头看觉得挺像孔乙己研究茴字的四种写法。最近看社区里也差不多，UU 远程收费就用 Rust 重写，Electron 臃肿就写原生，动不动就是 Rewrite it in R...",
-      "content": "今年在公司折腾模型网关，刚开始用 Python 写了个简易版，堆完功能又用 Go 重写了一遍；AI Agent 也从 OpenClaw 一路换到 Hermes、muse，平时用得并不多；再往前还折腾过 Ubuntu、Fedora、WSL，最后老老实实换回了 Mac。 回头看觉得挺像孔乙己研究茴字的四种写法。最近看社区里也差不多，UU 远程收费就用 Rust 重写，Electron 臃肿就写原生，动不动就是 Rewrite it in R...",
-      "paragraphs": [
-        "今年在公司折腾模型网关，刚开始用 Python 写了个简易版，堆完功能又用 Go 重写了一遍；AI Agent 也从 OpenClaw 一路换到 Hermes、muse，平时用得并不多；再往前还折腾过 Ubuntu、Fedora、WSL，最后老老实实换回了 Mac。 回头看觉得挺像孔乙己研究茴字的四种写法。最近看社区里也差不多，UU 远程收费就用 Rust 重写，Electron 臃肿就写原生，动不动就是 Rewrite it in R..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9637dd0d4a6187de8009387d",
-        "original": "https://www.v2ex.com/t/1268624#reply2"
-      },
-      "publishedAt": "2026-12-29T15:54:35.000Z",
-      "discoveredAt": "2026-12-29T16:28:16.006Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.3,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9637dd0d4a6187de8009387d"
-      }
-    },
-    {
-      "id": "ad57735c4f9727f9a09344987",
-      "title": "[OpenAI] 引用回答的一段话进行提问时，经常提示:codex-annotation",
-      "originalTitle": "[OpenAI] 引用回答的一段话进行提问时，经常提示:codex-annotation",
-      "summary": "如图，引用 gpt 的一段话进行提问时，总是返回一个 :codex-annotation 就直接结束了。你们遇到了这个问题了吗？ 目前只能不引用，把要引用的话复制过来，再提问题了。",
-      "content": "如图，引用 gpt 的一段话进行提问时，总是返回一个 :codex-annotation 就直接结束了。你们遇到了这个问题了吗？ 目前只能不引用，把要引用的话复制过来，再提问题了。",
-      "paragraphs": [
-        "如图，引用 gpt 的一段话进行提问时，总是返回一个 :codex-annotation 就直接结束了。你们遇到了这个问题了吗？ 目前只能不引用，把要引用的话复制过来，再提问题了。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad57735c4f9727f9a09344987",
-        "original": "https://www.v2ex.com/t/1268622#reply0"
-      },
-      "publishedAt": "2026-12-29T15:47:20.000Z",
-      "discoveredAt": "2026-12-29T16:28:16.259Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.3,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ad57735c4f9727f9a09344987"
-      }
-    },
-    {
-      "id": "a9ef6d3f40ce69f6ba236883a",
-      "title": "【独立创造】你的 Vibe Coding 年度报告，请查收",
-      "originalTitle": null,
-      "summary": "AI 写了 1,284,632 行代码。你认真读了 3 行。 因为那 3 行标红了。 给今年用 AI 做过东西的人，做了一个不太正经的年度报告： Vibe Coding Review 2026 。翻完这 36 页，领一张年度小票，看看你这一年到底给谁打了工。 https://vibe-coding-review-2026.pages.dev/ 怎么玩 手机上滑，电脑用滚轮或方向键翻页；想找某一页，点左下角的页码。 碰到五只小毛球开会，挨个点点看，它们各有各的反应。",
-      "content": "AI 写了 1,284,632 行代码。你认真读了 3 行。\n\n给今年用 AI 做过东西的人，做了一个不太正经的年度报告：Vibe Coding Review 2026。翻完这 36 页，领一张年度小票，看看你这一年到底给谁打了工。\n\nhttps://vibe-coding-review-2026.pages.dev/\n\n手机上滑，电脑用滚轮或方向键翻页；想找某一页，点左下角的页码。\n\n碰到五只小毛球开会，挨个点点看，它们各有各的反应。\n\n点右上角「存图」保存当前页，可长按或下载 PNG。\n\n点「分享到 X」可以搜一句台词，挑出最像你的那一张；发帖时记得手动附图。\n\n故事和数字都是编的。网页不会读取你的 AI 聊天记录、代码仓库或账单，也不会要求登录。\n\n整站只有一个 index.html，插画、动画、文案都在里面，下载下来离线也能翻页和存图。\n\n我是作者，欢迎吐槽。想加梗或报 bug 可以提 issue：https://github.com/yinyu985/vibe-coding-review-2026",
-      "paragraphs": [
-        "AI 写了 1,284,632 行代码。你认真读了 3 行。",
-        "给今年用 AI 做过东西的人，做了一个不太正经的年度报告：Vibe Coding Review 2026。翻完这 36 页，领一张年度小票，看看你这一年到底给谁打了工。",
-        "https://vibe-coding-review-2026.pages.dev/",
-        "手机上滑，电脑用滚轮或方向键翻页；想找某一页，点左下角的页码。",
-        "碰到五只小毛球开会，挨个点点看，它们各有各的反应。",
-        "点右上角「存图」保存当前页，可长按或下载 PNG。",
-        "点「分享到 X」可以搜一句台词，挑出最像你的那一张；发帖时记得手动附图。",
-        "故事和数字都是编的。网页不会读取你的 AI 聊天记录、代码仓库或账单，也不会要求登录。",
-        "整站只有一个 index.html，插画、动画、文案都在里面，下载下来离线也能翻页和存图。",
-        "我是作者，欢迎吐槽。想加梗或报 bug 可以提 issue：https://github.com/yinyu985/vibe-coding-review-2026"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9ef6d3f40ce69f6ba236883a",
-        "original": "https://www.v2ex.com/t/1268618#reply0"
-      },
-      "publishedAt": "2026-12-29T15:24:15.000Z",
-      "discoveredAt": "2026-12-29T16:26:04.912Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「你的 Vibe Coding 年度报告，请查…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9ef6d3f40ce69f6ba236883a"
-      }
-    },
-    {
-      "id": "a953a27402bdcf75f0780c09e",
-      "title": "【钛媒创投】股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解",
-      "originalTitle": null,
-      "summary": "图片系AI生成 在股价较年内高点回撤逾七成、公司刚与控股股东联手抛出&ldquo;回购+增持&rdquo;护盘组合拳之后，亨通光电（600487.SH）对66亿元定增方案做出减法： 公司于12月29日披露《关于调整2026年向特定对象发行A股股票方案的公告》，将本次定增募资总额上限由66.36亿元调减至60.52亿元，同时调出原募投项目&ldquo;亨通智能制造产业基地项目&rdquo;，相应调减该项目拟使用募集资金3.85亿元，并调减补充流动资金1.99亿元。",
-      "content": "在股价较年内高点回撤逾七成、公司刚与控股股东联手抛出“回购+增持”护盘组合拳之后，亨通光电（600487.SH）对66亿元定增方案做出减法：\n\n公司于12月29日披露《关于调整2026年向特定对象发行A股股票方案的公告》，将本次定增募资总额上限由66.36亿元调减至60.52亿元，同时调出原募投项目“亨通智能制造产业基地项目”，相应调减该项目拟使用募集资金3.85亿元，并调减补充流动资金1.99亿元。\n\n尽管放低姿态，但其整体逻辑仍难消市场疑虑：亨通光电上市23年，累计融资112.30亿元，累计分红33.12亿元，十年平均约15%。高融资、低分红、弱现金转化的扩张模式，被指是公司持续融资的深层理由。股价“A字杀”持续下行之下，定增下调与“回购+增持”的护盘组合拳，似乎并没有解开其模式之困。\n\n从募投结构看，原预案的66.36亿元中，31.48亿元投向光通信业务（5个项目），14.98亿元投向能源互联业务（3个项目），19.90亿元用于补充流动资金。此次调整后，8个实体项目减少为7个，光通信五大项目及揭阳海缆、深远海敷设船两个海洋项目均原封不动，被调出的是能源互联板块中的亨通智能制造产业基地项目。\n\n光通信拟投入募集资金31.48亿元，是本次融资的核心重心。公告显示，新一代光纤研发及生产项目拟投7.58亿元，建设多种特种光纤产线，建设期24个月；内蒙古项目拟投8.62亿元，规划800吨/年光纤预制棒、1200吨/年高端光学石英材料及600万芯公里/年光纤，建设期26个月。\n\nAI先进光互联项目是单项投入最大的产业项目，拟投10.51亿元，规划新增FAU产能约6300万片/年，建设期36个月。此外还有CPO先进封装研发项目拟投1.96亿元，亨通数据智联通信项目拟投2.81亿元。\n\n海洋侧主要是能源互联，拟投入约11.13亿元，6.44亿元布局广东揭阳海底电缆的生产，同时建造一艘载缆量约1.7万吨的深远海敷设船。\n\n几个项目的逻辑主要在于，上游抓住光棒材料，中游扩充特种光纤产线，下游切入CPO封装与光互联组件，亨通光电旨在这轮AI算力拉动的行情里，进一步加深产业链。\n\n此外，由于募集资金必要性的规范，公司也扣除了两处财务性投资。公告注明，公司于2026年6月对苏州千帆企航叁号股权投资合伙企业（有限合伙）实缴出资1500万元，并新增参与设立苏州东吴未来股权投资基金合伙企业（有限合伙），认缴出资额2000万元（尚未实缴）。上述合计3500万元被认定为财务性投资，已根据《证券期货法律适用意见第18号》从募集资金总额中扣除。\n\n与之呼应，补充流动资金由19.90亿元降至17.91亿元，占募集资金总额的比例由29.99%降至29.59%。公司在公告中称，调整系“结合募集资金使用安排”。",
-      "paragraphs": [
-        "在股价较年内高点回撤逾七成、公司刚与控股股东联手抛出“回购+增持”护盘组合拳之后，亨通光电（600487.SH）对66亿元定增方案做出减法：",
-        "公司于12月29日披露《关于调整2026年向特定对象发行A股股票方案的公告》，将本次定增募资总额上限由66.36亿元调减至60.52亿元，同时调出原募投项目“亨通智能制造产业基地项目”，相应调减该项目拟使用募集资金3.85亿元，并调减补充流动资金1.99亿元。",
-        "尽管放低姿态，但其整体逻辑仍难消市场疑虑：亨通光电上市23年，累计融资112.30亿元，累计分红33.12亿元，十年平均约15%。高融资、低分红、弱现金转化的扩张模式，被指是公司持续融资的深层理由。股价“A字杀”持续下行之下，定增下调与“回购+增持”的护盘组合拳，似乎并没有解开其模式之困。",
-        "从募投结构看，原预案的66.36亿元中，31.48亿元投向光通信业务（5个项目），14.98亿元投向能源互联业务（3个项目），19.90亿元用于补充流动资金。此次调整后，8个实体项目减少为7个，光通信五大项目及揭阳海缆、深远海敷设船两个海洋项目均原封不动，被调出的是能源互联板块中的亨通智能制造产业基地项目。",
-        "光通信拟投入募集资金31.48亿元，是本次融资的核心重心。公告显示，新一代光纤研发及生产项目拟投7.58亿元，建设多种特种光纤产线，建设期24个月；内蒙古项目拟投8.62亿元，规划800吨/年光纤预制棒、1200吨/年高端光学石英材料及600万芯公里/年光纤，建设期26个月。",
-        "AI先进光互联项目是单项投入最大的产业项目，拟投10.51亿元，规划新增FAU产能约6300万片/年，建设期36个月。此外还有CPO先进封装研发项目拟投1.96亿元，亨通数据智联通信项目拟投2.81亿元。",
-        "海洋侧主要是能源互联，拟投入约11.13亿元，6.44亿元布局广东揭阳海底电缆的生产，同时建造一艘载缆量约1.7万吨的深远海敷设船。",
-        "几个项目的逻辑主要在于，上游抓住光棒材料，中游扩充特种光纤产线，下游切入CPO封装与光互联组件，亨通光电旨在这轮AI算力拉动的行情里，进一步加深产业链。",
-        "此外，由于募集资金必要性的规范，公司也扣除了两处财务性投资。公告注明，公司于2026年6月对苏州千帆企航叁号股权投资合伙企业（有限合伙）实缴出资1500万元，并新增参与设立苏州东吴未来股权投资基金合伙企业（有限合伙），认缴出资额2000万元（尚未实缴）。上述合计3500万元被认定为财务性投资，已根据《证券期货法律适用意见第18号》从募集资金总额中扣除。",
-        "与之呼应，补充流动资金由19.90亿元降至17.91亿元，占募集资金总额的比例由29.99%降至29.59%。公司在公告中称，调整系“结合募集资金使用安排”。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a953a27402bdcf75f0780c09e",
-        "original": "https://www.tmtpost.com/8257061.html"
-      },
-      "publishedAt": "2026-12-29T15:10:29.000Z",
-      "discoveredAt": "2026-12-29T16:25:58.659Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「股价大幅腰斩，亨通光电60亿定增“瘦身”，高…」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a953a27402bdcf75f0780c09e"
-      }
-    },
-    {
-      "id": "a45f54d9ed034338cfb146de0",
-      "title": "【独角兽动态】Disrupt Startup Battlefield 31家顶级企业、人力资源和招聘初创公司",
-      "originalTitle": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "summary": "每年，TechCrunch 的创业战场推介竞赛都会吸引数千名申请者。我们将这些申请缩减到前 200 名竞争者，其中前 20 名在大舞台上竞争，成为获胜者，带回家创业战场杯和 100,000 美元的现金奖励。（来源：TechCrunch·独角兽与并购）",
-      "content": "每年，TechCrunch 的创业战场推介竞赛都会吸引数千名申请者。我们将这些申请缩减到前 200 名竞争者，其中前 20 名在大舞台上竞争，成为获胜者，带回家创业战场杯和 100,000 美元的现金奖励。\n\n但剩下的 180 家初创公司在各自的类别中也都让我们大吃一惊。他们每个人都参加自己的球场比赛。\n\n以下是 31 家顶尖企业和 HR Startup Battlefield 200 入选者的完整名单，以及他们的特殊之处的注释。\n\n用途：AIEEV 提供分布式云 GPU 能力来运行 AI 推理。",
-      "paragraphs": [
-        "每年，TechCrunch 的创业战场推介竞赛都会吸引数千名申请者。我们将这些申请缩减到前 200 名竞争者，其中前 20 名在大舞台上竞争，成为获胜者，带回家创业战场杯和 100,000 美元的现金奖励。",
-        "但剩下的 180 家初创公司在各自的类别中也都让我们大吃一惊。他们每个人都参加自己的球场比赛。",
-        "以下是 31 家顶尖企业和 HR Startup Battlefield 200 入选者的完整名单，以及他们的特殊之处的注释。",
-        "用途：AIEEV 提供分布式云 GPU 能力来运行 AI 推理。"
-      ],
-      "originalContent": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. We whittle those applications down to the top 200 contenders, and of them, the top 20 compete on the big stage to become the winner, taking home the Startup Battlefield Cup and a cash prize of $100,000.\n\nBut the remaining 180 startups all blew us away, too, in their respective categories. They each competed in their own pitch competition.\n\nHere is the full list of the 31 top enterprise and HR Startup Battlefield 200 selectees, along with a note on what makes them special.\n\nWhat it does: AIEEV offers distributed cloud GPU capacity for running AI inference.\n\nWhy it’s noteworthy: This neocloud offers a globally distributed service that serves models after training, when demand can fluctuate and customers may need to spin up capacity quickly.\n\nWhat it does: Apex Replicant lets businesses capture an expert’s explanations and turn them into a voice-accessible AI assistant.\n\nWhy it’s noteworthy: The idea is to preserve, and allow an AI to share, some of the reasoning behind the expert’s decisions, which is often what employees need when they have questions for that expert on an edge case.\n\nWhat it does: Ariso makes an AI assistant named Ari that helps people manage their work and understands how they collaborate.\n\nWhy it’s noteworthy: Its pitch is that an assistant can build context about the people involved in a project and use that context to coach the team.\n\nWhat it does: Arusto turns unstructured company documents, transcripts, and recordings into training courses.",
-      "source": {
-        "name": "TechCrunch·独角兽与并购"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a45f54d9ed034338cfb146de0",
-        "original": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/"
-      },
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "discoveredAt": "2026-12-29T16:26:00.677Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "独角兽",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「Disrupt Startup Battle…」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a45f54d9ed034338cfb146de0"
-      }
-    },
-    {
-      "id": "a7832a7141cd563d7f38492c5",
-      "title": "【独立创造】Seatingchartly：免费在线座位表，婚礼桌位和教室座位都能排",
-      "originalTitle": null,
-      "summary": "我做了一个免费的在线座位表工具 Seatingchartly（ seatingchartly.com ），用来排婚礼、宴会、教室和公司活动的座位。不用注册，没有人数或桌数上限，导出也不加水印。 可以做的事： 从 Excel、Google Sheets 粘贴名单，也可以导入 CSV、TXT 摆圆桌、可旋转的长条宴会桌、主桌，以及教室的四人桌组和考试桌排 手动拖人入座，也可以自动排未入座的人，支持「分开坐」「坐一起」和锁定座位 记录餐食标签，并统计各类饮食人数 在平面图和按桌或按…",
-      "content": "我做了一个免费的在线座位表工具 Seatingchartly（seatingchartly.com），用来排婚礼、宴会、教室和公司活动的座位。不用注册，没有人数或桌数上限，导出也不加水印。\n\n从 Excel、Google Sheets 粘贴名单，也可以导入 CSV、TXT\n\n摆圆桌、可旋转的长条宴会桌、主桌，以及教室的四人桌组和考试桌排\n\n手动拖人入座，也可以自动排未入座的人，支持「分开坐」「坐一起」和锁定座位\n\n导出无水印的 PNG、PDF 和 CSV，也可以把布局存成 JSON 备份\n\n名单和座位数据保存在浏览器本地。欢迎试用，有布局或桌型上的建议可以留言。",
-      "paragraphs": [
-        "我做了一个免费的在线座位表工具 Seatingchartly（seatingchartly.com），用来排婚礼、宴会、教室和公司活动的座位。不用注册，没有人数或桌数上限，导出也不加水印。",
-        "从 Excel、Google Sheets 粘贴名单，也可以导入 CSV、TXT",
-        "摆圆桌、可旋转的长条宴会桌、主桌，以及教室的四人桌组和考试桌排",
-        "手动拖人入座，也可以自动排未入座的人，支持「分开坐」「坐一起」和锁定座位",
-        "导出无水印的 PNG、PDF 和 CSV，也可以把布局存成 JSON 备份",
-        "名单和座位数据保存在浏览器本地。欢迎试用，有布局或桌型上的建议可以留言。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7832a7141cd563d7f38492c5",
-        "original": "https://www.v2ex.com/t/1268615#reply0"
-      },
-      "publishedAt": "2026-12-29T14:56:37.000Z",
-      "discoveredAt": "2026-12-29T16:26:05.073Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「Seatingchartly：免费在线座位表…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a7832a7141cd563d7f38492c5"
-      }
-    },
-    {
-      "id": "ae8c1456f72eed2a06a3efbd6",
-      "title": "【独立创造】我用 AI 建了一座游戏之城，也是我的个人网站世界",
-      "originalTitle": null,
-      "summary": "大家好，我是山丘。最近用 AI 给自己做了个个人网站，把导航画成了一座城。 进城逛逛 原本觉得五栋楼就能把事情说清楚，起完名字才发现，「造物工厂」和「装备工坊」连我自己念起来都绕。后来又老老实实把「产品」「工具」写了回去。 进工厂可以试敲桌上的木鱼，去工坊能翻到我做的几个 Skill。想读文章就去藏书馆。电脑上按 Esc 可以一层层退回地图。 做这个站最让我纠结的是窗边那架望远镜。最初它和其他能点的物件一样，隔一会儿就闪一下。",
-      "content": "大家好，我是山丘。最近用 AI 给自己做了个个人网站，把导航画成了一座城。\n\n原本觉得五栋楼就能把事情说清楚，起完名字才发现，「造物工厂」和「装备工坊」连我自己念起来都绕。后来又老老实实把「产品」「工具」写了回去。\n\n进工厂可以试敲桌上的木鱼，去工坊能翻到我做的几个 Skill。想读文章就去藏书馆。电脑上按 Esc 可以一层层退回地图。\n\n做这个站最让我纠结的是窗边那架望远镜。最初它和其他能点的物件一样，隔一会儿就闪一下。后来我关掉了它的提示，只在山顶庄园的信里留了一句话。\n\n技术上倒很简单。房间是一张图，可点击的区域用 SVG 多边形沿物件轮廓描出来。提示点和点击区域分开，拿掉亮点，望远镜照样能用。\n\n想听听大家的第一反应。进屋之后，有没有哪件东西你觉得肯定能点，点完却没反应？我准备按大家的反馈再改一轮。也欢迎把自己的小站贴出来，互相串门。\n\n我在知乎、公众号和抖音都叫「山丘的 AI 产品」。本文由 AI 协助整理。",
-      "paragraphs": [
-        "大家好，我是山丘。最近用 AI 给自己做了个个人网站，把导航画成了一座城。",
-        "原本觉得五栋楼就能把事情说清楚，起完名字才发现，「造物工厂」和「装备工坊」连我自己念起来都绕。后来又老老实实把「产品」「工具」写了回去。",
-        "进工厂可以试敲桌上的木鱼，去工坊能翻到我做的几个 Skill。想读文章就去藏书馆。电脑上按 Esc 可以一层层退回地图。",
-        "做这个站最让我纠结的是窗边那架望远镜。最初它和其他能点的物件一样，隔一会儿就闪一下。后来我关掉了它的提示，只在山顶庄园的信里留了一句话。",
-        "技术上倒很简单。房间是一张图，可点击的区域用 SVG 多边形沿物件轮廓描出来。提示点和点击区域分开，拿掉亮点，望远镜照样能用。",
-        "想听听大家的第一反应。进屋之后，有没有哪件东西你觉得肯定能点，点完却没反应？我准备按大家的反馈再改一轮。也欢迎把自己的小站贴出来，互相串门。",
-        "我在知乎、公众号和抖音都叫「山丘的 AI 产品」。本文由 AI 协助整理。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8c1456f72eed2a06a3efbd6",
-        "original": "https://www.v2ex.com/t/1268613#reply0"
-      },
-      "publishedAt": "2026-12-29T14:55:21.000Z",
-      "discoveredAt": "2026-12-29T16:26:05.225Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「我用 AI 建了一座游戏之城，也是我的个人网…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae8c1456f72eed2a06a3efbd6"
-      }
-    },
-    {
-      "id": "a8db368e88ec42f0097bdbde7",
-      "title": "【独立创造】做了个 Mac 休息提醒 App，可以用自己的 AI 工具生成喜欢的休息场景",
-      "originalTitle": null,
-      "summary": "官网地址： https://rushhush.app 主要功能就是常规的休息提醒、番茄钟，在这个基础上折腾了下休息场景。 想着每次休息的时候，屏幕上能不能显示点不一样的东西？于是就做了自定义休息场景，还内置了提示词，可以直接用你自己的 AI 工具生成喜欢的场景。 至于休息的时候屏幕上显示什么，就看你自己的想象力了。 为什么叫 RushHush？ Rush 有冲刺、忙碌的意思，代表专注做事情。Hush 则是安静下来，歇一歇。",
-      "content": "官网地址：https://rushhush.app\n\n主要功能就是常规的休息提醒、番茄钟，在这个基础上折腾了下休息场景。\n\n想着每次休息的时候，屏幕上能不能显示点不一样的东西？于是就做了自定义休息场景，还内置了提示词，可以直接用你自己的 AI 工具生成喜欢的场景。\n\n至于休息的时候屏幕上显示什么，就看你自己的想象力了。\n\nRush 有冲刺、忙碌的意思，代表专注做事情。Hush 则是安静下来，歇一歇。\n\n两个词结合起来，就有了这个 App 的 slogan：\n\nA little rush, a little hush.",
-      "paragraphs": [
-        "官网地址：https://rushhush.app",
-        "主要功能就是常规的休息提醒、番茄钟，在这个基础上折腾了下休息场景。",
-        "想着每次休息的时候，屏幕上能不能显示点不一样的东西？于是就做了自定义休息场景，还内置了提示词，可以直接用你自己的 AI 工具生成喜欢的场景。",
-        "至于休息的时候屏幕上显示什么，就看你自己的想象力了。",
-        "Rush 有冲刺、忙碌的意思，代表专注做事情。Hush 则是安静下来，歇一歇。",
-        "两个词结合起来，就有了这个 App 的 slogan：",
-        "A little rush, a little hush."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8db368e88ec42f0097bdbde7",
-        "original": "https://www.v2ex.com/t/1268612#reply0"
-      },
-      "publishedAt": "2026-12-29T14:51:52.000Z",
-      "discoveredAt": "2026-12-29T16:26:05.371Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「做了个 Mac 休息提醒 App，可以用自己…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8db368e88ec42f0097bdbde7"
-      }
-    },
-    {
-      "id": "a07ec576136a30783da6621bf",
-      "title": "【独立创造】Marbaze：一个网页版的迷宫 Daily Game",
-      "originalTitle": null,
-      "summary": "就是某一天想起来以前很小的时候玩过的一个类似的东西，然后想着，弄成在线版本的 DLE 游戏，感兴趣的可以玩一下。 Marbaze — Daily Maze Game",
-      "content": "就是某一天想起来以前很小的时候玩过的一个类似的东西，然后想着，弄成在线版本的 DLE 游戏，感兴趣的可以玩一下。\n\nMarbaze — Daily Maze Game",
-      "paragraphs": [
-        "就是某一天想起来以前很小的时候玩过的一个类似的东西，然后想着，弄成在线版本的 DLE 游戏，感兴趣的可以玩一下。",
-        "Marbaze — Daily Maze Game"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a07ec576136a30783da6621bf",
-        "original": "https://www.v2ex.com/t/1268608#reply3"
-      },
-      "publishedAt": "2026-12-29T14:24:46.000Z",
-      "discoveredAt": "2026-12-29T22:38:00.226Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「Marbaze：一个网页版的迷宫 Daily…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a07ec576136a30783da6621bf"
-      }
-    },
-    {
-      "id": "a8be3d3c0eb085fc026cdced1",
-      "title": "【独立创造】做了一个音视频转文字的小工具，想找几位平时剪视频、用语音备忘录的朋友试试",
-      "originalTitle": null,
-      "summary": "最近做了一个在线转录工具 DictoText，目前还在公开 Beta 阶段。 起因是想把手机里的录音整理成文字，或者把视频里的讲话内容导出成字幕，不用专门安装软件。 目前支持音视频转文字、在线编辑、背景降噪，以及 TXT、DOCX、SRT、VTT 导出。 想找两位有实际使用需求的朋友，花大约 5 分钟试一下。 平时剪视频的朋友，可以拿一段自己的短视频，试试能不能顺利导出 SRT 字幕。 平时用语音备忘录的朋友，可以拿一段录音，试试转成文字、修改并复制到笔记里。",
-      "content": "最近做了一个在线转录工具 DictoText，目前还在公开 Beta 阶段。\n\n起因是想把手机里的录音整理成文字，或者把视频里的讲话内容导出成字幕，不用专门安装软件。\n\n目前支持音视频转文字、在线编辑、背景降噪，以及 TXT、DOCX、SRT、VTT 导出。\n\n想找两位有实际使用需求的朋友，花大约 5 分钟试一下。\n\n平时剪视频的朋友，可以拿一段自己的短视频，试试能不能顺利导出 SRT 字幕。\n\n平时用语音备忘录的朋友，可以拿一段录音，试试转成文字、修改并复制到笔记里。\n\n地址 https://dictotext.com/\n\n不注册可以免费转录一个 10 分钟以内的文件，登录后每月有 30 分钟免费额度。另有可选付费套餐，本次体验无需购买，没有体验报酬。\n\n视频在浏览器中提取音频，转录需要上传音频到云端，云端文件和结果 24 小时后过期。建议用自己的非敏感片段体验。\n\n试完如果方便，直接在楼里说一下用了什么设备、有没有拿到想要的结果、哪一步最让你困惑就行。没成功也非常欢迎反馈，不需要提供原文件或转录内容。",
-      "paragraphs": [
-        "最近做了一个在线转录工具 DictoText，目前还在公开 Beta 阶段。",
-        "起因是想把手机里的录音整理成文字，或者把视频里的讲话内容导出成字幕，不用专门安装软件。",
-        "目前支持音视频转文字、在线编辑、背景降噪，以及 TXT、DOCX、SRT、VTT 导出。",
-        "想找两位有实际使用需求的朋友，花大约 5 分钟试一下。",
-        "平时剪视频的朋友，可以拿一段自己的短视频，试试能不能顺利导出 SRT 字幕。",
-        "平时用语音备忘录的朋友，可以拿一段录音，试试转成文字、修改并复制到笔记里。",
-        "地址 https://dictotext.com/",
-        "不注册可以免费转录一个 10 分钟以内的文件，登录后每月有 30 分钟免费额度。另有可选付费套餐，本次体验无需购买，没有体验报酬。",
-        "视频在浏览器中提取音频，转录需要上传音频到云端，云端文件和结果 24 小时后过期。建议用自己的非敏感片段体验。",
-        "试完如果方便，直接在楼里说一下用了什么设备、有没有拿到想要的结果、哪一步最让你困惑就行。没成功也非常欢迎反馈，不需要提供原文件或转录内容。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8be3d3c0eb085fc026cdced1",
-        "original": "https://www.v2ex.com/t/1268603#reply2"
-      },
-      "publishedAt": "2026-12-29T14:07:55.000Z",
-      "discoveredAt": "2026-12-29T22:38:00.486Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「做了一个音视频转文字的小工具，想找几位平时剪…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8be3d3c0eb085fc026cdced1"
-      }
-    },
-    {
-      "id": "a46ab2150679150c78aa515f3",
-      "title": "【独立创造】给小朋友做了个 3D 石膏娃娃 App，我和朋友先玩上头了（送 5 个终身码，需求多再加 10 个）",
-      "originalTitle": null,
-      "summary": "ios 版入口： https://apps.apple.com/cn/app/id6843831021 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一只模板比赛，涂错就擦掉重来，比实体石膏省心太多。",
-      "content": "ios 版入口：https://apps.apple.com/cn/app/id6843831021\n\n本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一只模板比赛，涂错就擦掉重来，比实体石膏省心太多。\n\n5 个白模自由发挥：兔子、小羊、小熊、机器人、招财猫\n\n23 个官方模板照着画：带铅笔线稿底稿和成品小窗，也能完全自己配色\n\n3D 模型直接涂，能 360° 转着画，侧面、背面、头顶都能涂\n\n手指能画，iPad 配 Apple Pencil 有压感；10 种语言，不用注册账号\n\n1.2.0 新增 AR 实景摆放：把涂好的作品放进真实环境里看看、拍照分享\n\n模型目前 5 只，之后每月会上新；iPad 上体验最好，手机也能涂。\n\n收费说明：免费下载能用；会员解锁全部模型和每月上新，¥3/月、¥18/年、¥38 终身。中国大陆没有广告。\n\n给 V 友留了 5 个终身码（¥38 买断），想给小朋友领一个玩玩、或者自己想试着比赛的，回帖说一声，我站内私信发你，不公开贴码免得被采集党秒光；后面看反馈可以再加。",
-      "paragraphs": [
-        "ios 版入口：https://apps.apple.com/cn/app/id6843831021",
-        "本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一只模板比赛，涂错就擦掉重来，比实体石膏省心太多。",
-        "5 个白模自由发挥：兔子、小羊、小熊、机器人、招财猫",
-        "23 个官方模板照着画：带铅笔线稿底稿和成品小窗，也能完全自己配色",
-        "3D 模型直接涂，能 360° 转着画，侧面、背面、头顶都能涂",
-        "手指能画，iPad 配 Apple Pencil 有压感；10 种语言，不用注册账号",
-        "1.2.0 新增 AR 实景摆放：把涂好的作品放进真实环境里看看、拍照分享",
-        "模型目前 5 只，之后每月会上新；iPad 上体验最好，手机也能涂。",
-        "收费说明：免费下载能用；会员解锁全部模型和每月上新，¥3/月、¥18/年、¥38 终身。中国大陆没有广告。",
-        "给 V 友留了 5 个终身码（¥38 买断），想给小朋友领一个玩玩、或者自己想试着比赛的，回帖说一声，我站内私信发你，不公开贴码免得被采集党秒光；后面看反馈可以再加。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a46ab2150679150c78aa515f3",
-        "original": "https://www.v2ex.com/t/1268601#reply10"
-      },
-      "publishedAt": "2026-12-29T14:05:57.000Z",
-      "discoveredAt": "2026-12-29T22:38:00.753Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「给小朋友做了个 3D 石膏娃娃 App，我和…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a46ab2150679150c78aa515f3"
-      }
-    },
-    {
-      "id": "a1d59e71e1ee5507379b44e90",
-      "title": "【商业财报】随着扭亏为盈，星巴克将于 2027 年测试新食品",
-      "originalTitle": "Starbucks to test new food items in 2027 as turnaround gains steam",
-      "summary": "星巴克对其食品菜单有宏伟的计划。（来源：CNBC·商业巨头与财报）",
-      "content": "星巴克对其食品菜单有宏伟的计划。\n\n这家咖啡巨头周二表示，作为星巴克增长计划最新阶段的一部分，它将在 2027 财年测试一系列新产品，从披萨风味小吃到更新的早餐三明治。\n\n虽然星巴克的饮料占其销售额的大部分，但该公司的食品业务也发挥着重要作用。据该公司称，食品为星巴克北美业务带来了约 60 亿美元的年收入。由于棒棒糖蛋糕和鸡蛋饼等产品，食品约占其美国公司经营的咖啡馆销售额的四分之一。\n\n在首席执行官布莱恩·尼科尔 (Brian Niccol) 的领导下，这家咖啡巨头的美国业务已开始扭亏为盈。两年多前，当他接手该公司时，该连锁店的美国咖啡馆正面临着销售下滑的局面，因为顾客纷纷放弃星巴克，转而选择廉价的家庭咖啡或包括 Dutch Bros. 在内的时尚新贵。",
-      "paragraphs": [
-        "星巴克对其食品菜单有宏伟的计划。",
-        "这家咖啡巨头周二表示，作为星巴克增长计划最新阶段的一部分，它将在 2027 财年测试一系列新产品，从披萨风味小吃到更新的早餐三明治。",
-        "虽然星巴克的饮料占其销售额的大部分，但该公司的食品业务也发挥着重要作用。据该公司称，食品为星巴克北美业务带来了约 60 亿美元的年收入。由于棒棒糖蛋糕和鸡蛋饼等产品，食品约占其美国公司经营的咖啡馆销售额的四分之一。",
-        "在首席执行官布莱恩·尼科尔 (Brian Niccol) 的领导下，这家咖啡巨头的美国业务已开始扭亏为盈。两年多前，当他接手该公司时，该连锁店的美国咖啡馆正面临着销售下滑的局面，因为顾客纷纷放弃星巴克，转而选择廉价的家庭咖啡或包括 Dutch Bros. 在内的时尚新贵。"
-      ],
-      "originalContent": "Starbucks has big plans for its food menu.\n\nThe coffee giant said Tuesday that in fiscal 2027 it will test a range of new offerings, from pizza-inspired bites to updated breakfast sandwiches, as part of the latest stage in Starbucks' growth plan.\n\nWhile Starbucks' drinks represent most of its sales, the company's food business also plays an important role. Food accounts for about $6 billion in annual revenue for Starbucks' North American business, according to the company. Thanks to items like cake pops and egg bites, food represents about a quarter of sales for its U.S. company-operated cafes.\n\nUnder CEO Brian Niccol, the coffee giant has embarked on a turnaround for its U.S. business. When he took the reins of the company more than two years ago, the chain's U.S. cafes were dealing with a sales slump as customers ditched Starbucks for inexpensive at-home coffee or trendy upstarts, including Dutch Bros.\n\nThe company's \"Back to Starbucks\" strategy initially focused on making its cafes more welcoming, sharpening its marketing and improving the customer experience. The turnaround has taken hold, and its U.S. same-store sales have shown improvement. In its most recent fiscal quarter, the company reported domestic same-store sales growth of 7.7%.\n\nLooking to fiscal 2027, Starbucks is projecting North American same-store sales growth of 4%, fueled in part by food innovation, as well as its drinks, delivery and improved hospitality.\n\nRecently, Starbucks has taken aim at its food, which is sometimes viewed as underwhelming by its customers. The company is trying to convince customers to add snacks and sandwiches to their orders, boosting the average check and same-store sales growth.\n\n\"We're getting to the place where we really want the menu to feel curated, and we really want to make sure that we're innovating in what I would call depth, not necessarily breadth,\" Dana Pellicano, Starbucks' senior vice president of global menu experience, told CNBC.\n\nIn fiscal 2026, the company introduced new snacks like protein balls, more premium options and a refreshed bakery lineup, including a Dubai Chocolate Bite. The recent changes to its food and pastry case have driven increased food purchases, particularly in the afternoon, Niccol said on the company's earnings conference call in late October.\n\nStarbucks' Braised Short Rib Grilled Cheese is an easy example of the company's food strategy. The limited-time menu item, which made its debut during the holiday season, is an elevated version of the chain's Sourdough Grilled Cheese. Customer reactions and sales of the seasonal sandwich have bolstered the company's confidence in the strategy, and more grilled cheese sandwich options will follow in early 2027.",
-      "source": {
-        "name": "CNBC·商业巨头与财报"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1d59e71e1ee5507379b44e90",
-        "original": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html"
-      },
-      "publishedAt": "2026-12-29T14:03:05.000Z",
-      "discoveredAt": "2026-12-29T16:25:58.678Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "巨头财报",
-        "行业动态",
-        "评测/基准",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "基本面研判：从「随着扭亏为盈，星巴克将于 2027 年测试新…」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1d59e71e1ee5507379b44e90"
-      }
-    },
-    {
-      "id": "a487a4026d9f011824858255a",
-      "title": "【钛媒创投】重构增长价值链，雅迪给出了穿越周期的方法论",
-      "originalTitle": null,
-      "summary": "商业世界有一个有趣的现象，技术越是快速迭代，市场越是变化莫测，企业反而越需要回到用户视角，回答一些最基本的问题。这些问题看似简单，却往往决定着一家企业能否穿越周期。 对于电动两轮车而言，这种追问正在变得越来越具体，也是企业走向长期增长的根本逻辑。用户需求的变化，正在重新定义一辆好车的标准，让电动两轮车不再只是一个满足基础代步需求的工业品，而是逐渐成为承载智能体验、生活方式与个性表达的消费产品。",
-      "content": "商业世界有一个有趣的现象，技术越是快速迭代，市场越是变化莫测，企业反而越需要回到用户视角，回答一些最基本的问题。这些问题看似简单，却往往决定着一家企业能否穿越周期。\n\n对于电动两轮车而言，这种追问正在变得越来越具体，也是企业走向长期增长的根本逻辑。用户需求的变化，正在重新定义一辆好车的标准，让电动两轮车不再只是一个满足基础代步需求的工业品，而是逐渐成为承载智能体验、生活方式与个性表达的消费产品。\n\n站在累计销量率先超1亿台的高点，雅迪科技集团2027年度零售变革与增长峰会的圆满举办，不仅是一场全球合作伙伴相聚的年度盛会，更是一次面向价值新周期的战略锚定。\n\n以用户为中心，以科技能力回应用户期待，雅迪用样本答案，拆解出一套可落地的方法论，给出了新需求下，穿越周期，重构增长的新路径。\n\n电动两轮车市场正在经历的，不是单一指标的波动，而是一场从规模竞争到价值竞争的转变，是市场运行逻辑的重构。一辆电动两轮车，究竟应该是什么样子？如果把这个问题放在几年前，答案或许相对简单：续航够用、骑行稳定、价格合适，能够解决日常通勤就足够了。\n\n但今天，用户对一辆车的期待已经不止于此。有人希望拥有更强的动力和更长的续航，有人希望车辆具备更丰富的智能功能，也有人希望它足够好看、好骑，能够表达自己的审美和个性。尤其是年轻用户，电动两轮车正在从单一的交通工具，逐渐成为生活方式的一部分。它可能出现在日常通勤中，也可能成为周末出行、社交分享和个性表达的载体。\n\n在价值重构的新周期，寻找新增长的答案，还得从问题出发。挑战来自用户需求的迁移，谜底就在谜面上，解法也只能回到用户身上。穿越周期的关键，在于谁能够更准确地理解用户，并结合科技力转化为产品语言。\n\n雅迪2027年度零售变革与增长峰会，正是对这一命题的回应。\n\n在这场增长逻辑拐点的交流现场，雅迪将自身的技术优势，落地在产品与生态矩阵中，去完美匹配当下用户的新需求。从两轮、三轮及全球化车型，雅迪逐渐形成了覆盖不同用户群体和出行需求的产品阵营。虽然不同产品线的侧重点不同，但背后的逻辑都一致：不是让用户适应产品，而是让产品更好地适应用户。\n\n当然，读懂用户不能只聚焦某一款产品或某一项技术，雅迪在这次峰会上展现的增长逻辑，是把用户洞察前置为全链路进化的起点，试图把产品创新、技术研发、零售模式与服务体验串联成一条完整的用户价值链。用户价值做足了，增长便成了自然而然的结果。",
-      "paragraphs": [
-        "商业世界有一个有趣的现象，技术越是快速迭代，市场越是变化莫测，企业反而越需要回到用户视角，回答一些最基本的问题。这些问题看似简单，却往往决定着一家企业能否穿越周期。",
-        "对于电动两轮车而言，这种追问正在变得越来越具体，也是企业走向长期增长的根本逻辑。用户需求的变化，正在重新定义一辆好车的标准，让电动两轮车不再只是一个满足基础代步需求的工业品，而是逐渐成为承载智能体验、生活方式与个性表达的消费产品。",
-        "站在累计销量率先超1亿台的高点，雅迪科技集团2027年度零售变革与增长峰会的圆满举办，不仅是一场全球合作伙伴相聚的年度盛会，更是一次面向价值新周期的战略锚定。",
-        "以用户为中心，以科技能力回应用户期待，雅迪用样本答案，拆解出一套可落地的方法论，给出了新需求下，穿越周期，重构增长的新路径。",
-        "电动两轮车市场正在经历的，不是单一指标的波动，而是一场从规模竞争到价值竞争的转变，是市场运行逻辑的重构。一辆电动两轮车，究竟应该是什么样子？如果把这个问题放在几年前，答案或许相对简单：续航够用、骑行稳定、价格合适，能够解决日常通勤就足够了。",
-        "但今天，用户对一辆车的期待已经不止于此。有人希望拥有更强的动力和更长的续航，有人希望车辆具备更丰富的智能功能，也有人希望它足够好看、好骑，能够表达自己的审美和个性。尤其是年轻用户，电动两轮车正在从单一的交通工具，逐渐成为生活方式的一部分。它可能出现在日常通勤中，也可能成为周末出行、社交分享和个性表达的载体。",
-        "在价值重构的新周期，寻找新增长的答案，还得从问题出发。挑战来自用户需求的迁移，谜底就在谜面上，解法也只能回到用户身上。穿越周期的关键，在于谁能够更准确地理解用户，并结合科技力转化为产品语言。",
-        "雅迪2027年度零售变革与增长峰会，正是对这一命题的回应。",
-        "在这场增长逻辑拐点的交流现场，雅迪将自身的技术优势，落地在产品与生态矩阵中，去完美匹配当下用户的新需求。从两轮、三轮及全球化车型，雅迪逐渐形成了覆盖不同用户群体和出行需求的产品阵营。虽然不同产品线的侧重点不同，但背后的逻辑都一致：不是让用户适应产品，而是让产品更好地适应用户。",
-        "当然，读懂用户不能只聚焦某一款产品或某一项技术，雅迪在这次峰会上展现的增长逻辑，是把用户洞察前置为全链路进化的起点，试图把产品创新、技术研发、零售模式与服务体验串联成一条完整的用户价值链。用户价值做足了，增长便成了自然而然的结果。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a487a4026d9f011824858255a",
-        "original": "https://www.tmtpost.com/8255028.html"
-      },
-      "publishedAt": "2026-12-29T12:22:44.000Z",
-      "discoveredAt": "2026-12-29T16:25:58.823Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "Agent",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "基本面研判：从「重构增长价值链，雅迪给出了穿越周期的方法论」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a487a4026d9f011824858255a"
-      }
-    },
-    {
-      "id": "a39f94b071d7fbe08bf4a3cf2",
-      "title": "【钛媒创投】年销百万后，零跑让造车的人去卖车",
-      "originalTitle": null,
-      "summary": "零跑创始人、董事长朱江明 零跑年销量刚过百万辆，朱江明就把国内营销的担子交给了过去负责造车的曹力。此前负责营销的徐军，成为零跑首任轮值CEO。 12月28日， 零跑汽车 创始人、董事长兼CEO朱江明发布题为《百万零跑，奔赴下一个目标》的内部信，宣布零跑2026年销量突破100万辆，2027年销量目标为140万辆。与新目标一同公布的，还有一轮涉及整车、汽车电子、电驱和国内营销等多个一级部门的组织调整。",
-      "content": "零跑年销量刚过百万辆，朱江明就把国内营销的担子交给了过去负责造车的曹力。此前负责营销的徐军，成为零跑首任轮值CEO。\n\n12月28日，零跑汽车创始人、董事长兼CEO朱江明发布题为《百万零跑，奔赴下一个目标》的内部信，宣布零跑2026年销量突破100万辆，2027年销量目标为140万辆。与新目标一同公布的，还有一轮涉及整车、汽车电子、电驱和国内营销等多个一级部门的组织调整。\n\n根据内部信，徐军将负责公司战略和整体经营，担任公司BMT的召集人和决策者，同时承担公司经营PMO的角色。\n\n在业务层面，管理整车产品线多年的曹力将全面负责国内营销。原电子产品线负责人周洪涛接手整车产品线，原智能辅助驾驶负责人王耀农则转任汽车电子产品线负责人。\n\n电驱业务也迎来交接。及非凡将负责电驱和电力电子产品线，原负责人巫存转向新业务，寻找新的商业机会。曾任大众汽车（安徽）数字化销售服务有限公司CEO的杨放将专注于公司运营、流程和IT建设。\n\n把这几项任命连起来看，会发现一个有意思的细节。过去，做算法的要向做硬件的提需求，做整车的要听营销部门反馈。现在，朱江明让他们坐到了会议桌的另一边。\n\n对于一家刚刚跨过年销百万辆门槛的车企而言，这样的调整颇有深意。\n\n过去几年，零跑凭借全域自研和深度自制，在竞争激烈的新能源汽车市场建立了自己的成本优势。如今，随着销量规模、产品阵容以及全球业务的不断扩大，这家以工程师文化著称的公司，开始尝试将技术积累转化为更全面的经营能力。\n\n今年一季度，零跑交付了11.02万辆车。到了11月，单月交付量达到11.18万辆，超过了年初整整一个季度。\n\n年中时，零跑离百万辆还很远。上半年累计交付35.65万辆，意味着剩下半年要交付超过64万辆，比零跑2025年全年的交付量还多近5万辆。彼时，这家公司还从未有过单月交付10万辆的纪录。",
-      "paragraphs": [
-        "零跑年销量刚过百万辆，朱江明就把国内营销的担子交给了过去负责造车的曹力。此前负责营销的徐军，成为零跑首任轮值CEO。",
-        "12月28日，零跑汽车创始人、董事长兼CEO朱江明发布题为《百万零跑，奔赴下一个目标》的内部信，宣布零跑2026年销量突破100万辆，2027年销量目标为140万辆。与新目标一同公布的，还有一轮涉及整车、汽车电子、电驱和国内营销等多个一级部门的组织调整。",
-        "根据内部信，徐军将负责公司战略和整体经营，担任公司BMT的召集人和决策者，同时承担公司经营PMO的角色。",
-        "在业务层面，管理整车产品线多年的曹力将全面负责国内营销。原电子产品线负责人周洪涛接手整车产品线，原智能辅助驾驶负责人王耀农则转任汽车电子产品线负责人。",
-        "电驱业务也迎来交接。及非凡将负责电驱和电力电子产品线，原负责人巫存转向新业务，寻找新的商业机会。曾任大众汽车（安徽）数字化销售服务有限公司CEO的杨放将专注于公司运营、流程和IT建设。",
-        "把这几项任命连起来看，会发现一个有意思的细节。过去，做算法的要向做硬件的提需求，做整车的要听营销部门反馈。现在，朱江明让他们坐到了会议桌的另一边。",
-        "对于一家刚刚跨过年销百万辆门槛的车企而言，这样的调整颇有深意。",
-        "过去几年，零跑凭借全域自研和深度自制，在竞争激烈的新能源汽车市场建立了自己的成本优势。如今，随着销量规模、产品阵容以及全球业务的不断扩大，这家以工程师文化著称的公司，开始尝试将技术积累转化为更全面的经营能力。",
-        "今年一季度，零跑交付了11.02万辆车。到了11月，单月交付量达到11.18万辆，超过了年初整整一个季度。",
-        "年中时，零跑离百万辆还很远。上半年累计交付35.65万辆，意味着剩下半年要交付超过64万辆，比零跑2025年全年的交付量还多近5万辆。彼时，这家公司还从未有过单月交付10万辆的纪录。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a39f94b071d7fbe08bf4a3cf2",
-        "original": "https://www.tmtpost.com/8256174.html"
-      },
-      "publishedAt": "2026-12-29T12:22:02.000Z",
-      "discoveredAt": "2026-12-29T16:25:58.977Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "模型发布",
-        "大佬观点",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "钛媒体精选研判：聚焦「年销百万后，零跑让造车的人去卖车」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a39f94b071d7fbe08bf4a3cf2"
-      }
-    },
-    {
-      "id": "a67fe2c977c3629345f33991c",
-      "title": "【钛媒创投】智元姚卯青：没有人比我们更懂部署，规模化已成护城河",
-      "originalTitle": null,
-      "summary": "但从某个时刻开始，技术叙事的浓度开始悄然降低。 人们开始意识到，论文里的创新架构再先进，实际执行的效果也可能并不理想；榜单上的名次再靠前，也抵不过&ldquo;过拟合&rdquo;三个字的标签。资本和大众的耐心几乎被消耗殆尽，具身公司的科学家们再也无法躲在实验室里埋头科研。临近年底，基模对于具身大脑的挑战，进一步动摇了行业技术叙事的基座，也加速了行业发展阶段的切换。 当下，&ldquo;部署落地&rdquo;已正式顶替论文和榜单，成为具身行业的核心叙事框架。",
-      "content": "人们开始意识到，论文里的创新架构再先进，实际执行的效果也可能并不理想；榜单上的名次再靠前，也抵不过“过拟合”三个字的标签。资本和大众的耐心几乎被消耗殆尽，具身公司的科学家们再也无法躲在实验室里埋头科研。临近年底，基模对于具身大脑的挑战，进一步动摇了行业技术叙事的基座，也加速了行业发展阶段的切换。\n\n当下，“部署落地”已正式顶替论文和榜单，成为具身行业的核心叙事框架。人们也许还会讨论“VLA是否已死”的话题，但已经没有公司把纯技术参数当成自家领先的证据了。\n\n而正当全行业还沉浸在技术叙事里的时候，智元就已经举起了部署态的大旗。早在今年4月的智元合作伙伴大会上，智元创始人、董事会主席兼CEO邓泰华将2026年定义为行业的“部署元年”：随着智能化水平的提升，机器人将从只提供科研开发、文娱互动价值，转向走上真实岗位，创造生产力价值。\n\n后来，行业走势也印证了智元的判断：到了7月的WAIC，200多家具身企业的展台重心，几乎都从以前的“跳舞、跑步、翻跟头”变成了作业场景展示，具身行业的部署态和订单大战就此拉开序幕。\n\n据不完全统计，2026年公开发布过部署或订单相关信息的具身公司超过40家，公开可查的部署、订单与合作事件超过60起，其中亿元级项目就有约20笔，仅国家电网68亿元的具身设备集采、多家企业披露的亿元级工业合同，合计金额就超过了百亿元。\n\n作为部署态的先行者，智元在这场比拼中一直保持着领跑。据公开报道：公司上半年出货9700台；收入近20亿元；9月第2万台通用机器人下线。\n\n临近年底，智元的部署节奏明显变得更快：11月，智元先是宣布了首批精灵G2在长电科技上海临港工厂的芯片封测产线完成并线，紧随其后，蓝思科技也与智元达成了战略合作，数十台精灵G2进入其手机测试产线；12月，首批精灵G2进驻了领益智造的AOI检测产线。\n\n智元在2026年交出的成绩单令人瞩目，那么，在自己定义的“部署元年”中，智元究竟做对了哪些关键决策？对部署态的理解又发生了哪些变化？12月22日，我们怀着这些疑问与智元联合创始人、联席总裁、具身业务体系总裁姚卯青进行了一次深度交流。\n\n姚卯青认为，2026年，具身行业需要证明机器人的市场需求是真实存在的，为此要先走进部署态；但到了2027年，行业将要进一步回答，机器人能否实现规模化应用、打磨至今的交付体系能否被快速复制。\n\n“智元成立的头一年多，大家对于找客户毫无经验，只要我们觉得有可能会用到机器人的企业，就一家家挨个去聊，结果大部分时候都是碰壁。”姚卯青回忆道，“一半原因是当时的硬件和算法能力确实难以满足企业需求，另一半原因就是客户觉得具身智能是个新概念，很难相信它真能干活。”",
-      "paragraphs": [
-        "人们开始意识到，论文里的创新架构再先进，实际执行的效果也可能并不理想；榜单上的名次再靠前，也抵不过“过拟合”三个字的标签。资本和大众的耐心几乎被消耗殆尽，具身公司的科学家们再也无法躲在实验室里埋头科研。临近年底，基模对于具身大脑的挑战，进一步动摇了行业技术叙事的基座，也加速了行业发展阶段的切换。",
-        "当下，“部署落地”已正式顶替论文和榜单，成为具身行业的核心叙事框架。人们也许还会讨论“VLA是否已死”的话题，但已经没有公司把纯技术参数当成自家领先的证据了。",
-        "而正当全行业还沉浸在技术叙事里的时候，智元就已经举起了部署态的大旗。早在今年4月的智元合作伙伴大会上，智元创始人、董事会主席兼CEO邓泰华将2026年定义为行业的“部署元年”：随着智能化水平的提升，机器人将从只提供科研开发、文娱互动价值，转向走上真实岗位，创造生产力价值。",
-        "后来，行业走势也印证了智元的判断：到了7月的WAIC，200多家具身企业的展台重心，几乎都从以前的“跳舞、跑步、翻跟头”变成了作业场景展示，具身行业的部署态和订单大战就此拉开序幕。",
-        "据不完全统计，2026年公开发布过部署或订单相关信息的具身公司超过40家，公开可查的部署、订单与合作事件超过60起，其中亿元级项目就有约20笔，仅国家电网68亿元的具身设备集采、多家企业披露的亿元级工业合同，合计金额就超过了百亿元。",
-        "作为部署态的先行者，智元在这场比拼中一直保持着领跑。据公开报道：公司上半年出货9700台；收入近20亿元；9月第2万台通用机器人下线。",
-        "临近年底，智元的部署节奏明显变得更快：11月，智元先是宣布了首批精灵G2在长电科技上海临港工厂的芯片封测产线完成并线，紧随其后，蓝思科技也与智元达成了战略合作，数十台精灵G2进入其手机测试产线；12月，首批精灵G2进驻了领益智造的AOI检测产线。",
-        "智元在2026年交出的成绩单令人瞩目，那么，在自己定义的“部署元年”中，智元究竟做对了哪些关键决策？对部署态的理解又发生了哪些变化？12月22日，我们怀着这些疑问与智元联合创始人、联席总裁、具身业务体系总裁姚卯青进行了一次深度交流。",
-        "姚卯青认为，2026年，具身行业需要证明机器人的市场需求是真实存在的，为此要先走进部署态；但到了2027年，行业将要进一步回答，机器人能否实现规模化应用、打磨至今的交付体系能否被快速复制。",
-        "“智元成立的头一年多，大家对于找客户毫无经验，只要我们觉得有可能会用到机器人的企业，就一家家挨个去聊，结果大部分时候都是碰壁。”姚卯青回忆道，“一半原因是当时的硬件和算法能力确实难以满足企业需求，另一半原因就是客户觉得具身智能是个新概念，很难相信它真能干活。”"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a67fe2c977c3629345f33991c",
-        "original": "https://www.tmtpost.com/8255718.html"
-      },
-      "publishedAt": "2026-12-29T12:13:55.000Z",
-      "discoveredAt": "2026-12-29T16:25:59.125Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "部署/工程",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "钛媒体精选研判：聚焦「智元姚卯青：没有人比我们更懂部署，规模化已成…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a67fe2c977c3629345f33991c"
-      }
-    },
-    {
-      "id": "ae92f483475f6e3b8eb8ba04b",
-      "title": "【钛媒创投】又双叒叕折价“甩卖”不动产，230亿“防水茅”怎么了？",
-      "originalTitle": null,
-      "summary": "（本文作者为 雷达财经，钛媒体经授权发布） 文｜雷达财经，作者｜周慧，编辑｜孟帅 为盘活闲置固定资产，优化资产结构，市值超230亿的&ldquo;防水茅&rdquo;东方雨虹再度折价出售不动产。 12月24日，东方雨虹发布公告称，公司拟以合计172.77万元的价格出售公司下属子公司持有的部分不动产，本次交易预计形成资产处置损失111.03万元。 雷达财经注意到，东方雨虹年内已多次折价出售名下不动产。",
-      "content": "为盘活闲置固定资产，优化资产结构，市值超230亿的“防水茅”东方雨虹再度折价出售不动产。\n\n12月24日，东方雨虹发布公告称，公司拟以合计172.77万元的价格出售公司下属子公司持有的部分不动产，本次交易预计形成资产处置损失111.03万元。\n\n雷达财经注意到，东方雨虹年内已多次折价出售名下不动产。而12月披露的这笔交易完成后，公司自8月20日以来累计资产处置损失将达1178.11万元，将达到公司最近一个会计年度经审计净利润的10%。\n\n频频折价“卖房”之际，东方雨虹在业绩层面正面临着“增收不增利”的尴尬局面。今年前三季度，公司实现营收227.55亿元，同比增长10.46%；录得归母净利润6.58亿元，同比减少18.79%。\n\n与此同时，东方雨虹在资产负债方面也面临一定的压力。截至第三季度末，公司的资产负债率达51.41%，创下2020年以来的三季报新高。同期，公司的流动比率为1.06，速动比率为0.79。\n\n为加快债权清收，实现资金回笼，改善资产结构，优化公司财务状况，今年第三季度，东方雨虹进行了新一轮的债务重组。\n\n其中，公司作为债权人，接收了部分下游欠款客户的抵债资产，抵偿债权7549.6万元；同时，其还作为债务人，向债权人抵出抵债资产或自有房产，抵偿欠款1915.24万元。\n\n截至12月28日收盘，东方雨虹股价报9.81元/股，市值约234.33亿元。\n\n根据东方雨虹12月24日披露的公告，公司此次出售的标的资产为位于辽宁省沈阳市、江西省南昌市的部分商铺和办公用房。\n\n其中，2套办公用房位于辽宁省沈阳市旭辉铂宸府，面积154.96平方米，账面原值105.56万元，账面净值89.88万元。",
-      "paragraphs": [
-        "为盘活闲置固定资产，优化资产结构，市值超230亿的“防水茅”东方雨虹再度折价出售不动产。",
-        "12月24日，东方雨虹发布公告称，公司拟以合计172.77万元的价格出售公司下属子公司持有的部分不动产，本次交易预计形成资产处置损失111.03万元。",
-        "雷达财经注意到，东方雨虹年内已多次折价出售名下不动产。而12月披露的这笔交易完成后，公司自8月20日以来累计资产处置损失将达1178.11万元，将达到公司最近一个会计年度经审计净利润的10%。",
-        "频频折价“卖房”之际，东方雨虹在业绩层面正面临着“增收不增利”的尴尬局面。今年前三季度，公司实现营收227.55亿元，同比增长10.46%；录得归母净利润6.58亿元，同比减少18.79%。",
-        "与此同时，东方雨虹在资产负债方面也面临一定的压力。截至第三季度末，公司的资产负债率达51.41%，创下2020年以来的三季报新高。同期，公司的流动比率为1.06，速动比率为0.79。",
-        "为加快债权清收，实现资金回笼，改善资产结构，优化公司财务状况，今年第三季度，东方雨虹进行了新一轮的债务重组。",
-        "其中，公司作为债权人，接收了部分下游欠款客户的抵债资产，抵偿债权7549.6万元；同时，其还作为债务人，向债权人抵出抵债资产或自有房产，抵偿欠款1915.24万元。",
-        "截至12月28日收盘，东方雨虹股价报9.81元/股，市值约234.33亿元。",
-        "根据东方雨虹12月24日披露的公告，公司此次出售的标的资产为位于辽宁省沈阳市、江西省南昌市的部分商铺和办公用房。",
-        "其中，2套办公用房位于辽宁省沈阳市旭辉铂宸府，面积154.96平方米，账面原值105.56万元，账面净值89.88万元。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae92f483475f6e3b8eb8ba04b",
-        "original": "https://www.tmtpost.com/8255765.html"
-      },
-      "publishedAt": "2026-12-29T12:00:57.000Z",
-      "discoveredAt": "2026-12-29T16:25:59.284Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "创投融资",
-        "行业动态",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "基本面研判：从「又双叒叕折价“甩卖”不动产，230亿“防水茅…」关键财务指标洞察行业龙头商业化变现能力。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae92f483475f6e3b8eb8ba04b"
-      }
-    },
-    {
-      "id": "ae9e2d692ad6c1ae41cf13e0f",
-      "title": "中国500强的AI时刻",
-      "originalTitle": "中国500强的AI时刻",
-      "summary": "AI进入一家大企业，究竟要花多长时间？ 一个员工可能只需要几分钟，就能学会使用一款AI工具。但要让AI进入一家拥有数万名员工、数十套业务系统的大型企业，事情要复杂得多。 有意思的是，过去一年，中国500强企业中，已有一半接入了同一款AI Agent。从办公提效到生产排期、投研和渠道获客，AI正在越过个人工作台，进入大型企业的经营体系。 这场规模化落地背后，500强企业究竟在选择什么？ 从一个部门，到整家公司 AI办公发展到今天，早已不是...",
-      "content": "AI进入一家大企业，究竟要花多长时间？ 一个员工可能只需要几分钟，就能学会使用一款AI工具。但要让AI进入一家拥有数万名员工、数十套业务系统的大型企业，事情要复杂得多。 有意思的是，过去一年，中国500强企业中，已有一半接入了同一款AI Agent。从办公提效到生产排期、投研和渠道获客，AI正在越过个人工作台，进入大型企业的经营体系。 这场规模化落地背后，500强企业究竟在选择什么？ 从一个部门，到整家公司 AI办公发展到今天，早已不是...",
-      "paragraphs": [
-        "AI进入一家大企业，究竟要花多长时间？ 一个员工可能只需要几分钟，就能学会使用一款AI工具。但要让AI进入一家拥有数万名员工、数十套业务系统的大型企业，事情要复杂得多。 有意思的是，过去一年，中国500强企业中，已有一半接入了同一款AI Agent。从办公提效到生产排期、投研和渠道获客，AI正在越过个人工作台，进入大型企业的经营体系。 这场规模化落地背后，500强企业究竟在选择什么？ 从一个部门，到整家公司 AI办公发展到今天，早已不是..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "钛媒体·资本与风口"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae9e2d692ad6c1ae41cf13e0f",
-        "original": "https://www.tmtpost.com/8256407.html"
-      },
-      "publishedAt": "2026-12-29T11:31:04.000Z",
-      "discoveredAt": "2026-12-29T11:38:24.999Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "创投"
-      ],
-      "score": 9.8,
-      "selected": true,
-      "reason": "聚焦一二级资本市场、独角兽融资并购与新商业赚钱赛道研报。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae9e2d692ad6c1ae41cf13e0f"
       }
     }
   ]
