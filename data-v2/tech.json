@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T07:51:39.377Z",
+  "generatedAt": "2026-12-31T16:10:31.280Z",
   "query": {
     "mode": "selected",
     "category": "tech",
@@ -10,6 +10,247 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "a39cb4f53897952d7d5d05e66",
+      "title": "【本土科技】华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。",
+      "content": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。\n\n据华为介绍，此次优化基于 vLLM-Ascend v0.35.0rc POC（概念验证）版本，测试模型包含 5520 亿主干参数和 1960 亿 Engram 参数。相比 vLLM-Ascend v0.34.0rc，128K 上下文场景下的纯解码吞吐提升 61.7%，端到端吞吐提升 44.6%。\n\n华为此次采用双机 16 卡 1P1D 架构，即一台服务器负责预填充（Prefill），另一台负责解码（Decode），配合 Engram 权重常驻 HBM 高带宽内存及解码端 W4A4 量化。\n\n在每个输出 Token 的生成时延（TPOT）不超过 20 毫秒、KV Cache 命中率为 100% 的条件下，16K 输入、1K 输出场景的单卡纯解码吞吐达到 5237 tokens/s，128K 输入、1K 输出场景则达到 5078 tokens/s。\n\n在 128K 输入、1K 输出、缓存复用率 90% 的场景下，端到端吞吐达到每秒 12.50 个请求（QPS），满载平均首字时延为 5.90 秒，单用户输出速度超过 120 tokens/s。\n\n相比上一测试版本，16K 输入、1K 输出场景下的性能增幅更大，同等时延约束下，纯解码吞吐和端到端吞吐分别提升 81.4% 和 48.0%。\n\nIT之家注意到，华为还公布了单机 8 卡的测试成绩。开启 Engram 主机内存卸载与共享后，单机 8 卡即可运行完整的 DeepSeek-V4.1-Flash 模型，最高支持 1M（百万级）上下文。\n\n在 128K 输入、1K 输出、缓存复用率 90% 的场景下，单机 8 卡在 TPOT 不超过 20 毫秒和 50 毫秒时，整机输出吞吐分别达到 792 tokens/s 和 1485 tokens/s。\n\n技术方面，华为针对稀疏混合专家（MoE）架构下的专家高频路由和百万级上下文推理瓶颈，从算子和框架调度两个层面开展优化。\n\n其中，MegaMoE 路由专家采用原生 W4A4 计算，权重和激活均采用 4 位精度，配合算子融合减少数据搬运。原生 FlashMLA 则在片上联合处理 FP8 局部滑窗和 FP4 压缩历史信息，减少中间数据回写。",
+      "paragraphs": [
+        "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。",
+        "据华为介绍，此次优化基于 vLLM-Ascend v0.35.0rc POC（概念验证）版本，测试模型包含 5520 亿主干参数和 1960 亿 Engram 参数。相比 vLLM-Ascend v0.34.0rc，128K 上下文场景下的纯解码吞吐提升 61.7%，端到端吞吐提升 44.6%。",
+        "华为此次采用双机 16 卡 1P1D 架构，即一台服务器负责预填充（Prefill），另一台负责解码（Decode），配合 Engram 权重常驻 HBM 高带宽内存及解码端 W4A4 量化。",
+        "在每个输出 Token 的生成时延（TPOT）不超过 20 毫秒、KV Cache 命中率为 100% 的条件下，16K 输入、1K 输出场景的单卡纯解码吞吐达到 5237 tokens/s，128K 输入、1K 输出场景则达到 5078 tokens/s。",
+        "在 128K 输入、1K 输出、缓存复用率 90% 的场景下，端到端吞吐达到每秒 12.50 个请求（QPS），满载平均首字时延为 5.90 秒，单用户输出速度超过 120 tokens/s。",
+        "相比上一测试版本，16K 输入、1K 输出场景下的性能增幅更大，同等时延约束下，纯解码吞吐和端到端吞吐分别提升 81.4% 和 48.0%。",
+        "IT之家注意到，华为还公布了单机 8 卡的测试成绩。开启 Engram 主机内存卸载与共享后，单机 8 卡即可运行完整的 DeepSeek-V4.1-Flash 模型，最高支持 1M（百万级）上下文。",
+        "在 128K 输入、1K 输出、缓存复用率 90% 的场景下，单机 8 卡在 TPOT 不超过 20 毫秒和 50 毫秒时，整机输出吞吐分别达到 792 tokens/s 和 1485 tokens/s。",
+        "技术方面，华为针对稀疏混合专家（MoE）架构下的专家高频路由和百万级上下文推理瓶颈，从算子和框架调度两个层面开展优化。",
+        "其中，MegaMoE 路由专家采用原生 W4A4 计算，权重和激活均采用 4 位精度，配合算子融合减少数据搬运。原生 FlashMLA 则在片上联合处理 FP8 局部滑窗和 FP4 压缩历史信息，减少中间数据回写。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a39cb4f53897952d7d5d05e66",
+        "original": "https://www.ithome.com/1/050/668.htm"
+      },
+      "publishedAt": "2026-12-31T15:33:34.000Z",
+      "discoveredAt": "2026-12-31T16:09:17.938Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "部署/工程",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 96,
+      "selected": true,
+      "reason": "前沿模型演进：评估「华为昇腾 Atlas 650E 推理提速：D…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a39cb4f53897952d7d5d05e66"
+      }
+    },
+    {
+      "id": "ab85632623b1c676bb3fb3104",
+      "title": "【本土科技】英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
+      "originalTitle": null,
+      "summary": "IT之家 12 月 31 日消息，借助开源工具 nv-uefi-unlocker，GitHub 用户 ZuzeTt 于当地时间 12 月 31 日提交了首个 TU106 版 GTX 1650 的解锁报告。",
+      "content": "IT之家 12 月 31 日消息，借助开源工具 nv-uefi-unlocker，GitHub 用户 ZuzeTt 于当地时间 12 月 31 日提交了首个 TU106 版 GTX 1650 的解锁报告。\n\n他成功将这款原本只有 896 个 CUDA 核心的 GPU 恢复了完整的 TU106 配置，使其 CUDA 核心增至 2304 个，同时激活了“RTX”显卡才有的 RT 核心与 Tensor 核心，整体规格直接提升到 RTX 2070 级别，《赛博朋克 2077》游戏帧率达到解锁前的 3.54 倍之高。\n\nZuzeTt 使用的是 NV UEFI Unlocker 最新 v2.3.0-rc7 实验版本，将该显卡启用的流式多处理器（SM）数量从 14 个增加至 36 个，图形处理集群（GPC）数量从 2 个增加至 3 个，CUDA 核心数量增加约 157%，这也是目前该工具成功开核案例中最夸张的一款。\n\n根据 ZuzeTt 公布的测试数据，在一项采用 FP32 累加的矩阵乘加测试中，这张 GTX 1650 的算力从 0.79 TFLOPS 跃升至 44.75～45.41 TFLOPS，达到原来的约 57 倍。\n\n游戏测试方面，ZuzeTt 采用了英特尔酷睿 i5-9400F 处理器平台，在 Gentoo Linux 系统下通过 Proton 运行《赛博朋克 2077》，采用 1080p 分辨率，大部分画质选项设为中等，每种设置各运行一次游戏内置基准测试。\n\n关闭 DLSS 和光线追踪后，游戏平均帧率从 42.76 FPS 提升至 59.28 FPS，增幅约为 39%。\n\n关闭 DLSS 和光线追踪后，游戏平均帧率从 42.76 FPS 提升至 59.28 FPS，增幅约为 39%。\n\n开启 DLSS 超分辨率平衡模式、关闭光追，采用传统 CNN 模型时，平均帧率从 44.72 FPS 提升至 85.51 FPS，增幅约为 91%。\n\n开启 DLSS 超分辨率平衡模式、关闭光追，采用传统 CNN 模型时，平均帧率从 44.72 FPS 提升至 85.51 FPS，增幅约为 91%。\n\n切换至第二代 Transformer 模型后，平均帧率从 20.19 FPS 提升至 71.39 FPS，增幅达 254%，且无需开启帧生成。",
+      "paragraphs": [
+        "IT之家 12 月 31 日消息，借助开源工具 nv-uefi-unlocker，GitHub 用户 ZuzeTt 于当地时间 12 月 31 日提交了首个 TU106 版 GTX 1650 的解锁报告。",
+        "他成功将这款原本只有 896 个 CUDA 核心的 GPU 恢复了完整的 TU106 配置，使其 CUDA 核心增至 2304 个，同时激活了“RTX”显卡才有的 RT 核心与 Tensor 核心，整体规格直接提升到 RTX 2070 级别，《赛博朋克 2077》游戏帧率达到解锁前的 3.54 倍之高。",
+        "ZuzeTt 使用的是 NV UEFI Unlocker 最新 v2.3.0-rc7 实验版本，将该显卡启用的流式多处理器（SM）数量从 14 个增加至 36 个，图形处理集群（GPC）数量从 2 个增加至 3 个，CUDA 核心数量增加约 157%，这也是目前该工具成功开核案例中最夸张的一款。",
+        "根据 ZuzeTt 公布的测试数据，在一项采用 FP32 累加的矩阵乘加测试中，这张 GTX 1650 的算力从 0.79 TFLOPS 跃升至 44.75～45.41 TFLOPS，达到原来的约 57 倍。",
+        "游戏测试方面，ZuzeTt 采用了英特尔酷睿 i5-9400F 处理器平台，在 Gentoo Linux 系统下通过 Proton 运行《赛博朋克 2077》，采用 1080p 分辨率，大部分画质选项设为中等，每种设置各运行一次游戏内置基准测试。",
+        "关闭 DLSS 和光线追踪后，游戏平均帧率从 42.76 FPS 提升至 59.28 FPS，增幅约为 39%。",
+        "关闭 DLSS 和光线追踪后，游戏平均帧率从 42.76 FPS 提升至 59.28 FPS，增幅约为 39%。",
+        "开启 DLSS 超分辨率平衡模式、关闭光追，采用传统 CNN 模型时，平均帧率从 44.72 FPS 提升至 85.51 FPS，增幅约为 91%。",
+        "开启 DLSS 超分辨率平衡模式、关闭光追，采用传统 CNN 模型时，平均帧率从 44.72 FPS 提升至 85.51 FPS，增幅约为 91%。",
+        "切换至第二代 Transformer 模型后，平均帧率从 20.19 FPS 提升至 71.39 FPS，增幅达 254%，且无需开启帧生成。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "IT之家·国内产业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab85632623b1c676bb3fb3104",
+        "original": "https://www.ithome.com/1/050/665.htm"
+      },
+      "publishedAt": "2026-12-31T15:11:45.000Z",
+      "discoveredAt": "2026-12-31T16:09:18.367Z",
+      "category": "tech",
+      "tags": [
+        "国内前沿",
+        "本土科技",
+        "产品更新",
+        "编码",
+        "开源生态",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "开源工程价值：「英伟达 GTX 1650 显卡上演“开核”奇…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab85632623b1c676bb3fb3104"
+      }
+    },
+    {
+      "id": "a91ee1f61fe5488aaf3fa5eae",
+      "title": "【硅谷AI一手】OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多",
+      "originalTitle": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "summary": "OpenAI 单季度运营层面亏损 135 亿美元。 《金融时报》12 月 28 日的一份报告将第三季度的运营亏损列为该数字，其中包括基于股票的薪酬。这比 Anthropic（纳斯达克股票代码：ANT）自 2021 年成立以来记录的所有运营亏损还要大。OpenAI 四分之一的支出超过了 Anthropic 的整个运营历史，而且 OpenAI 仍计划上市。 OpenAI 是一家私营公司，（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "OpenAI 单季度运营层面亏损 135 亿美元。 《金融时报》12 月 28 日的一份报告将第三季度的运营亏损列为该数字，其中包括基于股票的薪酬。这比 Anthropic（纳斯达克股票代码：ANT）自 2021 年成立以来记录的所有运营亏损还要大。OpenAI 四分之一的支出超过了 Anthropic 的整个运营历史，而且 OpenAI 仍计划上市。 OpenAI 是一家私营公司，\n\n相比之下，Anthropic 报告第三季度运营亏损为 5.67 亿美元，这使得 OpenAI 的亏损扩大了近 24 倍。在收入方面，OpenAI 第三季度收入约为 100 亿美元。 Anthropic 在本季度带来了近 170 亿美元的收入，还产生了 26 亿美元的正现金流。\n\n按照 OpenAI 的节奏，季度运营亏损约为每天 1.47 亿美元。运营损失包括非现金股票补偿，因此它们与现金消耗是不同的衡量标准。在现金方面，据 The Information 报道，OpenAI 预计 2026 年将消耗 450 亿美元现金。这比最初预测的 250 亿美元多出 80%，预计 2027 年将再消耗 400 亿美元。\n\n支出正在增加，而增长正在降温。自夏季年化收入达到 500 亿美元以来，OpenAI 的收入增长已经放缓。据报道，第四季度收入低于内部目标。",
+      "paragraphs": [
+        "OpenAI 单季度运营层面亏损 135 亿美元。 《金融时报》12 月 28 日的一份报告将第三季度的运营亏损列为该数字，其中包括基于股票的薪酬。这比 Anthropic（纳斯达克股票代码：ANT）自 2021 年成立以来记录的所有运营亏损还要大。OpenAI 四分之一的支出超过了 Anthropic 的整个运营历史，而且 OpenAI 仍计划上市。 OpenAI 是一家私营公司，",
+        "相比之下，Anthropic 报告第三季度运营亏损为 5.67 亿美元，这使得 OpenAI 的亏损扩大了近 24 倍。在收入方面，OpenAI 第三季度收入约为 100 亿美元。 Anthropic 在本季度带来了近 170 亿美元的收入，还产生了 26 亿美元的正现金流。",
+        "按照 OpenAI 的节奏，季度运营亏损约为每天 1.47 亿美元。运营损失包括非现金股票补偿，因此它们与现金消耗是不同的衡量标准。在现金方面，据 The Information 报道，OpenAI 预计 2026 年将消耗 450 亿美元现金。这比最初预测的 250 亿美元多出 80%，预计 2027 年将再消耗 400 亿美元。",
+        "支出正在增加，而增长正在降温。自夏季年化收入达到 500 亿美元以来，OpenAI 的收入增长已经放缓。据报道，第四季度收入低于内部目标。"
+      ],
+      "originalContent": "OpenAI lost $13.5 billion at the operating level in a single quarter. A Dec. 28 Financial Times report put the third-quarter operating loss at that figure, including stock-based compensation. It is larger than all of the operating losses Anthropic (NASDAQ:ANT) has recorded since it was founded in 2021. One quarter of OpenAI’s spending exceeded Anthropic’s entire operating history, and OpenAI still plans to go public. OpenAI is a private company, so this figure comes from a press report and not from an audited public filing. That limits how far the figure can be verified.\n\nFor comparison, Anthropic reported a third-quarter operating loss of $567 million, which makes OpenAI’s loss nearly 24 times larger. On revenue, OpenAI brought in roughly $10 billion in third-quarter revenue. Anthropic brought in nearly $17 billion, and it also produced $2.6 billion in positive cash flow during the quarter.\n\nAt OpenAI’s pace, the quarterly operating loss works out to about $147 million per day. Operating losses include noncash stock-based compensation, so they are a different measure from cash burn. On cash, according to The Information, OpenAI expects to burn $45 billion in cash in 2026. That is 80% more than its original $25 billion forecast, and another $40 billion is expected in 2027.\n\nSpending is rising while growth is cooling. OpenAI’s revenue growth has slowed since it reached a $50 billion annualized revenue run rate over the summer. Fourth-quarter revenue is reportedly coming in below internal targets.\n\nOpenAI has no publicly traded shares, so its loss has no direct stock price to move. The closest public comparison is Anthropic. Its shares were up 1.04% in the regular session on December 30, trading at $151.90. From December 23 to December 29, the stock went from $152.91 to $150.34, a change of -1.68%. Over one week the shares gained 10.19%. Anthropic priced its IPO at $83 a share and now has a recorded market cap of $1,174,202,797,600.\n\nOpenAI wants a $1.25 trillion valuation in its latest private funding round, despite reported resistance from existing investors. It confidentially filed IPO paperwork in June 2026 and is now aiming to list in the first half of 2027. Public investors would be valuing a company that brought in less revenue than Anthropic in the third quarter. It also posted an operating loss nearly 24 times larger.\n\nThe risk extends past any future IPO buyers. The Financial Times reports that OpenAI has about $600 billion in planned computing and infrastructure spending through 2030. Suppliers including Oracle (NYSE:ORCL | ORCL Price Prediction), NVIDIA (NASDAQ:NVDA), Broadcom (NASDAQ:AVGO) and Microsoft (NASDAQ:MSFT) each have some financial exposure to that buildout. OpenAI and Broadcom announced a collaboration targeting 10 gigawatts of custom AI accelerator capacity. Oracle and OpenAI agreed to develop another 4.5 gigawatts of Stargate data center capacity. If OpenAI pulls back on spending, infrastructure revenue that suppliers expect could arrive later, which would weaken the growth projections supporting AI-related stock valuations.\n\nAnthropic already has public-market funding. It raised more than $100 billion through its November IPO, which gives it access to public capital markets to fund its expansion. OpenAI is still trying to secure that access while its losses keep growing.\n\nOn the other side, OpenAI has more than 1.2 billion users and substantial financial resources. It also has possible revenue sources in enterprise subscriptions, advertising and its own AI chips, and its losses show that heavy usage has yet to produce profits, and they stop short of signaling imminent financial distress.\n\nOpenAI’s $13.5 billion quarterly operating loss shows a growing gap between how widely AI is used and how much money it makes. The next checkpoint is the IPO OpenAI is targeting for the first half of 2027. Before then, its fundraising terms and any change to its spending plans are likely to matter for the suppliers that depend on those plans. For investors holding AI infrastructure stocks over time, the key questions are what OpenAI collects in revenue and how much it can keep paying for.",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a91ee1f61fe5488aaf3fa5eae",
+        "original": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+      },
+      "publishedAt": "2026-12-31T15:09:24.000Z",
+      "discoveredAt": "2026-12-31T16:09:52.923Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「OpenAI 在 3 个月内的损失比 Ant…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a91ee1f61fe5488aaf3fa5eae"
+      }
+    },
+    {
+      "id": "ae0ac163efe9af83a80f75a8a",
+      "title": "【硅谷AI一手】开源 Nvidia 驱动程序性能达到专有驱动程序性能的 60%",
+      "originalTitle": "Open-source Nvidia drivers reach 60% of proprietary driver performance",
+      "summary": "X/HN·硅谷AI与硬核科技一手报道：Open-source Nvidia drivers reach 60% of proprietary driver performance。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "X/HN·硅谷AI与硬核科技一手报道：Open-source Nvidia drivers reach 60% of proprietary driver performance。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Open-source Nvidia dri…」在智能体自主规划与工具链协同上的演进。",
+      "paragraphs": [
+        "X/HN·硅谷AI与硬核科技一手报道：Open-source Nvidia drivers reach 60% of proprietary driver performance。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
+        "生产力范式转移：聚焦「Open-source Nvidia dri…」在智能体自主规划与工具链协同上的演进。"
+      ],
+      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：Open-source Nvidia drivers reach 60% of proprietary driver performance。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Open-source Nvidia dri…」在智能体自主规划与工具链协同上的演进。",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae0ac163efe9af83a80f75a8a",
+        "original": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026"
+      },
+      "publishedAt": "2026-12-31T11:13:53.000Z",
+      "discoveredAt": "2026-12-31T16:09:54.078Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "开源生态",
+        "部署/工程",
+        "论文/研究",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "开源工程价值：「开源 Nvidia 驱动程序性能达到专有驱动…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae0ac163efe9af83a80f75a8a"
+      }
+    },
+    {
+      "id": "abccd3f8aeb4a433f328f4060",
+      "title": "【MIT科技评论】哥本哈根如何规划清洁航运的前进道路",
+      "originalTitle": "How Copenhagen charts a path forward for clean shipping",
+      "summary": "丹麦在气候变化绩效指数中名列前五，该指数追踪各国缓解气候变暖的努力。但国际运输（包括航运）是这个斯堪的纳维亚国家最大的产业之一，也是一个出了名的肮脏行业，占该国排放量的 57%。（来源：MIT科技评论·底层科技突破）",
+      "content": "丹麦在气候变化绩效指数中名列前五，该指数追踪各国缓解气候变暖的努力。但国际运输（包括航运）是这个斯堪的纳维亚国家最大的产业之一，也是一个出了名的肮脏行业，占该国排放量的 57%。\n\n当这艘香蕉黄色的电动渡轮在哥本哈根内港上空飞驰时，海浪拍打着它的两侧。乌特卡什·杜贝 (Utkarsh Dubey) 坐在我对面，看着几艘小船经过，他阐述了这样的港口在气候变化时代必须如何发展的愿景。\n\n2025 年，国际海事组织 (IMO) 设定了全球航运在 2050 年左右实现净零排放的目标。Dubey 负责领导马士基麦金尼默勒零碳航运中心的船队转型计划，该中心是一个独立研究组织，致力于帮助行业实现这一雄心勃勃的目标。\n\n这样做需要进行重大改变。以港口为例。展望未来，像哥本哈根这样的航运中心必须储存氨或甲醇等低排放燃料，为已经放弃肮脏的石油基燃料的新一代船舶提供补给。从 2030 年开始，停靠在欧盟任何港口的船只都将被要求接入当地电网，而不是燃烧自己储存的化石燃料——哥本哈根已经采取了这一选择",
+      "paragraphs": [
+        "丹麦在气候变化绩效指数中名列前五，该指数追踪各国缓解气候变暖的努力。但国际运输（包括航运）是这个斯堪的纳维亚国家最大的产业之一，也是一个出了名的肮脏行业，占该国排放量的 57%。",
+        "当这艘香蕉黄色的电动渡轮在哥本哈根内港上空飞驰时，海浪拍打着它的两侧。乌特卡什·杜贝 (Utkarsh Dubey) 坐在我对面，看着几艘小船经过，他阐述了这样的港口在气候变化时代必须如何发展的愿景。",
+        "2025 年，国际海事组织 (IMO) 设定了全球航运在 2050 年左右实现净零排放的目标。Dubey 负责领导马士基麦金尼默勒零碳航运中心的船队转型计划，该中心是一个独立研究组织，致力于帮助行业实现这一雄心勃勃的目标。",
+        "这样做需要进行重大改变。以港口为例。展望未来，像哥本哈根这样的航运中心必须储存氨或甲醇等低排放燃料，为已经放弃肮脏的石油基燃料的新一代船舶提供补给。从 2030 年开始，停靠在欧盟任何港口的船只都将被要求接入当地电网，而不是燃烧自己储存的化石燃料——哥本哈根已经采取了这一选择"
+      ],
+      "originalContent": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions.\n\nWaves spray up the sides of the banana-yellow electric ferry as it zips over Copenhagen’s inner harbor. Utkarsh Dubey sits across from me, watching a smattering of small vessels pass as he lays out a vision for how ports like this one must evolve in the age of climate change.\n\nIn 2025, the International Maritime Organization (IMO) set a target for global shipping to reach net-zero emissions around 2050. Dubey heads up the fleet transition program at the Mærsk Mc-Kinney Møller Center for Zero Carbon Shipping, an independent research organization focused on helping the industry hit that ambitious goal.\n\nDoing so will require major changes. Take ports, for example. Moving forward, shipping hubs like Copenhagen must store low-emissions fuels like ammonia or methanol to resupply a new generation of ships that have already ditched dirty petroleum-based fuels. And starting in 2030, ships docked at any port in the EU will be required to plug into the local electric grid rather than burn their own stores of fossil fuels—an option Copenhagen has already begun to roll out.\n\nIt’s not the first time the city has found itself at the cusp of a technological transformation for shipping. When we disembark at a former shipyard, now peppered with food trucks and the site of a popular music venue, Dubey points out that one of the ships built here was an ocean liner called Selandia, which set sail in 1912. It was one of the first of its kind to run on a diesel engine instead of steam produced by burning wood, coal, or oil.\n\nWe duck into a bakery and then find a picnic table, where we munch on pastries and watch workers next door use a massive elevator to lower a small boat from storage.\n\nI ask if there’s any specific low-­emissions technology that he views as most promising. “What I want the industry to be super bullish about is being more energy efficient,” he says. “There is such a huge potential.” So far, shipping’s carbon emissions have remained flat even as trade has grown, thanks in part to IMO’s efficiency standards for new ships.\n\nHis team is doing what it can to help the industry find gains. One recent project evaluated the pros and cons of air lubrication systems, which, for example, pump bubbles along a ship’s hull to reduce friction with the water and improve fuel economy. (The results were mixed.)\n\nAfter we board an electric bus to take us back to the city center, Dubey folds his tall frame into a window seat. As of March, all city buses in Copenhagen are now electric, a decade after the city pledged to transition its entire fleet. That’s the kind of radical evolution he’d like to see on the water. His dream is to have a leap in efficiency every year—“not an incremental one, but a step change.”",
+      "source": {
+        "name": "MIT科技评论·AI突破"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abccd3f8aeb4a433f328f4060",
+        "original": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
+      },
+      "publishedAt": "2026-12-31T10:00:00.000Z",
+      "discoveredAt": "2026-12-31T16:09:49.186Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "论文/研究",
+        "现象/趋势",
+        "模型发布",
+        "行业动态"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "MIT科技评论精选研判：聚焦「哥本哈根如何规划清洁航运的前进道路」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abccd3f8aeb4a433f328f4060"
+      }
+    },
+    {
+      "id": "aaaf1dce4fc3fd4b8a12a82a6",
+      "title": "【硅谷AI一手】克劳德·西夫特 灯塔证据",
+      "originalTitle": "Claude Sift Beacon Evidence",
+      "summary": "从 macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data) 中提取的未经编辑的 Chromium Simple Cache (*_0) 文件，显示通过 CNAME 伪装 (s-cdn.anthropic.com → b-0.hexagon-cdn.com) 加载的第三方欺诈跟踪器 Sift Scien（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "从 macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data) 中提取的未经编辑的 Chromium Simple Cache (*_0) 文件，显示通过 CNAME 伪装 (s-cdn.anthropic.com → b-0.hexagon-cdn.com) 加载的第三方欺诈跟踪器 Sift Science，并接收纯文本私人聊天标题以及帐户 UUID 和设备指纹。\n\n背景：Anthropic 将 Sift 列入其“欺诈和滥用检测”公共分处理商列表。这些原始文件展示的是（1）隐藏在 s-cdn.anthropic.com 后面的第一方 CNAME，以及（2）Sift 的默认页面视图信标接收到直接与 Claude 帐户 UUID、聊天 URL 和约 75 个硬件/浏览器指纹参数相关的明文私人对话标题（包括个人健康查询）。邮件正文不在此处\n\n出于说明目的，我在众多信标文件中选择了这个特定的信标文件。该信标文件并不代表我发送到 Sift 的最敏感信息。\n\n任何在 macOS 上使用过 Claude Desktop 的人都可以独立检查自己的本地缓存：",
+      "paragraphs": [
+        "从 macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data) 中提取的未经编辑的 Chromium Simple Cache (*_0) 文件，显示通过 CNAME 伪装 (s-cdn.anthropic.com → b-0.hexagon-cdn.com) 加载的第三方欺诈跟踪器 Sift Science，并接收纯文本私人聊天标题以及帐户 UUID 和设备指纹。",
+        "背景：Anthropic 将 Sift 列入其“欺诈和滥用检测”公共分处理商列表。这些原始文件展示的是（1）隐藏在 s-cdn.anthropic.com 后面的第一方 CNAME，以及（2）Sift 的默认页面视图信标接收到直接与 Claude 帐户 UUID、聊天 URL 和约 75 个硬件/浏览器指纹参数相关的明文私人对话标题（包括个人健康查询）。邮件正文不在此处",
+        "出于说明目的，我在众多信标文件中选择了这个特定的信标文件。该信标文件并不代表我发送到 Sift 的最敏感信息。",
+        "任何在 macOS 上使用过 Claude Desktop 的人都可以独立检查自己的本地缓存："
+      ],
+      "originalContent": "Unedited Chromium Simple Cache (*_0) files extracted from macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data) showing third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com → b-0.hexagon-cdn.com) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints.\n\nContext: Anthropic lists Sift on its public Subprocessor List for \"Fraud and abuse detection.\" What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift’s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters. Message body text was not in this beacon.\n\nI chose this particular beacon file among many for illustrative purposes. This beacon file does not represent the most sensitive information of mine that was sent to Sift.\n\nAnyone who has used Claude Desktop on macOS can independently check their own local cache:\n\nNote: If you share your own terminal output publicly, scrub S=, ui=, and uu= first (append | sed -E 's/([?&](S|ui|uu)=)[^&]*/\\1 /g').",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aaaf1dce4fc3fd4b8a12a82a6",
+        "original": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+      },
+      "publishedAt": "2026-12-31T08:50:46.000Z",
+      "discoveredAt": "2026-12-31T16:09:55.080Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「克劳德·西夫特 灯塔证据」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aaaf1dce4fc3fd4b8a12a82a6"
+      }
+    },
     {
       "id": "a102425be7756209ce36053d1",
       "title": "【国内财经】南昌红谷滩算力券开放申领 企业最高可获50万元支持",
@@ -50,6 +291,81 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a102425be7756209ce36053d1"
+      }
+    },
+    {
+      "id": "a9da475d3c54261bc8d060101",
+      "title": "【硅谷AI一手】克劳德运送了第二台指纹仪",
+      "originalTitle": "Claude Shipped a Second Fingerprinter",
+      "summary": "X/HN·硅谷AI与硬核科技一手报道：Claude Shipped a Second Fingerprinter。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "X/HN·硅谷AI与硬核科技一手报道：Claude Shipped a Second Fingerprinter。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Claude Shipped a Secon…」在智能体自主规划与工具链协同上的演进。",
+      "paragraphs": [
+        "X/HN·硅谷AI与硬核科技一手报道：Claude Shipped a Second Fingerprinter。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
+        "生产力范式转移：聚焦「Claude Shipped a Secon…」在智能体自主规划与工具链协同上的演进。"
+      ],
+      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：Claude Shipped a Second Fingerprinter。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Claude Shipped a Secon…」在智能体自主规划与工具链协同上的演进。",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9da475d3c54261bc8d060101",
+        "original": "https://twitter.com/omeragoldberg/status/2138060760173490359"
+      },
+      "publishedAt": "2026-12-31T06:25:05.000Z",
+      "discoveredAt": "2026-12-31T16:09:55.640Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "部署/工程",
+        "论文/研究",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "生产力范式转移：聚焦「克劳德运送了第二台指纹仪」在智能体自主规划与工具链协同上的演进。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9da475d3c54261bc8d060101"
+      }
+    },
+    {
+      "id": "ac5405bc54dfc4ff1da444998",
+      "title": "【硅谷AI一手】Anthropic Claude Desktop 隐私集体诉讼",
+      "originalTitle": "Anthropic Claude Desktop Privacy Class Action",
+      "summary": "Umber Finch 设备检查 · 2026 年 12 月 15 日至 27 日 · 免费、Pro、Max 和 Ultra 计划 · N.D. Cal.（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "Umber Finch 设备检查 · 2026 年 12 月 15 日至 27 日 · 免费、Pro、Max 和 Ultra 计划 · N.D. Cal.\n\n霍尔律师事务所，P.C.联合律师于 2026 年 12 月 30 日在加利福尼亚州北区对 Anthropic, PBC 提起集体诉讼。 Anthropic 表示，它于 2026 年 12 月 15 日至 27 日在其 Claude Desktop 应用程序中进行了欺诈预防测试，并且代码“比测试所需的范围更广泛”。投诉称，Anthropic 通过例行更新安装了名为 Umber Finch 的程序，并用它来检查选定的客户\n\n2026 年 12 月下旬，外部开发人员报告称，Anthropic 适用于 Windows 和 Mac 电脑的应用程序 Claude Desktop 中存在一个名为 Umber Finch 的加密文件。 Anthropic 随后证实，它已对某些帐户进行了测试。该公司表示，其目标是找到批量创建并转售的虚假账户。\n\nAnthropic 表示，测试于 12 月 15 日至 27 日进行，使用该应用程序的 Free、Pro、Max 和 Ultra 帐户的覆盖率不到 10%。它说收集的详细信息因设备而异，但包括：",
+      "paragraphs": [
+        "Umber Finch 设备检查 · 2026 年 12 月 15 日至 27 日 · 免费、Pro、Max 和 Ultra 计划 · N.D. Cal.",
+        "霍尔律师事务所，P.C.联合律师于 2026 年 12 月 30 日在加利福尼亚州北区对 Anthropic, PBC 提起集体诉讼。 Anthropic 表示，它于 2026 年 12 月 15 日至 27 日在其 Claude Desktop 应用程序中进行了欺诈预防测试，并且代码“比测试所需的范围更广泛”。投诉称，Anthropic 通过例行更新安装了名为 Umber Finch 的程序，并用它来检查选定的客户",
+        "2026 年 12 月下旬，外部开发人员报告称，Anthropic 适用于 Windows 和 Mac 电脑的应用程序 Claude Desktop 中存在一个名为 Umber Finch 的加密文件。 Anthropic 随后证实，它已对某些帐户进行了测试。该公司表示，其目标是找到批量创建并转售的虚假账户。",
+        "Anthropic 表示，测试于 12 月 15 日至 27 日进行，使用该应用程序的 Free、Pro、Max 和 Ultra 帐户的覆盖率不到 10%。它说收集的详细信息因设备而异，但包括："
+      ],
+      "originalContent": "Umber Finch device check · December 15 to 27, 2026 · Free, Pro, Max, and Ultra plans · N.D. Cal.\n\nHall Attorneys, P.C. and co-counsel filed a proposed class action on December 30, 2026, in the Northern District of California against Anthropic, PBC. Anthropic says it ran a fraud prevention test in its Claude Desktop app from December 15 to 27, 2026, and that the code was “broader than the test required.” The complaint alleges that Anthropic installed the program, known as Umber Finch, through routine updates and used it to inspect selected customers’ computers without asking them.\n\nIn late December 2026, outside developers reported an encrypted file named Umber Finch inside Claude Desktop, Anthropic’s app for Windows and Mac computers. Anthropic then confirmed that it had run a test on some accounts. It says the goal was to find fake accounts that were created in bulk and resold.\n\nAnthropic says the test ran from December 15 to 27 and reached fewer than 10% of the Free, Pro, Max, and Ultra accounts using the app. It says the details collected varied by device but included:\n\nAnthropic says it did not read chats, documents, or anything users typed. It says device identifiers were scrambled before they were sent, except one key its app created, which it scrambled before storing. It says the test is off and that it is deleting the data, except where the law requires it to keep some.\n\nThe complaint sets out these dates in December 2026:\n\nSome of these allegations are made on information and belief, because the records of Anthropic’s decisions and server instructions are in its hands. The complaint alleges:\n\nThe complaint separates what the program could do from what Anthropic took. In an outside test run offline, the program made 153 system inquiries and built a report with 136 fields. The complaint says those figures do not show how many fields were taken from any one customer.\n\nThe complaint proposes two nationwide classes, summarized here:\n\nThe listed private settings are antivirus status, disk encryption, VPN or proxy use, remote access, management by an employer or school, and the presence of a tool that disguises a device. A request to start the check is not enough for the Inspection Class.",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac5405bc54dfc4ff1da444998",
+        "original": "https://www.hallattorneys.com/anthropic"
+      },
+      "publishedAt": "2026-12-31T06:05:19.000Z",
+      "discoveredAt": "2026-12-31T16:09:57.648Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "安全/对齐",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「Anthropic Claude Deskt…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac5405bc54dfc4ff1da444998"
       }
     },
     {
@@ -163,6 +479,44 @@
       }
     },
     {
+      "id": "a64e8c44ce7381a8f21cca376",
+      "title": "【硅谷热榜】请求您的克劳德数据",
+      "originalTitle": "Request Your Claude Data",
+      "summary": "Hacker News·硅谷热榜一手报道：Request Your Claude Data。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。（来源：Hacker News·硅谷热榜）",
+      "content": "Hacker News·硅谷热榜一手报道：Request Your Claude Data。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。\n\n前沿模型演进：评估「Request Your Claude Da…」在模型能力边界、推理成本与应用生态上的突破。",
+      "paragraphs": [
+        "Hacker News·硅谷热榜一手报道：Request Your Claude Data。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。",
+        "前沿模型演进：评估「Request Your Claude Da…」在模型能力边界、推理成本与应用生态上的突破。"
+      ],
+      "originalContent": "Hacker News·硅谷热榜一手报道：Request Your Claude Data。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。\n\n前沿模型演进：评估「Request Your Claude Da…」在模型能力边界、推理成本与应用生态上的突破。",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a64e8c44ce7381a8f21cca376",
+        "original": "https://declauding.org/"
+      },
+      "publishedAt": "2026-12-31T04:22:03.000Z",
+      "discoveredAt": "2026-12-31T07:50:58.428Z",
+      "category": "tech",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "部署/工程",
+        "模型发布",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「请求您的克劳德数据」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a64e8c44ce7381a8f21cca376"
+      }
+    },
+    {
       "id": "a0153d45ced561cb47eccd372",
       "title": "【量子位AI】200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
       "originalTitle": null,
@@ -253,6 +607,44 @@
       }
     },
     {
+      "id": "a46bad903b5a695c65f1df90b",
+      "title": "【硅谷热榜】Anthropic 将间谍软件 Umber Finch 替换为另一个：Glistening Summit",
+      "originalTitle": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "summary": "Hacker News·硅谷热榜一手报道：Anthropic replaced the spyware Umber Finch with another: Glistening Summit。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。（来源：Hacker News·硅谷热榜）",
+      "content": "Hacker News·硅谷热榜一手报道：Anthropic replaced the spyware Umber Finch with another: Glistening Summit。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。\n\n前沿模型演进：评估「Anthropic replaced the…」在模型能力边界、推理成本与应用生态上的突破。",
+      "paragraphs": [
+        "Hacker News·硅谷热榜一手报道：Anthropic replaced the spyware Umber Finch with another: Glistening Summit。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。",
+        "前沿模型演进：评估「Anthropic replaced the…」在模型能力边界、推理成本与应用生态上的突破。"
+      ],
+      "originalContent": "Hacker News·硅谷热榜一手报道：Anthropic replaced the spyware Umber Finch with another: Glistening Summit。全球极客与硅谷工程师热议赞数破百的技术突破与一手前沿议题。\n\n前沿模型演进：评估「Anthropic replaced the…」在模型能力边界、推理成本与应用生态上的突破。",
+      "source": {
+        "name": "X/HN·全球热榜Top"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a46bad903b5a695c65f1df90b",
+        "original": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+      },
+      "publishedAt": "2026-12-31T01:14:32.000Z",
+      "discoveredAt": "2026-12-31T07:51:01.238Z",
+      "category": "tech",
+      "tags": [
+        "全球一手",
+        "硅谷热榜",
+        "开源生态",
+        "部署/工程",
+        "模型发布",
+        "现象/趋势",
+        "行业动态"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「Anthropic 将间谍软件 Umber …」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a46bad903b5a695c65f1df90b"
+      }
+    },
+    {
       "id": "ad8f7ce4defd9488342a261b4",
       "title": "【本土科技】用 AI 给 AI 降温：英伟达“智能水枪”专利曝光，专治服务器局部发烧",
       "originalTitle": null,
@@ -332,44 +724,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af734d4c6882b7349d83ddb70"
-      }
-    },
-    {
-      "id": "adabbbcc3db5a45b189938ad7",
-      "title": "【硅谷AI一手】Show HN：我索引了 20 万个 UI 组件，因此 Claude 不再构建自己的组件",
-      "originalTitle": "Show HN: I indexed 200k UI components so Claude stops building its own",
-      "summary": "用一句话说出你需要什么。最好的匹配项排在第一位，并排排列，每个选项都说明了如何安装：网站组件、iPhone 和 Mac 应用程序包。在浏览器中环顾四周。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "用一句话说出你需要什么。最好的匹配项排在第一位，并排排列，每个选项都说明了如何安装：网站组件、iPhone 和 Mac 应用程序包。在浏览器中环顾四周。\n\n它会询问您要设置哪些编码代理：Claude Code、Codex、Cursor 或其他 25 个。然后询问其中一位：\n\n搜索可以离线进行，因为索引随包一起提供。\n\nshadcn 的注册表和 Swift 软件包每周一都会再次读取； 21st.dev 和 UIverse 的读取时间为 2026 年 11 月 29 日。首次搜索新版本大约需要 5 秒，同时服务器对索引进行排序。不隶属于他们中的任何一个。",
-      "paragraphs": [
-        "用一句话说出你需要什么。最好的匹配项排在第一位，并排排列，每个选项都说明了如何安装：网站组件、iPhone 和 Mac 应用程序包。在浏览器中环顾四周。",
-        "它会询问您要设置哪些编码代理：Claude Code、Codex、Cursor 或其他 25 个。然后询问其中一位：",
-        "搜索可以离线进行，因为索引随包一起提供。",
-        "shadcn 的注册表和 Swift 软件包每周一都会再次读取； 21st.dev 和 UIverse 的读取时间为 2026 年 11 月 29 日。首次搜索新版本大约需要 5 秒，同时服务器对索引进行排序。不隶属于他们中的任何一个。"
-      ],
-      "originalContent": "Say what you need in a sentence. The best matches come first, side by side, and each says how to install it: components for websites, packages for iPhone and Mac apps. Look around in the browser.\n\nIt asks which of your coding agents to set up: Claude Code, Codex, Cursor or 25 others. Then ask one of them:\n\nSearches work offline, as the index comes with the package.\n\nshadcn's registries and the Swift packages are read again every Monday; 21st.dev and UIverse were read on November 29, 2026. The first search of a new version takes about five seconds, while the server sorts the index. Not affiliated with any of them.\n\nIn Claude Code, run claude mcp add OpenDesign-MCP -- npx -y @mishafyi/opendesign-mcp. Any client with a configuration file takes this:\n\nnpx skills add mishafyi/OpenDesign-MCP adds a skill with the tools' best use.\n\nAGENTS.md explains how each source is read and refreshed, and the releases. Issues and pull requests are welcome.\n\nAnonymous events go to the project's Google Analytics: which tool ran, how it went, and the versions and system it ran on. Never what you asked or what came back. DO_NOT_TRACK=1 in the server's environment turns this off. Everything an event holds\n\nMIT. Each component belongs to its author, under its own license.\n\nWorks well with: Apple Docs 2.0 MCP, which reads Apple's documentation, and OpenFigma MCP, which lets your agent design in Figma.",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adabbbcc3db5a45b189938ad7",
-        "original": "https://github.com/mishafyi/OpenDesign-MCP"
-      },
-      "publishedAt": "2026-12-30T20:18:17.000Z",
-      "discoveredAt": "2026-12-31T07:51:22.471Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "产品更新",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「Show HN：我索引了 20 万个 UI …」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adabbbcc3db5a45b189938ad7"
       }
     },
     {
@@ -641,385 +995,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af8e24104c048d7bc20f78c15"
-      }
-    },
-    {
-      "id": "afa406aece0ca31275ff69c70",
-      "title": "【量子位AI】国产GPU高光时刻：这片晶圆，纯国产的！",
-      "originalTitle": null,
-      "summary": "量子位·AI与具身智能智库一手报道：国产GPU高光时刻：这片晶圆，纯国产的！。国内顶尖 AI 智库，深度拆解大模型架构、AI Agent 与具身智能机器人突破。",
-      "content": "因为摩尔线程创始人、董事长兼CEO张建中，在自家MUSA开发者大会（MDC 2026）的舞台上，亲手掏出了一片晶圆。\n\n而为了让这片晶圆出现在今天的舞台上，摩尔线程联合国内好几百家上下游合作伙伴，前前后后忙活了三年。\n\n从芯片设计、晶圆制造、封装测试，到模组与加速卡、整机服务器，再到超节点及智算集群，摩尔线程宣布，已经打通先进算力的全链条国产化。\n\n这也意味着，从一片晶圆开始，一路造出一台能够训练前沿大模型的超级计算机，国内半导体产业链已经有了自己的完整方案。\n\n为此，摩尔线程一口气发布了新一代旗舰级GPU S6000、智算服务器、C256超节点，以及一整套十万卡级智算集群方案。\n\n其中，新一代旗舰GPU S6000的AI算力做到了上一代的3倍，由16 颗芯片集成的SGX6000H，同配置对比下，整机训练性能更是达到了上一代SGX5000的5倍。\n\n而且现场还有一位大客户透露，他们已经用摩尔线程的国产GPU搭建了万卡级集群，明年打算直接上十万卡。\n\n当然，除了给大模型厂商准备的这些大家伙，摩尔线程也没忘了咱们考虑到了个人智算普通用户。\n\n一张配备96GB显存、支持硬件光线追踪，还能在本地跑千亿参数大模型的国产显卡，也在今天正式亮相。\n\n整场大会下来，摩尔线程带来了10余款新品及解决方案，MUSA生态的开发者规模也正式突破100万。",
-      "paragraphs": [
-        "因为摩尔线程创始人、董事长兼CEO张建中，在自家MUSA开发者大会（MDC 2026）的舞台上，亲手掏出了一片晶圆。",
-        "而为了让这片晶圆出现在今天的舞台上，摩尔线程联合国内好几百家上下游合作伙伴，前前后后忙活了三年。",
-        "从芯片设计、晶圆制造、封装测试，到模组与加速卡、整机服务器，再到超节点及智算集群，摩尔线程宣布，已经打通先进算力的全链条国产化。",
-        "这也意味着，从一片晶圆开始，一路造出一台能够训练前沿大模型的超级计算机，国内半导体产业链已经有了自己的完整方案。",
-        "为此，摩尔线程一口气发布了新一代旗舰级GPU S6000、智算服务器、C256超节点，以及一整套十万卡级智算集群方案。",
-        "其中，新一代旗舰GPU S6000的AI算力做到了上一代的3倍，由16 颗芯片集成的SGX6000H，同配置对比下，整机训练性能更是达到了上一代SGX5000的5倍。",
-        "而且现场还有一位大客户透露，他们已经用摩尔线程的国产GPU搭建了万卡级集群，明年打算直接上十万卡。",
-        "当然，除了给大模型厂商准备的这些大家伙，摩尔线程也没忘了咱们考虑到了个人智算普通用户。",
-        "一张配备96GB显存、支持硬件光线追踪，还能在本地跑千亿参数大模型的国产显卡，也在今天正式亮相。",
-        "整场大会下来，摩尔线程带来了10余款新品及解决方案，MUSA生态的开发者规模也正式突破100万。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afa406aece0ca31275ff69c70",
-        "original": "https://www.qbitai.com/2026/12/520127.html"
-      },
-      "publishedAt": "2026-12-30T11:51:56.000Z",
-      "discoveredAt": "2026-12-30T19:15:06.965Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "Agent",
-        "具身智能",
-        "部署/工程",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「国产GPU高光时刻：这片晶圆，纯国产的！」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afa406aece0ca31275ff69c70"
-      }
-    },
-    {
-      "id": "a0fc18bc788e5084aecefe7da",
-      "title": "【本土科技】OpenAI 董事长布雷特：AI 将取代一线电销岗位，单通电话成本可降两个数量级",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）北京时间 12 月 30 日报道，OpenAI 董事长兼初创公司 Sierra 联合创始人布雷特・泰勒（Bret Taylor）表示，企业未来可以保留核心销售团队，同时将与潜在客户的首次对话交由 AI 处理，这可能会消除对一线销售开发（SDR）人员的需求。",
-      "content": "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）北京时间 12 月 30 日报道，OpenAI 董事长兼初创公司 Sierra 联合创始人布雷特・泰勒（Bret Taylor）表示，企业未来可以保留核心销售团队，同时将与潜在客户的首次对话交由 AI 处理，这可能会消除对一线销售开发（SDR）人员的需求。\n\n在当地时间周日（12 月 27 日）发布的《大卫・森拉》（David Senra）播客节目中，泰勒描绘了由 AI 接管大量外呼拨号工作的未来。泰勒创立的 Sierra 专注于为客服及其他商业场景开发对话式 AI 智能体。\n\n他说道：“如果让 AI 来做这件事，由 AI 担任那道一线防线，你大概率仍会保留一支销售团队，但或许不再需要那些经常在第一线被人挂电话的销售开发专员了。”\n\n这是一项针对特定岗位的预测，揭示了企业在采纳 AI 过程中可能如何重组人员架构。销售开发专员通常负责与潜在客户建立初步联系，并协助判断哪些线索值得进一步跟进。\n\n泰勒的核心论点归结为“让真人打电话”的成本问题。他表示：“你可以去开拓过去利润率较低的市场，也可以去联系那些过去利润率较低的线索。这让整个流程变得更好、更快、更便宜。”他进一步指出，AI 可将每通销售电话的成本降低“两个数量级，甚至更多”。\n\n多年来，顶级 AI 掌门人们围绕“哪些打工人会被自家技术取代”展开了不断演变的争论。IT之家注意到，《商业内幕》援引的美联储官方会议实录显示，2025 年出席美联储活动时，OpenAI CEO 萨姆・奥尔特曼（Sam Altman）曾点名客服员工，称其部分工作内容将会“彻底、完全消失”。\n\n2025 年 5 月，Anthropic CEO 达里奥・阿莫代伊（Dario Amodei）曾做出著名预测，称 AI 可能会消灭约 50% 的初级白领工作。\n\n多家企业已率先在电话类岗位上拥抱 AI。例如，SpaceX 曾表示其约 70% 的客户电话已由 AI 智能体独立解决。但并非所有将客服交给 AI 的公司都对初期效果感到满意：2025 年，金融科技公司 Klarna 在此前声称 AI 能完成“相当于 700 名全职客服人员的工作量”后，重新招募了真人接听客服热线；2024 年，麦当劳则叫停了与 IBM 合作、在 100 家得来速（Drive-thru）门店开展的自动语音 AI 点餐试点，不过该公司仍在继续探索其他 AI 点餐技术。\n\n进入今年，AI 领袖们的语调大多已变得不那么充满“生存威胁感”。奥尔特曼在 2026 年 6 月便表示：“我很高兴自己在这件事上判断错了。我原本以为，到现在为止初级白领岗位受到的裁减冲击会比实际情况大得多。”\n\n尽管如此，泰勒的主要用意并非渲染销售团队面临的就业危机。泰勒将 AI 的应用类比为网购的普及，认为更廉价的销售电话其实是企业扩张的机会。他说道：“人们不只是省下了一大笔钱，人们实现了增长，发现了新机遇。我认为这正是我们不断推进更多数字化趋势的一部分。正因如此，你才能实现增长，并触达过去根本无法触及的市场。”",
-      "paragraphs": [
-        "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）北京时间 12 月 30 日报道，OpenAI 董事长兼初创公司 Sierra 联合创始人布雷特・泰勒（Bret Taylor）表示，企业未来可以保留核心销售团队，同时将与潜在客户的首次对话交由 AI 处理，这可能会消除对一线销售开发（SDR）人员的需求。",
-        "在当地时间周日（12 月 27 日）发布的《大卫・森拉》（David Senra）播客节目中，泰勒描绘了由 AI 接管大量外呼拨号工作的未来。泰勒创立的 Sierra 专注于为客服及其他商业场景开发对话式 AI 智能体。",
-        "他说道：“如果让 AI 来做这件事，由 AI 担任那道一线防线，你大概率仍会保留一支销售团队，但或许不再需要那些经常在第一线被人挂电话的销售开发专员了。”",
-        "这是一项针对特定岗位的预测，揭示了企业在采纳 AI 过程中可能如何重组人员架构。销售开发专员通常负责与潜在客户建立初步联系，并协助判断哪些线索值得进一步跟进。",
-        "泰勒的核心论点归结为“让真人打电话”的成本问题。他表示：“你可以去开拓过去利润率较低的市场，也可以去联系那些过去利润率较低的线索。这让整个流程变得更好、更快、更便宜。”他进一步指出，AI 可将每通销售电话的成本降低“两个数量级，甚至更多”。",
-        "多年来，顶级 AI 掌门人们围绕“哪些打工人会被自家技术取代”展开了不断演变的争论。IT之家注意到，《商业内幕》援引的美联储官方会议实录显示，2025 年出席美联储活动时，OpenAI CEO 萨姆・奥尔特曼（Sam Altman）曾点名客服员工，称其部分工作内容将会“彻底、完全消失”。",
-        "2025 年 5 月，Anthropic CEO 达里奥・阿莫代伊（Dario Amodei）曾做出著名预测，称 AI 可能会消灭约 50% 的初级白领工作。",
-        "多家企业已率先在电话类岗位上拥抱 AI。例如，SpaceX 曾表示其约 70% 的客户电话已由 AI 智能体独立解决。但并非所有将客服交给 AI 的公司都对初期效果感到满意：2025 年，金融科技公司 Klarna 在此前声称 AI 能完成“相当于 700 名全职客服人员的工作量”后，重新招募了真人接听客服热线；2024 年，麦当劳则叫停了与 IBM 合作、在 100 家得来速（Drive-thru）门店开展的自动语音 AI 点餐试点，不过该公司仍在继续探索其他 AI 点餐技术。",
-        "进入今年，AI 领袖们的语调大多已变得不那么充满“生存威胁感”。奥尔特曼在 2026 年 6 月便表示：“我很高兴自己在这件事上判断错了。我原本以为，到现在为止初级白领岗位受到的裁减冲击会比实际情况大得多。”",
-        "尽管如此，泰勒的主要用意并非渲染销售团队面临的就业危机。泰勒将 AI 的应用类比为网购的普及，认为更廉价的销售电话其实是企业扩张的机会。他说道：“人们不只是省下了一大笔钱，人们实现了增长，发现了新机遇。我认为这正是我们不断推进更多数字化趋势的一部分。正因如此，你才能实现增长，并触达过去根本无法触及的市场。”"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0fc18bc788e5084aecefe7da",
-        "original": "https://www.ithome.com/1/049/999.htm"
-      },
-      "publishedAt": "2026-12-30T11:16:50.000Z",
-      "discoveredAt": "2026-12-30T11:39:55.424Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "大佬观点",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "前沿模型演进：评估「OpenAI 董事长布雷特：AI 将取代一线…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0fc18bc788e5084aecefe7da"
-      }
-    },
-    {
-      "id": "a68110a893789e0d14b1d8511",
-      "title": "【本土科技】中国科学院研发自进化元求解器：引入 AI 大语言模型智能体自主设计和优化算法，用一套算法解决多个问题",
-      "originalTitle": null,
-      "summary": "IT之家 12 月 30 日消息，据新华社今日报道，中国科学院软件研究所团队自主研发出自进化元求解器 Yuan-Solver，通过大语言模型智能体自主设计算法、优化求解器，实现不同类型约束与优化问题的协同求解。 中国科学院软件研究所约束求解与决策智能研究中心蔡少伟团队与晞德求索公司联合研发了这一系统。该求解器在布尔可满足性（SAT）、伪布尔问题（PBS）和混合整数规划（MIP）多个标准测试集上实现全部实例求解。",
-      "content": "IT之家 12 月 30 日消息，据新华社今日报道，中国科学院软件研究所团队自主研发出自进化元求解器 Yuan-Solver，通过大语言模型智能体自主设计算法、优化求解器，实现不同类型约束与优化问题的协同求解。\n\n中国科学院软件研究所约束求解与决策智能研究中心蔡少伟团队与晞德求索公司联合研发了这一系统。该求解器在布尔可满足性（SAT）、伪布尔问题（PBS）和混合整数规划（MIP）多个标准测试集上实现全部实例求解。\n\nIT之家注：求解器是指用于求解数学问题或优化问题的计算机软件或算法模块，长期发展相对独立。不同问题的数学结构存在内在联系，但相关算法和技术难以充分共享。\n\n针对这一问题，研究团队提出了基于大语言模型智能体的元求解器框架，将 SAT、MIP、PBS 等不同问题的求解器纳入共享算法库。智能体能够分析问题实例的数学结构，跨问题类型选择和组合算法，实现不同求解范式之间的协同求解。\n\n它还引入了多层次自进化机制（Recursive Self-Improvement，RSI）。系统会根据求解记录分析耗时较长的搜索步骤和算法失效原因，将智能体自主设计的有效算法提炼后纳入共享算法库，供其他求解任务调用和改进。同时，负责识别问题结构、设计和验证算法的智能体策略也会持续优化，相关程序还可以进一步修改自身代码，推动求解器与智能体协同演化。\n\n测试结果显示，Yuan-Solver 解出了 2024 年至 2026 年国际布尔可满足性竞赛（SAT）主赛道、国际伪布尔竞赛（PBS）判定赛道去重后的全部测试实例，共计 2273 个，包括 1166 个 SAT 实例、1080 个线性 PBS 实例和 27 个非线性 PBS 实例。其中，131 个 SAT 实例和 87 个 PBS 实例此前未被相应比赛中的参赛求解器解出。\n\n在混合整数规划领域，Yuan-Solver 也解出了 MIPLIB 2017 标准测试集的全部 240 个实例。研究团队称，商用求解器此前解出了其中 225 个实例。这是同一个求解器首次在 SAT、MIP 和 PBS 多个问题的标准测试集上实现全部实例求解。\n\n在经典难例方面，研究团队选取了 MIPLIB 中的 supportcase22 实例进行测试。该问题此前尚无基于 CPU 的求解方案能够求解。Yuan-Solver 通过两类求解器协同工作，由 MIP 求解器找到上界，再由经过自进化优化的并行 SAT 求解器证明不存在目标值更小的可行解，最终在规定时间内证明所得解为最优解。\n\n研究团队还将该系统应用于工业通信和电力系统优化场景。在基于沃尔沃建筑设备公开数据构建的工程机械实时通信调度测试集中，包含 20 个实例。在通信速率为 134 kbit/s 及更难的临界不可行实例上，Yuan-Solver 平均求解耗时约 10 毫秒，研究团队称其速度较该方向现有最佳求解器提升约千倍。\n\n在电力系统优化方面，团队使用包含 94 个实例的测试集进行评估，涉及大规模火电机组组合、抽水蓄能联合调度和跨区域水电资源优化等场景。测试结果显示，Yuan-Solver 平均求解耗时约 1 秒，较商用求解器快数百倍。",
-      "paragraphs": [
-        "IT之家 12 月 30 日消息，据新华社今日报道，中国科学院软件研究所团队自主研发出自进化元求解器 Yuan-Solver，通过大语言模型智能体自主设计算法、优化求解器，实现不同类型约束与优化问题的协同求解。",
-        "中国科学院软件研究所约束求解与决策智能研究中心蔡少伟团队与晞德求索公司联合研发了这一系统。该求解器在布尔可满足性（SAT）、伪布尔问题（PBS）和混合整数规划（MIP）多个标准测试集上实现全部实例求解。",
-        "IT之家注：求解器是指用于求解数学问题或优化问题的计算机软件或算法模块，长期发展相对独立。不同问题的数学结构存在内在联系，但相关算法和技术难以充分共享。",
-        "针对这一问题，研究团队提出了基于大语言模型智能体的元求解器框架，将 SAT、MIP、PBS 等不同问题的求解器纳入共享算法库。智能体能够分析问题实例的数学结构，跨问题类型选择和组合算法，实现不同求解范式之间的协同求解。",
-        "它还引入了多层次自进化机制（Recursive Self-Improvement，RSI）。系统会根据求解记录分析耗时较长的搜索步骤和算法失效原因，将智能体自主设计的有效算法提炼后纳入共享算法库，供其他求解任务调用和改进。同时，负责识别问题结构、设计和验证算法的智能体策略也会持续优化，相关程序还可以进一步修改自身代码，推动求解器与智能体协同演化。",
-        "测试结果显示，Yuan-Solver 解出了 2024 年至 2026 年国际布尔可满足性竞赛（SAT）主赛道、国际伪布尔竞赛（PBS）判定赛道去重后的全部测试实例，共计 2273 个，包括 1166 个 SAT 实例、1080 个线性 PBS 实例和 27 个非线性 PBS 实例。其中，131 个 SAT 实例和 87 个 PBS 实例此前未被相应比赛中的参赛求解器解出。",
-        "在混合整数规划领域，Yuan-Solver 也解出了 MIPLIB 2017 标准测试集的全部 240 个实例。研究团队称，商用求解器此前解出了其中 225 个实例。这是同一个求解器首次在 SAT、MIP 和 PBS 多个问题的标准测试集上实现全部实例求解。",
-        "在经典难例方面，研究团队选取了 MIPLIB 中的 supportcase22 实例进行测试。该问题此前尚无基于 CPU 的求解方案能够求解。Yuan-Solver 通过两类求解器协同工作，由 MIP 求解器找到上界，再由经过自进化优化的并行 SAT 求解器证明不存在目标值更小的可行解，最终在规定时间内证明所得解为最优解。",
-        "研究团队还将该系统应用于工业通信和电力系统优化场景。在基于沃尔沃建筑设备公开数据构建的工程机械实时通信调度测试集中，包含 20 个实例。在通信速率为 134 kbit/s 及更难的临界不可行实例上，Yuan-Solver 平均求解耗时约 10 毫秒，研究团队称其速度较该方向现有最佳求解器提升约千倍。",
-        "在电力系统优化方面，团队使用包含 94 个实例的测试集进行评估，涉及大规模火电机组组合、抽水蓄能联合调度和跨区域水电资源优化等场景。测试结果显示，Yuan-Solver 平均求解耗时约 1 秒，较商用求解器快数百倍。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "IT之家·国内产业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a68110a893789e0d14b1d8511",
-        "original": "https://www.ithome.com/1/049/998.htm"
-      },
-      "publishedAt": "2026-12-30T11:10:31.000Z",
-      "discoveredAt": "2026-12-30T11:39:55.478Z",
-      "category": "tech",
-      "tags": [
-        "国内前沿",
-        "本土科技",
-        "产品更新",
-        "Agent",
-        "论文/研究",
-        "模型发布",
-        "现象/趋势"
-      ],
-      "score": 93,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「中国科学院研发自进化元求解器：引入 AI 大…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a68110a893789e0d14b1d8511"
-      }
-    },
-    {
-      "id": "a8eb0082ccd34f8b5732a9f0b",
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "originalTitle": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "content": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "paragraphs": [
-        "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8eb0082ccd34f8b5732a9f0b",
-        "original": "https://www.qbitai.com/2026/12/520116.html"
-      },
-      "publishedAt": "2026-12-30T10:13:28.000Z",
-      "discoveredAt": "2026-12-30T11:42:40.792Z",
-      "category": "tech",
-      "tags": [
-        "Top20",
-        "AI实时",
-        "大模型"
-      ],
-      "score": 9.9,
-      "selected": true,
-      "reason": "国内最顶尖AI智库，第一时间深度拆解国内外大模型算法、AI Agent与具身智能。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8eb0082ccd34f8b5732a9f0b"
-      }
-    },
-    {
-      "id": "aee583bb150fd9eb8ff235dc1",
-      "title": "【量子位AI】高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-      "originalTitle": null,
-      "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-      "content": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0，该平台不仅可批量生产高精度3D数据，还打通了机器人从仿真训练到真机部署的全链路。在货架补货和拣货两项测试中，机器人仅依靠仿真数据训练，真机操作成功率便双双突破 90%，真正实现了从仿真到真机的零样本迁移。同时，高德还在Hugging Face和魔搭社区开放了全球最大的可交互具身仿真数据集，涵盖超3500个3D物品及场景资产。\n\n今年，随着物理AI（Physical AI）的发展，不仅VLA、WAM等技术路线加速迭代，各路通用大模型也集体跨界涌入具身智能赛道，推动模型能力从数字世界向物理实体延伸。然而，大模型要学会理解物理规律、指挥机器人完成复杂操作，面临着训练数据、训练环境极度匮乏的困境，传统真机示教不仅昂贵，还非常耗时。\n\n围绕这一需求，ABot-Sim 0从物体建模、场景仿真和轨迹自动生成三个方面入手，为机器人提供可交互、可编辑的仿真训练环境。\n\n在物体建模方面，ABot-Sim 0可根据照片或视频还原物体的几何结构、材质纹理，并对可活动部件进行独立建模。以微波炉为例，开发者不仅可以还原炉门、把手及面板刻度等细节，还能分别设定炉门的开合角度、旋钮的转动范围，模拟机器人开关炉门、调节旋钮等操作。\n\n在场景仿真方面，ABot-Sim 0支持通过单张图片、多视角图片或3D高斯泼溅（3DGS）数据还原室内空间。以商超场景为例，开发者无需重复建模，只需调整货架布局、商品陈列及环境光照，即可搭建多种补货、拣货训练场景。\n\n在轨迹自动生成方面，开发者既可以通过VR遥控虚拟机器人完成示范，也可以让智能体编写并验证任务程序。以补货为例，平台支持随机改变货架上的商品排列和待补商品的起始位置，批量生成不同的操作轨迹。\n\n在真机验证环节，高德利用ABot-Sim 0生成的仿真数据对世界动作模型 OpenWAM-α进行任务微调，并在多款双臂机器人上完成实测。结果表明，在保持真机示范数量不变的前提下，引入仿真示范使多项任务的真机成功率均获得显著提升。\n\n在商超补货（对齐摆正商品并保持直立）与拣货（按指令取物入篮）测试中，平台仅凭约 1000 条纯仿真数据微调模型，两项任务的真机成功率便双双达到 91.67%。测试还表明，随着仿真示范由 600 条增至 1000 条，补货成功率从 71.67% 快速提升至 91.67%。\n\n在对双臂协同和操作精度要求更高的顺序插笔任务中，机器人需一手握稳笔筒，另一手按指定的颜色顺序将三支笔逐一插入筒中。在约200条真机示范的基础上，加入约1000条仿真示范后，真机成功率由28.33%提升至73.33%，提高了45个百分点。\n\n在做早餐任务中，高德进一步验证了仿真数据在灵巧手操作中的有效性。实验中，机器人需双手配合制作牛排三明治，依次完成烤面包机取片、深碗取肉到叠盖装配的整套操作。平台仅凭 354 条仿真数据微调模型，真机成功率便达 72.7%，略高于261条真机示范取得的68.8%成功率。",
-      "paragraphs": [
-        "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0，该平台不仅可批量生产高精度3D数据，还打通了机器人从仿真训练到真机部署的全链路。在货架补货和拣货两项测试中，机器人仅依靠仿真数据训练，真机操作成功率便双双突破 90%，真正实现了从仿真到真机的零样本迁移。同时，高德还在Hugging Face和魔搭社区开放了全球最大的可交互具身仿真数据集，涵盖超3500个3D物品及场景资产。",
-        "今年，随着物理AI（Physical AI）的发展，不仅VLA、WAM等技术路线加速迭代，各路通用大模型也集体跨界涌入具身智能赛道，推动模型能力从数字世界向物理实体延伸。然而，大模型要学会理解物理规律、指挥机器人完成复杂操作，面临着训练数据、训练环境极度匮乏的困境，传统真机示教不仅昂贵，还非常耗时。",
-        "围绕这一需求，ABot-Sim 0从物体建模、场景仿真和轨迹自动生成三个方面入手，为机器人提供可交互、可编辑的仿真训练环境。",
-        "在物体建模方面，ABot-Sim 0可根据照片或视频还原物体的几何结构、材质纹理，并对可活动部件进行独立建模。以微波炉为例，开发者不仅可以还原炉门、把手及面板刻度等细节，还能分别设定炉门的开合角度、旋钮的转动范围，模拟机器人开关炉门、调节旋钮等操作。",
-        "在场景仿真方面，ABot-Sim 0支持通过单张图片、多视角图片或3D高斯泼溅（3DGS）数据还原室内空间。以商超场景为例，开发者无需重复建模，只需调整货架布局、商品陈列及环境光照，即可搭建多种补货、拣货训练场景。",
-        "在轨迹自动生成方面，开发者既可以通过VR遥控虚拟机器人完成示范，也可以让智能体编写并验证任务程序。以补货为例，平台支持随机改变货架上的商品排列和待补商品的起始位置，批量生成不同的操作轨迹。",
-        "在真机验证环节，高德利用ABot-Sim 0生成的仿真数据对世界动作模型 OpenWAM-α进行任务微调，并在多款双臂机器人上完成实测。结果表明，在保持真机示范数量不变的前提下，引入仿真示范使多项任务的真机成功率均获得显著提升。",
-        "在商超补货（对齐摆正商品并保持直立）与拣货（按指令取物入篮）测试中，平台仅凭约 1000 条纯仿真数据微调模型，两项任务的真机成功率便双双达到 91.67%。测试还表明，随着仿真示范由 600 条增至 1000 条，补货成功率从 71.67% 快速提升至 91.67%。",
-        "在对双臂协同和操作精度要求更高的顺序插笔任务中，机器人需一手握稳笔筒，另一手按指定的颜色顺序将三支笔逐一插入筒中。在约200条真机示范的基础上，加入约1000条仿真示范后，真机成功率由28.33%提升至73.33%，提高了45个百分点。",
-        "在做早餐任务中，高德进一步验证了仿真数据在灵巧手操作中的有效性。实验中，机器人需双手配合制作牛排三明治，依次完成烤面包机取片、深碗取肉到叠盖装配的整套操作。平台仅凭 354 条仿真数据微调模型，真机成功率便达 72.7%，略高于261条真机示范取得的68.8%成功率。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aee583bb150fd9eb8ff235dc1",
-        "original": "https://www.qbitai.com/2026/12/520106.html"
-      },
-      "publishedAt": "2026-12-30T08:09:17.000Z",
-      "discoveredAt": "2026-12-30T11:40:01.002Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "量子位精选研判：聚焦「高德发布具身仿真平台ABot-Sim 0，打…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aee583bb150fd9eb8ff235dc1"
-      }
-    },
-    {
-      "id": "adcd412839211ba2cf7a9f3f0",
-      "title": "【量子位AI】小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-      "originalTitle": null,
-      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-      "content": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型Xiaomi-Robotics-2。\n\n官方信息显示，该模型在开放场景开箱即用、复杂新任务低成本适配、真实场景长时间自主作业三方面实现重要突破。\n\nXiaomi-Robotics-2可在训练中未见过的环境中，仅凭自然语言指令即可完成 200+ 开放任务，覆盖柔性物体操作、铰链机构开合、工具使用、精细操作；在小米汽车超级工厂，两台机器人连续 20 小时折叠3294 个料箱；在家庭环境中，机器人自主完成超过 25 分钟的衣物送洗与收纳。\n\n在国际权威评测基准RoboCasa365上，Xiaomi-Robotics-2 以 69.2% 的平均任务成功率位列 Non-agentic 组第一，较上一代 Xiaomi-Robotics-1大幅提升。\n\n在真实环境中，单一任务成功率容易证明，难的是“没见过的场景、物品、任务”也能直接上手。Xiaomi-Robotics-2 的大规模开放任务实测，将机器人带到训练中从未见过的环境，通过自然语言下达开放操作指令；整个过程使用同一个模型、同一套权重，未针对任何场景或任务额外训练，最终完成了200+个开放任务。\n\n面对复杂新任务，XR2 在纸盒关闭、衣服翻面、手机装盒、电饭锅盛米、垃圾清理、工具箱装箱六项任务上分别用全量数据和 20% 数据微调，平均每项任务示范时长分别为不足 10 小时和 2 小时；当数据量降到 20%，其平均成功率仍超同等数据量最优基线 2 倍，用五分之一数据达到 Xiaomi-Robotics-1 与 π0.5 的全量数据表现。对需要经常调整工序、更换操作对象的场景，这意味着更少的真机采集与人员投入，以及更快的任务部署。\n\n长时连续作业方面，在小米汽车超级工厂中料箱折叠工序，Xiaomi-Robotics-2 驱动两台机器人连续 20 小时不间断作业，累计折叠 3294 个料箱。在家庭环境中，结合大语言模型的任务规划能力，机器人完成从沙发收取衣物、放入洗衣机、取出、逐件折叠或悬挂，最后收进衣柜的25分钟全流程工作。\n\n数据层面，Xiaomi-Robotics-2 的训练数据来自 20 多种机器人硬件配置，也引入了人类第一视角（Ego）和 UMI 等无本体数据。团队统一了不同机器人本体的动作表达，清洗掉低质量片段，再由智能体（Agent）分段标注，尽量保证每一类任务、场景和物体都有足够丰富的样本。\n\n模型层面，模型一边学习“该做什么”，一边学习“怎么连续地动”：视觉语言模型负责理解指令和画面，动作解码头负责生成连续动作。模型还会记住最近一段时间的观察和动作，像人一样，上一次抓空了，下一次就会多伸一点。为了让这些判断不影响实时动作，系统会在机器人执行当前动作时提前准备下一轮计算，保证动作连贯、响应及时。\n\n模型架构示意图｜Xiaomi-Robotics-2 结合任务指令、多帧视觉观测和历史动作，持续生成连贯的动作序列",
-      "paragraphs": [
-        "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型Xiaomi-Robotics-2。",
-        "官方信息显示，该模型在开放场景开箱即用、复杂新任务低成本适配、真实场景长时间自主作业三方面实现重要突破。",
-        "Xiaomi-Robotics-2可在训练中未见过的环境中，仅凭自然语言指令即可完成 200+ 开放任务，覆盖柔性物体操作、铰链机构开合、工具使用、精细操作；在小米汽车超级工厂，两台机器人连续 20 小时折叠3294 个料箱；在家庭环境中，机器人自主完成超过 25 分钟的衣物送洗与收纳。",
-        "在国际权威评测基准RoboCasa365上，Xiaomi-Robotics-2 以 69.2% 的平均任务成功率位列 Non-agentic 组第一，较上一代 Xiaomi-Robotics-1大幅提升。",
-        "在真实环境中，单一任务成功率容易证明，难的是“没见过的场景、物品、任务”也能直接上手。Xiaomi-Robotics-2 的大规模开放任务实测，将机器人带到训练中从未见过的环境，通过自然语言下达开放操作指令；整个过程使用同一个模型、同一套权重，未针对任何场景或任务额外训练，最终完成了200+个开放任务。",
-        "面对复杂新任务，XR2 在纸盒关闭、衣服翻面、手机装盒、电饭锅盛米、垃圾清理、工具箱装箱六项任务上分别用全量数据和 20% 数据微调，平均每项任务示范时长分别为不足 10 小时和 2 小时；当数据量降到 20%，其平均成功率仍超同等数据量最优基线 2 倍，用五分之一数据达到 Xiaomi-Robotics-1 与 π0.5 的全量数据表现。对需要经常调整工序、更换操作对象的场景，这意味着更少的真机采集与人员投入，以及更快的任务部署。",
-        "长时连续作业方面，在小米汽车超级工厂中料箱折叠工序，Xiaomi-Robotics-2 驱动两台机器人连续 20 小时不间断作业，累计折叠 3294 个料箱。在家庭环境中，结合大语言模型的任务规划能力，机器人完成从沙发收取衣物、放入洗衣机、取出、逐件折叠或悬挂，最后收进衣柜的25分钟全流程工作。",
-        "数据层面，Xiaomi-Robotics-2 的训练数据来自 20 多种机器人硬件配置，也引入了人类第一视角（Ego）和 UMI 等无本体数据。团队统一了不同机器人本体的动作表达，清洗掉低质量片段，再由智能体（Agent）分段标注，尽量保证每一类任务、场景和物体都有足够丰富的样本。",
-        "模型层面，模型一边学习“该做什么”，一边学习“怎么连续地动”：视觉语言模型负责理解指令和画面，动作解码头负责生成连续动作。模型还会记住最近一段时间的观察和动作，像人一样，上一次抓空了，下一次就会多伸一点。为了让这些判断不影响实时动作，系统会在机器人执行当前动作时提前准备下一轮计算，保证动作连贯、响应及时。",
-        "模型架构示意图｜Xiaomi-Robotics-2 结合任务指令、多帧视觉观测和历史动作，持续生成连贯的动作序列"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/adcd412839211ba2cf7a9f3f0",
-        "original": "https://www.qbitai.com/2026/12/520099.html"
-      },
-      "publishedAt": "2026-12-30T07:52:09.000Z",
-      "discoveredAt": "2026-12-30T11:40:01.305Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "具身智能",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "硬核科技底座：剖析「小米发布Xiaomi-Robotics-2，…」对算力供应链与新一代智能硬件终端的传导效应。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/adcd412839211ba2cf7a9f3f0"
-      }
-    },
-    {
-      "id": "a759f480d0f270b4ca430570d",
-      "title": "【量子位AI】B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "originalTitle": null,
-      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-      "content": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单\n\n12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单。此次升级在原有综合排名基础上，新增编程开发、画面生成、实用提效三大场景分榜和模型热度值，并打通模型排名与UP主实测内容，进一步完善AI模型的多维度实测评价与展示体系。\n\n当下，AI模型迭代速度不断加快，除了标准化跑分，模型在真实任务中的表现正成为观察其能力的重要维度。今年9月16日，B站「AI无限竞技场」上线，汇集各领域UP主对上百个大模型的真实场景实测，为用户选择模型、了解模型表现提供多维度参考。\n\n目前，「AI无限竞技场」已累计收录近300个测评主题、135个参测模型。随着越来越多创作者加入，竞技场有关内容播放量超过3亿，观看时长更突破5.5亿分钟。同时，B站AI测评内容生态持续繁荣，相关稿件投稿量同比增长461%，播放量同比增长261%。\n\n榜单背后，是B站UP主不断涌现的创意测评内容。数据显示，参与「AI无限竞技场」的00后创作者占比超过五成。从设计考题、制定规则，到组织多模型同场竞技，年轻创作者正在成为AI测评生态的重要推动者。\n\nUP主「喵了个猫了个咪了个猫」就是其中的代表。凭借天马行空的脑洞，他推出「AI算法对抗系列」作品，将AI测评变成一场场游戏真人秀，通过圈地、外交博弈、炸弹人、夺旗、造桥等游戏任务，来考验大模型的空间推理、策略决策和规则理解能力。其中，UP主于今年11月发布的AI造桥稿件，让9款模型比拼如何用最少预算在游戏中完成造桥任务，作品充满戏剧效果。该稿件播放量约550万，并登上全站热门排行榜。\n\n除了各种趣味和游戏化的测评，也有创作者从专业视角出发，长期、系统地检验模型能力。UP主「望月星逸」围绕数学证明、算法对抗、空间推理、几何建模等方向推出了「AI十项全能」系列，以统一标准横向对比模型表现；UP主「无机酸」则长期跟踪模型迭代，通过编程、前端构建等实测任务，真实呈现不同模型的能力差异。两位UP主均为年轻的00后创作者。\n\n从趣味游戏到专业能力测试，年轻创作者们正在用更加开放、多元的方式，拓展AI模型的测评边界。测评不再只是专业机构的技术工作，也成为B站年轻人参与AI技术探索、发掘模型能力的新方式。\n\n2026 AI测评趋势观察显示，相比单纯跑分，B站用户对AI完成真实任务的过程更加感兴趣。生活与兴趣类测评内容的平均播放量，是学术跑分类内容的2.5倍。模型能否完成具体任务、应对复杂的场景，往往更能激发用户的兴趣和讨论。从各类游戏开发挑战到细分领域的专业实测，UP主正通过多元命题，探索模型在编程、空间推理、策略决策等领域的能力边界。\n\n随着实测内容越来越丰富，B站正在成为观察AI模型迭代的重要窗口。今年11月以来，GPT-6.3 Astra、Claude Opus 5.6、MiniMax M4等模型发布后，最快仅2小时，B站就已出现UP主优质实测视频。多家头部国产大模型厂商主动邀请B站UP主参与新模型内测及内容共创，多维度展现模型能力。",
-      "paragraphs": [
-        "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-        "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单。此次升级在原有综合排名基础上，新增编程开发、画面生成、实用提效三大场景分榜和模型热度值，并打通模型排名与UP主实测内容，进一步完善AI模型的多维度实测评价与展示体系。",
-        "当下，AI模型迭代速度不断加快，除了标准化跑分，模型在真实任务中的表现正成为观察其能力的重要维度。今年9月16日，B站「AI无限竞技场」上线，汇集各领域UP主对上百个大模型的真实场景实测，为用户选择模型、了解模型表现提供多维度参考。",
-        "目前，「AI无限竞技场」已累计收录近300个测评主题、135个参测模型。随着越来越多创作者加入，竞技场有关内容播放量超过3亿，观看时长更突破5.5亿分钟。同时，B站AI测评内容生态持续繁荣，相关稿件投稿量同比增长461%，播放量同比增长261%。",
-        "榜单背后，是B站UP主不断涌现的创意测评内容。数据显示，参与「AI无限竞技场」的00后创作者占比超过五成。从设计考题、制定规则，到组织多模型同场竞技，年轻创作者正在成为AI测评生态的重要推动者。",
-        "UP主「喵了个猫了个咪了个猫」就是其中的代表。凭借天马行空的脑洞，他推出「AI算法对抗系列」作品，将AI测评变成一场场游戏真人秀，通过圈地、外交博弈、炸弹人、夺旗、造桥等游戏任务，来考验大模型的空间推理、策略决策和规则理解能力。其中，UP主于今年11月发布的AI造桥稿件，让9款模型比拼如何用最少预算在游戏中完成造桥任务，作品充满戏剧效果。该稿件播放量约550万，并登上全站热门排行榜。",
-        "除了各种趣味和游戏化的测评，也有创作者从专业视角出发，长期、系统地检验模型能力。UP主「望月星逸」围绕数学证明、算法对抗、空间推理、几何建模等方向推出了「AI十项全能」系列，以统一标准横向对比模型表现；UP主「无机酸」则长期跟踪模型迭代，通过编程、前端构建等实测任务，真实呈现不同模型的能力差异。两位UP主均为年轻的00后创作者。",
-        "从趣味游戏到专业能力测试，年轻创作者们正在用更加开放、多元的方式，拓展AI模型的测评边界。测评不再只是专业机构的技术工作，也成为B站年轻人参与AI技术探索、发掘模型能力的新方式。",
-        "2026 AI测评趋势观察显示，相比单纯跑分，B站用户对AI完成真实任务的过程更加感兴趣。生活与兴趣类测评内容的平均播放量，是学术跑分类内容的2.5倍。模型能否完成具体任务、应对复杂的场景，往往更能激发用户的兴趣和讨论。从各类游戏开发挑战到细分领域的专业实测，UP主正通过多元命题，探索模型在编程、空间推理、策略决策等领域的能力边界。",
-        "随着实测内容越来越丰富，B站正在成为观察AI模型迭代的重要窗口。今年11月以来，GPT-6.3 Astra、Claude Opus 5.6、MiniMax M4等模型发布后，最快仅2小时，B站就已出现UP主优质实测视频。多家头部国产大模型厂商主动邀请B站UP主参与新模型内测及内容共创，多维度展现模型能力。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a759f480d0f270b4ca430570d",
-        "original": "https://www.qbitai.com/2026/12/520088.html"
-      },
-      "publishedAt": "2026-12-30T06:13:28.000Z",
-      "discoveredAt": "2026-12-30T11:40:01.598Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "量子位精选研判：聚焦「B站「AI无限竞技场」年度测评趋势：00后创…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a759f480d0f270b4ca430570d"
-      }
-    },
-    {
-      "id": "abe60637b245554ea252c3a3a",
-      "title": "【量子位AI】阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-      "originalTitle": null,
-      "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
-      "content": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列，包括实时交互(Live)、语音合成(TTS)及语音识别(ASR)三款专项模型。基于全新的模型架构和训练优化，Qwen-Audio-4系列模型实现了语音理解、生成及实时任务执行能力的全面升级：Live新模型可实现更丝滑的实时交互，并能在连续对话中执行复杂任务；TTS新模型斩获Artificial Analysis 语音模型榜的语音合成、声音复刻的全球第一；ASR新模型可识别语言扩展至153种，能实时分离多说话人角色。\n\n图说：Qwen-Audio-4-TTS登顶 Artificial Analysis 全球语音合成榜第一\n\nQwen-Audio-4-Live 是新一代原生全双工实时语音模型，可实现人与AI更自然的“边听边说、边聊边办”。模型能够结合对话上下文、语气和停顿，自主判断何时倾听、接话或主动介入，在显著降低交互时延的同时，进一步提升复杂问题理解、逻辑推理及多轮交互能力，可为智能座舱、办公Agent等场景带来更接近真人的对话体验。在涵盖自然接话与停顿处理等三大真实场景的 FDB 全双工评测中，Qwen-Audio-4-Live超越 GPT-Live-1.2、SeedDuplex，在六项指标中夺得五项第一。同时，依托前后台协同架构，新模型能够在保持实时交流的同时执行复杂任务，支持用户随时通过语音补充、修改或取消任务，真正实现“言出码随”，让语音编程（Voice Coding）更自然、更可控、更实用。\n\nQwen-Audio-4-TTS 是语音合成和音色复刻新模型，可生成138 种语言、24种方言，并新增 7种中英文口音。在影视级多角色语音演绎评测 DRAMA-Eval 中，Qwen-Audio-4-TTS 在中文评测中的字错误率（CER）为2.16%，英文的词错误率（WER）为3.69%，均为参评模型最低。新模型创新设计了韵律美化和相似度增强两种复刻生成模式，实现了声音特征和说话风格的独立控制，可满足用户对声音自然度、还原度的不同需求。同时，新模型可控制语音生成时长，甚至能实现情绪、重音的精准控制。根据一段原音，新模型不但能生成出相似度很高的声音，还可“创作”从兴奋转到伤心的情绪，停顿、重音的节奏都“浑然天成”，适用于影视配音、短视频制作、有声书、具身智能等领域。\n\nQwen-Audio-4-ASR 是专注于语音识别及实时分角色转写的新模型，可识别语种扩展至153种，在多人会谈场景中，模型还可原生实现分角色的实时精准转译。在16个重点语种的语音识别准确率上，Qwen-Audio-4-ASR的平均错误率（ER）较上代模型大降42.2%，识别更精准。此外，新模型创新引入视觉上下文，让模型在会“听”的同时也会“看”，从而更好地将语音准确翻译成文字：比如在专业会议中，模型可结合共享屏幕中的PPT、文档等视觉界面，辅助识别出凭语音难以判断的专业术语、英文缩写和产品型号等内容。同时，新模型具备出色的润色能力，可直接将语音转译成更有条理的书面语句，“出口即成章”，该能力已在千问办公、钉钉等企业级应用规模上线。\n\n值得一提的是，Qwen-Audio-4部分后训练在阿里自研的平头哥真武AI芯片上完成。基于真武 810芯片，Qwen-Audio团队完成了语言模型与声学模型的联合训练任务，单卡每小时可处理465万token和60小时语音，训练过程稳定，初步实现了向国产算力平台的迁移。\n\nQwen-Audio-4-Live、Qwen-Audio-4-TTS、Qwen-Audio-4-ASR等三款模型均通过千问AI平台对外提供API服务，定价低于业界前沿模型，如Qwen-Audio-4-Live每分钟低至0.18元。用户也可以通过CosyVoice直接体验新模型。\n\n量子位 QbitAI 版权所有©北京极客伙伴科技有限公司 京ICP备17005886号-1",
-      "paragraphs": [
-        "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列，包括实时交互(Live)、语音合成(TTS)及语音识别(ASR)三款专项模型。基于全新的模型架构和训练优化，Qwen-Audio-4系列模型实现了语音理解、生成及实时任务执行能力的全面升级：Live新模型可实现更丝滑的实时交互，并能在连续对话中执行复杂任务；TTS新模型斩获Artificial Analysis 语音模型榜的语音合成、声音复刻的全球第一；ASR新模型可识别语言扩展至153种，能实时分离多说话人角色。",
-        "图说：Qwen-Audio-4-TTS登顶 Artificial Analysis 全球语音合成榜第一",
-        "Qwen-Audio-4-Live 是新一代原生全双工实时语音模型，可实现人与AI更自然的“边听边说、边聊边办”。模型能够结合对话上下文、语气和停顿，自主判断何时倾听、接话或主动介入，在显著降低交互时延的同时，进一步提升复杂问题理解、逻辑推理及多轮交互能力，可为智能座舱、办公Agent等场景带来更接近真人的对话体验。在涵盖自然接话与停顿处理等三大真实场景的 FDB 全双工评测中，Qwen-Audio-4-Live超越 GPT-Live-1.2、SeedDuplex，在六项指标中夺得五项第一。同时，依托前后台协同架构，新模型能够在保持实时交流的同时执行复杂任务，支持用户随时通过语音补充、修改或取消任务，真正实现“言出码随”，让语音编程（Voice Coding）更自然、更可控、更实用。",
-        "Qwen-Audio-4-TTS 是语音合成和音色复刻新模型，可生成138 种语言、24种方言，并新增 7种中英文口音。在影视级多角色语音演绎评测 DRAMA-Eval 中，Qwen-Audio-4-TTS 在中文评测中的字错误率（CER）为2.16%，英文的词错误率（WER）为3.69%，均为参评模型最低。新模型创新设计了韵律美化和相似度增强两种复刻生成模式，实现了声音特征和说话风格的独立控制，可满足用户对声音自然度、还原度的不同需求。同时，新模型可控制语音生成时长，甚至能实现情绪、重音的精准控制。根据一段原音，新模型不但能生成出相似度很高的声音，还可“创作”从兴奋转到伤心的情绪，停顿、重音的节奏都“浑然天成”，适用于影视配音、短视频制作、有声书、具身智能等领域。",
-        "Qwen-Audio-4-ASR 是专注于语音识别及实时分角色转写的新模型，可识别语种扩展至153种，在多人会谈场景中，模型还可原生实现分角色的实时精准转译。在16个重点语种的语音识别准确率上，Qwen-Audio-4-ASR的平均错误率（ER）较上代模型大降42.2%，识别更精准。此外，新模型创新引入视觉上下文，让模型在会“听”的同时也会“看”，从而更好地将语音准确翻译成文字：比如在专业会议中，模型可结合共享屏幕中的PPT、文档等视觉界面，辅助识别出凭语音难以判断的专业术语、英文缩写和产品型号等内容。同时，新模型具备出色的润色能力，可直接将语音转译成更有条理的书面语句，“出口即成章”，该能力已在千问办公、钉钉等企业级应用规模上线。",
-        "值得一提的是，Qwen-Audio-4部分后训练在阿里自研的平头哥真武AI芯片上完成。基于真武 810芯片，Qwen-Audio团队完成了语言模型与声学模型的联合训练任务，单卡每小时可处理465万token和60小时语音，训练过程稳定，初步实现了向国产算力平台的迁移。",
-        "Qwen-Audio-4-Live、Qwen-Audio-4-TTS、Qwen-Audio-4-ASR等三款模型均通过千问AI平台对外提供API服务，定价低于业界前沿模型，如Qwen-Audio-4-Live每分钟低至0.18元。用户也可以通过CosyVoice直接体验新模型。",
-        "量子位 QbitAI 版权所有©北京极客伙伴科技有限公司 京ICP备17005886号-1"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "量子位·AI大模型智库"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abe60637b245554ea252c3a3a",
-        "original": "https://www.qbitai.com/2026/12/520085.html"
-      },
-      "publishedAt": "2026-12-30T06:06:28.000Z",
-      "discoveredAt": "2026-12-30T11:40:01.893Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "模型发布",
-        "论文/研究",
-        "语音",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "前沿模型演进：评估「阿里发布新一代语音模型Qwen-Audio-…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abe60637b245554ea252c3a3a"
-      }
-    },
-    {
-      "id": "a11530b40b5679e8a1aa3ab9c",
-      "title": "【硅谷AI一手】Anthropic 拒绝向 AI 研究人员退款 10 万美元",
-      "originalTitle": "Anthropic refused $100k refund to AI researcher",
-      "summary": "X/HN·硅谷AI与硬核科技一手报道：Anthropic refused $100k refund to AI researcher。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
-      "content": "X/HN·硅谷AI与硬核科技一手报道：Anthropic refused $100k refund to AI researcher。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Anthropic refused $100…」在智能体自主规划与工具链协同上的演进。",
-      "paragraphs": [
-        "X/HN·硅谷AI与硬核科技一手报道：Anthropic refused $100k refund to AI researcher。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
-        "生产力范式转移：聚焦「Anthropic refused $100…」在智能体自主规划与工具链协同上的演进。"
-      ],
-      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：Anthropic refused $100k refund to AI researcher。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Anthropic refused $100…」在智能体自主规划与工具链协同上的演进。",
-      "source": {
-        "name": "X (Twitter)·硅谷AI大佬"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a11530b40b5679e8a1aa3ab9c",
-        "original": "https://twitter.com/VictorTaelin/status/2138069426578805175"
-      },
-      "publishedAt": "2026-12-30T05:54:05.000Z",
-      "discoveredAt": "2026-12-30T19:15:27.582Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "Agent",
-        "模型发布",
-        "部署/工程",
-        "论文/研究",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「Anthropic 拒绝向 AI 研究人员退…」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a11530b40b5679e8a1aa3ab9c"
       }
     }
   ]
