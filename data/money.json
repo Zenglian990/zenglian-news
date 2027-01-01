@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T03:39:03.387Z",
+  "generatedAt": "2027-01-01T12:23:46.402Z",
   "query": {
     "mode": "selected",
     "category": "money",
@@ -10,6 +10,168 @@
     "ordering": "timelineDesc"
   },
   "items": [
+    {
+      "id": "afd167f51a81374c12b4f3929",
+      "title": "【独立创造】我把 11,062 个宋体汉字拆成了 133,685 笔，数据和算法都开源了",
+      "originalTitle": null,
+      "summary": "业务需要，能正确展示常见汉字正确的书写顺序。搜了一圈发现还是 GitHub 上的 Make Me a Hanzi 项目，提供了楷体的汉字笔画数据，但楷体的字体本身覆盖范围较小，甚至无法覆盖全《通用规范汉字》的 8105 个字。我需要一份宋体的，找了一圈没找到，于是决定自己做一份。 项目取名 Make Me a Songti，向前者致敬。成品可以在这里体验，随便输入一个汉字试试。",
+      "content": "业务需要，能正确展示常见汉字正确的书写顺序。搜了一圈发现还是 GitHub 上的 Make Me a Hanzi 项目，提供了楷体的汉字笔画数据，但楷体的字体本身覆盖范围较小，甚至无法覆盖全《通用规范汉字》的 8105 个字。我需要一份宋体的，找了一圈没找到，于是决定自己做一份。\n\n项目取名 Make Me a Songti，向前者致敬。成品可以在这里体验，随便输入一个汉字试试。https://chinese-typing-practice.com/projects/makemeasongti/explorer/\n\n笔顺有国家标准，字体有现成的开源字体，把每一笔的轮廓提取出来，再按照笔顺依次着色就好了。\n\n但实际开发过程中发现难度很大。一个宋体字只包含轮廓。只沿着外边缘画笔画是无法描不出完整一笔的。于是这个项目逐渐变成了一个计算几何问题。\n\n为了讲清楚这些问题，我专门写了一篇带有大量 SVG 动画、交互式配图和引擎源码的文章。https://chinese-typing-practice.com/projects/makemeasongti/how-it-works\n\n覆盖 hanzidb.org 按汉字使用频率排序 的 全部 9,933 个字。\n\n每一笔都有独立的 SVG 轮廓和贝塞尔曲线表示的运笔轨迹\n\n提供 TypeScript 类型和 SVG 笔顺动画播放器\n\n每个汉字都是一个独立的 JSON 文件，核心数据结构非常简单。\n\ninterface Glyph { char: string strokes: string[] // 每一笔的 SVG 闭合轮廓 centerline: string[] // 每一笔的 SVG 运笔轨迹 }",
+      "paragraphs": [
+        "业务需要，能正确展示常见汉字正确的书写顺序。搜了一圈发现还是 GitHub 上的 Make Me a Hanzi 项目，提供了楷体的汉字笔画数据，但楷体的字体本身覆盖范围较小，甚至无法覆盖全《通用规范汉字》的 8105 个字。我需要一份宋体的，找了一圈没找到，于是决定自己做一份。",
+        "项目取名 Make Me a Songti，向前者致敬。成品可以在这里体验，随便输入一个汉字试试。https://chinese-typing-practice.com/projects/makemeasongti/explorer/",
+        "笔顺有国家标准，字体有现成的开源字体，把每一笔的轮廓提取出来，再按照笔顺依次着色就好了。",
+        "但实际开发过程中发现难度很大。一个宋体字只包含轮廓。只沿着外边缘画笔画是无法描不出完整一笔的。于是这个项目逐渐变成了一个计算几何问题。",
+        "为了讲清楚这些问题，我专门写了一篇带有大量 SVG 动画、交互式配图和引擎源码的文章。https://chinese-typing-practice.com/projects/makemeasongti/how-it-works",
+        "覆盖 hanzidb.org 按汉字使用频率排序 的 全部 9,933 个字。",
+        "每一笔都有独立的 SVG 轮廓和贝塞尔曲线表示的运笔轨迹",
+        "提供 TypeScript 类型和 SVG 笔顺动画播放器",
+        "每个汉字都是一个独立的 JSON 文件，核心数据结构非常简单。",
+        "interface Glyph { char: string strokes: string[] // 每一笔的 SVG 闭合轮廓 centerline: string[] // 每一笔的 SVG 运笔轨迹 }"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/afd167f51a81374c12b4f3929",
+        "original": "https://www.v2ex.com/t/1269307#reply6"
+      },
+      "publishedAt": "2027-01-01T11:50:27.000Z",
+      "discoveredAt": "2027-01-01T12:23:13.953Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "开源工程价值：「我把 11,062 个宋体汉字拆成了 133…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/afd167f51a81374c12b4f3929"
+      }
+    },
+    {
+      "id": "a1c47fd3df9eec4ed3cedd02e",
+      "title": "【独立创造】开发了一个多巴胺风格的资源监控器 CMND",
+      "originalTitle": null,
+      "summary": "这是一个查看电脑上 CPU/内存/网络/磁盘占用情况的小工具，取各个资源名的首字母，就是软件的名字 CMND，用 Rust+GPUI 制作，大小仅 5MB。 这个软件将进程以占用资源量的大小作为气泡的大小进行展示，从而可以直观看到最占资源的进程是哪个。点击对应的气泡可以选择杀进程，缓解电脑卡顿。 底部四个卡片以折线图的形式展示总资源量，点击不同卡片可以切换使上部分气泡展示不同资源。",
+      "content": "这是一个查看电脑上 CPU/内存/网络/磁盘占用情况的小工具，取各个资源名的首字母，就是软件的名字 CMND，用 Rust+GPUI 制作，大小仅 5MB。\n\n这个软件将进程以占用资源量的大小作为气泡的大小进行展示，从而可以直观看到最占资源的进程是哪个。点击对应的气泡可以选择杀进程，缓解电脑卡顿。\n\n底部四个卡片以折线图的形式展示总资源量，点击不同卡片可以切换使上部分气泡展示不同资源。\n\n开源地址：https://github.com/xopenbeta/CMND 感兴趣可以点个 star！",
+      "paragraphs": [
+        "这是一个查看电脑上 CPU/内存/网络/磁盘占用情况的小工具，取各个资源名的首字母，就是软件的名字 CMND，用 Rust+GPUI 制作，大小仅 5MB。",
+        "这个软件将进程以占用资源量的大小作为气泡的大小进行展示，从而可以直观看到最占资源的进程是哪个。点击对应的气泡可以选择杀进程，缓解电脑卡顿。",
+        "底部四个卡片以折线图的形式展示总资源量，点击不同卡片可以切换使上部分气泡展示不同资源。",
+        "开源地址：https://github.com/xopenbeta/CMND 感兴趣可以点个 star！"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1c47fd3df9eec4ed3cedd02e",
+        "original": "https://www.v2ex.com/t/1269304#reply0"
+      },
+      "publishedAt": "2027-01-01T11:11:50.000Z",
+      "discoveredAt": "2027-01-01T12:23:14.100Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "产品更新"
+      ],
+      "score": 93,
+      "selected": true,
+      "reason": "硬核科技底座：剖析「开发了一个多巴胺风格的资源监控器 CMND」对算力供应链与新一代智能硬件终端的传导效应。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1c47fd3df9eec4ed3cedd02e"
+      }
+    },
+    {
+      "id": "a3565247ed4e1cebe0dd3aa7d",
+      "title": "【独立创造】做了个 Markdown 阅读与同步工具 imi.md：免登录 OPFS 工作台 + 离线扩展 + rclone bisync，求挑排版 Bug",
+      "originalTitle": null,
+      "summary": "先说起因。我的笔记全是 .md，用 Obsidian 写，但一直有三件事没解决： 收到别人发来的 .md，想马上看一眼，却要先导入某个应用或者装一堆预览插件。 想让手机和电脑同步，又不想把整个库交给一个私有格式的服务，更不想每次改一个字就重传全库。 让 AI 写调研报告，复制出来的公式和表格全是乱码，Mermaid 图要么不渲染要么得联网拉 CDN。 所以做了 imi.md 。一句话：标准 .md 纯文本的阅读、同步与受控分享空间，排版考究，零格式锁定，随时完整带走。",
+      "content": "先说起因。我的笔记全是 .md，用 Obsidian 写，但一直有三件事没解决：\n\n收到别人发来的 .md，想马上看一眼，却要先导入某个应用或者装一堆预览插件。\n\n想让手机和电脑同步，又不想把整个库交给一个私有格式的服务，更不想每次改一个字就重传全库。\n\n让 AI 写调研报告，复制出来的公式和表格全是乱码，Mermaid 图要么不渲染要么得联网拉 CDN。\n\n所以做了 imi.md。一句话：标准 .md 纯文本的阅读、同步与受控分享空间，排版考究，零格式锁定，随时完整带走。\n\n打开 https://imi.md/local?lang=zh-CN&utm_source=v2ex&utm_medium=community&utm_campaign=phase1_launch&utm_content=create_launch ，不用注册，不上传服务端。这是一个浏览器 OPFS + IndexedDB 的三栏双链工作台：可以拖入 .md、Obsidian 整库 ZIP、图片附件，支持 [[WikiLinks]] 三级路径消歧、Callout、KaTeX 和 ELK Mermaid，随时导出全量 ZIP，需要云端了再一键迁移到注册空间。\n\n装不了或者不想联网的场景，用 Chrome / Edge 扩展 v0.2.1（Manifest V3，Chromium 114+，界面有 12 种语言）：内置 20 个离线 woff2 KaTeX 字体，Mermaid 11 + ELK 在扩展的沙箱页里渲染，零外部 CDN、零远程代码。在扩展详情页开启「允许访问文件网址」后，双击本地 .md 就是排好版的页面，断网也行。安装入口：https://imi.md/extension?lang=zh-CN&utm_source=v2ex&utm_medium=community&utm_campaign=phase1_launch&utm_content=create_launch\n\n很多笔记产品把内容存成块结构 JSON，好处是编辑器好做，坏处是你的数据离开它就得走导出器。我的取舍是存储层就是 .md 文件本身，frontmatter 当元数据，链接靠 [[WikiLinks]] 与相对路径，这样 rclone、git、Obsidian 和你自己的脚本都能直接读写。代价是编辑器能力受 Markdown 语法约束，做不了块级拖拽那类体验，我认了。\n\nMermaid 可以带 HTML 标签和点击回调，这是经典 XSS 入口。方案是把图表放进一个独立域名的 iframe，属性只给 sandbox=\"allow-scripts\"，并且严格不给 allow-same-origin。这样 iframe 是不透明空源（null origin），里面的脚本即使被注入，也读不到主站的 Cookie、localStorage 和 OPFS。通信走 postMessage。\n\nOwnCloud 兼容 WebDAV，专门喂 rclone bisync",
+      "paragraphs": [
+        "先说起因。我的笔记全是 .md，用 Obsidian 写，但一直有三件事没解决：",
+        "收到别人发来的 .md，想马上看一眼，却要先导入某个应用或者装一堆预览插件。",
+        "想让手机和电脑同步，又不想把整个库交给一个私有格式的服务，更不想每次改一个字就重传全库。",
+        "让 AI 写调研报告，复制出来的公式和表格全是乱码，Mermaid 图要么不渲染要么得联网拉 CDN。",
+        "所以做了 imi.md。一句话：标准 .md 纯文本的阅读、同步与受控分享空间，排版考究，零格式锁定，随时完整带走。",
+        "打开 https://imi.md/local?lang=zh-CN&utm_source=v2ex&utm_medium=community&utm_campaign=phase1_launch&utm_content=create_launch ，不用注册，不上传服务端。这是一个浏览器 OPFS + IndexedDB 的三栏双链工作台：可以拖入 .md、Obsidian 整库 ZIP、图片附件，支持 [[WikiLinks]] 三级路径消歧、Callout、KaTeX 和 ELK Mermaid，随时导出全量 ZIP，需要云端了再一键迁移到注册空间。",
+        "装不了或者不想联网的场景，用 Chrome / Edge 扩展 v0.2.1（Manifest V3，Chromium 114+，界面有 12 种语言）：内置 20 个离线 woff2 KaTeX 字体，Mermaid 11 + ELK 在扩展的沙箱页里渲染，零外部 CDN、零远程代码。在扩展详情页开启「允许访问文件网址」后，双击本地 .md 就是排好版的页面，断网也行。安装入口：https://imi.md/extension?lang=zh-CN&utm_source=v2ex&utm_medium=community&utm_campaign=phase1_launch&utm_content=create_launch",
+        "很多笔记产品把内容存成块结构 JSON，好处是编辑器好做，坏处是你的数据离开它就得走导出器。我的取舍是存储层就是 .md 文件本身，frontmatter 当元数据，链接靠 [[WikiLinks]] 与相对路径，这样 rclone、git、Obsidian 和你自己的脚本都能直接读写。代价是编辑器能力受 Markdown 语法约束，做不了块级拖拽那类体验，我认了。",
+        "Mermaid 可以带 HTML 标签和点击回调，这是经典 XSS 入口。方案是把图表放进一个独立域名的 iframe，属性只给 sandbox=\"allow-scripts\"，并且严格不给 allow-same-origin。这样 iframe 是不透明空源（null origin），里面的脚本即使被注入，也读不到主站的 Cookie、localStorage 和 OPFS。通信走 postMessage。",
+        "OwnCloud 兼容 WebDAV，专门喂 rclone bisync"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3565247ed4e1cebe0dd3aa7d",
+        "original": "https://www.v2ex.com/t/1269302#reply0"
+      },
+      "publishedAt": "2027-01-01T11:07:33.000Z",
+      "discoveredAt": "2027-01-01T12:23:14.242Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "MCP/工具调用",
+        "产品更新"
+      ],
+      "score": 95,
+      "selected": true,
+      "reason": "V2EX精选研判：聚焦「做了个 Markdown 阅读与同步工具 i…」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3565247ed4e1cebe0dd3aa7d"
+      }
+    },
+    {
+      "id": "af89906905af4328452a5a107",
+      "title": "【独立创造】用女儿喜欢的卡通角色做了一套编程学习课程",
+      "originalTitle": null,
+      "summary": "开源分享最近给女儿做的编程学习课程，把孩子喜欢的角色做成课程主角，陪伴孩子学习。效果还可以，我女儿挺喜欢的。 有详细的步骤说明，从环境配置，课程教案设计，四个漫画，配音，都有详细的说明。拿到手，丢给 ai 可以改成自己想要的内容和角色。",
+      "content": "开源分享最近给女儿做的编程学习课程，把孩子喜欢的角色做成课程主角，陪伴孩子学习。效果还可以，我女儿挺喜欢的。 有详细的步骤说明，从环境配置，课程教案设计，四个漫画，配音，都有详细的说明。拿到手，丢给 ai 可以改成自己想要的内容和角色。\n\n仓库链接在这里：https://github.com/shiabo1121/ev3-python-course",
+      "paragraphs": [
+        "开源分享最近给女儿做的编程学习课程，把孩子喜欢的角色做成课程主角，陪伴孩子学习。效果还可以，我女儿挺喜欢的。 有详细的步骤说明，从环境配置，课程教案设计，四个漫画，配音，都有详细的说明。拿到手，丢给 ai 可以改成自己想要的内容和角色。",
+        "仓库链接在这里：https://github.com/shiabo1121/ev3-python-course"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/af89906905af4328452a5a107",
+        "original": "https://www.v2ex.com/t/1269300#reply1"
+      },
+      "publishedAt": "2027-01-01T11:01:17.000Z",
+      "discoveredAt": "2027-01-01T12:23:14.514Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "教程/实践",
+        "编码",
+        "开源生态",
+        "产品更新"
+      ],
+      "score": 94,
+      "selected": true,
+      "reason": "开源工程价值：「用女儿喜欢的卡通角色做了一套编程学习课程」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/af89906905af4328452a5a107"
+      }
+    },
     {
       "id": "a318d5f84d86de64e02a3adc5",
       "title": "【独立创造】为了找到合适自己水平的日语原版书，我写了个难度评估的算法，给 200 本书打了分",
@@ -46,6 +208,202 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a318d5f84d86de64e02a3adc5"
+      }
+    },
+    {
+      "id": "aaa0747d6196b17b7ebf3d842",
+      "title": "【虎嗅商业】春风如日到人间",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 青黎台 ，作者：虞山钧清，题图来自：AI生成 诸君，新年好。 每逢岁序更迭，总有些想念江南。 早年在苏州住过两载，喜欢冬日里的太湖。水天寥廓，远山淡得几乎看不分明，偶有白鹭掠过芦荡，夕阳渐渐沉下去，沿岸村舍次第亮起灯火。那时年轻，读范石湖的田园诗，爱极了&ldquo;日长篱落无人过，惟有蜻蜓蛱蝶飞&rdquo;的清幽。后来年岁稍长，离开江南，渐渐读懂了他笔下另外几句。 昼出耘田夜绩麻，村庄儿女各当家。",
+      "content": "本文来自微信公众号：青黎台，作者：虞山钧清，题图来自：AI生成\n\n早年在苏州住过两载，喜欢冬日里的太湖。水天寥廓，远山淡得几乎看不分明，偶有白鹭掠过芦荡，夕阳渐渐沉下去，沿岸村舍次第亮起灯火。那时年轻，读范石湖的田园诗，爱极了“日长篱落无人过，惟有蜻蜓蛱蝶飞”的清幽。后来年岁稍长，离开江南，渐渐读懂了他笔下另外几句。\n\n江南千百年的风流富庶，原来有这样长的白昼，这样深的夜。\n\n浸淫经济金融多年，愈来愈觉得，中国经济有许多道理，须得走出书斋，沿着江河湖海，去寻访那些世代在这片土地上谋生的人，方能领略其中三昧。譬如这些年，经济学界争论甚多的消费不足、储蓄偏高、投资回报率下降诸般问题，倘若有机会同县城里开厂的朋友坐上半日，听他谈谈赊出去的货款、渐渐老去的父母、远在省城供房的儿女，许多费尽笔墨未能说清的道理，大约也就有了眉目。\n\n去年写《岁暮经济思考札记》，有朋友读罢，与我谈及当下中国经济的症结，寥寥数语，归于分配二字。\n\n此言颇得我心，只是分配之难，远在通常所说的贫富悬殊之外。今日之中国，国家与家庭、中央与地方、金融与实业、资本与劳动之间，固然有诸多利益需要重新斟酌。数十年经济高速增长以来，今人与后人如何分享发展之利，前人所许下的种种承诺，又该由谁来兑现，牵涉之广，利害之深，鲜有先例可循。\n\n新年伊始，且借青黎台一隅，与诸君谈谈我所理解的中国经济，顺带为今年的经济增长作些筹算。\n\n唐德宗贞元年间，陆贽给皇帝上过一道长奏疏，名为《均节赋税恤百姓六条》。\n\n安史之乱以后，盛唐赖以立国的均田、租庸调诸制渐次败坏，户籍散失，藩镇割据，朝廷用度日窘。建中元年，宰相杨炎主持推行两税法，量出制入，夏秋两征，沿袭已久的赋役制度自此有了极大的变化。\n\n后世论及两税法，多称道其舍丁税产、简化赋役之功，陆贽身在其时，所见另有一番情形。",
+      "paragraphs": [
+        "本文来自微信公众号：青黎台，作者：虞山钧清，题图来自：AI生成",
+        "早年在苏州住过两载，喜欢冬日里的太湖。水天寥廓，远山淡得几乎看不分明，偶有白鹭掠过芦荡，夕阳渐渐沉下去，沿岸村舍次第亮起灯火。那时年轻，读范石湖的田园诗，爱极了“日长篱落无人过，惟有蜻蜓蛱蝶飞”的清幽。后来年岁稍长，离开江南，渐渐读懂了他笔下另外几句。",
+        "江南千百年的风流富庶，原来有这样长的白昼，这样深的夜。",
+        "浸淫经济金融多年，愈来愈觉得，中国经济有许多道理，须得走出书斋，沿着江河湖海，去寻访那些世代在这片土地上谋生的人，方能领略其中三昧。譬如这些年，经济学界争论甚多的消费不足、储蓄偏高、投资回报率下降诸般问题，倘若有机会同县城里开厂的朋友坐上半日，听他谈谈赊出去的货款、渐渐老去的父母、远在省城供房的儿女，许多费尽笔墨未能说清的道理，大约也就有了眉目。",
+        "去年写《岁暮经济思考札记》，有朋友读罢，与我谈及当下中国经济的症结，寥寥数语，归于分配二字。",
+        "此言颇得我心，只是分配之难，远在通常所说的贫富悬殊之外。今日之中国，国家与家庭、中央与地方、金融与实业、资本与劳动之间，固然有诸多利益需要重新斟酌。数十年经济高速增长以来，今人与后人如何分享发展之利，前人所许下的种种承诺，又该由谁来兑现，牵涉之广，利害之深，鲜有先例可循。",
+        "新年伊始，且借青黎台一隅，与诸君谈谈我所理解的中国经济，顺带为今年的经济增长作些筹算。",
+        "唐德宗贞元年间，陆贽给皇帝上过一道长奏疏，名为《均节赋税恤百姓六条》。",
+        "安史之乱以后，盛唐赖以立国的均田、租庸调诸制渐次败坏，户籍散失，藩镇割据，朝廷用度日窘。建中元年，宰相杨炎主持推行两税法，量出制入，夏秋两征，沿袭已久的赋役制度自此有了极大的变化。",
+        "后世论及两税法，多称道其舍丁税产、简化赋役之功，陆贽身在其时，所见另有一番情形。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aaa0747d6196b17b7ebf3d842",
+        "original": "https://www.huxiu.com/article/4919032.html?f=rss"
+      },
+      "publishedAt": "2027-01-01T03:31:42.000Z",
+      "discoveredAt": "2027-01-01T03:38:56.067Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「春风如日到人间」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aaa0747d6196b17b7ebf3d842"
+      }
+    },
+    {
+      "id": "a53c805f775ba274fd02c04f0",
+      "title": "【虎嗅商业】AI 正在让政府变得越来越穷",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 针尖 ，作者：年纪轻轻干这个 要说2026年下半年最出名的互联网暴论，莫过于“大睡理论”了。 “大睡理论”是从游客科学创始人冯骥热文中提炼出的核心论点，因为AI技术迭代太快，人们被技术裹挟已经没有必要，不如把身体养好以应对未来，别透支睡眠，即所谓“AI负责卷，人负责睡”。 除了现实的考量外，“大睡理论”还带有一种左派的浪漫预期：AI飞速迭代，生产力持续爆炸，未来人类不必再拼命内卷。",
+      "content": "本文来自微信公众号： 针尖 ，作者：年纪轻轻干这个\n\n要说2026年下半年最出名的互联网暴论，莫过于“大睡理论”了。\n\n“大睡理论”是从游客科学创始人冯骥热文中提炼出的核心论点，因为AI技术迭代太快，人们被技术裹挟已经没有必要，不如把身体养好以应对未来，别透支睡眠，即所谓“AI负责卷，人负责睡”。\n\n除了现实的考量外，“大睡理论”还带有一种左派的浪漫预期：AI飞速迭代，生产力持续爆炸，未来人类不必再拼命内卷。大家可以把思考、工作交给模型，静静等待一个时代到来——社会足够富裕，国家发放全民基本收入，普通人不用上班也能安稳生活。\n\n这套想象有一个极易被忽略的底层前提：所有福利，本质都是税收的二次分配。AI能批量产出商品、放大产出，却未必自动扩大税源。繁荣和财政枯竭，完全可以同时发生。\n\n12月22日，英国公共政策研究所（IPPR）发布了2036-2037年英国政府财政预演，数据显示了一个赛博朋克的未来——AI越繁荣，政府财政反而越缺钱。\n\n至于UBI？正在变得越来越不可能。毕竟，一个缺钱的政府，怎么去赡养同样缺钱的民众呢？\n\nIPPR是英国老牌政策智库，成立于1988年，长期深耕经济、税收、社会福利议题，在工党时代不少研究员曾直接进入英国政府参与政策制定。\n\n这次研究的核心命题很直白：当AI大规模重塑劳动和利润分配，英国未来的税收账本会怎么走？\n\n乐观情景下，AI是劳动者的放大器而非替代者，劳动收入占比保持稳定，新增利润留在英国本土纳税。最终GDP提升10%，税收同步增加，相当于GDP的4%。这是大家最愿意看见的结局：技术红利全民共享，财政跟着一起变好。",
+      "paragraphs": [
+        "本文来自微信公众号： 针尖 ，作者：年纪轻轻干这个",
+        "要说2026年下半年最出名的互联网暴论，莫过于“大睡理论”了。",
+        "“大睡理论”是从游客科学创始人冯骥热文中提炼出的核心论点，因为AI技术迭代太快，人们被技术裹挟已经没有必要，不如把身体养好以应对未来，别透支睡眠，即所谓“AI负责卷，人负责睡”。",
+        "除了现实的考量外，“大睡理论”还带有一种左派的浪漫预期：AI飞速迭代，生产力持续爆炸，未来人类不必再拼命内卷。大家可以把思考、工作交给模型，静静等待一个时代到来——社会足够富裕，国家发放全民基本收入，普通人不用上班也能安稳生活。",
+        "这套想象有一个极易被忽略的底层前提：所有福利，本质都是税收的二次分配。AI能批量产出商品、放大产出，却未必自动扩大税源。繁荣和财政枯竭，完全可以同时发生。",
+        "12月22日，英国公共政策研究所（IPPR）发布了2036-2037年英国政府财政预演，数据显示了一个赛博朋克的未来——AI越繁荣，政府财政反而越缺钱。",
+        "至于UBI？正在变得越来越不可能。毕竟，一个缺钱的政府，怎么去赡养同样缺钱的民众呢？",
+        "IPPR是英国老牌政策智库，成立于1988年，长期深耕经济、税收、社会福利议题，在工党时代不少研究员曾直接进入英国政府参与政策制定。",
+        "这次研究的核心命题很直白：当AI大规模重塑劳动和利润分配，英国未来的税收账本会怎么走？",
+        "乐观情景下，AI是劳动者的放大器而非替代者，劳动收入占比保持稳定，新增利润留在英国本土纳税。最终GDP提升10%，税收同步增加，相当于GDP的4%。这是大家最愿意看见的结局：技术红利全民共享，财政跟着一起变好。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a53c805f775ba274fd02c04f0",
+        "original": "https://www.huxiu.com/article/4919045.html?f=rss"
+      },
+      "publishedAt": "2027-01-01T03:30:05.000Z",
+      "discoveredAt": "2027-01-01T03:38:56.088Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势",
+        "大佬观点"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「AI 正在让政府变得越来越穷」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a53c805f775ba274fd02c04f0"
+      }
+    },
+    {
+      "id": "a95961359196329745a952225",
+      "title": "【PH首发】开发收入",
+      "originalTitle": "DevRevenue",
+      "summary": "通过 Chrome 扩展获利，无需后端（来源：Product Hunt·全球首发搞钱工具）",
+      "content": "通过 Chrome 扩展获利，无需后端",
+      "paragraphs": [
+        "通过 Chrome 扩展获利，无需后端"
+      ],
+      "originalContent": "Monetize your Chrome extensions, no backend needed",
+      "source": {
+        "name": "Product Hunt·搞钱神器"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a95961359196329745a952225",
+        "original": "https://www.producthunt.com/products/devrevenue"
+      },
+      "publishedAt": "2027-01-01T03:19:51.000Z",
+      "discoveredAt": "2027-01-01T12:23:13.936Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "Agent",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「开发收入」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a95961359196329745a952225"
+      }
+    },
+    {
+      "id": "a40b99a3684f426733b5b2619",
+      "title": "[分享发现] 几个月前争议的 Claude 退款到账了",
+      "originalTitle": "[分享发现] 几个月前争议的 Claude 退款到账了",
+      "summary": "两三个月前订阅的 Claude 5X 被封了，提交了信用卡争议，今天到账舒服了，真不惯他丫的。",
+      "content": "两三个月前订阅的 Claude 5X 被封了，提交了信用卡争议，今天到账舒服了，真不惯他丫的。",
+      "paragraphs": [
+        "两三个月前订阅的 Claude 5X 被封了，提交了信用卡争议，今天到账舒服了，真不惯他丫的。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "V2EX·独立开发与副业"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a40b99a3684f426733b5b2619",
+        "original": "https://www.v2ex.com/t/1269220#reply0"
+      },
+      "publishedAt": "2027-01-01T03:17:56.000Z",
+      "discoveredAt": "2027-01-01T03:40:42.803Z",
+      "category": "money",
+      "tags": [
+        "Top20",
+        "商业搞钱",
+        "副业"
+      ],
+      "score": 9.1,
+      "selected": true,
+      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a40b99a3684f426733b5b2619"
+      }
+    },
+    {
+      "id": "ac42f3926180fa9f6fde12a8f",
+      "title": "【虎嗅商业】为什么独立AI 浏览器几乎全军覆没？从Arc12月关停、ChatGPT Atlas 下架与Comet 的安全泥潭说起",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《为什么独立 AI 浏览器几乎全军覆没？从 Arc 12 月关停、ChatGPT Atlas 下架与 Comet 的安全泥潭说起》 2026年12月22日，曾经被硅谷设计师和极客追捧的浏览器Arc在macOS和Windows上停止运行。老用户打开软件，屏幕上只剩一封感谢信和下载新产品Dia的按钮，所有账号全部注销。几个月前，OpenAI也停掉了独立浏览器ChatGPT Atlas，生命周期不到十个月。",
+      "content": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《为什么独立 AI 浏览器几乎全军覆没？从 Arc 12 月关停、ChatGPT Atlas 下架与 Comet 的安全泥潭说起》\n\n2026年12月22日，曾经被硅谷设计师和极客追捧的浏览器Arc在macOS和Windows上停止运行。老用户打开软件，屏幕上只剩一封感谢信和下载新产品Dia的按钮，所有账号全部注销。几个月前，OpenAI也停掉了独立浏览器ChatGPT Atlas，生命周期不到十个月。它给老用户写的停服指南第一步，就是教大家导出书签，打开Google Chrome，再照着谷歌教程导回去。\n\n2025年春夏，硅谷还普遍押注浏览器会像代码编辑器和搜索框一样被AI重做一遍。当时美国司法部对谷歌的反垄断官司一度把拆分Chrome摆上台面，Perplexity甚至开出345亿美元报价，随后Dia、Comet、ChatGPT Atlas、Opera Neon和Fellou陆续上线。到2026年底，StatCounter全球份额几乎没变，Chrome仍占68%到69%，Safari占16%到19%，所有独立AI浏览器加起来都归进了几乎看不见的“其他”。把Arc、Atlas和Comet这三条线串起来看，独立消费级AI浏览器退潮并不意外，核心是两件事同时卡住了：商业分发算不过账，浏览器底层的安全机制在AI面前也失效了。\n\n做独立浏览器，最现实的问题是大多数用户根本不想换。\n\nThe Browser Company创始人Josh Miller在2025年5月给用户写过一封长信，提到一个词叫“尝鲜税”。Arc靠口碑涨了不少用户，留下来的那批人非常狂热，但内部留存和活跃指标看起来更像视频剪辑软件这类专业工具，而不是面向大众的消费产品。\n\n他公布了几组真实使用率：Arc的日活用户里，经常用多工作区（Spaces）的只有5.52%，用实时文件夹（Live Folders）的只有4.17%，团队最得意的悬停日历预览只有0.4%。密码、书签、插件和登录态全留在Chrome里，普通人不愿意为了几个新概念重新适应一套操作。前苹果iOS负责人Scott Forstall说过，Arc像萨克斯，能力强但难学，应该做成钢琴，谁坐下来都能弹。\n\n团队后来停掉Arc新功能，另起炉灶做了更接近传统界面的Dia。Dia里和标签页对话、个性化两项核心功能的日活使用率分别到了40%和37%。为了提速和补安全，他们弃用了原来的TCA和SwiftUI框架，把安全团队从1人扩到5人。\n\n但产品改顺了，独立消费级浏览器的商业账还是跑不通。2025年9月，企业软件公司Atlassian以6.1亿美元现金收购了The Browser Company。\n\n这笔收购直接改写了Dia的定位。Atlassian联合创始人Mike Cannon-Brookes说，知识工作者需要的是专门为办公设计的浏览器，而不是面向所有普通人的通用浏览器。Gartner数据显示，85%的企业工作流发生在浏览器里，但部署了安全浏览器的公司不到10%。并入Atlassian后，Dia不再抢Chrome的普通消费者，而是绑定Jira和企业IT安全预算，转向垂直办公场景。\n\n至于Arc，Josh Miller在2025年5月还保证过“不打算关停”。到2026年10月，团队宣布了停服时间表，原因很简单，AI时代维持浏览器安全越来越难，安全团队只能保住从零设计的Dia，顾不上Arc。老用户呼吁开源，团队也做不到，因为Arc底层跑着自研框架ADK（让前iOS工程师不用写C++就能搭原生界面），这套框架同时是Dia的底座，开源等于交出核心资产。12月22日，Arc正式停服。",
+      "paragraphs": [
+        "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《为什么独立 AI 浏览器几乎全军覆没？从 Arc 12 月关停、ChatGPT Atlas 下架与 Comet 的安全泥潭说起》",
+        "2026年12月22日，曾经被硅谷设计师和极客追捧的浏览器Arc在macOS和Windows上停止运行。老用户打开软件，屏幕上只剩一封感谢信和下载新产品Dia的按钮，所有账号全部注销。几个月前，OpenAI也停掉了独立浏览器ChatGPT Atlas，生命周期不到十个月。它给老用户写的停服指南第一步，就是教大家导出书签，打开Google Chrome，再照着谷歌教程导回去。",
+        "2025年春夏，硅谷还普遍押注浏览器会像代码编辑器和搜索框一样被AI重做一遍。当时美国司法部对谷歌的反垄断官司一度把拆分Chrome摆上台面，Perplexity甚至开出345亿美元报价，随后Dia、Comet、ChatGPT Atlas、Opera Neon和Fellou陆续上线。到2026年底，StatCounter全球份额几乎没变，Chrome仍占68%到69%，Safari占16%到19%，所有独立AI浏览器加起来都归进了几乎看不见的“其他”。把Arc、Atlas和Comet这三条线串起来看，独立消费级AI浏览器退潮并不意外，核心是两件事同时卡住了：商业分发算不过账，浏览器底层的安全机制在AI面前也失效了。",
+        "做独立浏览器，最现实的问题是大多数用户根本不想换。",
+        "The Browser Company创始人Josh Miller在2025年5月给用户写过一封长信，提到一个词叫“尝鲜税”。Arc靠口碑涨了不少用户，留下来的那批人非常狂热，但内部留存和活跃指标看起来更像视频剪辑软件这类专业工具，而不是面向大众的消费产品。",
+        "他公布了几组真实使用率：Arc的日活用户里，经常用多工作区（Spaces）的只有5.52%，用实时文件夹（Live Folders）的只有4.17%，团队最得意的悬停日历预览只有0.4%。密码、书签、插件和登录态全留在Chrome里，普通人不愿意为了几个新概念重新适应一套操作。前苹果iOS负责人Scott Forstall说过，Arc像萨克斯，能力强但难学，应该做成钢琴，谁坐下来都能弹。",
+        "团队后来停掉Arc新功能，另起炉灶做了更接近传统界面的Dia。Dia里和标签页对话、个性化两项核心功能的日活使用率分别到了40%和37%。为了提速和补安全，他们弃用了原来的TCA和SwiftUI框架，把安全团队从1人扩到5人。",
+        "但产品改顺了，独立消费级浏览器的商业账还是跑不通。2025年9月，企业软件公司Atlassian以6.1亿美元现金收购了The Browser Company。",
+        "这笔收购直接改写了Dia的定位。Atlassian联合创始人Mike Cannon-Brookes说，知识工作者需要的是专门为办公设计的浏览器，而不是面向所有普通人的通用浏览器。Gartner数据显示，85%的企业工作流发生在浏览器里，但部署了安全浏览器的公司不到10%。并入Atlassian后，Dia不再抢Chrome的普通消费者，而是绑定Jira和企业IT安全预算，转向垂直办公场景。",
+        "至于Arc，Josh Miller在2025年5月还保证过“不打算关停”。到2026年10月，团队宣布了停服时间表，原因很简单，AI时代维持浏览器安全越来越难，安全团队只能保住从零设计的Dia，顾不上Arc。老用户呼吁开源，团队也做不到，因为Arc底层跑着自研框架ADK（让前iOS工程师不用写C++就能搭原生界面），这套框架同时是Dia的底座，开源等于交出核心资产。12月22日，Arc正式停服。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac42f3926180fa9f6fde12a8f",
+        "original": "https://www.huxiu.com/article/4919042.html?f=rss"
+      },
+      "publishedAt": "2027-01-01T03:14:46.000Z",
+      "discoveredAt": "2027-01-01T03:38:56.107Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势",
+        "安全/对齐",
+        "产品更新"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「为什么独立AI 浏览器几乎全军覆没？从Arc…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac42f3926180fa9f6fde12a8f"
       }
     },
     {
@@ -89,6 +447,97 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a8bea43cdf7e190c4d8043738"
+      }
+    },
+    {
+      "id": "ab075943abb7f4931ae785682",
+      "title": "【虎嗅商业】宋志平新年寄语：2027，重塑企业经营新范式",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： 正和岛 ，作者：宋志平 这几年，很多企业家都有一个共同感受。产品越做越好，管理越来越精细，生产效率越来越高，赚钱却越来越难了。 有的企业花了一年时间，好不容易把成本降了几个点，到了新一轮价格谈判，这几个点又让出去了。 宋志平会长在这篇新年寄语中提出了一个非常重要的判断，今天是一个存量时代，经营比管理更重要。 管理解决的是效率问题，经营解决的是效益问题。管理的功夫在企业内部，经营的功夫更多的是在外部市场。",
+      "content": "这几年，很多企业家都有一个共同感受。产品越做越好，管理越来越精细，生产效率越来越高，赚钱却越来越难了。\n\n有的企业花了一年时间，好不容易把成本降了几个点，到了新一轮价格谈判，这几个点又让出去了。\n\n宋志平会长在这篇新年寄语中提出了一个非常重要的判断，今天是一个存量时代，经营比管理更重要。\n\n管理解决的是效率问题，经营解决的是效益问题。管理的功夫在企业内部，经营的功夫更多的是在外部市场。\n\n一家设备制造企业，帮助客户减少一天的停产损失，可能比降低几个点的设备价格创造更大的价值。而要让设备越少出故障，维修服务商反而越赚钱，就需要重新设计产业链上的分工和利益分配机制。\n\n过去一年，在与许多新质企业家的交流中，我们一个很深的感受的是：\n\n他们十分珍惜自己过去十年、二十年积累起来的独特优势，同时又有勇气重新定义自己做了十年、二十年的生意。\n\n为了更好地解决客户的问题，他们愿意学习自己原来不懂的东西，承担过去不需要承担的责任，甚至和上下游伙伴一起，改变整个行业做生意的方式。\n\n企业家最需要突破的边界，往往是过去的成功经验帮助自己建立起来的边界。\n\n这也是我们一直在探讨的，AI和新全球化时代，企业家如何实现自我重塑和向上突围。",
+      "paragraphs": [
+        "这几年，很多企业家都有一个共同感受。产品越做越好，管理越来越精细，生产效率越来越高，赚钱却越来越难了。",
+        "有的企业花了一年时间，好不容易把成本降了几个点，到了新一轮价格谈判，这几个点又让出去了。",
+        "宋志平会长在这篇新年寄语中提出了一个非常重要的判断，今天是一个存量时代，经营比管理更重要。",
+        "管理解决的是效率问题，经营解决的是效益问题。管理的功夫在企业内部，经营的功夫更多的是在外部市场。",
+        "一家设备制造企业，帮助客户减少一天的停产损失，可能比降低几个点的设备价格创造更大的价值。而要让设备越少出故障，维修服务商反而越赚钱，就需要重新设计产业链上的分工和利益分配机制。",
+        "过去一年，在与许多新质企业家的交流中，我们一个很深的感受的是：",
+        "他们十分珍惜自己过去十年、二十年积累起来的独特优势，同时又有勇气重新定义自己做了十年、二十年的生意。",
+        "为了更好地解决客户的问题，他们愿意学习自己原来不懂的东西，承担过去不需要承担的责任，甚至和上下游伙伴一起，改变整个行业做生意的方式。",
+        "企业家最需要突破的边界，往往是过去的成功经验帮助自己建立起来的边界。",
+        "这也是我们一直在探讨的，AI和新全球化时代，企业家如何实现自我重塑和向上突围。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab075943abb7f4931ae785682",
+        "original": "https://www.huxiu.com/article/4919041.html?f=rss"
+      },
+      "publishedAt": "2027-01-01T03:11:05.000Z",
+      "discoveredAt": "2027-01-01T03:38:56.130Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势",
+        "产品更新",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "虎嗅网精选研判：聚焦「宋志平新年寄语：2027，重塑企业经营新范式」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab075943abb7f4931ae785682"
+      }
+    },
+    {
+      "id": "a5ee3ffcf27b2eea9459992c7",
+      "title": "【虎嗅商业】马斯克开年放大招，Grok5和第三代擎天柱实测亮相，继续力大飞砖",
+      "originalTitle": null,
+      "summary": "本文来自微信公众号： APPSO ，作者：发布明日产品的，原文标题：《刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖》 2027年刚开年，马斯克就在大模型和人形机器人领域接连放出两个大招。 就在刚刚，Grok 5 Beta版正式发布。据官方介绍，新模型拥有1.8万亿参数，使用100万亿Token进行训练，动用22万张英伟达GPU，仅耗时11天便完成基础模型的预训练。",
+      "content": "本文来自微信公众号： APPSO ，作者：发布明日产品的，原文标题：《刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖》\n\n2027年刚开年，马斯克就在大模型和人形机器人领域接连放出两个大招。\n\n就在刚刚，Grok 5 Beta版正式发布。据官方介绍，新模型拥有1.8万亿参数，使用100万亿Token进行训练，动用22万张英伟达GPU，仅耗时11天便完成基础模型的预训练。\n\n就在昨天，还有媒体曝出SpaceX工程师秘密利用Claude训练Grok，引发访问权限纠纷。马斯克随后回应称，是自己主动暂停了SpaceX和特斯拉对Claude的使用，双方很快便解决了争议。\n\n如今，Grok 5在部分工程评测中已经超过Claude Opus 5.6，完成部分任务的成本甚至不到其他旗舰模型的一半。\n\n马斯克还透露，另一款拥有3.6万亿参数的循环式模型，训练进度已经达到35%。\n\n同一天，特斯拉也公布了第三代Optimus的最新演示。\n\n据特斯拉介绍，机器人已经能够自主踢足球、协作搬运沙发，全程依靠自身的摄像头和AI算力，无需人工遥控。\n\n有趣的是，Grok 5的考卷里还有一项与Optimus有关的工程测试，考察的是AI能否胜任特斯拉工程师的嵌入式软件开发工作。\n\n单看跑分，Grok 5相较于上一代模型的进步相当明显。",
+      "paragraphs": [
+        "本文来自微信公众号： APPSO ，作者：发布明日产品的，原文标题：《刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖》",
+        "2027年刚开年，马斯克就在大模型和人形机器人领域接连放出两个大招。",
+        "就在刚刚，Grok 5 Beta版正式发布。据官方介绍，新模型拥有1.8万亿参数，使用100万亿Token进行训练，动用22万张英伟达GPU，仅耗时11天便完成基础模型的预训练。",
+        "就在昨天，还有媒体曝出SpaceX工程师秘密利用Claude训练Grok，引发访问权限纠纷。马斯克随后回应称，是自己主动暂停了SpaceX和特斯拉对Claude的使用，双方很快便解决了争议。",
+        "如今，Grok 5在部分工程评测中已经超过Claude Opus 5.6，完成部分任务的成本甚至不到其他旗舰模型的一半。",
+        "马斯克还透露，另一款拥有3.6万亿参数的循环式模型，训练进度已经达到35%。",
+        "同一天，特斯拉也公布了第三代Optimus的最新演示。",
+        "据特斯拉介绍，机器人已经能够自主踢足球、协作搬运沙发，全程依靠自身的摄像头和AI算力，无需人工遥控。",
+        "有趣的是，Grok 5的考卷里还有一项与Optimus有关的工程测试，考察的是AI能否胜任特斯拉工程师的嵌入式软件开发工作。",
+        "单看跑分，Grok 5相较于上一代模型的进步相当明显。"
+      ],
+      "originalContent": null,
+      "source": {
+        "name": "虎嗅网·商业搞钱深度"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5ee3ffcf27b2eea9459992c7",
+        "original": "https://www.huxiu.com/article/4919040.html?f=rss"
+      },
+      "publishedAt": "2027-01-01T03:11:04.000Z",
+      "discoveredAt": "2027-01-01T03:38:56.150Z",
+      "category": "money",
+      "tags": [
+        "商业创投",
+        "行业动态",
+        "现象/趋势",
+        "具身智能",
+        "部署/工程",
+        "数据/训练",
+        "模型发布",
+        "产品更新"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "前沿模型演进：评估「马斯克开年放大招，Grok5和第三代擎天柱实…」在模型能力边界、推理成本与应用生态上的突破。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5ee3ffcf27b2eea9459992c7"
       }
     },
     {
@@ -166,6 +615,40 @@
       }
     },
     {
+      "id": "ac75651f09d5a2a55d1cb08da",
+      "title": "【PH首发】虚拟机桥",
+      "originalTitle": "VM Bridge",
+      "summary": "在空闲时休眠的云虚拟机上运行 Google Antigravity（来源：Product Hunt·全球首发搞钱工具）",
+      "content": "在空闲时休眠的云虚拟机上运行 Google Antigravity",
+      "paragraphs": [
+        "在空闲时休眠的云虚拟机上运行 Google Antigravity"
+      ],
+      "originalContent": "Run Google Antigravity on cloud VMs that sleep when idle",
+      "source": {
+        "name": "Product Hunt·搞钱神器"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac75651f09d5a2a55d1cb08da",
+        "original": "https://www.producthunt.com/products/vm-bridge"
+      },
+      "publishedAt": "2026-12-31T22:59:05.000Z",
+      "discoveredAt": "2027-01-01T12:23:14.816Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "Agent",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「虚拟机桥」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac75651f09d5a2a55d1cb08da"
+      }
+    },
+    {
       "id": "a2f29098d0c609758f4d95709",
       "title": "【虎嗅商业】全球第二大智能戒指公司，如何把三星挤下去？",
       "originalTitle": null,
@@ -206,6 +689,75 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a2f29098d0c609758f4d95709"
+      }
+    },
+    {
+      "id": "abc5004d4cd4f39ed11e36963",
+      "title": "【PH首发】小米机器人2",
+      "originalTitle": "Xiaomi-Robotics-2",
+      "summary": "一个 AI 模型可用于 200 多个现实世界的机器人任务（来源：Product Hunt·全球首发搞钱工具）",
+      "content": "一个 AI 模型可用于 200 多个现实世界的机器人任务",
+      "paragraphs": [
+        "一个 AI 模型可用于 200 多个现实世界的机器人任务"
+      ],
+      "originalContent": "One AI model for 200+ real-world robot tasks",
+      "source": {
+        "name": "Product Hunt·搞钱神器"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/abc5004d4cd4f39ed11e36963",
+        "original": "https://www.producthunt.com/products/xiaomi"
+      },
+      "publishedAt": "2026-12-31T20:38:58.000Z",
+      "discoveredAt": "2027-01-01T12:23:14.225Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "Agent",
+        "具身智能",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「小米机器人2」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/abc5004d4cd4f39ed11e36963"
+      }
+    },
+    {
+      "id": "a1dd77828cef53b186ad36b7e",
+      "title": "【PH首发】心镜",
+      "originalTitle": "mindmirror",
+      "summary": "Mac 笔记应用程序，您的客服人员可以在笔记中进行回答（来源：Product Hunt·全球首发搞钱工具）",
+      "content": "Mac 笔记应用程序，您的客服人员可以在笔记中进行回答",
+      "paragraphs": [
+        "Mac 笔记应用程序，您的客服人员可以在笔记中进行回答"
+      ],
+      "originalContent": "A Mac notes app where your agent answers in the note",
+      "source": {
+        "name": "Product Hunt·搞钱神器"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1dd77828cef53b186ad36b7e",
+        "original": "https://www.producthunt.com/products/mindmirror-4"
+      },
+      "publishedAt": "2026-12-31T18:49:02.000Z",
+      "discoveredAt": "2027-01-01T12:23:14.517Z",
+      "category": "money",
+      "tags": [
+        "搞钱变现",
+        "产品更新",
+        "Agent",
+        "教程/实践"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "搞钱实战参考：拆解「心镜」的产品定位、冷启动获客与商业变现闭环。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a1dd77828cef53b186ad36b7e"
       }
     },
     {
@@ -445,516 +997,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a42e9827bc4f3064c5a76906c"
-      }
-    },
-    {
-      "id": "a986cc85fdd1ffa34ea90640d",
-      "title": "【独立创造】做了一个 2027 新年电子贺卡网站，把祝福变成一场烟花",
-      "originalTitle": null,
-      "summary": "赶在 2027 年到来之际，做了一个有点仪式感的新年贺卡小网站 相比直接在微信里发一句「新年快乐」，想让新年祝福多一点温度和惊喜。 体验地址： https://yayble.com/zh 目前支持： 🎆 动态烟花与新年倒计时 ✨ 让对方的名字在夜空中绽放 💌 自定义新年祝福，写一封长信 📷 添加合照，收藏过去一年的美好回忆 🔗 生成专属链接，手机、电脑均可打开 基础贺卡免费，姓名烟花为可选付费功能，无需下载 App。",
-      "content": "赶在 2027 年到来之际，做了一个有点仪式感的新年贺卡小网站 相比直接在微信里发一句「新年快乐」，想让新年祝福多一点温度和惊喜。\n\n体验地址：https://yayble.com/zh\n\n基础贺卡免费，姓名烟花为可选付费功能，无需下载 App。",
-      "paragraphs": [
-        "赶在 2027 年到来之际，做了一个有点仪式感的新年贺卡小网站 相比直接在微信里发一句「新年快乐」，想让新年祝福多一点温度和惊喜。",
-        "体验地址：https://yayble.com/zh",
-        "基础贺卡免费，姓名烟花为可选付费功能，无需下载 App。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a986cc85fdd1ffa34ea90640d",
-        "original": "https://www.v2ex.com/t/1269185#reply0"
-      },
-      "publishedAt": "2026-12-31T16:18:01.000Z",
-      "discoveredAt": "2026-12-31T22:33:01.246Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「做了一个 2027 新年电子贺卡网站，把祝福…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a986cc85fdd1ffa34ea90640d"
-      }
-    },
-    {
-      "id": "a5b1e706e4928329a12a7e659",
-      "title": "【虎嗅商业】希望，就是我们自己",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 版面之外 ，作者：画画、版君 2026年，有些告别来得很突然。 12月1日，沃伦·巴菲特去世，96岁。 12月22日，克林特·伊斯特伍德去世，96岁。 两个几乎不可能产生交集的名字，却在同一个冬天，先后走到了人生的终点。 一个在漫长的投资生涯里，影响了几代人理解商业和财富。一个用几十年的时间，在银幕上留下了关于勇气、衰老、暴力与宽恕的故事。 而就在这一年即将结束的时候，世界又传来了另一种令人不安的消息。",
-      "content": "本文来自微信公众号： 版面之外 ，作者：画画、版君\n\n两个几乎不可能产生交集的名字，却在同一个冬天，先后走到了人生的终点。\n\n一个在漫长的投资生涯里，影响了几代人理解商业和财富。一个用几十年的时间，在银幕上留下了关于勇气、衰老、暴力与宽恕的故事。\n\n而就在这一年即将结束的时候，世界又传来了另一种令人不安的消息。\n\n12月28日，美国对古巴发动军事打击，哈瓦那的军事设施和海军造船厂遭到袭击。\n\n距离佛罗里达州只有约90英里的古巴，再一次被推到了大国冲突的前沿。\n\n一个漫长的时代正在落幕，另一些熟悉的历史阴影却重新浮现。\n\n人们曾经以为已经远去的战争、对抗与强权逻辑，依然可能在某个清晨突然回到眼前。\n\n把这些事情放在一起，心里难免有点复杂。时间会带走很多东西，也会留下很多东西。\n\n他很早就开始投资，经历过无数次市场波动，也见证了美国经济和全球商业格局的几轮变化。人们记住他的财富，也记住他关于能力圈、复利和长期主义的许多判断。",
-      "paragraphs": [
-        "本文来自微信公众号： 版面之外 ，作者：画画、版君",
-        "两个几乎不可能产生交集的名字，却在同一个冬天，先后走到了人生的终点。",
-        "一个在漫长的投资生涯里，影响了几代人理解商业和财富。一个用几十年的时间，在银幕上留下了关于勇气、衰老、暴力与宽恕的故事。",
-        "而就在这一年即将结束的时候，世界又传来了另一种令人不安的消息。",
-        "12月28日，美国对古巴发动军事打击，哈瓦那的军事设施和海军造船厂遭到袭击。",
-        "距离佛罗里达州只有约90英里的古巴，再一次被推到了大国冲突的前沿。",
-        "一个漫长的时代正在落幕，另一些熟悉的历史阴影却重新浮现。",
-        "人们曾经以为已经远去的战争、对抗与强权逻辑，依然可能在某个清晨突然回到眼前。",
-        "把这些事情放在一起，心里难免有点复杂。时间会带走很多东西，也会留下很多东西。",
-        "他很早就开始投资，经历过无数次市场波动，也见证了美国经济和全球商业格局的几轮变化。人们记住他的财富，也记住他关于能力圈、复利和长期主义的许多判断。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5b1e706e4928329a12a7e659",
-        "original": "https://www.huxiu.com/article/4918998.html?f=rss"
-      },
-      "publishedAt": "2026-12-31T16:16:04.000Z",
-      "discoveredAt": "2026-12-31T22:32:45.373Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「希望，就是我们自己」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5b1e706e4928329a12a7e659"
-      }
-    },
-    {
-      "id": "a582c17435153cff0f1cc5712",
-      "title": "【虎嗅商业】祝愿腾讯，在2027年找到大航海时代的答案",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： AI超维度 ，作者：北京汉·索罗 一个多月前，腾讯28岁生日那天，腾讯总办给员工上了一堂历史课。 “大航海时代，不进则退；工业革命，落后就挨打。” “陆战变海战，陆军变海军，大家都要搬运物资，转变技能，迅速上船应战。” 照腾讯方面的解释，一半人继续当陆军，守住现有的核心业务，想办法提效。另一半人当海军，出海去做AI新业务。 一个多月过去了，腾讯员工对这堂历史课的领会，似乎出现了一点偏差。 总办说的是，陆军变海军。 而此刻甚嚣尘上的，却是陆军打海军。",
-      "content": "本文来自微信公众号： AI超维度 ，作者：北京汉·索罗\n\n一个多月前，腾讯28岁生日那天，腾讯总办给员工上了一堂历史课。\n\n“陆战变海战，陆军变海军，大家都要搬运物资，转变技能，迅速上船应战。”\n\n照腾讯方面的解释，一半人继续当陆军，守住现有的核心业务，想办法提效。另一半人当海军，出海去做AI新业务。\n\n一个多月过去了，腾讯员工对这堂历史课的领会，似乎出现了一点偏差。\n\n几天前，网上疯狂流传一张帖子截图，据称出自脉脉的腾讯同事圈。有人提议，用AI把混元这两年高薪招进来的年轻人发过的论文扫一遍，看看有没有造假的。\n\n恰好，腾讯混元和浙江大学等团队合作的一篇发表在计算机视觉顶会ECCV上的论文Stream3D-VLM就在GitHub上受到了质疑。有人挑出288道题重考，视频和问法都不变，只把要考的那几秒换成同一段视频里的另外几秒，答得一字不差的比例就从98%掉到了11%。质疑者认为应是测试题进了训练集，这可是AI研究的大忌。\n\n11个小时后，第一作者就公开致歉，承认划分数据时出了差错，部分测试数据混进了训练集。团队已正式向ECCV申请撤稿。\n\n我们并不知道质疑论文的人是不是腾讯员工，也不知道这篇论文与脉脉上的那则帖子有什么关系。但是网上已经有人把这笔战功记到了腾讯“陆军”头上。\n\nX上有人发帖庆祝说，\"腾讯陆军已取得阶段性成果\"。",
-      "paragraphs": [
-        "本文来自微信公众号： AI超维度 ，作者：北京汉·索罗",
-        "一个多月前，腾讯28岁生日那天，腾讯总办给员工上了一堂历史课。",
-        "“陆战变海战，陆军变海军，大家都要搬运物资，转变技能，迅速上船应战。”",
-        "照腾讯方面的解释，一半人继续当陆军，守住现有的核心业务，想办法提效。另一半人当海军，出海去做AI新业务。",
-        "一个多月过去了，腾讯员工对这堂历史课的领会，似乎出现了一点偏差。",
-        "几天前，网上疯狂流传一张帖子截图，据称出自脉脉的腾讯同事圈。有人提议，用AI把混元这两年高薪招进来的年轻人发过的论文扫一遍，看看有没有造假的。",
-        "恰好，腾讯混元和浙江大学等团队合作的一篇发表在计算机视觉顶会ECCV上的论文Stream3D-VLM就在GitHub上受到了质疑。有人挑出288道题重考，视频和问法都不变，只把要考的那几秒换成同一段视频里的另外几秒，答得一字不差的比例就从98%掉到了11%。质疑者认为应是测试题进了训练集，这可是AI研究的大忌。",
-        "11个小时后，第一作者就公开致歉，承认划分数据时出了差错，部分测试数据混进了训练集。团队已正式向ECCV申请撤稿。",
-        "我们并不知道质疑论文的人是不是腾讯员工，也不知道这篇论文与脉脉上的那则帖子有什么关系。但是网上已经有人把这笔战功记到了腾讯“陆军”头上。",
-        "X上有人发帖庆祝说，\"腾讯陆军已取得阶段性成果\"。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a582c17435153cff0f1cc5712",
-        "original": "https://www.huxiu.com/article/4918993.html?f=rss"
-      },
-      "publishedAt": "2026-12-31T16:12:34.000Z",
-      "discoveredAt": "2026-12-31T22:32:45.396Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「祝愿腾讯，在2027年找到大航海时代的答案」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a582c17435153cff0f1cc5712"
-      }
-    },
-    {
-      "id": "ae05e66691c869a21ea3f521a",
-      "title": "[OpenAI] 关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
-      "originalTitle": "[OpenAI] 关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
-      "summary": "在 https://news.ycombinator.com 上看到，现在 Top2 的帖子都是关于 Coding Agent 非预期的收集用户本地信息，Hacker News 中大家对隐私的关注度还是挺高的。 ChatGPT Desktop uploads local code with training and analytics off Claude Sift Beacon Evidence",
-      "content": "在 https://news.ycombinator.com 上看到，现在 Top2 的帖子都是关于 Coding Agent 非预期的收集用户本地信息，Hacker News 中大家对隐私的关注度还是挺高的。 ChatGPT Desktop uploads local code with training and analytics off Claude Sift Beacon Evidence",
-      "paragraphs": [
-        "在 https://news.ycombinator.com 上看到，现在 Top2 的帖子都是关于 Coding Agent 非预期的收集用户本地信息，Hacker News 中大家对隐私的关注度还是挺高的。 ChatGPT Desktop uploads local code with training and analytics off Claude Sift Beacon Evidence"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae05e66691c869a21ea3f521a",
-        "original": "https://www.v2ex.com/t/1269183#reply0"
-      },
-      "publishedAt": "2026-12-31T16:11:39.000Z",
-      "discoveredAt": "2026-12-31T16:12:16.712Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.7,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae05e66691c869a21ea3f521a"
-      }
-    },
-    {
-      "id": "a6e06687d7627b5e458e9e38d",
-      "title": "本田在印度越来越卖不动，却越来越离不开印度",
-      "originalTitle": "本田在印度越来越卖不动，却越来越离不开印度",
-      "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2026年12月3日，本田在印度拉贾斯坦邦的Tapukara工厂，正式投产了旗下首款印度制造的纯电动SUV。 这款名为Alpha的汽车，搭载51.3千瓦时磷酸铁锂电池，印度认证续航里程502公里，起售价189.9万印度卢比，约合人民币14万元。 按照本田的规划，2027年1月，Alpha将在印度开始交付，3月底前向日本、欧洲及其他亚洲市场出口。全球销售的这款纯电动汽车，将全部由印度...",
-      "content": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2026年12月3日，本田在印度拉贾斯坦邦的Tapukara工厂，正式投产了旗下首款印度制造的纯电动SUV。 这款名为Alpha的汽车，搭载51.3千瓦时磷酸铁锂电池，印度认证续航里程502公里，起售价189.9万印度卢比，约合人民币14万元。 按照本田的规划，2027年1月，Alpha将在印度开始交付，3月底前向日本、欧洲及其他亚洲市场出口。全球销售的这款纯电动汽车，将全部由印度...",
-      "paragraphs": [
-        "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2026年12月3日，本田在印度拉贾斯坦邦的Tapukara工厂，正式投产了旗下首款印度制造的纯电动SUV。 这款名为Alpha的汽车，搭载51.3千瓦时磷酸铁锂电池，印度认证续航里程502公里，起售价189.9万印度卢比，约合人民币14万元。 按照本田的规划，2027年1月，Alpha将在印度开始交付，3月底前向日本、欧洲及其他亚洲市场出口。全球销售的这款纯电动汽车，将全部由印度..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6e06687d7627b5e458e9e38d",
-        "original": "https://www.huxiu.com/article/4918989.html?f=rss"
-      },
-      "publishedAt": "2026-12-31T16:10:48.000Z",
-      "discoveredAt": "2026-12-31T16:12:12.051Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "商业模式"
-      ],
-      "score": 9.7,
-      "selected": true,
-      "reason": "深度拆解海内外暴利行业、新消费红利、大厂搞钱逻辑与真实商业内幕。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a6e06687d7627b5e458e9e38d"
-      }
-    },
-    {
-      "id": "a9f7160381cbd3245fdcc6f9f",
-      "title": "0.34元的股票，有人1.18元收购",
-      "originalTitle": "0.34元的股票，有人1.18元收购",
-      "summary": "本文来自微信公众号： 财联社 ，作者：徐锐 纸业同行发起的部分要约收购，最终也未能改变山鹰国际的A股命运走向。 2026年12月31日，山鹰国际（600567.SH）股价仍被牢牢摁在跌停板上，报收于0.34元/股，至此公司股价已连续20个交易日低于1元，触及交易类强制退市。收盘逾5亿股的跌停封单，意味着大部分投资者未能在最后时刻“出逃”。不过，与其他“1元退市”的公司不同，山鹰国际此番退市的看点在于：公司目前仍处在要约收购申报期内，中小...",
-      "content": "本文来自微信公众号： 财联社 ，作者：徐锐 纸业同行发起的部分要约收购，最终也未能改变山鹰国际的A股命运走向。 2026年12月31日，山鹰国际（600567.SH）股价仍被牢牢摁在跌停板上，报收于0.34元/股，至此公司股价已连续20个交易日低于1元，触及交易类强制退市。收盘逾5亿股的跌停封单，意味着大部分投资者未能在最后时刻“出逃”。不过，与其他“1元退市”的公司不同，山鹰国际此番退市的看点在于：公司目前仍处在要约收购申报期内，中小...",
-      "paragraphs": [
-        "本文来自微信公众号： 财联社 ，作者：徐锐 纸业同行发起的部分要约收购，最终也未能改变山鹰国际的A股命运走向。 2026年12月31日，山鹰国际（600567.SH）股价仍被牢牢摁在跌停板上，报收于0.34元/股，至此公司股价已连续20个交易日低于1元，触及交易类强制退市。收盘逾5亿股的跌停封单，意味着大部分投资者未能在最后时刻“出逃”。不过，与其他“1元退市”的公司不同，山鹰国际此番退市的看点在于：公司目前仍处在要约收购申报期内，中小..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9f7160381cbd3245fdcc6f9f",
-        "original": "https://www.huxiu.com/article/4918992.html?f=rss"
-      },
-      "publishedAt": "2026-12-31T16:10:28.000Z",
-      "discoveredAt": "2026-12-31T16:12:12.241Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "商业模式"
-      ],
-      "score": 9.8,
-      "selected": true,
-      "reason": "深度拆解海内外暴利行业、新消费红利、大厂搞钱逻辑与真实商业内幕。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a9f7160381cbd3245fdcc6f9f"
-      }
-    },
-    {
-      "id": "ab428cd1113f07306aa09d1d0",
-      "title": "别再做时间的朋友了，AI时代“空间”才是你致富的朋友",
-      "originalTitle": "别再做时间的朋友了，AI时代“空间”才是你致富的朋友",
-      "summary": "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust 一、AI压缩的正是时间 中文互联网流行一句话：做时间的朋友。 这句话之所以能流行，是因为它确实曾经说中了一个时代的真相。 在那个时代，时间意味着积累，意味着复利，意味着壁垒，意味着只要你熬得够久、做得够深、守得够稳，优势就会慢慢站到你这一边。 公司如此，个人也是如此。 企业可以靠时间建立品牌、渠道、规模和客户关系；个人可以靠时间积累经验、资历、信用和职业位置。资本市场也默认这一...",
-      "content": "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust 一、AI压缩的正是时间 中文互联网流行一句话：做时间的朋友。 这句话之所以能流行，是因为它确实曾经说中了一个时代的真相。 在那个时代，时间意味着积累，意味着复利，意味着壁垒，意味着只要你熬得够久、做得够深、守得够稳，优势就会慢慢站到你这一边。 公司如此，个人也是如此。 企业可以靠时间建立品牌、渠道、规模和客户关系；个人可以靠时间积累经验、资历、信用和职业位置。资本市场也默认这一...",
-      "paragraphs": [
-        "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust 一、AI压缩的正是时间 中文互联网流行一句话：做时间的朋友。 这句话之所以能流行，是因为它确实曾经说中了一个时代的真相。 在那个时代，时间意味着积累，意味着复利，意味着壁垒，意味着只要你熬得够久、做得够深、守得够稳，优势就会慢慢站到你这一边。 公司如此，个人也是如此。 企业可以靠时间建立品牌、渠道、规模和客户关系；个人可以靠时间积累经验、资历、信用和职业位置。资本市场也默认这一..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab428cd1113f07306aa09d1d0",
-        "original": "https://www.huxiu.com/article/4918991.html?f=rss"
-      },
-      "publishedAt": "2026-12-31T16:08:35.000Z",
-      "discoveredAt": "2026-12-31T16:12:12.426Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "商业模式"
-      ],
-      "score": 9.7,
-      "selected": true,
-      "reason": "深度拆解海内外暴利行业、新消费红利、大厂搞钱逻辑与真实商业内幕。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab428cd1113f07306aa09d1d0"
-      }
-    },
-    {
-      "id": "a5e48c2723a4a4c8c9d8d2e66",
-      "title": "一根充电线的争议：源头把关才是真安全",
-      "originalTitle": "一根充电线的争议：源头把关才是真安全",
-      "summary": "本文来自微信公众号： 经济观察报 ，作者：言咏 从安全的角度出发，更要在前置环节把强装检查落实到位。防患于未然，才是对安全的真正负责。 一根充电线，让深圳100跑山赛陷入持续争议。 12月26日，百公里女子组选手陈霖完赛，获得该组别冠军。其后，在强制装备检查环节，她的充电宝因缺少充电线，也不是无线充电款，不能为电子设备充电，被判定为不能正常使用。赛事规程要求百公里选手须携带容量1万毫安且可正常使用的充电宝，不符合者按退赛处理，裁判据此取...",
-      "content": "本文来自微信公众号： 经济观察报 ，作者：言咏 从安全的角度出发，更要在前置环节把强装检查落实到位。防患于未然，才是对安全的真正负责。 一根充电线，让深圳100跑山赛陷入持续争议。 12月26日，百公里女子组选手陈霖完赛，获得该组别冠军。其后，在强制装备检查环节，她的充电宝因缺少充电线，也不是无线充电款，不能为电子设备充电，被判定为不能正常使用。赛事规程要求百公里选手须携带容量1万毫安且可正常使用的充电宝，不符合者按退赛处理，裁判据此取...",
-      "paragraphs": [
-        "本文来自微信公众号： 经济观察报 ，作者：言咏 从安全的角度出发，更要在前置环节把强装检查落实到位。防患于未然，才是对安全的真正负责。 一根充电线，让深圳100跑山赛陷入持续争议。 12月26日，百公里女子组选手陈霖完赛，获得该组别冠军。其后，在强制装备检查环节，她的充电宝因缺少充电线，也不是无线充电款，不能为电子设备充电，被判定为不能正常使用。赛事规程要求百公里选手须携带容量1万毫安且可正常使用的充电宝，不符合者按退赛处理，裁判据此取..."
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5e48c2723a4a4c8c9d8d2e66",
-        "original": "https://www.huxiu.com/article/4918990.html?f=rss"
-      },
-      "publishedAt": "2026-12-31T16:08:22.000Z",
-      "discoveredAt": "2026-12-31T16:12:12.644Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "商业模式"
-      ],
-      "score": 9.5,
-      "selected": true,
-      "reason": "深度拆解海内外暴利行业、新消费红利、大厂搞钱逻辑与真实商业内幕。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5e48c2723a4a4c8c9d8d2e66"
-      }
-    },
-    {
-      "id": "aa53d17c50086bf7b885b5279",
-      "title": "【虎嗅商业】日本精密机床的七十年攻与守",
-      "originalTitle": null,
-      "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 2026年11月，日本工作机械工业会（JMTBA）公布了最新的月度统计：单月机床订单2003亿日元，这是日本机床订单连续第三个月站上2000亿日元大关。 1至11月累计订单达到2.074万亿日元，提前刷新了2018年创下的1.8158万亿日元全年纪录。 在此之前的2025年，日本全年机床订单为1.6043万亿日元，其中72.5%来自海外——中国下了3901亿日元的单子，北美3600亿日元，欧洲1974亿日元。",
-      "content": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部\n\n2026年11月，日本工作机械工业会（JMTBA）公布了最新的月度统计：单月机床订单2003亿日元，这是日本机床订单连续第三个月站上2000亿日元大关。\n\n1至11月累计订单达到2.074万亿日元，提前刷新了2018年创下的1.8158万亿日元全年纪录。\n\n在此之前的2025年，日本全年机床订单为1.6043万亿日元，其中72.5%来自海外——中国下了3901亿日元的单子，北美3600亿日元，欧洲1974亿日元。\n\n1952年，美国麻省理工学院（MIT）造出人类历史上第一台数控（NC）铣床。那时，辛辛那提米拉克龙（Cincinnati Milacron）和科尼-特雷克（Kearney&Trecker）掌控着美国军工与底特律的车间，西德老厂把持着欧洲的高端机械。\n\n而战后的日本机床业满地都是作坊式小厂，连丰田和日产筹建新产线时，都宁可花光紧张的外汇买欧美设备，也不敢碰国产机床。\n\n仅仅三十年后的1982年，日本机床产值超过美国，登顶世界第一，并把这把交椅连续坐了27年。\n\n1956年，日本通产省（MITI）推出《机械工业振兴临时措施法》（简称《机振法》），次年又配套出台《电子工业振兴临时措施法》。\n\n法案落地后，日本开发银行开始向重点机床企业发放低息贷款，配合加速折旧税收优惠，帮企业换掉战前的旧设备。通产省同时划定了产品分工，不再允许中小工厂什么车床、铣床、磨床都造，而是按机种集中产能。\n\n企业申请外汇向欧美买图纸和专利时，通产省会批，但附带硬条件：几年内零部件国产化率必须超过90%。",
-      "paragraphs": [
-        "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部",
-        "2026年11月，日本工作机械工业会（JMTBA）公布了最新的月度统计：单月机床订单2003亿日元，这是日本机床订单连续第三个月站上2000亿日元大关。",
-        "1至11月累计订单达到2.074万亿日元，提前刷新了2018年创下的1.8158万亿日元全年纪录。",
-        "在此之前的2025年，日本全年机床订单为1.6043万亿日元，其中72.5%来自海外——中国下了3901亿日元的单子，北美3600亿日元，欧洲1974亿日元。",
-        "1952年，美国麻省理工学院（MIT）造出人类历史上第一台数控（NC）铣床。那时，辛辛那提米拉克龙（Cincinnati Milacron）和科尼-特雷克（Kearney&Trecker）掌控着美国军工与底特律的车间，西德老厂把持着欧洲的高端机械。",
-        "而战后的日本机床业满地都是作坊式小厂，连丰田和日产筹建新产线时，都宁可花光紧张的外汇买欧美设备，也不敢碰国产机床。",
-        "仅仅三十年后的1982年，日本机床产值超过美国，登顶世界第一，并把这把交椅连续坐了27年。",
-        "1956年，日本通产省（MITI）推出《机械工业振兴临时措施法》（简称《机振法》），次年又配套出台《电子工业振兴临时措施法》。",
-        "法案落地后，日本开发银行开始向重点机床企业发放低息贷款，配合加速折旧税收优惠，帮企业换掉战前的旧设备。通产省同时划定了产品分工，不再允许中小工厂什么车床、铣床、磨床都造，而是按机种集中产能。",
-        "企业申请外汇向欧美买图纸和专利时，通产省会批，但附带硬条件：几年内零部件国产化率必须超过90%。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "虎嗅网·商业搞钱深度"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa53d17c50086bf7b885b5279",
-        "original": "https://www.huxiu.com/article/4918988.html?f=rss"
-      },
-      "publishedAt": "2026-12-31T16:07:03.000Z",
-      "discoveredAt": "2026-12-31T22:32:45.439Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "搞钱实战参考：拆解「日本精密机床的七十年攻与守」的产品定位、冷启动获客与商业变现闭环。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa53d17c50086bf7b885b5279"
-      }
-    },
-    {
-      "id": "a0aaeff993adfdcc12981a1e2",
-      "title": "[生活] 2027/01/01 新的一年",
-      "originalTitle": "[生活] 2027/01/01 新的一年",
-      "summary": "V2EX·独立开发与副业实时快讯：[生活] 2027/01/01 新的一年。经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "content": "V2EX·独立开发与副业实时快讯：[生活] 2027/01/01 新的一年。经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "paragraphs": [
-        "V2EX·独立开发与副业实时快讯：[生活] 2027/01/01 新的一年。经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0aaeff993adfdcc12981a1e2",
-        "original": "https://www.v2ex.com/t/1269181#reply0"
-      },
-      "publishedAt": "2026-12-31T16:01:44.000Z",
-      "discoveredAt": "2026-12-31T16:12:16.907Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.5,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a0aaeff993adfdcc12981a1e2"
-      }
-    },
-    {
-      "id": "ae19830ab2996db272429cdd1",
-      "title": "【独角兽动态】2026 年诞生了近 190 家新独角兽——它们在这里",
-      "originalTitle": "Nearly 190 new unicorns were minted in 2026 — here they are",
-      "summary": "人工智能引发了从 1 月持续到 12 月的投资者狂热，每个月都有新的初创公司获得独角兽地位。（来源：TechCrunch·独角兽与并购）",
-      "content": "人工智能引发了从 1 月持续到 12 月的投资者狂热，每个月都有新的初创公司获得独角兽地位。\n\nTechCrunch 利用 Crunchbase 和 PitchBook 的估计估值和融资轮次数据，追踪到了 2026 年估值超过 10 亿美元的美国风险投资支持的初创公司。下面的列表包括 183 家公司。\n\n毫不奇怪，大多数 2026 年独角兽公司都与人工智能相关，从构建模型、芯片和数据中心的公司到将技术应用于药物发现、国防、制造、保险和法律的公司。该清单还远远超出了软件范围，涵盖了火箭、卫星、核能、量子计算机，甚至基因工程军犬。\n\n以下是 2026 年新独角兽公司的完整列表，按每个公司首次达到 10 亿美元或更高估值或最近筹集资金的月份进行分组。",
-      "paragraphs": [
-        "人工智能引发了从 1 月持续到 12 月的投资者狂热，每个月都有新的初创公司获得独角兽地位。",
-        "TechCrunch 利用 Crunchbase 和 PitchBook 的估计估值和融资轮次数据，追踪到了 2026 年估值超过 10 亿美元的美国风险投资支持的初创公司。下面的列表包括 183 家公司。",
-        "毫不奇怪，大多数 2026 年独角兽公司都与人工智能相关，从构建模型、芯片和数据中心的公司到将技术应用于药物发现、国防、制造、保险和法律的公司。该清单还远远超出了软件范围，涵盖了火箭、卫星、核能、量子计算机，甚至基因工程军犬。",
-        "以下是 2026 年新独角兽公司的完整列表，按每个公司首次达到 10 亿美元或更高估值或最近筹集资金的月份进行分组。"
-      ],
-      "originalContent": "AI ignited an investor frenzy that lasted from January through December, with new startups achieving unicorn status every month.\n\nUsing Crunchbase and PitchBook data on estimated valuations and funding rounds, TechCrunch tracked down the VC-backed startups in the U.S. that hit valuations of over $1 billion in 2026. The list below includes 183 companies.\n\nNot surprisingly, most of the 2026 unicorns are tied to AI, from companies building models, chips and data centers to those putting the technology to work in drug discovery, defense, manufacturing, insurance and law. The list also reaches well beyond software, to rockets, satellites, nuclear power, quantum computers and even genetically engineered military dogs.\n\nHere’s the full list of new 2026 unicorns, grouped by the month in which each first reached a billion-dollar-or-higher valuation, or more recently raised funding.\n\nAll Purpose — $1B+: This AI research and deployment startup emerged from stealth with $180 million raised across three rounds. The most recent Series A was led by NEA, with participation from Menlo Ventures, First Round Capital, Galvanize, RedBird X, and Mozilla Ventures, among others.\n\nAntidote Health — $1.2 billion: This insurtech startup last raised $200 million in equity and debt led by Flint Capital. Founded in 2021, it has raised about $257 million to date.\n\nAtom Computing — $5.9 billion: This quantum startup last raised a $355 million Series D led by USIT, with participation from Third Point Ventures, Liquid 2 Ventures, and DCVC. Fidelity International, JP Morgan, and General Innovation also participated. Founded in 2018, the startup has raised around $884 million to date, per PitchBook.\n\nAuterion — $1.75 billion: This drone software developer last raised a $150 million Series B led by Valor Equity, with 137 Ventures, Bessemer Venture Partners, and Lakestar among the participants. The startup was founded in 2017 and has raised $317 million to date, per PitchBook.\n\nBlue Origin — $140B+: This space startup led by Jeff Bezos became a decacon-scale unicorn after raising over $10 billion in its first external Series A co-led by Coatue and Bezos. Accel, Fidelity Management, Franklin Templeton, Goldman Sachs Asset and Wealth Management, and JPMorganChase Strategic Investment among others were the participants. The company was founded in 2000.\n\nBrain Co — $1 billion: This startup that aims to build AI-first companies, co-founded by Jared Kushner and Elad Gil, last raised a $150 million Series B led by Kleiner Perkins. Bezos Expeditions, Uncork Capital, Diffusion, and Audacious Ventures also participated. Prominent entrepreneurs Ali Ghodsi, Andrej Karpathy, Andrew Liveris, Kevin Weil, Mark Weinberger, Naval Ravikant, and Reid Hoffman, among others, are its early backers. Incubated in 2024, the startup has raised about $180 million to date.",
-      "source": {
-        "name": "TechCrunch·独角兽与并购"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae19830ab2996db272429cdd1",
-        "original": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
-      },
-      "publishedAt": "2026-12-31T16:00:00.000Z",
-      "discoveredAt": "2026-12-31T22:32:44.461Z",
-      "category": "money",
-      "tags": [
-        "商业创投",
-        "独角兽",
-        "行业动态",
-        "现象/趋势"
-      ],
-      "score": 94,
-      "selected": true,
-      "reason": "资本风向标：深度追踪「2026 年诞生了近 190 家新独角兽——…」背后的投融资逻辑与赛道估值重构。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae19830ab2996db272429cdd1"
-      }
-    },
-    {
-      "id": "a3e3e1cbeca208df620510fb4",
-      "title": "[程序员] 求一个大佬帮忙开一下 OPENAI PRO，用礼品卡的余额，有偿",
-      "originalTitle": "[程序员] 求一个大佬帮忙开一下 OPENAI PRO，用礼品卡的余额，有偿",
-      "summary": "哎蠢麻了，本来打算元旦搞个 PRO 爽爽 结果，买完礼品卡充完了，开 PRO 的时候一直提示 Checkout is not available in your region 搜了一圈都说是 IP 的问题， 我用的是自己的一个美区的 VPS ，估计确实是出口 IP 太脏了。 也不知道给多少钱，能解决的话，给个 88 RMB 讨个好彩头？(˘³˘)",
-      "content": "哎蠢麻了，本来打算元旦搞个 PRO 爽爽 结果，买完礼品卡充完了，开 PRO 的时候一直提示 Checkout is not available in your region 搜了一圈都说是 IP 的问题， 我用的是自己的一个美区的 VPS ，估计确实是出口 IP 太脏了。 也不知道给多少钱，能解决的话，给个 88 RMB 讨个好彩头？(˘³˘)",
-      "paragraphs": [
-        "哎蠢麻了，本来打算元旦搞个 PRO 爽爽 结果，买完礼品卡充完了，开 PRO 的时候一直提示 Checkout is not available in your region 搜了一圈都说是 IP 的问题， 我用的是自己的一个美区的 VPS ，估计确实是出口 IP 太脏了。 也不知道给多少钱，能解决的话，给个 88 RMB 讨个好彩头？(˘³˘)"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3e3e1cbeca208df620510fb4",
-        "original": "https://www.v2ex.com/t/1269180#reply2"
-      },
-      "publishedAt": "2026-12-31T15:57:39.000Z",
-      "discoveredAt": "2026-12-31T16:12:17.129Z",
-      "category": "money",
-      "tags": [
-        "Top20",
-        "商业搞钱",
-        "副业"
-      ],
-      "score": 9.3,
-      "selected": true,
-      "reason": "经严苛去水帖过滤后的国内开发者独立产品发布、出海收款与副业变现。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a3e3e1cbeca208df620510fb4"
-      }
-    },
-    {
-      "id": "a56e02e6f1bfbb88bccbc4ce0",
-      "title": "【独立创造】做了一个自动保存搜索关键词的网站,目前支持百度和谷歌,欢迎大家来试用",
-      "originalTitle": null,
-      "summary": "做了一个自动保存搜索关键词的网站,目前支持百度和谷歌,欢迎大家来试用: https://www.keywords.cool",
-      "content": "做了一个自动保存搜索关键词的网站,目前支持百度和谷歌,欢迎大家来试用: https://www.keywords.cool",
-      "paragraphs": [
-        "做了一个自动保存搜索关键词的网站,目前支持百度和谷歌,欢迎大家来试用: https://www.keywords.cool"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a56e02e6f1bfbb88bccbc4ce0",
-        "original": "https://www.v2ex.com/t/1269179#reply0"
-      },
-      "publishedAt": "2026-12-31T15:56:50.000Z",
-      "discoveredAt": "2026-12-31T16:09:58.209Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "产品更新"
-      ],
-      "score": 92,
-      "selected": true,
-      "reason": "V2EX精选研判：聚焦「做了一个自动保存搜索关键词的网站,目前支持百…」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a56e02e6f1bfbb88bccbc4ce0"
-      }
-    },
-    {
-      "id": "aab9f0e9d4490f4700fa68cd6",
-      "title": "【独立创造】用开源可商用组件拼了两套本地工具：零 AI 畸变电商出图（rembg）+ 公开网页转表格（Crawl4AI），分享 CPU 实测与合规避坑",
-      "originalTitle": null,
-      "summary": "近期做副业自动化时，接连遇到两个很具体的工程痛点：一是电商商品图用生成式 AI 重绘容易把瓶身文字、Logo 和比例改变形；二是整理公开网页列表和详情页时，每次重写解析脚本、调分页和导出干净 Excel 太耗时间。 于是干脆基于开源可商用组件，把两套流程都做成了本地可复现的 Python CLI 工具。这里把真实 CPU 耗时、选型取舍和踩过的合规坑整理出来，供有类似需求的同学参考。",
-      "content": "近期做副业自动化时，接连遇到两个很具体的工程痛点：一是电商商品图用生成式 AI 重绘容易把瓶身文字、Logo 和比例改变形；二是整理公开网页列表和详情页时，每次重写解析脚本、调分页和导出干净 Excel 太耗时间。\n\n于是干脆基于开源可商用组件，把两套流程都做成了本地可复现的 Python CLI 工具。这里把真实 CPU 耗时、选型取舍和踩过的合规坑整理出来，供有类似需求的同学参考。\n\n思路很朴素：不动商品本体像素，只做本地透明抠图，再用 Pillow 按 YAML/JSON 配置自动合成 5 张主图（白底、场景渐变、卖点标签、规格参数等）以及 750px/790px 详情页长图和分段切片。\n\n很多人装完 rembg 就直接换各种权重，但实际逐个核对上游 GitHub LICENSE 原文后会发现差别很大：\n\nbria-rmbg：商用需向 BRIA 官方购买商业许可；\n\nisnet-general-use / isnet-anime：上游仓库缺少明确商用权重许可声明；\n\nu2netp / u2net（U-2-Net）：上游 LICENSE 原文为 Apache-2.0，允许商用；\n\nbirefnet-general-lite / birefnet-general（BiRefNet）：上游 LICENSE 为 MIT，官方 README 也明确说明发布权重按 MIT 协议允许商用。\n\n为了防止自己或使用者误踩坑，我们在 compliance.py 里直接硬编码了商用模型白名单，调用 bria-rmbg、isnet-* 或 sam 会直接返回友好报错并拦截。同时在独立虚拟环境用 importlib.metadata 扫描了全部 15 个 Python 运行依赖（rembg、onnxruntime、pillow、PyYAML、PyMatting、numpy、scipy、numba 等），确认 零 AGPL / GPL / LGPL 传染性协议；中文字体选用 SIL OFL-1.1 的 Noto Sans CJK SC。\n\nCPU 实测耗时（Linux 端到端实测，9/9 自检通过）",
-      "paragraphs": [
-        "近期做副业自动化时，接连遇到两个很具体的工程痛点：一是电商商品图用生成式 AI 重绘容易把瓶身文字、Logo 和比例改变形；二是整理公开网页列表和详情页时，每次重写解析脚本、调分页和导出干净 Excel 太耗时间。",
-        "于是干脆基于开源可商用组件，把两套流程都做成了本地可复现的 Python CLI 工具。这里把真实 CPU 耗时、选型取舍和踩过的合规坑整理出来，供有类似需求的同学参考。",
-        "思路很朴素：不动商品本体像素，只做本地透明抠图，再用 Pillow 按 YAML/JSON 配置自动合成 5 张主图（白底、场景渐变、卖点标签、规格参数等）以及 750px/790px 详情页长图和分段切片。",
-        "很多人装完 rembg 就直接换各种权重，但实际逐个核对上游 GitHub LICENSE 原文后会发现差别很大：",
-        "bria-rmbg：商用需向 BRIA 官方购买商业许可；",
-        "isnet-general-use / isnet-anime：上游仓库缺少明确商用权重许可声明；",
-        "u2netp / u2net（U-2-Net）：上游 LICENSE 原文为 Apache-2.0，允许商用；",
-        "birefnet-general-lite / birefnet-general（BiRefNet）：上游 LICENSE 为 MIT，官方 README 也明确说明发布权重按 MIT 协议允许商用。",
-        "为了防止自己或使用者误踩坑，我们在 compliance.py 里直接硬编码了商用模型白名单，调用 bria-rmbg、isnet-* 或 sam 会直接返回友好报错并拦截。同时在独立虚拟环境用 importlib.metadata 扫描了全部 15 个 Python 运行依赖（rembg、onnxruntime、pillow、PyYAML、PyMatting、numpy、scipy、numba 等），确认 零 AGPL / GPL / LGPL 传染性协议；中文字体选用 SIL OFL-1.1 的 Noto Sans CJK SC。",
-        "CPU 实测耗时（Linux 端到端实测，9/9 自检通过）"
-      ],
-      "originalContent": null,
-      "source": {
-        "name": "V2EX·独立开发与副业"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aab9f0e9d4490f4700fa68cd6",
-        "original": "https://www.v2ex.com/t/1269173#reply0"
-      },
-      "publishedAt": "2026-12-31T15:03:02.000Z",
-      "discoveredAt": "2026-12-31T16:09:58.356Z",
-      "category": "money",
-      "tags": [
-        "搞钱变现",
-        "教程/实践",
-        "编码",
-        "开源生态",
-        "部署/工程",
-        "安全/对齐",
-        "产品更新"
-      ],
-      "score": 97,
-      "selected": true,
-      "reason": "开源工程价值：「用开源可商用组件拼了两套本地工具：零 AI …」技术方案与实测表现，可直接赋能开发者低成本落地。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aab9f0e9d4490f4700fa68cd6"
       }
     }
   ]
