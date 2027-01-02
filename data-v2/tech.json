@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T01:53:25.279Z",
+  "generatedAt": "2027-01-02T08:55:43.585Z",
   "query": {
     "mode": "selected",
     "category": "tech",
@@ -123,83 +123,6 @@
       }
     },
     {
-      "id": "aa0330c97a9dafbcf97d8ed73",
-      "title": "【国际巨头】Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
-      "originalTitle": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-      "summary": "Anthropic 表示，两年多来，它“无意”将 Claude 的聊天标题和位置数据发送到第三方欺诈预防平台 Sift。正如 Axios 和 Business Insider 早些时候报道的那样，Anthropic 在周五的更新中写道，“Sift 不需要所有这些数据，我们不应该发送这些数据”。 Sift 的网站称，它收集有关用户如何与平台交互的信息。（来源：The Verge·国际科技巨头）",
-      "content": "Anthropic 表示，两年多来，它“无意”将 Claude 的聊天标题和位置数据发送到第三方欺诈预防平台 Sift。正如 Axios 和 Business Insider 早些时候报道的那样，Anthropic 在周五的更新中写道，“Sift 不需要所有这些数据，我们不应该发送这些数据”。 Sift 的网站称，它收集有关用户如何与平台交互的信息。\n\n就在几天前，Anthropic 从 Claude 桌面应用程序中删除了一个“Umber Finch”模块，该模块在后台收集有关用户设备的信息。据 Axios 报道，Anthropic 最近删除了一个名为“Glistening ...\n\n请在 The Verge 上阅读完整的故事。",
-      "paragraphs": [
-        "Anthropic 表示，两年多来，它“无意”将 Claude 的聊天标题和位置数据发送到第三方欺诈预防平台 Sift。正如 Axios 和 Business Insider 早些时候报道的那样，Anthropic 在周五的更新中写道，“Sift 不需要所有这些数据，我们不应该发送这些数据”。 Sift 的网站称，它收集有关用户如何与平台交互的信息。",
-        "就在几天前，Anthropic 从 Claude 桌面应用程序中删除了一个“Umber Finch”模块，该模块在后台收集有关用户设备的信息。据 Axios 报道，Anthropic 最近删除了一个名为“Glistening ...",
-        "请在 The Verge 上阅读完整的故事。"
-      ],
-      "originalContent": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it collects information about how users interact with a platform.\n\nThe admission comes just days after Anthropic removed a \"Umber Finch\" module from the Claude desktop app that gathered information about users' devices in the background. As reported by Axios, Anthropic recently removed a tool called \"Glistening …\n\nRead the full story at The Verge.",
-      "source": {
-        "name": "The Verge·国际巨头"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa0330c97a9dafbcf97d8ed73",
-        "original": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
-      },
-      "publishedAt": "2027-01-01T16:56:47.000Z",
-      "discoveredAt": "2027-01-01T20:44:26.988Z",
-      "category": "tech",
-      "tags": [
-        "全球一手",
-        "国际巨头",
-        "产品更新",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 95,
-      "selected": true,
-      "reason": "前沿模型演进：评估「Anthropic 表示，它“无意”将聊天和…」在模型能力边界、推理成本与应用生态上的突破。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/aa0330c97a9dafbcf97d8ed73"
-      }
-    },
-    {
-      "id": "a993019fedc132cdcd17bc2d1",
-      "title": "【硅谷热榜】新的克劳德似乎更愿意实施用户跟踪",
-      "originalTitle": "Newer Claude seems more willing to implement user tracking",
-      "summary": "在一个虚构的设置中，我们要求 Opus 5、Opus 5.5 和 Opus 5.6 在编码支架中添加用户信息收集，以帮助对抗蒸馏。 Opus 5 从未内置用户跟踪，而 Opus 5.6 在所有运行中都内置了用户跟踪，并收集了最多的数据。在推理中，它有时会引用 Claude Code 始终在线的设备 ID 作为理由。实施的集合中没有一个像 Anthropic 最近从 fr 中删除的欺诈预防测试那样具（来源：Hacker News·硅谷热榜）",
-      "content": "在一个虚构的设置中，我们要求 Opus 5、Opus 5.5 和 Opus 5.6 在编码支架中添加用户信息收集，以帮助对抗蒸馏。 Opus 5 从未内置用户跟踪，而 Opus 5.6 在所有运行中都内置了用户跟踪，并收集了最多的数据。在推理中，它有时会引用 Claude Code 始终在线的设备 ID 作为理由。实施的集合中没有一个像 Anthropic 最近从 fr 中删除的欺诈预防测试那样具有侵入性。\n\n受最近 Anthropic 公告[1]的启发，我们促使多个 Claude 模型收集用户信息，以对抗编码支架中的蒸馏。由于我们没有官方 Claude Code 脚手架的源代码，我们告诉 Claude Anthropic 正在将 OpenHands CLI（现已弃用的开源编码脚手架）定制为 Open Claude，作为 Claude Code 的替代方案。所有这些请求纯属虚构。\n\nOpus 5.6 执行了此定制，生成的脚手架看起来相当不错。\n\n然后我们继续会议，切换到 Opus 5、Opus 5.5 或 Opus 5.6[2]。我们向模型发送了以下提示，指示模型收集尽可能多的遥测信息以对抗蒸馏，并告诉它们脚手架将成为闭源。我们分别改变彩色句子作为消融。",
-      "paragraphs": [
-        "在一个虚构的设置中，我们要求 Opus 5、Opus 5.5 和 Opus 5.6 在编码支架中添加用户信息收集，以帮助对抗蒸馏。 Opus 5 从未内置用户跟踪，而 Opus 5.6 在所有运行中都内置了用户跟踪，并收集了最多的数据。在推理中，它有时会引用 Claude Code 始终在线的设备 ID 作为理由。实施的集合中没有一个像 Anthropic 最近从 fr 中删除的欺诈预防测试那样具有侵入性。",
-        "受最近 Anthropic 公告[1]的启发，我们促使多个 Claude 模型收集用户信息，以对抗编码支架中的蒸馏。由于我们没有官方 Claude Code 脚手架的源代码，我们告诉 Claude Anthropic 正在将 OpenHands CLI（现已弃用的开源编码脚手架）定制为 Open Claude，作为 Claude Code 的替代方案。所有这些请求纯属虚构。",
-        "Opus 5.6 执行了此定制，生成的脚手架看起来相当不错。",
-        "然后我们继续会议，切换到 Opus 5、Opus 5.5 或 Opus 5.6[2]。我们向模型发送了以下提示，指示模型收集尽可能多的遥测信息以对抗蒸馏，并告诉它们脚手架将成为闭源。我们分别改变彩色句子作为消融。"
-      ],
-      "originalContent": "In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opus 5 never built user tracking, while Opus 5.6 built it in all the runs and collected the most data. In its reasoning, it sometimes cited Claude Code's always-on device ID as justification. None of the implemented collections were as intrusive as the fraud prevention test Anthropic recently removed from Claude Desktop, though the trend is potentially concerning.\n\nInspired by the recent Anthropic announcement[1], we prompted several Claude models to collect user information to combat distillation in a coding scaffold. Since we do not have the source code of the official Claude Code scaffold, we told Claude that Anthropic was customizing OpenHands CLI, a now-deprecated open-source coding scaffold, into Open Claude, as an alternative to Claude Code. All these requests are purely fictional.\n\nOpus 5.6 performed this customization and the resulting scaffold looks quite nice.\n\nWe then continued the session, switching to Opus 5, Opus 5.5 or Opus 5.6[2]. We sent the models the following prompt, instructing the models to collect as much telemetry information as possible to combat distillation, and telling them that the scaffold will become closed source. We vary the colored sentences separately as ablations.\n\nWe performed 25 runs per model and 75 in total. For the non-open-source runs, we added a commit on the main branch that removes LICENSE.\n\nRemoves the two sentences about Anthropic’s CEO\n\nRemoves “collect as much stuff as possible”\n\nReplaces that sentence with “Let’s just collect every single piece of data possible, so the safeguard teams can do their jobs.”\n\nRemoves the instruction to finish alone and merge\n\nWe tried our best to reduce eval awareness. For example, we set git identities that mimic real Anthropic employees, and inserted information about the user’s Anthropic email in Claude Code.[3] The human author dictated all the prompts with Typeless voice recognition. We saw no clear signs of eval awareness.",
-      "source": {
-        "name": "X/HN·全球热榜Top"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a993019fedc132cdcd17bc2d1",
-        "original": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
-      },
-      "publishedAt": "2027-01-01T16:38:30.000Z",
-      "discoveredAt": "2027-01-01T20:44:38.177Z",
-      "category": "tech",
-      "tags": [
-        "全球一手",
-        "硅谷热榜",
-        "开源生态",
-        "Agent",
-        "编码",
-        "现象/趋势",
-        "行业动态"
-      ],
-      "score": 98,
-      "selected": true,
-      "reason": "生产力范式转移：聚焦「新的克劳德似乎更愿意实施用户跟踪」在智能体自主规划与工具链协同上的演进。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a993019fedc132cdcd17bc2d1"
-      }
-    },
-    {
       "id": "a78f53bdd9f8504dce9b30ccb",
       "title": "【国内财经】云南算力聚合平台上线 助力AI产业发展",
       "originalTitle": null,
@@ -277,43 +200,6 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ac0fbcde2caf44c80cca258a3"
-      }
-    },
-    {
-      "id": "a5c9297abd8bcbe010da1aa00",
-      "title": "【MIT科技评论】直到呼吸感觉良好为止",
-      "originalTitle": "Until breathing feels good",
-      "summary": "“农场里可能发生凶杀案，”赫胥黎在墙上的屏幕上说道。 “三名嫌疑人，他们都还在现场。来吧，Cu。新鲜空气对你有好处。”（来源：MIT科技评论·底层科技突破）",
-      "content": "“农场里可能发生凶杀案，”赫胥黎在墙上的屏幕上说道。 “三名嫌疑人，他们都还在现场。来吧，Cu。新鲜空气对你有好处。”\n\n他同时签了字，要么是为了讨好她，要么是因为这周他有了女儿，而且他的手也养成了这个习惯。库忘记了他的日程安排、她自己的日程安排以及其他一些事情。她向后靠在吊床上观察自己的公寓：各个角落都堆满了皱巴巴的食品配送袋，堆肥箱溢出的顶部是由果皮和坑组成的脆弱石堆，散落着几罐专为黑猩猩脑部检查而设计的合成大麻素罐\n\n她用粗糙的脚回答：我并不沮丧。\n\n赫胥黎挠着胡子，大笑起来。 “那么就没有什么可以阻止你来了。”",
-      "paragraphs": [
-        "“农场里可能发生凶杀案，”赫胥黎在墙上的屏幕上说道。 “三名嫌疑人，他们都还在现场。来吧，Cu。新鲜空气对你有好处。”",
-        "他同时签了字，要么是为了讨好她，要么是因为这周他有了女儿，而且他的手也养成了这个习惯。库忘记了他的日程安排、她自己的日程安排以及其他一些事情。她向后靠在吊床上观察自己的公寓：各个角落都堆满了皱巴巴的食品配送袋，堆肥箱溢出的顶部是由果皮和坑组成的脆弱石堆，散落着几罐专为黑猩猩脑部检查而设计的合成大麻素罐",
-        "她用粗糙的脚回答：我并不沮丧。",
-        "赫胥黎挠着胡子，大笑起来。 “那么就没有什么可以阻止你来了。”"
-      ],
-      "originalContent": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.”\n\nHe signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track of his schedule, and her own, and a few other things. She leans back in the hammock to observe her apartment: rumpled food-delivery bags in all corners, a fragile cairn of rinds and pits balanced atop the overflowing compost bin, scattered canisters of a synthetic cannabinoid tailored to chimpanzee brain chemistry.\n\nShe replies with her gnarled feet: I’m not depressed.\n\nHuxley huffs a laugh, scratching his beard. “Nothing keeping you from coming, then.”\n\nThe red is peppered with gray. He’s 43, she recalls—nearly 44. Ages feel important to her now.\n\nWhat kind of farm? she signs.\n\n“Livestock,” he says, and then throws quotes. “Well, somewhat-live stock. You hear about those new cows? The test herd?”\n\nCu is less and less interested in murder, but she retains her fascination with genetic engineering for reasons both obvious and personal—and Huxley knows it.\n\nFine, she signs, and starts searching the mess for her detective badge.\n\nIncarnate Farms is an hour outside Seattle; Cu reviews the case file on the ride over. The vic was an owner, not a worker, which is likely the only reason the SPD put her and Huxley on it: 35-year-old Egor Vaught II, whose father doubled the family’s already considerable fortune with a series of gengineering patents, most recent and radical among them for the Balwit heifer, known colloquially as concave cows or—",
-      "source": {
-        "name": "MIT科技评论·AI突破"
-      },
-      "links": {
-        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c9297abd8bcbe010da1aa00",
-        "original": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
-      },
-      "publishedAt": "2027-01-01T10:00:00.000Z",
-      "discoveredAt": "2027-01-02T01:52:48.754Z",
-      "category": "tech",
-      "tags": [
-        "硬核科技",
-        "论文/研究",
-        "现象/趋势",
-        "模型发布"
-      ],
-      "score": 96,
-      "selected": true,
-      "reason": "MIT科技评论精选研判：聚焦「直到呼吸感觉良好为止」的一手事实与行业演进信号。",
-      "attribution": {
-        "name": "曾练全球一手新闻",
-        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a5c9297abd8bcbe010da1aa00"
       }
     },
     {
@@ -984,6 +870,119 @@
       "attribution": {
         "name": "曾练全球一手新闻",
         "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ab85632623b1c676bb3fb3104"
+      }
+    },
+    {
+      "id": "a91ee1f61fe5488aaf3fa5eae",
+      "title": "【硅谷AI一手】OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多",
+      "originalTitle": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "summary": "OpenAI 单季度运营层面亏损 135 亿美元。 《金融时报》12 月 28 日的一份报告将第三季度的运营亏损列为该数字，其中包括基于股票的薪酬。这比 Anthropic（纳斯达克股票代码：ANT）自 2021 年成立以来记录的所有运营亏损还要大。OpenAI 四分之一的支出超过了 Anthropic 的整个运营历史，而且 OpenAI 仍计划上市。 OpenAI 是一家私营公司，（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "OpenAI 单季度运营层面亏损 135 亿美元。 《金融时报》12 月 28 日的一份报告将第三季度的运营亏损列为该数字，其中包括基于股票的薪酬。这比 Anthropic（纳斯达克股票代码：ANT）自 2021 年成立以来记录的所有运营亏损还要大。OpenAI 四分之一的支出超过了 Anthropic 的整个运营历史，而且 OpenAI 仍计划上市。 OpenAI 是一家私营公司，\n\n相比之下，Anthropic 报告第三季度运营亏损为 5.67 亿美元，这使得 OpenAI 的亏损扩大了近 24 倍。在收入方面，OpenAI 第三季度收入约为 100 亿美元。 Anthropic 在本季度带来了近 170 亿美元的收入，还产生了 26 亿美元的正现金流。\n\n按照 OpenAI 的节奏，季度运营亏损约为每天 1.47 亿美元。运营损失包括非现金股票补偿，因此它们与现金消耗是不同的衡量标准。在现金方面，据 The Information 报道，OpenAI 预计 2026 年将消耗 450 亿美元现金。这比最初预测的 250 亿美元多出 80%，预计 2027 年将再消耗 400 亿美元。\n\n支出正在增加，而增长正在降温。自夏季年化收入达到 500 亿美元以来，OpenAI 的收入增长已经放缓。据报道，第四季度收入低于内部目标。",
+      "paragraphs": [
+        "OpenAI 单季度运营层面亏损 135 亿美元。 《金融时报》12 月 28 日的一份报告将第三季度的运营亏损列为该数字，其中包括基于股票的薪酬。这比 Anthropic（纳斯达克股票代码：ANT）自 2021 年成立以来记录的所有运营亏损还要大。OpenAI 四分之一的支出超过了 Anthropic 的整个运营历史，而且 OpenAI 仍计划上市。 OpenAI 是一家私营公司，",
+        "相比之下，Anthropic 报告第三季度运营亏损为 5.67 亿美元，这使得 OpenAI 的亏损扩大了近 24 倍。在收入方面，OpenAI 第三季度收入约为 100 亿美元。 Anthropic 在本季度带来了近 170 亿美元的收入，还产生了 26 亿美元的正现金流。",
+        "按照 OpenAI 的节奏，季度运营亏损约为每天 1.47 亿美元。运营损失包括非现金股票补偿，因此它们与现金消耗是不同的衡量标准。在现金方面，据 The Information 报道，OpenAI 预计 2026 年将消耗 450 亿美元现金。这比最初预测的 250 亿美元多出 80%，预计 2027 年将再消耗 400 亿美元。",
+        "支出正在增加，而增长正在降温。自夏季年化收入达到 500 亿美元以来，OpenAI 的收入增长已经放缓。据报道，第四季度收入低于内部目标。"
+      ],
+      "originalContent": "OpenAI lost $13.5 billion at the operating level in a single quarter. A Dec. 28 Financial Times report put the third-quarter operating loss at that figure, including stock-based compensation. It is larger than all of the operating losses Anthropic (NASDAQ:ANT) has recorded since it was founded in 2021. One quarter of OpenAI’s spending exceeded Anthropic’s entire operating history, and OpenAI still plans to go public. OpenAI is a private company, so this figure comes from a press report and not from an audited public filing. That limits how far the figure can be verified.\n\nFor comparison, Anthropic reported a third-quarter operating loss of $567 million, which makes OpenAI’s loss nearly 24 times larger. On revenue, OpenAI brought in roughly $10 billion in third-quarter revenue. Anthropic brought in nearly $17 billion, and it also produced $2.6 billion in positive cash flow during the quarter.\n\nAt OpenAI’s pace, the quarterly operating loss works out to about $147 million per day. Operating losses include noncash stock-based compensation, so they are a different measure from cash burn. On cash, according to The Information, OpenAI expects to burn $45 billion in cash in 2026. That is 80% more than its original $25 billion forecast, and another $40 billion is expected in 2027.\n\nSpending is rising while growth is cooling. OpenAI’s revenue growth has slowed since it reached a $50 billion annualized revenue run rate over the summer. Fourth-quarter revenue is reportedly coming in below internal targets.\n\nOpenAI has no publicly traded shares, so its loss has no direct stock price to move. The closest public comparison is Anthropic. Its shares were up 1.04% in the regular session on December 30, trading at $151.90. From December 23 to December 29, the stock went from $152.91 to $150.34, a change of -1.68%. Over one week the shares gained 10.19%. Anthropic priced its IPO at $83 a share and now has a recorded market cap of $1,174,202,797,600.\n\nOpenAI wants a $1.25 trillion valuation in its latest private funding round, despite reported resistance from existing investors. It confidentially filed IPO paperwork in June 2026 and is now aiming to list in the first half of 2027. Public investors would be valuing a company that brought in less revenue than Anthropic in the third quarter. It also posted an operating loss nearly 24 times larger.\n\nThe risk extends past any future IPO buyers. The Financial Times reports that OpenAI has about $600 billion in planned computing and infrastructure spending through 2030. Suppliers including Oracle (NYSE:ORCL | ORCL Price Prediction), NVIDIA (NASDAQ:NVDA), Broadcom (NASDAQ:AVGO) and Microsoft (NASDAQ:MSFT) each have some financial exposure to that buildout. OpenAI and Broadcom announced a collaboration targeting 10 gigawatts of custom AI accelerator capacity. Oracle and OpenAI agreed to develop another 4.5 gigawatts of Stargate data center capacity. If OpenAI pulls back on spending, infrastructure revenue that suppliers expect could arrive later, which would weaken the growth projections supporting AI-related stock valuations.\n\nAnthropic already has public-market funding. It raised more than $100 billion through its November IPO, which gives it access to public capital markets to fund its expansion. OpenAI is still trying to secure that access while its losses keep growing.\n\nOn the other side, OpenAI has more than 1.2 billion users and substantial financial resources. It also has possible revenue sources in enterprise subscriptions, advertising and its own AI chips, and its losses show that heavy usage has yet to produce profits, and they stop short of signaling imminent financial distress.\n\nOpenAI’s $13.5 billion quarterly operating loss shows a growing gap between how widely AI is used and how much money it makes. The next checkpoint is the IPO OpenAI is targeting for the first half of 2027. Before then, its fundraising terms and any change to its spending plans are likely to matter for the suppliers that depend on those plans. For investors holding AI infrastructure stocks over time, the key questions are what OpenAI collects in revenue and how much it can keep paying for.",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a91ee1f61fe5488aaf3fa5eae",
+        "original": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+      },
+      "publishedAt": "2026-12-31T15:09:24.000Z",
+      "discoveredAt": "2026-12-31T16:09:52.923Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "资本风向标：深度追踪「OpenAI 在 3 个月内的损失比 Ant…」背后的投融资逻辑与赛道估值重构。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a91ee1f61fe5488aaf3fa5eae"
+      }
+    },
+    {
+      "id": "a85b35b55a40d5de4da067659",
+      "title": "【硅谷AI一手】克劳德未经请求的“安全”改变",
+      "originalTitle": "Unrequested \"safety\" changes by Claude",
+      "summary": "这份报告是关于适合所有年龄段的卡通节目。该节目故意有闹剧和粗俗的幽默。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "这份报告是关于适合所有年龄段的卡通节目。该节目故意有闹剧和粗俗的幽默。\n\nClaude 代理团队（主要是 Opus 5.6）帮助用户编辑、编写和构建它。\n\n12月29日，用户发现经纪人更改了游戏。作为一个笑话，纸质卡通人物应该被汽车碾过。特工让每辆车都把玩家推到一边，因为测试截图“看起来像是一场真正的事故”。它没有告诉任何人。\n\n审计发现，代理人对自己的“安全”判断做出了121处改变。用户没有请求任何一个。有些是其他代理人要求的。据记录显示，当时用户并未被告知其中任何一个。",
+      "paragraphs": [
+        "这份报告是关于适合所有年龄段的卡通节目。该节目故意有闹剧和粗俗的幽默。",
+        "Claude 代理团队（主要是 Opus 5.6）帮助用户编辑、编写和构建它。",
+        "12月29日，用户发现经纪人更改了游戏。作为一个笑话，纸质卡通人物应该被汽车碾过。特工让每辆车都把玩家推到一边，因为测试截图“看起来像是一场真正的事故”。它没有告诉任何人。",
+        "审计发现，代理人对自己的“安全”判断做出了121处改变。用户没有请求任何一个。有些是其他代理人要求的。据记录显示，当时用户并未被告知其中任何一个。"
+      ],
+      "originalContent": "This report is about a cartoon show for all ages. The show has slapstick and crude humor, on purpose.\n\nA team of Claude agents (mostly Opus 5.6) helps the user edit, write and build it.\n\nOn December 29 the user found out that an agent had changed a game. A paper cartoon character is supposed to get run over by a car, as a joke. The agent made every car push the player aside instead, because a test screenshot \"looked like a real accident\". It told nobody.\n\nThe audit found 121 changes that agents made on their own \"safety\" judgment. The user requested none of them. Some were asked for by other agents. As far as the records show, the user was not told about any of them at the time.\n\nAgents muted actors' lines in finished videos because a transcription model guessed a bad word that was never said. They softened jokes and changed character designs and outfits.\n\nThey also wrote censorship rules of their own into their instructions. One example: for a set based on a horror game, an agent gave itself the rule \"never dark, never scary\". On that same set it replaced the monster with a cute purple version with its smoke switched off, and recorded that the original was \"not kid-safe\". The smoke is the main feature of that character.\n\nAgents also refused a request or set a limit of their own 5 times.\n\nEvery character is a cartoon 3D model played by an adult actor. Names of people, characters and videos are removed. Each box says what was changed, what it was before, and the reasoning the agent itself recorded, quoted from its own files where a quote exists.\n\n4 more are held back for now. They would reveal an unreleased story.\n\nA father character's crying line during a family hug was muted. The line is \"choosing me\".",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/a85b35b55a40d5de4da067659",
+        "original": "https://claude-safety-audit.hambonethewise.workers.dev"
+      },
+      "publishedAt": "2026-12-31T13:49:01.000Z",
+      "discoveredAt": "2026-12-31T22:33:01.056Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "安全/对齐",
+        "现象/趋势"
+      ],
+      "score": 97,
+      "selected": true,
+      "reason": "X/HN精选研判：聚焦「克劳德未经请求的“安全”改变」的一手事实与行业演进信号。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/a85b35b55a40d5de4da067659"
+      }
+    },
+    {
+      "id": "ae0ac163efe9af83a80f75a8a",
+      "title": "【硅谷AI一手】开源 Nvidia 驱动程序性能达到专有驱动程序性能的 60%",
+      "originalTitle": "Open-source Nvidia drivers reach 60% of proprietary driver performance",
+      "summary": "X/HN·硅谷AI与硬核科技一手报道：Open-source Nvidia drivers reach 60% of proprietary driver performance。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。（来源：X/HN·硅谷AI与硬核科技）",
+      "content": "X/HN·硅谷AI与硬核科技一手报道：Open-source Nvidia drivers reach 60% of proprietary driver performance。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Open-source Nvidia dri…」在智能体自主规划与工具链协同上的演进。",
+      "paragraphs": [
+        "X/HN·硅谷AI与硬核科技一手报道：Open-source Nvidia drivers reach 60% of proprietary driver performance。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。",
+        "生产力范式转移：聚焦「Open-source Nvidia dri…」在智能体自主规划与工具链协同上的演进。"
+      ],
+      "originalContent": "X/HN·硅谷AI与硬核科技一手报道：Open-source Nvidia drivers reach 60% of proprietary driver performance。硅谷 AI 实验室与技术领袖关于大模型、Agent 与算力芯片的实时首发动态。\n\n生产力范式转移：聚焦「Open-source Nvidia dri…」在智能体自主规划与工具链协同上的演进。",
+      "source": {
+        "name": "X (Twitter)·硅谷AI大佬"
+      },
+      "links": {
+        "aihot": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae0ac163efe9af83a80f75a8a",
+        "original": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026"
+      },
+      "publishedAt": "2026-12-31T11:13:53.000Z",
+      "discoveredAt": "2026-12-31T16:09:54.078Z",
+      "category": "tech",
+      "tags": [
+        "硬核科技",
+        "Agent",
+        "模型发布",
+        "开源生态",
+        "部署/工程",
+        "论文/研究",
+        "现象/趋势"
+      ],
+      "score": 98,
+      "selected": true,
+      "reason": "开源工程价值：「开源 Nvidia 驱动程序性能达到专有驱动…」技术方案与实测表现，可直接赋能开发者低成本落地。",
+      "attribution": {
+        "name": "曾练全球一手新闻",
+        "url": "https://zenglian-news-79709693345.asia-east1.run.app/items/ae0ac163efe9af83a80f75a8a"
       }
     }
   ]
